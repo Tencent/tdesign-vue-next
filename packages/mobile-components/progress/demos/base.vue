@@ -1,34 +1,51 @@
 <template>
   <div class="cell-base">
-    <t-cell-group title="进度条">
+    <t-cell-group title="基本用法">
       <t-cell>
-        <t-progress :percentage="30" showText />
+        <t-progress :percentage="30" />
       </t-cell>
     </t-cell-group>
 
-    <t-cell-group title="进度条">
+    <t-cell-group title="类型">
       <t-cell>
-        <t-progress showText />
-        <t-progress :percentage="88" showText />
-        <t-progress :percentage="100" showText />
-        <t-progress :percentage="50" showText color="#ff3e00" />
+        <t-progress type="info" :percentage="50" />
+      </t-cell>
+      <t-cell>
+        <t-progress type="error" :percentage="88" />
       </t-cell>
     </t-cell-group>
 
-    <t-cell-group title="进度条">
+    <t-cell-group title="隐藏文本">
       <t-cell>
-        <t-progress />
-        <t-progress :percentage="88" />
-        <t-progress :percentage="100" />
-        <t-progress :percentage="50" color="#ff3e00" />
+        <t-progress
+          :percentage="50"
+          :showText="false"
+        />
+      </t-cell>
+      <t-cell>
+        <t-progress
+          type="error"
+          :percentage="88"
+          :showText="false"
+        />
       </t-cell>
     </t-cell-group>
 
+    <t-cell-group title="自定义样式">
+      <t-cell>
+        <t-progress
+          :percentage="50"
+          color="#FF00FF"
+          bgColor="#000000"
+          textColor="#00FFFF"
+        />
+      </t-cell>
+    </t-cell-group>
   </div>
 </template>
 
 <script lang="ts">
-import { ref, defineComponent } from 'vue';
+import { defineComponent } from 'vue';
 import config from '@/config';
 const { prefix } = config;
 const name = `${prefix}-progress-demo`;
@@ -36,18 +53,7 @@ const name = `${prefix}-progress-demo`;
 export default defineComponent({
   name,
   setup() {
-    const value = ref(true);
-    const disabledValue = ref(true);
-    const checked = ref(true);
-    function onChange($event:string|number|boolean) {
-      console.log(`change to ${$event}`);
-    }
-    return {
-      value,
-      disabledValue,
-      checked,
-      onChange,
-    };
+    return {};
   },
 });
 </script>
