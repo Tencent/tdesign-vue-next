@@ -3,13 +3,14 @@
     <t-cell-group title="基础用法">
       <t-cell value-align="left">
         <t-button theme="primary" @click="visible = true">显示</t-button>
-        <t-button theme="primary" style="margin-left: 8px;" @click="visible1 = true">带取消选项</t-button>
-        <t-button theme="primary" style="margin-left: 8px;" @click="visible2 = true">自定义选项颜色</t-button>
+        <t-button theme="primary" style="margin-left: 8px;" @click="visible1 = true">隐藏取消选项</t-button>
+        <t-button theme="primary" style="margin-left: 8px;" @click="visible2 = true">自定义颜色</t-button>
       </t-cell>
     </t-cell-group>
     <t-cell-group title="表格型展示">
       <t-cell value-align="left">
-        <t-button theme="primary" @click="visible3 = true">显示</t-button>
+        <t-button theme="primary" @click="handleShowGrid(8)">显示</t-button>
+        <t-button theme="primary" style="margin-left: 8px;" @click="handleShowGrid(4)">每页显示4个</t-button>
       </t-cell>
     </t-cell-group>
     <t-action-sheet
@@ -21,14 +22,13 @@
     <t-action-sheet
       v-model="visible1"
       :items="items"
-      show-cancel
+      :show-cancel="false"
       @select="handleSelect"
       @cancel="handleCancel"
     />
     <t-action-sheet
       v-model="visible2"
       :items="items1"
-      show-cancel
       @select="handleSelect"
       @cancel="handleCancel"
     />
@@ -36,8 +36,7 @@
       type="grid"
       v-model="visible3"
       :items="items2"
-      show-cancel
-      :count="4"
+      :count="count"
       @select="handleSelect"
       @cancel="handleCancel"
     >
@@ -71,6 +70,7 @@ export default {
         { label: '微信', icon: 'https://qzonestyle.gtimg.cn/aoi/sola/20200327185457_viFbdQ0nOd.png' },
         { label: '下载', icon: 'https://qzonestyle.gtimg.cn/aoi/sola/20200327185457_OkBzC8u4lX.png' },
       ],
+      count: 8,
     };
   },
   methods: {
@@ -79,6 +79,10 @@ export default {
     },
     handleCancel() {
       console.log('cancel');
+    },
+    handleShowGrid(count) {
+      this.count = count;
+      this.visible3 = true;
     },
   },
 };
