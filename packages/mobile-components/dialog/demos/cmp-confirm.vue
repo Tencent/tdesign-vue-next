@@ -4,7 +4,9 @@
       <t-button theme="primary" size="large" @click="isShowDialog = true">
         确认类弹出框
       </t-button>
-      <t-dialog
+    
+    </t-cell>
+    <t-dialog
         v-model="isShowDialog"
         :show-overlay="showOverlay"
         type="confirm"
@@ -22,8 +24,7 @@
         <template #footer-confirm>
           <div style="color:blue;font-size:18px;">我同意</div>
         </template>
-      </t-dialog>
-    </t-cell>
+    </t-dialog>
   </div>
 </template>
 <script lang="ts">
