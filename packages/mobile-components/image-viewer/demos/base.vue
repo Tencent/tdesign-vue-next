@@ -1,11 +1,9 @@
 <template>
   <div>
-    <t-cell-group class="dialog-type-title" title="显示和隐藏">
+    <t-cell-group class="dialog-type-title" title="基础用法">
       <t-cell value-align="left">
-        <t-button theme="primary" @click="toggle">
-          {{ showViewer ? '隐藏' : '显示' }}
-        </t-button>
-        <t-image-viewer v-model="showViewer" :images="images" :initial-index="0"></t-image-viewer>
+        <t-button block size="large" variant="outline" @click="tapShow"> 基础用法 </t-button>
+        <t-image-viewer v-model:images="images" v-model:visible="showViewer"></t-image-viewer>
       </t-cell>
     </t-cell-group>
   </div>
@@ -15,15 +13,17 @@ import { ref, defineComponent, Ref } from 'vue';
 
 export default defineComponent({
   setup() {
-    const images: Ref<Array<string>> = ref([]);
+    const images: Ref<Array<string>> = ref([
+      'https://imgcache.qq.com/open_proj/proj_qcloud_v2/rocket_images/1606728019829_yw760ok1jmpbep14i.png',
+      'https://imgcache.qq.com/open_proj/proj_qcloud_v2/rocket_images/1606728019829_yw760ok1jmpbep14i.png',
+      'https://imgcache.qq.com/open_proj/proj_qcloud_v2/rocket_images/1606728019829_yw760ok1jmpbep14i.png',
+    ]);
     const showViewer = ref(false);
-    function toggle() {
-      showViewer.value = !showViewer.value;
-      images.value = [
-        'https://imgcache.qq.com/open_proj/proj_qcloud_v2/rocket_images/1606728019829_yw760ok1jmpbep14i.png',
-      ];
+
+    function tapShow() {
+      showViewer.value = true;
     }
-    return { images, toggle, showViewer };
+    return { images, showViewer, tapShow };
   },
 });
 </script>
