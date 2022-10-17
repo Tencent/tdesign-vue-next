@@ -1,58 +1,41 @@
 <template>
-  <tdesign-demo-block>
-    <t-input :value="text.ymdhms" label="选择日期时间" placeholder="日期时间" @click="show.ymdhms = true" />
-    <t-popup v-model="show.ymdhms" placement="bottom">
-      <t-date-time-picker
-        v-model="text.ymdhms"
-        :mode="['date', 'second']"
-        title="选择日期时间"
-        @change="onChange"
-        @pick="onPick"
-        @confirm="onConfirm"
-        @cancel="onCancel"
-      />
-    </t-popup>
-  </tdesign-demo-block>
+  <t-cell title="选择日期(年月日)" :note="pickerValue || '年 月 日'" @click="visible = true" />
+  <t-popup v-model="visible" placement="bottom">
+    <t-date-time-picker
+      :value="pickerValue"
+      :mode="['date']"
+      title="选择日期"
+      format="YYYY-MM-DD"
+      @change="onChange"
+      @pick="onPick"
+      @confirm="onConfirm"
+      @cancel="onCancel"
+    />
+  </t-popup>
 </template>
-<script lang="ts">
-import { defineComponent, reactive } from 'vue';
-import { DateValue } from '../type';
+<script lang="ts" setup>
+import { ref } from 'vue';
+import { cell } from 'tdesign-mobile-vue';
 
-export default defineComponent({
-  setup() {
-    const show = reactive({
-      ymdhms: false,
-    });
-    const text = reactive({
-      ymdhms: '2020-08-10 12:50:00',
-    });
+const visible = ref(false);
+const pickerValue = ref('');
 
-    const onChange = (value: DateValue) => {
-      console.log('date-time-picker:change', value);
-    };
+const onChange = (value: string) => {
+  console.log('change: ', value);
+};
 
-    const onPick = (value: DateValue) => {
-      console.log('date-time-picker:pick', value);
-    };
+const onPick = (value: string) => {
+  console.log('pick: ', value);
+};
 
-    const onCancel = () => {
-      console.log('date-time-picker:cancel');
-      Object.keys(show).forEach((item) => (show[item] = false));
-    };
+const onCancel = () => {
+  console.log('cancel');
+  visible.value = false;
+};
 
-    const onConfirm = (value: DateValue) => {
-      console.log('date-time-picker:confirm', value);
-      Object.keys(show).forEach((item) => (show[item] = false));
-    };
-
-    return {
-      onChange,
-      onPick,
-      onCancel,
-      onConfirm,
-      show,
-      text,
-    };
-  },
-});
+const onConfirm = (value: string) => {
+  console.log('confirm: ', value);
+  pickerValue.value = value;
+  visible.value = false;
+};
 </script>
