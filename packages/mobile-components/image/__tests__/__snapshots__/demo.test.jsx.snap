@@ -1510,26 +1510,10 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
                 data-v-0cb44c64=""
                 style="font-size: 20px;"
               >
-                <svg
+                <div
                   class="t-loading__gradient t-icon-loading"
-                  height="1em"
                   style="animation-duration: 800ms; width: 20px; height: 20px;"
-                  version="1.1"
-                  viewBox="0 0 12 12"
-                  width="1em"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <foreignobject
-                    height="12"
-                    width="12"
-                    x="0"
-                    y="0"
-                  >
-                    <div
-                      class="t-loading__gradient-conic"
-                    />
-                  </foreignobject>
-                </svg>
+                />
                 <!---->
                 <!---->
               </div>
@@ -2531,26 +2515,10 @@ exports[`Image > Image statusVue demo works fine 1`] = `
             data-v-0cb44c64=""
             style="font-size: 20px;"
           >
-            <svg
+            <div
               class="t-loading__gradient t-icon-loading"
-              height="1em"
               style="animation-duration: 800ms; width: 20px; height: 20px;"
-              version="1.1"
-              viewBox="0 0 12 12"
-              width="1em"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <foreignobject
-                height="12"
-                width="12"
-                x="0"
-                y="0"
-              >
-                <div
-                  class="t-loading__gradient-conic"
-                />
-              </foreignobject>
-            </svg>
+            />
             <!---->
             <!---->
           </div>
