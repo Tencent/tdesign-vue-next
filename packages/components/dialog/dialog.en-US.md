@@ -34,6 +34,13 @@ Note that in the following demo, there are multiple instances where DOM elements
 
 {{ plugin }}
 
+## When is the dialog content mounted?
+
+- When initially hidden, `lazy=true` defers rendering the content until the first open.
+- After the first open, `destroyOnClose=false` keeps the content mounted and preserves child component state. With `destroyOnClose=true`, closing unmounts the content and reopening mounts it again.
+
+The parent can still control the same dialog instance with `visible` after its content has been unmounted.
+
 ## API
 
 ### DialogCard Props

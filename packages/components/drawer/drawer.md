@@ -28,6 +28,13 @@
 
 ## FAQ
 
+### `lazy` 和 `destroyOnClose` 分别控制什么？
+
+- 初始隐藏时，`lazy=true` 会等到第一次打开才渲染抽屉内容。
+- 打开后，`destroyOnClose=false` 会在关闭后保留内容和其中组件的状态。启用 `destroyOnClose` 时，关闭后会卸载内容，下次打开重新挂载。
+
+父组件仍可通过 `visible` 控制同一个抽屉实例，即使内部内容已经卸载。
+
 ### 为什么在 Drawer 中无法使用样式穿透？
 
 `Drawer` 组件在 `1.0.8` 之后使用 `Vue3` 的 [Teleport](https://cn.vuejs.org/guide/built-ins/teleport.html) 重构了 `attach` 属性的实现，因此 `:deep()` 深度选择器无法作用于 [Teleport](https://cn.vuejs.org/guide/built-ins/teleport.html) 包裹的元素。
