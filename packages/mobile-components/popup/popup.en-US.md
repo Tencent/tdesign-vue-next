@@ -6,13 +6,13 @@
 
 name | type | default | description | required
 -- | -- | -- | -- | --
-attach | String / Function | 'body' | Typescript: `AttachNode`. [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/blob/develop/src/common.ts) | N
-closeBtn | Boolean / Slot / Function | - | Typescript: `boolean \| TNode`. [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/blob/develop/src/common.ts) | N
+attach | String / Function | 'body' | Typescript: `AttachNode`. [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/common.ts) | N
+closeBtn | Boolean / Slot / Function | - | Typescript: `boolean \| TNode`. [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/common.ts) | N
 closeOnOverlayClick | Boolean | true | \- | N
 destroyOnClose | Boolean | false | \- | N
 duration | Number | 240 | \- | N
 maxWidth | String / Number | - | Maximum width of the popup. Only applies to top and bottom placements. | N
-overlayProps | Object | {} | Typescript: `OverlayProps`，[Overlay API Documents](./overlay?tab=api). [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/tree/develop/src/popup/type.ts) | N
+overlayProps | Object | {} | Typescript: `OverlayProps`，[Overlay API Documents](./overlay?tab=api). [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/popup/type.ts) | N
 placement | String | top | options: top/left/right/bottom/center | N
 preventScrollThrough | Boolean | true | \- | N
 showOverlay | Boolean | true | \- | N
@@ -24,7 +24,7 @@ onClose | Function |  | Typescript: `(context: { e: MouseEvent }) => void`<br/> 
 onClosed | Function |  | Typescript: `() => void`<br/> | N
 onOpen | Function |  | Typescript: `() => void`<br/> | N
 onOpened | Function |  | Typescript: `() => void`<br/> | N
-onVisibleChange | Function |  | Typescript: `(visible: boolean, trigger: PopupSource)  => void`<br/>[see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/tree/develop/src/popup/type.ts). <br/>`type PopupSource = 'close-btn' \| 'overlay' \| 'document'`<br/> | N
+onVisibleChange | Function |  | Typescript: `(visible: boolean, trigger: PopupSource)  => void`<br/>[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/popup/type.ts). <br/>`type PopupSource = 'close-btn' \| 'overlay' \| 'document'`<br/> | N
 
 ### Popup Events
 
@@ -34,7 +34,7 @@ close | `(context: { e: MouseEvent })` | \-
 closed | \- | \-
 open | \- | \-
 opened | \- | \-
-visible-change | `(visible: boolean, trigger: PopupSource) ` | [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/tree/develop/src/popup/type.ts). <br/>`type PopupSource = 'close-btn' \| 'overlay' \| 'document'`<br/>
+visible-change | `(visible: boolean, trigger: PopupSource) ` | [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/popup/type.ts). <br/>`type PopupSource = 'close-btn' \| 'overlay' \| 'document'`<br/>
 
 ### CSS Variables
 

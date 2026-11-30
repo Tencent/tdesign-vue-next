@@ -91,7 +91,7 @@ reset | String | - | reset text | N
 name | type | default | description | required
 -- | -- | -- | -- | --
 colonText | String | - | colon on the right of label ":" | N
-errorMessage | Object | - | Typescript: `FormErrorMessage`，[Form API Documents](./form?tab=api). [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/tree/develop/src/config-provider/type.ts) | N
+errorMessage | Object | - | Typescript: `FormErrorMessage`，[Form API Documents](./form?tab=api). [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/config-provider/type.ts) | N
 requiredMark | Boolean | true | \- | N
 requiredMarkPosition | String | left | Display position of required symbols. options: left/right | N
 
@@ -110,7 +110,7 @@ name | type | default | description | required
 -- | -- | -- | -- | --
 errorText | String | - | loading text, default value is "Error" | N
 loadingText | String | - | loading text, default value is "loading" | N
-replaceImageSrc | Function | - | replace all `src` attribute of images. Typescript: `(params: ImageProps) => string`，[Image API Documents](./image?tab=api). [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/tree/develop/src/config-provider/type.ts) | N
+replaceImageSrc | Function | - | replace all `src` attribute of images. Typescript: `(params: ImageProps) => string`，[Image API Documents](./image?tab=api). [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/config-provider/type.ts) | N
 
 ### InputConfig
 
@@ -171,15 +171,8 @@ name | type | default | description | required
 -- | -- | -- | -- | --
 clearFilterResultButtonText | String | - | \- | N
 confirmText | String | - | \- | N
-clearFilterResultButtonText | String | - | \- | N
-confirmText | String | - | \- | N
-empty | String / Slot / Function | - | Typescript: `string \| TNode`. [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/blob/develop/src/common.ts) | N
-filterIcon | Slot / Function | undefined | Typescript: `TNode`. [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/blob/develop/src/common.ts) | N
-hideSortTips | Boolean | false | hide sort tips | N
-loadingText | String | - | \- | N
-resetText | String | - | \- | N
-searchResultText | String | - | \- | N
-filterIcon | Slot / Function | undefined | Typescript: `TNode`。[see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/blob/develop/src/common.ts) | N
+empty | String / Slot / Function | - | Typescript: `string \| TNode`. [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/common.ts) | N
+filterIcon | Slot / Function | undefined | Typescript: `TNode`. [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/common.ts) | N
 hideSortTips | Boolean | false | hide sort tips | N
 loadingText | String | - | \- | N
 resetText | String | - | \- | N

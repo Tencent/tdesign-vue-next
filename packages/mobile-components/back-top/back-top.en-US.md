@@ -8,7 +8,7 @@ name | type | default | description | required
 -- | -- | -- | -- | --
 container | Function | - | Typescript: `() => HTMLElement` | N
 fixed | Boolean | true | \- | N
-icon | Boolean / Slot / Function | true | Typescript: `boolean \| TNode`. [see more ts definition](https://github.com/Tencent/tdesign-mobile-vue/blob/develop/src/common.ts) | N
+icon | Boolean / Slot / Function | true | Typescript: `boolean \| TNode`. [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/mobile-components/common.ts) | N
 target | Function | - | Typescript: `() => HTMLElement` | N
 text | String | '' | \- | N
 theme | String | round | options: round/half-round/round-dark/half-round-dark | N
