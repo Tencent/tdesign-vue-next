@@ -50,7 +50,7 @@ export default {
   default: {
     type: [String, Function] as PropType<TdDialogProps['default']>,
   },
-  /** 是否在关闭弹框的时候销毁子元素 */
+  /** 是否在关闭对话框后销毁对话框渲染的 DOM 节点及内部子组件。启用后，再次打开时会重新创建，内部子组件的状态会重置；关闭时默认保留节点及内部子组件状态 */
   destroyOnClose: Boolean,
   /** 弹框元素类名，示例：'t-class-dialog-first t-class-dialog-second' */
   dialogClassName: {
@@ -73,7 +73,7 @@ export default {
     type: [String, Boolean, Function] as PropType<TdDialogProps['header']>,
     default: true as TdDialogProps['header'],
   },
-  /** 是否启用对话框懒加载，启用时对话框内的内容不渲染 */
+  /** 是否延迟到首次打开时再渲染对话框。启用且初始为关闭状态时，不创建对话框的 DOM 节点及内部子组件；首次打开后的关闭行为由 `destroyOnClose` 控制 */
   lazy: Boolean,
   /** 对话框类型，有 4 种：模态对话框、非模态对话框、普通对话框、全屏对话框。弹出「模态对话框」时，只能操作对话框里面的内容，不能操作其他内容。弹出「非模态对话框」时，则可以操作页面内所有内容。「普通对话框」是指没有脱离文档流的对话框，可以在这个基础上开发更多的插件 */
   mode: {

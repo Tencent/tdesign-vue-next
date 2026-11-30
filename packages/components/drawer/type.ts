@@ -41,7 +41,7 @@ export interface TdDrawerProps {
    */
   default?: string | TNode;
   /**
-   * 抽屉关闭时是否销毁节点
+   * 是否在关闭抽屉后销毁抽屉渲染的 DOM 节点及内部子组件。启用后，再次打开时会重新创建，内部子组件的状态会重置；关闭时默认保留节点及内部子组件状态
    * @default false
    */
   destroyOnClose?: boolean;
@@ -61,7 +61,7 @@ export interface TdDrawerProps {
    */
   header?: string | boolean | TNode;
   /**
-   * 是否启用抽屉懒加载，启用时抽屉的内容不渲染
+   * 是否延迟到首次打开时再渲染抽屉。启用且初始为关闭状态时，不创建抽屉的 DOM 节点及内部子组件；首次打开后的关闭行为由 `destroyOnClose` 控制
    * @default false
    */
   lazy?: boolean;
