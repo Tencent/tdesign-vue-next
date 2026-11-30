@@ -83,13 +83,13 @@ confirmBtn | String / Object / Slot / Function | - | Typescript：`string \| But
 confirmLoading | Boolean | undefined | confirm button loading status | N
 confirmOnEnter | Boolean | - | confirm on enter | N
 default | String / Slot / Function | - | Typescript：`string \| TNode`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
-destroyOnClose | Boolean | false | \- | N
+destroyOnClose | Boolean | false | Whether to destroy the DOM nodes and child components rendered by the dialog after it closes. When enabled, they are recreated on reopening and child component state is reset. By default, nodes and child component state are retained | N
 dialogClassName | String | - | \- | N
 dialogStyle | Object | - | Styles that apply to the dialog box itself。Typescript：`Styles`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
 draggable | Boolean | false | \- | N
 footer | Boolean / Slot / Function | true | Typescript：`boolean \| TNode`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
 header | String / Boolean / Slot / Function | true | Typescript：`string \| boolean \| TNode`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
-lazy | Boolean | false | Enable Dialog lazy loading, the contents of the dialog box are not rendered when enable | N
+lazy | Boolean | false | Whether to defer rendering the dialog until it is first opened. When enabled and initially closed, its DOM nodes and child components are not created. After the first opening, `destroyOnClose` controls whether they are destroyed on closing | N
 mode | String | modal | options: modal/modeless/normal/full-screen | N
 placement | String | top | options: top/center | N
 preventScrollThrough | Boolean | true | \- | N
