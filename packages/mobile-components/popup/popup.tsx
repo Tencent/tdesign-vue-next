@@ -68,7 +68,9 @@ export default defineComponent({
       if (props.zIndex) {
         styles.zIndex = `${props.zIndex}`;
       }
-
+      if (['top', 'bottom'].includes(props.placement) && props.maxWidth !== undefined && props.maxWidth !== null) {
+        styles.maxWidth = typeof props.maxWidth === 'number' ? `${props.maxWidth}px` : props.maxWidth;
+      }
       if (props.duration) {
         styles.animationDuration = `${props.duration}ms`;
         styles.transitionDuration = `${props.duration}ms`;
