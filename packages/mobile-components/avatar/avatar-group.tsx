@@ -3,7 +3,7 @@ import AvatarGroupProps from './avatar-group-props';
 import TAvatar from './avatar';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
-import { isValidSize } from '../_common/js/avatar/utils';
+import { isValidSize } from '@tdesign/common-js/avatar/utils';
 
 export default defineComponent({
   name: 'TAvatarGroup',

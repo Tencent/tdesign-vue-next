@@ -1,7 +1,7 @@
 import { describe, it, expect, vi } from 'vitest';
 import { mount } from '@vue/test-utils';
 import ColorPicker from '../index';
-import { getColorObject, Color } from '../../_common/js/color-picker';
+import { getColorObject, Color } from '@tdesign/common-js/color-picker/index';
 
 const commonProps = {};
 

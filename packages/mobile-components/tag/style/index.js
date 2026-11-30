@@ -1,1 +1,1 @@
-import '../../_common/style/mobile/components/tag/_index.less';
+import '@tdesign/common-style/mobile/components/tag/_index.less';

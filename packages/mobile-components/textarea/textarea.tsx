@@ -2,7 +2,7 @@ import { computed, ref, onMounted, defineComponent, toRefs, nextTick, watch, inj
 import useLengthLimit from '../hooks/useLengthLimit';
 import props from './props';
 import { TextareaValue } from './type';
-import calcTextareaHeight from '../_common/js/utils/calcTextareaHeight';
+import calcTextareaHeight from '@tdesign/common-js/utils/calcTextareaHeight';
 import { FormItemInjectionKey } from '../form/const';
 import { useFormDisabled, useReadonly } from '../form/hooks';
 import { usePrefixClass } from '../hooks/useClass';

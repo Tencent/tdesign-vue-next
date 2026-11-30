@@ -6,8 +6,8 @@ import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
 import useVModel from '../hooks/useVModel';
 import { getFormatList, genSwatchList, getCoordinate } from './helper';
-import { Color, getColorObject } from '../_common/js/color-picker';
-import { DEFAULT_COLOR } from '../_common/js/color-picker/constants';
+import { Color, getColorObject } from '@tdesign/common-js/color-picker/index';
+import { DEFAULT_COLOR } from '@tdesign/common-js/color-picker/constants';
 import { ALPHA_MAX, HUE_MAX } from './constants';
 
 export default defineComponent({

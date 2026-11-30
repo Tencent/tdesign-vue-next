@@ -3,7 +3,7 @@ import { SideBar as TSideBar, SideBarItem as TSideBarItem } from '../side-bar';
 import TRadio, { RadioGroup as TRadioGroup } from '../radio';
 import TCheckbox, { CheckboxGroup as TCheckboxGroup } from '../checkbox';
 import { convertUnit } from '../shared';
-import log from '../_common/js/log';
+import log from '@tdesign/common-js/log/index';
 import props from './props';
 import { TdTreeSelectProps, TreeLevel, TreeSelectValue } from './type';
 import type { TreeOptionData } from '../common';

@@ -5,7 +5,7 @@ import TPopup, { PopupProps } from '../popup';
 import TButton, { ButtonProps } from '../button';
 import useVModel from '../hooks/useVModel';
 import { addClass, getWindowScroll, removeClass } from '../shared/dom';
-import setStyle from '../_common/js/utils/setStyle';
+import setStyle from '@tdesign/common-js/utils/setStyle';
 import guideProps from './props';
 import { GuideStep, TdGuideProps } from './type';
 import { isFixed, getRelativePosition, getTargetElm, scrollToParentVisibleArea, scrollToElm } from './utils';

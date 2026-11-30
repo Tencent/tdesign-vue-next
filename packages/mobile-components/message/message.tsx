@@ -5,7 +5,7 @@ import { isString, isObject } from 'lodash-es';
 import Link from '../link';
 import props from './props';
 import { MessageMarquee, TdMessageProps } from './type';
-import { hasStyleUnit } from '../_common/js/utils/helper';
+import { hasStyleUnit } from '@tdesign/common-js/utils/helper';
 import useVModel from '../hooks/useVModel';
 import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX, useContent } from '../hooks/tnode';

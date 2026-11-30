@@ -2,7 +2,7 @@ import { h, getCurrentInstance, ComponentInternalInstance, VNode } from 'vue';
 import { camelCase, kebabCase, isFunction } from 'lodash-es';
 
 import { getDefaultNode, getParams, OptionsType, JSXRenderContext, getSlotFirst } from './render-tnode';
-import { hasOwn } from '../_common/js/utils/general';
+import { hasOwn } from '@tdesign/common-js/utils/general';
 
 function handleSlots(instance: ComponentInternalInstance, name: string, params: Record<string, any>) {
   // 2023-08 new Function 触发部分使用场景安全策略问题（Chrome插件/electron等）

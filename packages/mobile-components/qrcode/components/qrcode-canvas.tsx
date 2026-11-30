@@ -6,7 +6,7 @@ import {
   isSupportPath2d,
   excavateModules,
   generatePath,
-} from '../../_common/js/qrcode/utils';
+} from '@tdesign/common-js/qrcode/utils';
 import { useQRCode } from '../hooks/useQRCode';
 
 export default defineComponent({

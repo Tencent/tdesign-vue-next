@@ -35,7 +35,7 @@ import {
   VIDEO_REGEXP,
   AUDIO_REGEXP,
   returnFileSize,
-} from '../_common/js/upload/utils';
+} from '@tdesign/common-js/upload/utils';
 
 const FILE_ZIP_REGEXP = /(\.zip|\.rar|\.7z|\.tar|\.gz|\.bz2|\.xz)/i;
 

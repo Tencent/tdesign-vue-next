@@ -5,7 +5,7 @@ import AvatarProps from './props';
 import { TdAvatarGroupProps, TdAvatarProps } from './type';
 import { useContent, useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
-import { isValidSize } from '../_common/js/avatar/utils';
+import { isValidSize } from '@tdesign/common-js/avatar/utils';
 
 export default defineComponent({
   name: 'TAvatar',

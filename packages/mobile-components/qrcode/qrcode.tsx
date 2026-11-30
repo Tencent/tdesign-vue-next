@@ -1,8 +1,8 @@
 import { computed, defineComponent } from 'vue';
 import { isNumber } from 'lodash-es';
-import type { ImageSettings } from '../_common/js/qrcode/types';
+import type { ImageSettings } from '@tdesign/common-js/qrcode/types';
 import props from './props';
-import { DEFAULT_FRONT_COLOR } from '../_common/js/qrcode/utils';
+import { DEFAULT_FRONT_COLOR } from '@tdesign/common-js/qrcode/utils';
 import { usePrefixClass, useConfig, useTNodeJSX, useVariables } from '../hooks';
 
 import QRCodeCanvas from './components/qrcode-canvas';

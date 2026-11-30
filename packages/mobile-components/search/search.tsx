@@ -8,7 +8,7 @@ import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX } from '../hooks/tnode';
 import useLengthLimit from '../hooks/useLengthLimit';
 import { TdSearchProps } from './type';
-import { ENTER_REG } from '../_common/js/common';
+import { ENTER_REG } from '@tdesign/common-js/common';
 import TCell from '../cell/cell';
 import { useFormDisabled, useReadonly } from '../form/hooks';
 

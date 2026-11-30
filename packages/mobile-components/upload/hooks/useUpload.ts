@@ -9,14 +9,14 @@ import {
   validateFile,
   upload,
   getFilesAndErrors,
-} from '../../_common/js/upload/main';
+} from '@tdesign/common-js/upload/main';
 import {
   FileChangeReturn,
   InnerProgressContext,
   OnResponseErrorContext,
   SuccessContext,
-} from '../../_common/js/upload/types';
-import { getFileList, IMAGE_REGEXP } from '../../_common/js/upload/utils';
+} from '@tdesign/common-js/upload/types';
+import { getFileList, IMAGE_REGEXP } from '@tdesign/common-js/upload/utils';
 
 // @ts-ignore
 export type ValidateParams = Parameters<TdUploadProps['onValidate']>[0];

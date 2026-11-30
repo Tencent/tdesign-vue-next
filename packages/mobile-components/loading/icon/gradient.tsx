@@ -1,5 +1,5 @@
 import { defineComponent, nextTick, onMounted, onUpdated, ref, CSSProperties, PropType } from 'vue';
-import circleAdapter from '../../_common/js/loading/circle-adapter';
+import circleAdapter from '@tdesign/common-js/loading/circle-adapter';
 import { usePrefixClass } from '../../hooks/useClass';
 
 export default defineComponent({

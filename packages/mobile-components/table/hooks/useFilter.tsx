@@ -1,6 +1,6 @@
 import { ref, computed, watch, h } from 'vue';
 import { isFunction } from 'lodash-es';
-import { getColumnsResetValue } from '../../_common/js/table/utils';
+import { getColumnsResetValue } from '@tdesign/common-js/table/utils';
 import { usePrefixClass } from '../../hooks/useClass';
 import useClassName from './useClassName';
 import FilterController from '../FilterController';

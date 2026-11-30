@@ -1,6 +1,6 @@
 import { toRefs, ref, watch, reactive, shallowRef } from 'vue';
 import { get } from 'lodash-es';
-import log from '../../_common/js/log';
+import log from '@tdesign/common-js/log/index';
 import { ClassName, Styles } from '../../common';
 import type { TdBaseTableProps, TableRowData, BaseTableCol, BaseTableInstanceFunctions } from '../type';
 import type { RowAndColFixedPosition, TableRowFixedClasses, FixedColumnInfo, TableColFixedClasses } from '../interface';

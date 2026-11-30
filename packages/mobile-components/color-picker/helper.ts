@@ -1,5 +1,5 @@
-import { Color } from '../_common/js/color-picker';
-import { DEFAULT_SYSTEM_SWATCH_COLORS } from '../_common/js/color-picker/constants';
+import { Color } from '@tdesign/common-js/color-picker/index';
+import { DEFAULT_SYSTEM_SWATCH_COLORS } from '@tdesign/common-js/color-picker/constants';
 import type { TdColorPickerProps as ColorPickerProps } from './type';
 
 export const getCoordinate = (e: TouchEvent, rect: DOMRect, isFixed?: boolean) => {

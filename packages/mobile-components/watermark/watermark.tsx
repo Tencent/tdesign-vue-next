@@ -1,9 +1,9 @@
 import { computed, onMounted, defineComponent, watch, ref, reactive, shallowRef } from 'vue';
-import generateBase64Url from '../_common/js/watermark/generateBase64Url';
-import randomMovingStyle from '../_common/js/watermark/randomMovingStyle';
-import injectStyle from '../_common/js/utils/injectStyle';
+import generateBase64Url from '@tdesign/common-js/watermark/generateBase64Url';
+import randomMovingStyle from '@tdesign/common-js/watermark/randomMovingStyle';
+import injectStyle from '@tdesign/common-js/utils/injectStyle';
 import { useContent, usePrefixClass, useVariables } from '../hooks';
-import setStyle from '../_common/js/utils/setStyle';
+import setStyle from '@tdesign/common-js/utils/setStyle';
 import { useMutationObserver } from './hooks';
 
 import props from './props';

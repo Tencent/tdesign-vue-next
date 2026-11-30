@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import xhr from '../../_common/js/upload/xhr';
-import { UploadFile } from '../../_common/js/upload/types';
+import xhr from '@tdesign/common-js/upload/xhr';
+import { UploadFile } from '@tdesign/common-js/upload/types';
 
 // jsdom 下的 XMLHttpRequest 无法真实触发 upload.onprogress，使用 Mock 替换，仅保留 xhr.ts 使用到的能力
 /* eslint-disable class-methods-use-this */

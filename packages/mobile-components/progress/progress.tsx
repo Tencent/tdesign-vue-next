@@ -5,8 +5,8 @@ import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX } from '../hooks/tnode';
 import { getBackgroundColor } from './utils';
 import props from './props';
-import { PRO_THEME, STATUS_ICON, PLUMP_SEPARATE } from '../_common/js/progress/const';
-import { getDiameter, getCircleStokeWidth } from '../_common/js/progress/utils';
+import { PRO_THEME, STATUS_ICON, PLUMP_SEPARATE } from '@tdesign/common-js/progress/const';
+import { getDiameter, getCircleStokeWidth } from '@tdesign/common-js/progress/utils';
 
 export default defineComponent({
   name: 'TProgress',

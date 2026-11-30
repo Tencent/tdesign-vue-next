@@ -2,8 +2,8 @@
 
 import { ref, computed, watch } from 'vue';
 import { get, intersection, isFunction } from 'lodash-es';
-import log from '../../_common/js/log';
-import { isRowSelectedDisabled } from '../../_common/js/table/utils';
+import log from '@tdesign/common-js/log/index';
+import { isRowSelectedDisabled } from '@tdesign/common-js/table/utils';
 import Checkbox from '../../checkbox/checkbox';
 import Radio from '../../radio/radio';
 import type {

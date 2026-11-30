@@ -7,7 +7,7 @@ import {
   FlowRemoveContext,
   UploadRemoveOptions,
   SuccessContext,
-} from '../_common/js/upload/types';
+} from '@tdesign/common-js/upload/types';
 
 export type UploadProps = TdUploadProps & TdUploadInternalProps;
 export * from './type';

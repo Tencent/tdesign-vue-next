@@ -2,7 +2,7 @@ import { provide, computed, defineComponent, toRefs } from 'vue';
 import { get as lodashGet } from 'lodash-es';
 import props from './checkbox-group-props';
 import { KeysType } from '../common';
-import log from '../_common/js/log';
+import log from '@tdesign/common-js/log/index';
 import Checkbox from './checkbox';
 import { CheckboxGroupValue, TdCheckboxGroupProps, TdCheckboxProps } from './type';
 import useVModel from '../hooks/useVModel';

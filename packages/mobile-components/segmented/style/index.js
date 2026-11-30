@@ -1,1 +1,1 @@
-import '../../_common/style/mobile/components/segmented/_index.less';
+import '@tdesign/common-style/mobile/components/segmented/_index.less';

@@ -1,7 +1,7 @@
 import { promises, readFileSync, existsSync } from 'fs';
 import path from 'path';
 
-import generateLlmsDocs, { createComponentDocParser } from '../../../../src/_common/docs/plugins/generate-llms';
+import generateLlmsDocs, { createComponentDocParser } from '@tdesign/common-docs/plugins/generate-llms';
 
 /** 列出 demo 的候选路径：demos/<demoName>.vue（含 kebab/camelCase 双写）与 demos/<demoName>/index.vue。 */
 function demoCandidates(componentDir, demoName) {
@@ -69,7 +69,7 @@ export default function generateLlmsPlugin() {
       const siteRoot = config.root;
       const componentsRoot = path.resolve(siteRoot, '../src');
       // common 子仓文档根目录（组件文档为 docs/mobile/api/<slug>.md，含 frontmatter 与 {{ demo }} 占位符）
-      const docsRoot = path.resolve(siteRoot, '../src/_common/docs');
+      const docsRoot = path.resolve(siteRoot, '../../common/docs');
       // 产物输出目录：从 config.build.outDir 推导，避免硬编码 dist
       const outputDir = path.resolve(siteRoot, config.build.outDir || 'dist');
 

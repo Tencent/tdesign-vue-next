@@ -108,7 +108,7 @@ const getPlugins = ({
   } else {
     plugins.push(
       staticImport({
-        include: ['src/**/style/index.js', 'src/_common/style/mobile/**/*.less'],
+        include: ['src/**/style/index.js', '../common/style/mobile/**/*.less'],
       }),
       ignoreImport({
         include: ['src/*/style/*'],
@@ -268,7 +268,7 @@ const umdMinConfig = {
 
 // 单独导出 reset.css 到 dist 目录，兼容旧版本样式
 const resetCss = {
-  input: 'src/_common/style/mobile/_reset.less',
+  input: '../common/style/mobile/_reset.less',
   output: {
     file: 'dist/reset.css',
   },
@@ -277,7 +277,7 @@ const resetCss = {
 
 // 单独导出 plugin 相关组件的样式，支持修改类名前缀后因上下文暂时无法获取的情况导致组件样式失效的场景下使用
 const pluginCss = {
-  input: 'src/_common/style/mobile/_plugin.less',
+  input: '../common/style/mobile/_plugin.less',
   output: {
     file: 'dist/plugin.css',
   },

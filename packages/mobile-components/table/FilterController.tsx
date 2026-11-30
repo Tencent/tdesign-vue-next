@@ -1,7 +1,7 @@
 import { defineComponent, ref, h, PropType } from 'vue';
 import { isEmpty } from 'lodash-es';
 import { FilterIcon } from 'tdesign-icons-vue-next';
-import log from '../_common/js/log';
+import log from '@tdesign/common-js/log/index';
 import Button from '../button';
 import { CheckboxGroup } from '../checkbox';
 import Input from '../input';

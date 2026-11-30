@@ -1,7 +1,7 @@
 import { promises } from 'fs';
 import path from 'path';
 
-import generateChangelogJson from '../../../../src/_common/docs/plugins/changelog-to-json';
+import generateChangelogJson from '@tdesign/common-docs/plugins/changelog-to-json';
 
 const outputPath = path.resolve(__dirname, '../../../../_site/changelog.json');
 const changelogPath = path.resolve(__dirname, '../../../../CHANGELOG.md');

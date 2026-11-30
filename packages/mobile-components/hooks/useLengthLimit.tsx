@@ -1,7 +1,7 @@
 import { computed, ComputedRef, onMounted, watch } from 'vue';
 import { isNumber, isObject } from 'lodash-es';
-import log from '../_common/js/log';
-import { getCharacterLength, getUnicodeLength, limitUnicodeMaxLength } from '../_common/js/utils/helper';
+import log from '@tdesign/common-js/log/index';
+import { getCharacterLength, getUnicodeLength, limitUnicodeMaxLength } from '@tdesign/common-js/utils/helper';
 import { TdInputProps } from '../input/type';
 
 export interface UseLengthLimitParams {
