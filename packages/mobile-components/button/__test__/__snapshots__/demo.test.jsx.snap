@@ -7,11 +7,11 @@ exports[`Button > Button baseVue demo works fine 1`] = `
   
   <div
     class="row"
-    data-v-a8b06499=""
+    data-v-31cc0a51=""
   >
     <button
       class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-      data-v-a8b06499=""
+      data-v-31cc0a51=""
       tabindex="0"
       type="button"
     >
@@ -27,7 +27,7 @@ exports[`Button > Button baseVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-      data-v-a8b06499=""
+      data-v-31cc0a51=""
       tabindex="0"
       type="button"
     >
@@ -43,7 +43,7 @@ exports[`Button > Button baseVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle"
-      data-v-a8b06499=""
+      data-v-31cc0a51=""
       tabindex="0"
       type="button"
     >
@@ -60,11 +60,11 @@ exports[`Button > Button baseVue demo works fine 1`] = `
   </div>
   <div
     class="row"
-    data-v-a8b06499=""
+    data-v-31cc0a51=""
   >
     <button
       class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle"
-      data-v-a8b06499=""
+      data-v-31cc0a51=""
       tabindex="0"
       type="button"
     >
@@ -80,7 +80,7 @@ exports[`Button > Button baseVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--text t-button--primary t-button--rectangle"
-      data-v-a8b06499=""
+      data-v-31cc0a51=""
       tabindex="0"
       type="button"
     >
@@ -102,11 +102,11 @@ exports[`Button > Button baseVue demo works fine 1`] = `
 exports[`Button > Button blockVue demo works fine 1`] = `
 <div
   class="row"
-  data-v-df7bddf2=""
+  data-v-cc7701a1=""
 >
   <button
     class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
-    data-v-df7bddf2=""
+    data-v-cc7701a1=""
     tabindex="0"
     type="button"
   >
@@ -126,11 +126,11 @@ exports[`Button > Button blockVue demo works fine 1`] = `
 exports[`Button > Button ghostVue demo works fine 1`] = `
 <div
   class="row"
-  data-v-3efbf598=""
+  data-v-c50ad065=""
 >
   <button
     class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--ghost"
-    data-v-3efbf598=""
+    data-v-c50ad065=""
     tabindex="0"
     type="button"
   >
@@ -146,7 +146,7 @@ exports[`Button > Button ghostVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--base t-button--danger t-button--rectangle t-button--ghost"
-    data-v-3efbf598=""
+    data-v-c50ad065=""
     tabindex="0"
     type="button"
   >
@@ -162,7 +162,7 @@ exports[`Button > Button ghostVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle t-button--ghost"
-    data-v-3efbf598=""
+    data-v-c50ad065=""
     tabindex="0"
     type="button"
   >
@@ -182,11 +182,11 @@ exports[`Button > Button ghostVue demo works fine 1`] = `
 exports[`Button > Button groupVue demo works fine 1`] = `
 <div
   class="row"
-  data-v-8e466c6d=""
+  data-v-22beef6a=""
 >
   <button
     class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-    data-v-8e466c6d=""
+    data-v-22beef6a=""
     tabindex="0"
     type="button"
   >
@@ -202,7 +202,7 @@ exports[`Button > Button groupVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-    data-v-8e466c6d=""
+    data-v-22beef6a=""
     tabindex="0"
     type="button"
   >
@@ -222,11 +222,11 @@ exports[`Button > Button groupVue demo works fine 1`] = `
 exports[`Button > Button iconVue demo works fine 1`] = `
 <div
   class="row"
-  data-v-c0b784f5=""
+  data-v-b97d20d2=""
 >
   <button
     class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-    data-v-c0b784f5=""
+    data-v-b97d20d2=""
     tabindex="0"
     type="button"
   >
@@ -344,7 +344,7 @@ exports[`Button > Button iconVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--base t-button--primary t-button--square"
-    data-v-c0b784f5=""
+    data-v-b97d20d2=""
     tabindex="0"
     type="button"
   >
@@ -461,7 +461,7 @@ exports[`Button > Button iconVue demo works fine 1`] = `
   <button
     aria-disabled="true"
     class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--loading"
-    data-v-c0b784f5=""
+    data-v-b97d20d2=""
     tabindex="0"
     type="button"
   >
@@ -542,11 +542,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-a8b06499=""
+        data-v-31cc0a51=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-          data-v-a8b06499=""
+          data-v-31cc0a51=""
           tabindex="0"
           type="button"
         >
@@ -562,7 +562,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-          data-v-a8b06499=""
+          data-v-31cc0a51=""
           tabindex="0"
           type="button"
         >
@@ -578,7 +578,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle"
-          data-v-a8b06499=""
+          data-v-31cc0a51=""
           tabindex="0"
           type="button"
         >
@@ -595,11 +595,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       </div>
       <div
         class="row"
-        data-v-a8b06499=""
+        data-v-31cc0a51=""
       >
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle"
-          data-v-a8b06499=""
+          data-v-31cc0a51=""
           tabindex="0"
           type="button"
         >
@@ -615,7 +615,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--text t-button--primary t-button--rectangle"
-          data-v-a8b06499=""
+          data-v-31cc0a51=""
           tabindex="0"
           type="button"
         >
@@ -653,11 +653,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-c0b784f5=""
+        data-v-b97d20d2=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-          data-v-c0b784f5=""
+          data-v-b97d20d2=""
           tabindex="0"
           type="button"
         >
@@ -775,7 +775,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--square"
-          data-v-c0b784f5=""
+          data-v-b97d20d2=""
           tabindex="0"
           type="button"
         >
@@ -892,7 +892,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         <button
           aria-disabled="true"
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--loading"
-          data-v-c0b784f5=""
+          data-v-b97d20d2=""
           tabindex="0"
           type="button"
         >
@@ -955,11 +955,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-3efbf598=""
+        data-v-c50ad065=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--ghost"
-          data-v-3efbf598=""
+          data-v-c50ad065=""
           tabindex="0"
           type="button"
         >
@@ -975,7 +975,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--danger t-button--rectangle t-button--ghost"
-          data-v-3efbf598=""
+          data-v-c50ad065=""
           tabindex="0"
           type="button"
         >
@@ -991,7 +991,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle t-button--ghost"
-          data-v-3efbf598=""
+          data-v-c50ad065=""
           tabindex="0"
           type="button"
         >
@@ -1028,11 +1028,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-8e466c6d=""
+        data-v-22beef6a=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-          data-v-8e466c6d=""
+          data-v-22beef6a=""
           tabindex="0"
           type="button"
         >
@@ -1048,7 +1048,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-          data-v-8e466c6d=""
+          data-v-22beef6a=""
           tabindex="0"
           type="button"
         >
@@ -1085,11 +1085,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-df7bddf2=""
+        data-v-cc7701a1=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
-          data-v-df7bddf2=""
+          data-v-cc7701a1=""
           tabindex="0"
           type="button"
         >
@@ -1131,11 +1131,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-1d4957ba=""
+        data-v-d096868e=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--disabled"
-          data-v-1d4957ba=""
+          data-v-d096868e=""
           disabled=""
           type="button"
         >
@@ -1151,7 +1151,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle t-button--disabled"
-          data-v-1d4957ba=""
+          data-v-d096868e=""
           disabled=""
           type="button"
         >
@@ -1167,7 +1167,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle t-button--disabled"
-          data-v-1d4957ba=""
+          data-v-d096868e=""
           disabled=""
           type="button"
         >
@@ -1184,11 +1184,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       </div>
       <div
         class="row"
-        data-v-1d4957ba=""
+        data-v-d096868e=""
       >
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--disabled"
-          data-v-1d4957ba=""
+          data-v-d096868e=""
           disabled=""
           type="button"
         >
@@ -1204,7 +1204,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--text t-button--primary t-button--rectangle t-button--disabled"
-          data-v-1d4957ba=""
+          data-v-d096868e=""
           disabled=""
           type="button"
         >
@@ -1246,11 +1246,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-78d504d8=""
+        data-v-933062f3=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-          data-v-78d504d8=""
+          data-v-933062f3=""
           tabindex="0"
           type="button"
         >
@@ -1266,7 +1266,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-          data-v-78d504d8=""
+          data-v-933062f3=""
           tabindex="0"
           type="button"
         >
@@ -1282,7 +1282,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-small t-button--base t-button--primary t-button--rectangle"
-          data-v-78d504d8=""
+          data-v-933062f3=""
           tabindex="0"
           type="button"
         >
@@ -1298,7 +1298,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-extra-small t-button--base t-button--primary t-button--rectangle"
-          data-v-78d504d8=""
+          data-v-933062f3=""
           tabindex="0"
           type="button"
         >
@@ -1336,11 +1336,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-3e6d1641=""
+        data-v-e2bbad6c=""
       >
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-          data-v-3e6d1641=""
+          data-v-e2bbad6c=""
           tabindex="0"
           type="button"
         >
@@ -1357,7 +1357,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         <button
           aria-label="搜索"
           class="t-button t-button--size-large t-button--base t-button--primary t-button--square"
-          data-v-3e6d1641=""
+          data-v-e2bbad6c=""
           tabindex="0"
           type="button"
         >
@@ -1473,7 +1473,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--base t-button--primary t-button--round"
-          data-v-3e6d1641=""
+          data-v-e2bbad6c=""
           tabindex="0"
           type="button"
         >
@@ -1490,7 +1490,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         <button
           aria-label="搜索"
           class="t-button t-button--size-large t-button--base t-button--primary t-button--circle"
-          data-v-3e6d1641=""
+          data-v-e2bbad6c=""
           tabindex="0"
           type="button"
         >
@@ -1607,7 +1607,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       </div>
       <button
         class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block rectangle-button"
-        data-v-3e6d1641=""
+        data-v-e2bbad6c=""
         tabindex="0"
         type="button"
       >
@@ -1644,15 +1644,15 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
       
       <div
         class="section-theme"
-        data-v-0e2e31f3=""
+        data-v-edf30c33=""
       >
         <div
           class="row"
-          data-v-0e2e31f3=""
+          data-v-edf30c33=""
         >
           <button
             class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1668,7 +1668,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--outline t-button--default t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1684,7 +1684,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--text t-button--default t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1701,11 +1701,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </div>
         <div
           class="row"
-          data-v-0e2e31f3=""
+          data-v-edf30c33=""
         >
           <button
             class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1721,7 +1721,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1737,7 +1737,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--text t-button--primary t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1754,11 +1754,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </div>
         <div
           class="row"
-          data-v-0e2e31f3=""
+          data-v-edf30c33=""
         >
           <button
             class="t-button t-button--size-large t-button--base t-button--danger t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1774,7 +1774,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--outline t-button--danger t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1790,7 +1790,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--text t-button--danger t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1807,11 +1807,11 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
         </div>
         <div
           class="row"
-          data-v-0e2e31f3=""
+          data-v-edf30c33=""
         >
           <button
             class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1827,7 +1827,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--outline t-button--light t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1843,7 +1843,7 @@ exports[`Button > Button mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--text t-button--light t-button--rectangle"
-            data-v-0e2e31f3=""
+            data-v-edf30c33=""
             tabindex="0"
             type="button"
           >
@@ -1872,11 +1872,11 @@ exports[`Button > Button shapeVue demo works fine 1`] = `
   
   <div
     class="row"
-    data-v-3e6d1641=""
+    data-v-e2bbad6c=""
   >
     <button
       class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-      data-v-3e6d1641=""
+      data-v-e2bbad6c=""
       tabindex="0"
       type="button"
     >
@@ -1893,7 +1893,7 @@ exports[`Button > Button shapeVue demo works fine 1`] = `
     <button
       aria-label="搜索"
       class="t-button t-button--size-large t-button--base t-button--primary t-button--square"
-      data-v-3e6d1641=""
+      data-v-e2bbad6c=""
       tabindex="0"
       type="button"
     >
@@ -2009,7 +2009,7 @@ exports[`Button > Button shapeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--base t-button--primary t-button--round"
-      data-v-3e6d1641=""
+      data-v-e2bbad6c=""
       tabindex="0"
       type="button"
     >
@@ -2026,7 +2026,7 @@ exports[`Button > Button shapeVue demo works fine 1`] = `
     <button
       aria-label="搜索"
       class="t-button t-button--size-large t-button--base t-button--primary t-button--circle"
-      data-v-3e6d1641=""
+      data-v-e2bbad6c=""
       tabindex="0"
       type="button"
     >
@@ -2143,7 +2143,7 @@ exports[`Button > Button shapeVue demo works fine 1`] = `
   </div>
   <button
     class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block rectangle-button"
-    data-v-3e6d1641=""
+    data-v-e2bbad6c=""
     tabindex="0"
     type="button"
   >
@@ -2164,11 +2164,11 @@ exports[`Button > Button shapeVue demo works fine 1`] = `
 exports[`Button > Button sizeVue demo works fine 1`] = `
 <div
   class="row"
-  data-v-78d504d8=""
+  data-v-933062f3=""
 >
   <button
     class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-    data-v-78d504d8=""
+    data-v-933062f3=""
     tabindex="0"
     type="button"
   >
@@ -2184,7 +2184,7 @@ exports[`Button > Button sizeVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-    data-v-78d504d8=""
+    data-v-933062f3=""
     tabindex="0"
     type="button"
   >
@@ -2200,7 +2200,7 @@ exports[`Button > Button sizeVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-small t-button--base t-button--primary t-button--rectangle"
-    data-v-78d504d8=""
+    data-v-933062f3=""
     tabindex="0"
     type="button"
   >
@@ -2216,7 +2216,7 @@ exports[`Button > Button sizeVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-extra-small t-button--base t-button--primary t-button--rectangle"
-    data-v-78d504d8=""
+    data-v-933062f3=""
     tabindex="0"
     type="button"
   >
@@ -2240,11 +2240,11 @@ exports[`Button > Button statusVue demo works fine 1`] = `
   
   <div
     class="row"
-    data-v-1d4957ba=""
+    data-v-d096868e=""
   >
     <button
       class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--disabled"
-      data-v-1d4957ba=""
+      data-v-d096868e=""
       disabled=""
       type="button"
     >
@@ -2260,7 +2260,7 @@ exports[`Button > Button statusVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle t-button--disabled"
-      data-v-1d4957ba=""
+      data-v-d096868e=""
       disabled=""
       type="button"
     >
@@ -2276,7 +2276,7 @@ exports[`Button > Button statusVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle t-button--disabled"
-      data-v-1d4957ba=""
+      data-v-d096868e=""
       disabled=""
       type="button"
     >
@@ -2293,11 +2293,11 @@ exports[`Button > Button statusVue demo works fine 1`] = `
   </div>
   <div
     class="row"
-    data-v-1d4957ba=""
+    data-v-d096868e=""
   >
     <button
       class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--disabled"
-      data-v-1d4957ba=""
+      data-v-d096868e=""
       disabled=""
       type="button"
     >
@@ -2313,7 +2313,7 @@ exports[`Button > Button statusVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--text t-button--primary t-button--rectangle t-button--disabled"
-      data-v-1d4957ba=""
+      data-v-d096868e=""
       disabled=""
       type="button"
     >
@@ -2335,15 +2335,15 @@ exports[`Button > Button statusVue demo works fine 1`] = `
 exports[`Button > Button themeVue demo works fine 1`] = `
 <div
   class="section-theme"
-  data-v-0e2e31f3=""
+  data-v-edf30c33=""
 >
   <div
     class="row"
-    data-v-0e2e31f3=""
+    data-v-edf30c33=""
   >
     <button
       class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2359,7 +2359,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--outline t-button--default t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2375,7 +2375,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--text t-button--default t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2392,11 +2392,11 @@ exports[`Button > Button themeVue demo works fine 1`] = `
   </div>
   <div
     class="row"
-    data-v-0e2e31f3=""
+    data-v-edf30c33=""
   >
     <button
       class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2412,7 +2412,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2428,7 +2428,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--text t-button--primary t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2445,11 +2445,11 @@ exports[`Button > Button themeVue demo works fine 1`] = `
   </div>
   <div
     class="row"
-    data-v-0e2e31f3=""
+    data-v-edf30c33=""
   >
     <button
       class="t-button t-button--size-large t-button--base t-button--danger t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2465,7 +2465,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--outline t-button--danger t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2481,7 +2481,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--text t-button--danger t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2498,11 +2498,11 @@ exports[`Button > Button themeVue demo works fine 1`] = `
   </div>
   <div
     class="row"
-    data-v-0e2e31f3=""
+    data-v-edf30c33=""
   >
     <button
       class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2518,7 +2518,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--outline t-button--light t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >
@@ -2534,7 +2534,7 @@ exports[`Button > Button themeVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-large t-button--text t-button--light t-button--rectangle"
-      data-v-0e2e31f3=""
+      data-v-edf30c33=""
       tabindex="0"
       type="button"
     >

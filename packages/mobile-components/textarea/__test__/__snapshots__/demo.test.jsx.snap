@@ -26,7 +26,7 @@ exports[`Textarea > Textarea autosizeVue demo works fine 1`] = `
 exports[`Textarea > Textarea baseVue demo works fine 1`] = `
 <div
   class="t-textarea t-textarea--layout-horizontal textarea-example"
-  data-v-b888150c=""
+  data-v-2b5e94ca=""
 >
   <!---->
   <div
@@ -50,11 +50,11 @@ exports[`Textarea > Textarea cardVue demo works fine 1`] = `
   
   <div
     class="textarea-example"
-    data-v-7c5f1617=""
+    data-v-cb151f7b=""
   >
     <div
       class="t-textarea t-textarea--layout-vertical textarea"
-      data-v-7c5f1617=""
+      data-v-cb151f7b=""
     >
       <div
         class="t-textarea__label"
@@ -81,17 +81,17 @@ exports[`Textarea > Textarea cardVue demo works fine 1`] = `
   </div>
   <div
     class="textarea-example card"
-    data-v-7c5f1617=""
+    data-v-cb151f7b=""
   >
     <div
       class="textarea-example__summary"
-      data-v-7c5f1617=""
+      data-v-cb151f7b=""
     >
       卡片样式
     </div>
     <div
       class="t-textarea t-textarea--layout-horizontal textarea"
-      data-v-7c5f1617=""
+      data-v-cb151f7b=""
     >
       <div
         class="t-textarea__label"
@@ -123,17 +123,17 @@ exports[`Textarea > Textarea cardVue demo works fine 1`] = `
 exports[`Textarea > Textarea customVue demo works fine 1`] = `
 <div
   class="textarea-example"
-  data-v-b36a81b3=""
+  data-v-6cbb88de=""
 >
   <div
     class="textarea-example__label"
-    data-v-b36a81b3=""
+    data-v-6cbb88de=""
   >
     标签文字
   </div>
   <div
     class="t-textarea t-textarea--layout-horizontal t-textarea--border textarea"
-    data-v-b36a81b3=""
+    data-v-6cbb88de=""
   >
     <!---->
     <div
@@ -159,7 +159,7 @@ exports[`Textarea > Textarea customVue demo works fine 1`] = `
 exports[`Textarea > Textarea disabledVue demo works fine 1`] = `
 <div
   class="t-textarea t-textarea--layout-horizontal textarea-example"
-  data-v-7ec69146=""
+  data-v-d0d6815b=""
 >
   <div
     class="t-textarea__label"
@@ -185,7 +185,7 @@ exports[`Textarea > Textarea disabledVue demo works fine 1`] = `
 exports[`Textarea > Textarea labelVue demo works fine 1`] = `
 <div
   class="t-textarea t-textarea--layout-horizontal textarea-example"
-  data-v-d234a48f=""
+  data-v-f38052be=""
 >
   <div
     class="t-textarea__label"
@@ -301,7 +301,7 @@ exports[`Textarea > Textarea mobileVue demo works fine 1`] = `
       
       <div
         class="t-textarea t-textarea--layout-horizontal textarea-example"
-        data-v-b888150c=""
+        data-v-2b5e94ca=""
       >
         <!---->
         <div
@@ -338,7 +338,7 @@ exports[`Textarea > Textarea mobileVue demo works fine 1`] = `
       
       <div
         class="t-textarea t-textarea--layout-horizontal textarea-example"
-        data-v-d234a48f=""
+        data-v-f38052be=""
       >
         <div
           class="t-textarea__label"
@@ -506,7 +506,7 @@ exports[`Textarea > Textarea mobileVue demo works fine 1`] = `
       
       <div
         class="t-textarea t-textarea--layout-horizontal textarea-example"
-        data-v-7ec69146=""
+        data-v-d0d6815b=""
       >
         <div
           class="t-textarea__label"
@@ -554,11 +554,11 @@ exports[`Textarea > Textarea mobileVue demo works fine 1`] = `
       
       <div
         class="textarea-example"
-        data-v-7c5f1617=""
+        data-v-cb151f7b=""
       >
         <div
           class="t-textarea t-textarea--layout-vertical textarea"
-          data-v-7c5f1617=""
+          data-v-cb151f7b=""
         >
           <div
             class="t-textarea__label"
@@ -585,17 +585,17 @@ exports[`Textarea > Textarea mobileVue demo works fine 1`] = `
       </div>
       <div
         class="textarea-example card"
-        data-v-7c5f1617=""
+        data-v-cb151f7b=""
       >
         <div
           class="textarea-example__summary"
-          data-v-7c5f1617=""
+          data-v-cb151f7b=""
         >
           卡片样式
         </div>
         <div
           class="t-textarea t-textarea--layout-horizontal textarea"
-          data-v-7c5f1617=""
+          data-v-cb151f7b=""
         >
           <div
             class="t-textarea__label"
@@ -647,17 +647,17 @@ exports[`Textarea > Textarea mobileVue demo works fine 1`] = `
       
       <div
         class="textarea-example"
-        data-v-b36a81b3=""
+        data-v-6cbb88de=""
       >
         <div
           class="textarea-example__label"
-          data-v-b36a81b3=""
+          data-v-6cbb88de=""
         >
           标签文字
         </div>
         <div
           class="t-textarea t-textarea--layout-horizontal t-textarea--border textarea"
-          data-v-b36a81b3=""
+          data-v-6cbb88de=""
         >
           <!---->
           <div

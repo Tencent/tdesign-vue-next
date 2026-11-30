@@ -3,11 +3,11 @@
 exports[`BackTop > BackTop baseVue demo works fine 1`] = `
 <div
   class="button-group"
-  data-v-db5fce21=""
+  data-v-d5e7bc24=""
 >
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-db5fce21=""
+    data-v-d5e7bc24=""
     tabindex="0"
     type="button"
   >
@@ -29,11 +29,11 @@ exports[`BackTop > BackTop halfRoundVue demo works fine 1`] = `
   
   <div
     class="button-group"
-    data-v-37c0a853=""
+    data-v-f1ae426c=""
   >
     <button
       class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-      data-v-37c0a853=""
+      data-v-f1ae426c=""
       tabindex="0"
       type="button"
     >
@@ -48,12 +48,12 @@ exports[`BackTop > BackTop halfRoundVue demo works fine 1`] = `
   </div>
   <div
     class="group"
-    data-v-37c0a853=""
+    data-v-f1ae426c=""
   >
     
     <div
       class="t-skeleton item"
-      data-v-37c0a853=""
+      data-v-f1ae426c=""
     >
       
       
@@ -86,7 +86,7 @@ exports[`BackTop > BackTop halfRoundVue demo works fine 1`] = `
     </div>
     <div
       class="t-skeleton item"
-      data-v-37c0a853=""
+      data-v-f1ae426c=""
     >
       
       
@@ -119,7 +119,7 @@ exports[`BackTop > BackTop halfRoundVue demo works fine 1`] = `
     </div>
     <div
       class="t-skeleton item"
-      data-v-37c0a853=""
+      data-v-f1ae426c=""
     >
       
       
@@ -152,7 +152,7 @@ exports[`BackTop > BackTop halfRoundVue demo works fine 1`] = `
     </div>
     <div
       class="t-skeleton item"
-      data-v-37c0a853=""
+      data-v-f1ae426c=""
     >
       
       
@@ -185,7 +185,7 @@ exports[`BackTop > BackTop halfRoundVue demo works fine 1`] = `
     </div>
     <div
       class="t-skeleton item"
-      data-v-37c0a853=""
+      data-v-f1ae426c=""
     >
       
       
@@ -218,7 +218,7 @@ exports[`BackTop > BackTop halfRoundVue demo works fine 1`] = `
     </div>
     <div
       class="t-skeleton item"
-      data-v-37c0a853=""
+      data-v-f1ae426c=""
     >
       
       
@@ -292,11 +292,11 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
       
       <div
         class="button-group"
-        data-v-db5fce21=""
+        data-v-d5e7bc24=""
       >
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-db5fce21=""
+          data-v-d5e7bc24=""
           tabindex="0"
           type="button"
         >
@@ -332,11 +332,11 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
       
       <div
         class="button-group"
-        data-v-37c0a853=""
+        data-v-f1ae426c=""
       >
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-37c0a853=""
+          data-v-f1ae426c=""
           tabindex="0"
           type="button"
         >
@@ -351,12 +351,12 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
       </div>
       <div
         class="group"
-        data-v-37c0a853=""
+        data-v-f1ae426c=""
       >
         
         <div
           class="t-skeleton item"
-          data-v-37c0a853=""
+          data-v-f1ae426c=""
         >
           
           
@@ -389,7 +389,7 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton item"
-          data-v-37c0a853=""
+          data-v-f1ae426c=""
         >
           
           
@@ -422,7 +422,7 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton item"
-          data-v-37c0a853=""
+          data-v-f1ae426c=""
         >
           
           
@@ -455,7 +455,7 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton item"
-          data-v-37c0a853=""
+          data-v-f1ae426c=""
         >
           
           
@@ -488,7 +488,7 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton item"
-          data-v-37c0a853=""
+          data-v-f1ae426c=""
         >
           
           
@@ -521,7 +521,7 @@ exports[`BackTop > BackTop mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton item"
-          data-v-37c0a853=""
+          data-v-f1ae426c=""
         >
           
           

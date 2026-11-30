@@ -1,4 +1,4 @@
-module.exports = {
+export default {
   util: { statements: '54.83%', branches: '44.44%', functions: '41.66%', lines: '54.83%' },
   actionSheet: { statements: '81.15%', branches: '83.75%', functions: '91.89%', lines: '81.15%' },
   avatar: { statements: '93.22%', branches: '93.75%', functions: '76.92%', lines: '93.22%' },

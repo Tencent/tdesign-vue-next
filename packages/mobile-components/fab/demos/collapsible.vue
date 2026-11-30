@@ -58,9 +58,7 @@ onBeforeUnmount(() => {
   justify-content: space-around;
   padding: 8px 0;
   border-radius: 22px;
-  box-shadow:
-    0px 5px 5px -3px rgba(0, 0, 0, 0.1),
-    0px 8px 10px 1px rgba(0, 0, 0, 0.06),
+  box-shadow: 0px 5px 5px -3px rgba(0, 0, 0, 0.1), 0px 8px 10px 1px rgba(0, 0, 0, 0.06),
     0px 3px 14px 2px rgba(0, 0, 0, 0.05);
   background: rgba(255, 255, 255, 1);
   width: 44px;
@@ -100,9 +98,6 @@ onBeforeUnmount(() => {
 
   border: 1px solid #dcdcdc;
   border-right: 0;
-  box-shadow:
-    0px 5px 5px -3px #0000001a,
-    0px 8px 10px 1px #0000000f,
-    0px 3px 14px 2px #0000000d;
+  box-shadow: 0px 5px 5px -3px #0000001a, 0px 8px 10px 1px #0000000f, 0px 3px 14px 2px #0000000d;
 }
 </style>

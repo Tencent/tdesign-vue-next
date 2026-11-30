@@ -77,23 +77,23 @@ exports[`Result > Result customVue demo works fine 1`] = `
 exports[`Result > Result mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-f5693a74=""
+  data-v-1d04d159=""
 >
   <h1
     class="title"
-    data-v-f5693a74=""
+    data-v-1d04d159=""
   >
     Result 结果
   </h1>
   <p
     class="summary"
-    data-v-f5693a74=""
+    data-v-1d04d159=""
   >
     用于反馈不同结果的展示。
   </p>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-f5693a74=""
+    data-v-1d04d159=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -114,7 +114,7 @@ exports[`Result > Result mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-f5693a74=""
+    data-v-1d04d159=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -841,7 +841,7 @@ exports[`Result > Result mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-f5693a74=""
+    data-v-1d04d159=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -859,7 +859,7 @@ exports[`Result > Result mobileVue demo works fine 1`] = `
       
       <div
         class="t-result t-result--theme-default"
-        data-v-f5693a74=""
+        data-v-1d04d159=""
       >
         <div
           class="t-result__thumb"
@@ -934,7 +934,7 @@ exports[`Result > Result mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-f5693a74=""
+    data-v-1d04d159=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -952,11 +952,11 @@ exports[`Result > Result mobileVue demo works fine 1`] = `
       
       <div
         class="padding"
-        data-v-f5693a74=""
+        data-v-1d04d159=""
       >
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-f5693a74=""
+          data-v-1d04d159=""
           tabindex="0"
           type="button"
         >

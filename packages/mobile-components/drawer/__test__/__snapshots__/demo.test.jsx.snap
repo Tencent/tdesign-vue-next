@@ -988,7 +988,7 @@ exports[`Drawer > Drawer iconVue demo works fine 1`] = `
   <!--teleport end-->
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-5cca2c30=""
+    data-v-4ac2c468=""
     tabindex="0"
     type="button"
   >
@@ -1899,7 +1899,7 @@ exports[`Drawer > Drawer mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-5cca2c30=""
+        data-v-4ac2c468=""
         tabindex="0"
         type="button"
       >
@@ -2072,12 +2072,12 @@ exports[`Drawer > Drawer mobileVue demo works fine 1`] = `
       
       <div
         class="placement-demo"
-        data-v-870900a7=""
+        data-v-01877c4e=""
       >
         
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-870900a7=""
+          data-v-01877c4e=""
           tabindex="0"
           type="button"
         >
@@ -2093,7 +2093,7 @@ exports[`Drawer > Drawer mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-870900a7=""
+          data-v-01877c4e=""
           tabindex="0"
           type="button"
         >

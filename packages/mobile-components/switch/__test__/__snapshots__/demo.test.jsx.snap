@@ -788,7 +788,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       
       <div
         class="t-cell"
-        data-v-7fc67afb=""
+        data-v-11ab465f=""
       >
         <div
           class="t-cell__left"
@@ -817,7 +817,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
             
             <div
               class="t-switch t-switch--large t-switch--checked"
-              data-v-7fc67afb=""
+              data-v-11ab465f=""
             >
               <div
                 class="t-switch__dot t-switch__dot--large t-switch__dot--checked t-switch__dot--plain"
@@ -835,7 +835,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-cell"
-        data-v-7fc67afb=""
+        data-v-11ab465f=""
       >
         <div
           class="t-cell__left"
@@ -864,7 +864,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
             
             <div
               class="t-switch t-switch--medium t-switch--checked"
-              data-v-7fc67afb=""
+              data-v-11ab465f=""
             >
               <div
                 class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
@@ -882,7 +882,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-cell"
-        data-v-7fc67afb=""
+        data-v-11ab465f=""
       >
         <div
           class="t-cell__left"
@@ -911,7 +911,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
             
             <div
               class="t-switch t-switch--small t-switch--checked"
-              data-v-7fc67afb=""
+              data-v-11ab465f=""
             >
               <div
                 class="t-switch__dot t-switch__dot--small t-switch__dot--checked t-switch__dot--plain"
@@ -941,7 +941,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
   
   <div
     class="t-cell"
-    data-v-7fc67afb=""
+    data-v-11ab465f=""
   >
     <div
       class="t-cell__left"
@@ -970,7 +970,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
         
         <div
           class="t-switch t-switch--large t-switch--checked"
-          data-v-7fc67afb=""
+          data-v-11ab465f=""
         >
           <div
             class="t-switch__dot t-switch__dot--large t-switch__dot--checked t-switch__dot--plain"
@@ -988,7 +988,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
   </div>
   <div
     class="t-cell"
-    data-v-7fc67afb=""
+    data-v-11ab465f=""
   >
     <div
       class="t-cell__left"
@@ -1017,7 +1017,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
         
         <div
           class="t-switch t-switch--medium t-switch--checked"
-          data-v-7fc67afb=""
+          data-v-11ab465f=""
         >
           <div
             class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
@@ -1035,7 +1035,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
   </div>
   <div
     class="t-cell"
-    data-v-7fc67afb=""
+    data-v-11ab465f=""
   >
     <div
       class="t-cell__left"
@@ -1064,7 +1064,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
         
         <div
           class="t-switch t-switch--small t-switch--checked"
-          data-v-7fc67afb=""
+          data-v-11ab465f=""
         >
           <div
             class="t-switch__dot t-switch__dot--small t-switch__dot--checked t-switch__dot--plain"

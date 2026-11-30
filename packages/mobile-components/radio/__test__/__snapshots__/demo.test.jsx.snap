@@ -295,7 +295,7 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
   
   <div
     class="t-radio-group t-radio-group--vertical"
-    data-v-bb126958=""
+    data-v-e0833852=""
     role="radiogroup"
   >
     <!---->
@@ -303,11 +303,11 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
     
     <div
       class="card card--active"
-      data-v-bb126958=""
+      data-v-e0833852=""
     >
       <svg
         class="t-icon t-icon-check card__icon"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <use
           href="#t-icon-check"
@@ -315,7 +315,7 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
       </svg>
       <div
         class="t-radio t-radio--left t-radio--block t-radio--vertical"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <input
           checked=""
@@ -350,12 +350,12 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
     </div>
     <div
       class="card"
-      data-v-bb126958=""
+      data-v-e0833852=""
     >
       <!--v-if-->
       <div
         class="t-radio t-radio--left t-radio--block t-radio--vertical"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <input
           class="t-radio__original"
@@ -389,12 +389,12 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
     </div>
     <div
       class="card"
-      data-v-bb126958=""
+      data-v-e0833852=""
     >
       <!--v-if-->
       <div
         class="t-radio t-radio--left t-radio--block t-radio--vertical"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <input
           class="t-radio__original"
@@ -431,14 +431,14 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
   </div>
   <div
     class="demo-desc"
-    data-v-bb126958=""
+    data-v-e0833852=""
     style="margin: 24px 16px 16px;"
   >
     横向卡片单选框
   </div>
   <div
     class="t-radio-group t-radio-group--vertical horizontal-box"
-    data-v-bb126958=""
+    data-v-e0833852=""
     role="radiogroup"
   >
     <!---->
@@ -446,11 +446,11 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
     
     <div
       class="card card--active"
-      data-v-bb126958=""
+      data-v-e0833852=""
     >
       <svg
         class="t-icon t-icon-check card__icon"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <use
           href="#t-icon-check"
@@ -458,7 +458,7 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
       </svg>
       <div
         class="t-radio t-radio--left t-radio--block t-radio--vertical"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <input
           checked=""
@@ -488,12 +488,12 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
     </div>
     <div
       class="card"
-      data-v-bb126958=""
+      data-v-e0833852=""
     >
       <!--v-if-->
       <div
         class="t-radio t-radio--left t-radio--block t-radio--vertical"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <input
           class="t-radio__original"
@@ -522,12 +522,12 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
     </div>
     <div
       class="card"
-      data-v-bb126958=""
+      data-v-e0833852=""
     >
       <!--v-if-->
       <div
         class="t-radio t-radio--left t-radio--block t-radio--vertical"
-        data-v-bb126958=""
+        data-v-e0833852=""
       >
         <input
           class="t-radio__original"
@@ -564,14 +564,14 @@ exports[`Radio > Radio customVue demo works fine 1`] = `
 exports[`Radio > Radio horizontalVue demo works fine 1`] = `
 <div
   class="t-radio-group t-radio-group--horizontal box"
-  data-v-7683d1f4=""
+  data-v-ccc95189=""
   role="radiogroup"
 >
   <!---->
   
   <div
     class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-    data-v-7683d1f4=""
+    data-v-ccc95189=""
   >
     <input
       class="t-radio__original"
@@ -603,7 +603,7 @@ exports[`Radio > Radio horizontalVue demo works fine 1`] = `
   </div>
   <div
     class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-    data-v-7683d1f4=""
+    data-v-ccc95189=""
   >
     <input
       class="t-radio__original"
@@ -635,7 +635,7 @@ exports[`Radio > Radio horizontalVue demo works fine 1`] = `
   </div>
   <div
     class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-    data-v-7683d1f4=""
+    data-v-ccc95189=""
   >
     <input
       checked=""
@@ -689,7 +689,7 @@ exports[`Radio > Radio iconVue demo works fine 1`] = `
   
   <div
     class="t-radio t-radio--left t-radio--block block"
-    data-v-172d1b62=""
+    data-v-92b94646=""
   >
     <input
       checked=""
@@ -742,7 +742,7 @@ exports[`Radio > Radio iconVue demo works fine 1`] = `
   </div>
   <div
     class="t-radio t-radio--left t-radio--block block"
-    data-v-172d1b62=""
+    data-v-92b94646=""
   >
     <input
       checked=""
@@ -997,14 +997,14 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       
       <div
         class="t-radio-group t-radio-group--horizontal box"
-        data-v-7683d1f4=""
+        data-v-ccc95189=""
         role="radiogroup"
       >
         <!---->
         
         <div
           class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-          data-v-7683d1f4=""
+          data-v-ccc95189=""
         >
           <input
             class="t-radio__original"
@@ -1036,7 +1036,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-          data-v-7683d1f4=""
+          data-v-ccc95189=""
         >
           <input
             class="t-radio__original"
@@ -1068,7 +1068,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-          data-v-7683d1f4=""
+          data-v-ccc95189=""
         >
           <input
             checked=""
@@ -1139,7 +1139,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       
       <div
         class="t-radio-group t-radio-group--vertical radio-group-demo space"
-        data-v-af6326fa=""
+        data-v-79261654=""
         role="radiogroup"
       >
         
@@ -1254,7 +1254,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       
       <div
         class="t-radio t-radio--left t-radio--block block"
-        data-v-172d1b62=""
+        data-v-92b94646=""
       >
         <input
           checked=""
@@ -1307,7 +1307,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-radio t-radio--left t-radio--block block"
-        data-v-172d1b62=""
+        data-v-92b94646=""
       >
         <input
           checked=""
@@ -1365,7 +1365,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       
       <div
         class="t-radio t-radio--left t-radio--block block"
-        data-v-7e36f9df=""
+        data-v-9eb2b5d4=""
       >
         <input
           checked=""
@@ -1411,7 +1411,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-radio t-radio--right t-radio--block block"
-        data-v-7e36f9df=""
+        data-v-9eb2b5d4=""
       >
         <input
           checked=""
@@ -1625,7 +1625,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       
       <div
         class="t-radio-group t-radio-group--vertical"
-        data-v-bb126958=""
+        data-v-e0833852=""
         role="radiogroup"
       >
         <!---->
@@ -1633,11 +1633,11 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         
         <div
           class="card card--active"
-          data-v-bb126958=""
+          data-v-e0833852=""
         >
           <svg
             class="t-icon t-icon-check card__icon"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <use
               href="#t-icon-check"
@@ -1645,7 +1645,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
           </svg>
           <div
             class="t-radio t-radio--left t-radio--block t-radio--vertical"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <input
               checked=""
@@ -1680,12 +1680,12 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         </div>
         <div
           class="card"
-          data-v-bb126958=""
+          data-v-e0833852=""
         >
           <!--v-if-->
           <div
             class="t-radio t-radio--left t-radio--block t-radio--vertical"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <input
               class="t-radio__original"
@@ -1719,12 +1719,12 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         </div>
         <div
           class="card"
-          data-v-bb126958=""
+          data-v-e0833852=""
         >
           <!--v-if-->
           <div
             class="t-radio t-radio--left t-radio--block t-radio--vertical"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <input
               class="t-radio__original"
@@ -1761,14 +1761,14 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
       </div>
       <div
         class="demo-desc"
-        data-v-bb126958=""
+        data-v-e0833852=""
         style="margin: 24px 16px 16px;"
       >
         横向卡片单选框
       </div>
       <div
         class="t-radio-group t-radio-group--vertical horizontal-box"
-        data-v-bb126958=""
+        data-v-e0833852=""
         role="radiogroup"
       >
         <!---->
@@ -1776,11 +1776,11 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         
         <div
           class="card card--active"
-          data-v-bb126958=""
+          data-v-e0833852=""
         >
           <svg
             class="t-icon t-icon-check card__icon"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <use
               href="#t-icon-check"
@@ -1788,7 +1788,7 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
           </svg>
           <div
             class="t-radio t-radio--left t-radio--block t-radio--vertical"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <input
               checked=""
@@ -1818,12 +1818,12 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         </div>
         <div
           class="card"
-          data-v-bb126958=""
+          data-v-e0833852=""
         >
           <!--v-if-->
           <div
             class="t-radio t-radio--left t-radio--block t-radio--vertical"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <input
               class="t-radio__original"
@@ -1852,12 +1852,12 @@ exports[`Radio > Radio mobileVue demo works fine 1`] = `
         </div>
         <div
           class="card"
-          data-v-bb126958=""
+          data-v-e0833852=""
         >
           <!--v-if-->
           <div
             class="t-radio t-radio--left t-radio--block t-radio--vertical"
-            data-v-bb126958=""
+            data-v-e0833852=""
           >
             <input
               class="t-radio__original"
@@ -1901,7 +1901,7 @@ exports[`Radio > Radio placementVue demo works fine 1`] = `
   
   <div
     class="t-radio t-radio--left t-radio--block block"
-    data-v-7e36f9df=""
+    data-v-9eb2b5d4=""
   >
     <input
       checked=""
@@ -1947,7 +1947,7 @@ exports[`Radio > Radio placementVue demo works fine 1`] = `
   </div>
   <div
     class="t-radio t-radio--right t-radio--block block"
-    data-v-7e36f9df=""
+    data-v-9eb2b5d4=""
   >
     <input
       checked=""
@@ -1998,7 +1998,7 @@ exports[`Radio > Radio placementVue demo works fine 1`] = `
 exports[`Radio > Radio statusVue demo works fine 1`] = `
 <div
   class="t-radio-group t-radio-group--vertical radio-group-demo space"
-  data-v-af6326fa=""
+  data-v-79261654=""
   role="radiogroup"
 >
   

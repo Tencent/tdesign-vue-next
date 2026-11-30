@@ -1,4 +1,5 @@
-import orgPkg from '../../../../package.json';
+import { catalogs } from '@tdesign/internal-utils/catalogs';
+import { tdesignMobileVuePackageJson } from '@tdesign/internal-utils/package-json';
 
 export const htmlContent = `
   <!DOCTYPE html>
@@ -98,10 +99,10 @@ export const packageJSONContent = (name: string) => {
   return {
     name: name,
     dependencies: {
-      less: orgPkg.devDependencies['less'],
-      vue: orgPkg.devDependencies.vue,
-      'tdesign-mobile-vue': orgPkg.version,
-      'tdesign-icons-vue-next': orgPkg.dependencies['tdesign-icons-vue-next'],
+      less: catalogs.bundle.less,
+      vue: catalogs.deps.vue,
+      'tdesign-mobile-vue': tdesignMobileVuePackageJson.version,
+      'tdesign-icons-vue-next': catalogs.tdesign['tdesign-icons-vue-next'],
     },
     devDependencies: {
       '@vue/cli-plugin-babel': '~4.5.0',

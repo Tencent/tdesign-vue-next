@@ -50,7 +50,7 @@ export const QRCodeSubComponentProps = {
    */
   style: {
     type: Object as PropType<QRCodeSubComponent['style']>,
-    default: () => ({}) as QRCodeSubComponent['style'],
+    default: () => ({} as QRCodeSubComponent['style']),
   },
   /**
    * Whether or not a margin of 4 modules should be rendered as a part of the
@@ -102,7 +102,7 @@ export const QRCodeSubComponentProps = {
 export const QRCodeStatusProps = {
   locale: {
     type: Object as PropType<QRCodeStatus['locale']>,
-    default: () => ({}) as QRCodeStatus['locale'],
+    default: () => ({} as QRCodeStatus['locale']),
   },
   classPrefix: {
     type: String,

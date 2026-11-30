@@ -12,19 +12,14 @@ function resolveCwd(...args) {
 
 function checkTargetCoverage(name) {
   const list = name.split('/');
-  if (list.length === 1) {
-    return [true, name];
+  const idx = list.indexOf('mobile-components');
+  if (idx === -1 || idx === list.length - 1) {
+    return [false, ''];
   }
-  if (list.length === 2) {
-    return [list[0] === 'src', list[1]];
-  }
-  if (list.length === 3) {
-    return [list[1] === 'src', list[2]];
-  }
-  return [false, ''];
+  return [true, list[idx + 1]];
 }
 
-fs.readFile(resolveCwd('test/unit/coverage/index.html'), 'utf8', (err, html) => {
+fs.readFile(resolveCwd('coverage/index.html'), 'utf8', (err, html) => {
   if (err) {
     console.log('please execute npm run test:unit-coverage first!', err);
     return;
@@ -62,8 +57,8 @@ fs.readFile(resolveCwd('test/unit/coverage/index.html'), 'utf8', (err, html) => 
       }
     });
 
-    const finalRes = `module.exports = ${JSON.stringify(resultCoverage)}`;
-    fs.writeFileSync(resolveCwd('site/web/test-coverage.js'), finalRes);
+    const finalRes = `export default ${JSON.stringify(resultCoverage)};`;
+    fs.writeFileSync(resolveCwd('../site/web/test-coverage.js'), finalRes);
     console.log('successful re-generate coverage');
   }
 });

@@ -20,7 +20,7 @@ const DialogPropsDefault = {
 };
 
 const propsFn = ['onConfirm', 'onCancel', 'onOverlayClick', 'onClose', 'onClosed'] as const;
-type DialogPropsFnName = (typeof propsFn)[number];
+type DialogPropsFnName = typeof propsFn[number];
 
 function create(options: Partial<TdDialogProps> | string): DialogInstance {
   if (!isBrowser) return;

@@ -6,10 +6,10 @@
       </div>
     </td-header>
     <td-doc-aside ref="tdDocAside" title="Vue Next for Mobile">
-      <td-select ref="tdSelect" :value="version" slot="extra"></td-select>
+      <td-select ref="tdSelect" slot="extra" :value="version"></td-select>
     </td-doc-aside>
 
-    <router-view :style="contentStyle" @loaded="contentLoaded" :docType="docType" />
+    <router-view :style="contentStyle" :doc-type="docType" @loaded="contentLoaded" />
   </td-doc-layout>
 </template>
 
@@ -46,6 +46,14 @@ export default defineComponent({
     },
   },
 
+  watch: {
+    $route(route) {
+      this.$refs.tdDocAside.routerList = docsMap[route.meta.lang || 'zh'];
+      if (!route.meta.docType) return;
+      this.docType = route.meta.docType;
+    },
+  },
+
   mounted() {
     this.docType = this.$route.meta.docType;
     this.$refs.tdDocSearch.docsearchInfo = { indexName: 'tdesign_doc_vue_mobile' };
@@ -65,14 +73,6 @@ export default defineComponent({
     };
     this.initHistoryVersions();
     this.initThemeGenerator();
-  },
-
-  watch: {
-    $route(route) {
-      this.$refs.tdDocAside.routerList = docsMap[route.meta.lang || 'zh'];
-      if (!route.meta.docType) return;
-      this.docType = route.meta.docType;
-    },
   },
 
   methods: {

@@ -2,6 +2,7 @@ import path from 'path';
 import fs from 'fs';
 
 import mdToVue from './md-to-vue';
+import { joinCommonRoot } from '@tdesign/internal-utils';
 
 let demoCodesImports = {};
 
@@ -16,8 +17,8 @@ export default {
 
     // 统一换成 common 文档内容
     if (fileName && source.includes(':: BASE_DOC ::')) {
-      const localeDocPath = path.resolve(__dirname, `../../../../../common/docs/mobile/api/${fileName}`);
-      const defaultDocPath = path.resolve(__dirname, `../../../../../common/docs/mobile/api/${componentName}.md`);
+      const localeDocPath = joinCommonRoot(`docs/mobile/api/${fileName}`);
+      const defaultDocPath = joinCommonRoot(`docs/mobile/api/${componentName}.md`);
       let baseDoc = '';
       if (fs.existsSync(localeDocPath)) {
         // 优先载入语言版本

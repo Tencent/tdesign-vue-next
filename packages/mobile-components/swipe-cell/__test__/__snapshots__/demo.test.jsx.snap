@@ -109,7 +109,7 @@ exports[`SwipeCell > SwipeCell doubleVue demo works fine 1`] = `
 exports[`SwipeCell > SwipeCell eventVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-  data-v-f06ea449=""
+  data-v-9d071e7b=""
 >
   <div
     class="tdesign-mobile-demo-block__header"
@@ -127,7 +127,7 @@ exports[`SwipeCell > SwipeCell eventVue demo works fine 1`] = `
     
     <div
       class="t-swipe-cell"
-      data-v-f06ea449=""
+      data-v-9d071e7b=""
     >
       <div
         class="t-swipe-cell__wrapper"
@@ -140,13 +140,13 @@ exports[`SwipeCell > SwipeCell eventVue demo works fine 1`] = `
           
           <div
             class="btn edit-btn"
-            data-v-f06ea449=""
+            data-v-9d071e7b=""
           >
             编辑
           </div>
           <div
             class="btn delete-btn"
-            data-v-f06ea449=""
+            data-v-9d071e7b=""
           >
             删除
           </div>
@@ -163,7 +163,7 @@ exports[`SwipeCell > SwipeCell eventVue demo works fine 1`] = `
         
         <div
           class="t-cell"
-          data-v-f06ea449=""
+          data-v-9d071e7b=""
         >
           <div
             class="t-cell__left"
@@ -197,13 +197,13 @@ exports[`SwipeCell > SwipeCell eventVue demo works fine 1`] = `
           
           <div
             class="btn edit-btn"
-            data-v-f06ea449=""
+            data-v-9d071e7b=""
           >
             编辑
           </div>
           <div
             class="btn delete-btn"
-            data-v-f06ea449=""
+            data-v-9d071e7b=""
           >
             删除
           </div>
@@ -2737,7 +2737,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
   
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-f06ea449=""
+    data-v-9d071e7b=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -2755,7 +2755,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
       
       <div
         class="t-swipe-cell"
-        data-v-f06ea449=""
+        data-v-9d071e7b=""
       >
         <div
           class="t-swipe-cell__wrapper"
@@ -2768,13 +2768,13 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
             
             <div
               class="btn edit-btn"
-              data-v-f06ea449=""
+              data-v-9d071e7b=""
             >
               编辑
             </div>
             <div
               class="btn delete-btn"
-              data-v-f06ea449=""
+              data-v-9d071e7b=""
             >
               删除
             </div>
@@ -2791,7 +2791,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           
           <div
             class="t-cell"
-            data-v-f06ea449=""
+            data-v-9d071e7b=""
           >
             <div
               class="t-cell__left"
@@ -2825,13 +2825,13 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
             
             <div
               class="btn edit-btn"
-              data-v-f06ea449=""
+              data-v-9d071e7b=""
             >
               编辑
             </div>
             <div
               class="btn delete-btn"
-              data-v-f06ea449=""
+              data-v-9d071e7b=""
             >
               删除
             </div>

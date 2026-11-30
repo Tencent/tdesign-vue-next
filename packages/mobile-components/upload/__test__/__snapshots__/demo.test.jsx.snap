@@ -3,17 +3,17 @@
 exports[`Upload > Upload baseVue demo works fine 1`] = `
 <div
   class="upload-demo"
-  data-v-43787b67=""
+  data-v-4a4307b4=""
 >
   <div
     class="upload-title"
-    data-v-43787b67=""
+    data-v-4a4307b4=""
   >
     单选上传
   </div>
   <div
     class="t-upload t-upload--grid"
-    data-v-43787b67=""
+    data-v-4a4307b4=""
   >
     
     <div
@@ -59,21 +59,21 @@ exports[`Upload > Upload baseVue demo works fine 1`] = `
 exports[`Upload > Upload customVue demo works fine 1`] = `
 <div
   class="upload-demo"
-  data-v-89f78ba6=""
+  data-v-ae844d38=""
 >
   <div
     class="upload-title"
-    data-v-89f78ba6=""
+    data-v-ae844d38=""
   >
     请上传身份证人像面
   </div>
   <div
     class="upload-content"
-    data-v-89f78ba6=""
+    data-v-ae844d38=""
   >
     <div
       class="t-upload t-upload--grid front"
-      data-v-89f78ba6=""
+      data-v-ae844d38=""
     >
       
       <div
@@ -85,11 +85,11 @@ exports[`Upload > Upload customVue demo works fine 1`] = `
           
           <div
             class="add-content"
-            data-v-89f78ba6=""
+            data-v-ae844d38=""
           >
             <svg
               class="t-icon t-icon-camera"
-              data-v-89f78ba6=""
+              data-v-ae844d38=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -202,17 +202,17 @@ exports[`Upload > Upload customVue demo works fine 1`] = `
   </div>
   <div
     class="upload-title"
-    data-v-89f78ba6=""
+    data-v-ae844d38=""
   >
     请上传身份证国徽面
   </div>
   <div
     class="upload-content"
-    data-v-89f78ba6=""
+    data-v-ae844d38=""
   >
     <div
       class="t-upload t-upload--grid reverse"
-      data-v-89f78ba6=""
+      data-v-ae844d38=""
     >
       
       <div
@@ -224,11 +224,11 @@ exports[`Upload > Upload customVue demo works fine 1`] = `
           
           <div
             class="add-content"
-            data-v-89f78ba6=""
+            data-v-ae844d38=""
           >
             <svg
               class="t-icon t-icon-camera"
-              data-v-89f78ba6=""
+              data-v-ae844d38=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -379,17 +379,17 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
       
       <div
         class="upload-demo"
-        data-v-43787b67=""
+        data-v-4a4307b4=""
       >
         <div
           class="upload-title"
-          data-v-43787b67=""
+          data-v-4a4307b4=""
         >
           单选上传
         </div>
         <div
           class="t-upload t-upload--grid"
-          data-v-43787b67=""
+          data-v-4a4307b4=""
         >
           
           <div
@@ -452,17 +452,17 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
       
       <div
         class="upload-demo"
-        data-v-79f9c52d=""
+        data-v-2047bb2e=""
       >
         <div
           class="upload-title"
-          data-v-79f9c52d=""
+          data-v-2047bb2e=""
         >
           多选上传
         </div>
         <div
           class="t-upload t-upload--grid"
-          data-v-79f9c52d=""
+          data-v-2047bb2e=""
           grid-config="[object Object]"
         >
           
@@ -726,17 +726,17 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
       
       <div
         class="upload-demo"
-        data-v-6b9ad65a=""
+        data-v-d2f4ec5d=""
       >
         <div
           class="upload-title"
-          data-v-6b9ad65a=""
+          data-v-d2f4ec5d=""
         >
           上传图片
         </div>
         <div
           class="t-upload t-upload--grid"
-          data-v-6b9ad65a=""
+          data-v-d2f4ec5d=""
         >
           
           <div
@@ -970,23 +970,23 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
       </div>
       <div
         class="upload-demo__title"
-        data-v-6b9ad65a=""
+        data-v-d2f4ec5d=""
       >
         上传失败
       </div>
       <div
         class="upload-demo"
-        data-v-6b9ad65a=""
+        data-v-d2f4ec5d=""
       >
         <div
           class="upload-title"
-          data-v-6b9ad65a=""
+          data-v-d2f4ec5d=""
         >
           上传图片
         </div>
         <div
           class="t-upload t-upload--grid"
-          data-v-6b9ad65a=""
+          data-v-d2f4ec5d=""
         >
           
           <div
@@ -1204,17 +1204,17 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
       
       <div
         class="upload-demo"
-        data-v-60aa7fa7=""
+        data-v-b2203add=""
       >
         <div
           class="upload-title"
-          data-v-60aa7fa7=""
+          data-v-b2203add=""
         >
           宫格布局上传
         </div>
         <div
           class="t-upload t-upload--grid"
-          data-v-60aa7fa7=""
+          data-v-b2203add=""
         >
           
           <div
@@ -2365,17 +2365,17 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
       </div>
       <div
         class="upload-demo"
-        data-v-60aa7fa7=""
+        data-v-b2203add=""
       >
         <div
           class="upload-title"
-          data-v-60aa7fa7=""
+          data-v-b2203add=""
         >
           列表布局上传
         </div>
         <div
           class="t-upload t-upload--list"
-          data-v-60aa7fa7=""
+          data-v-b2203add=""
         >
           
           <div
@@ -3365,21 +3365,21 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
       
       <div
         class="upload-demo"
-        data-v-89f78ba6=""
+        data-v-ae844d38=""
       >
         <div
           class="upload-title"
-          data-v-89f78ba6=""
+          data-v-ae844d38=""
         >
           请上传身份证人像面
         </div>
         <div
           class="upload-content"
-          data-v-89f78ba6=""
+          data-v-ae844d38=""
         >
           <div
             class="t-upload t-upload--grid front"
-            data-v-89f78ba6=""
+            data-v-ae844d38=""
           >
             
             <div
@@ -3391,11 +3391,11 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
                 
                 <div
                   class="add-content"
-                  data-v-89f78ba6=""
+                  data-v-ae844d38=""
                 >
                   <svg
                     class="t-icon t-icon-camera"
-                    data-v-89f78ba6=""
+                    data-v-ae844d38=""
                     fill="none"
                     height="1em"
                     style="fill: none;"
@@ -3508,17 +3508,17 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
         </div>
         <div
           class="upload-title"
-          data-v-89f78ba6=""
+          data-v-ae844d38=""
         >
           请上传身份证国徽面
         </div>
         <div
           class="upload-content"
-          data-v-89f78ba6=""
+          data-v-ae844d38=""
         >
           <div
             class="t-upload t-upload--grid reverse"
-            data-v-89f78ba6=""
+            data-v-ae844d38=""
           >
             
             <div
@@ -3530,11 +3530,11 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
                 
                 <div
                   class="add-content"
-                  data-v-89f78ba6=""
+                  data-v-ae844d38=""
                 >
                   <svg
                     class="t-icon t-icon-camera"
-                    data-v-89f78ba6=""
+                    data-v-ae844d38=""
                     fill="none"
                     height="1em"
                     style="fill: none;"
@@ -3655,17 +3655,17 @@ exports[`Upload > Upload mobileVue demo works fine 1`] = `
 exports[`Upload > Upload multipleVue demo works fine 1`] = `
 <div
   class="upload-demo"
-  data-v-79f9c52d=""
+  data-v-2047bb2e=""
 >
   <div
     class="upload-title"
-    data-v-79f9c52d=""
+    data-v-2047bb2e=""
   >
     多选上传
   </div>
   <div
     class="t-upload t-upload--grid"
-    data-v-79f9c52d=""
+    data-v-2047bb2e=""
     grid-config="[object Object]"
   >
     
@@ -3911,17 +3911,17 @@ exports[`Upload > Upload statusVue demo works fine 1`] = `
   
   <div
     class="upload-demo"
-    data-v-6b9ad65a=""
+    data-v-d2f4ec5d=""
   >
     <div
       class="upload-title"
-      data-v-6b9ad65a=""
+      data-v-d2f4ec5d=""
     >
       上传图片
     </div>
     <div
       class="t-upload t-upload--grid"
-      data-v-6b9ad65a=""
+      data-v-d2f4ec5d=""
     >
       
       <div
@@ -4155,23 +4155,23 @@ exports[`Upload > Upload statusVue demo works fine 1`] = `
   </div>
   <div
     class="upload-demo__title"
-    data-v-6b9ad65a=""
+    data-v-d2f4ec5d=""
   >
     上传失败
   </div>
   <div
     class="upload-demo"
-    data-v-6b9ad65a=""
+    data-v-d2f4ec5d=""
   >
     <div
       class="upload-title"
-      data-v-6b9ad65a=""
+      data-v-d2f4ec5d=""
     >
       上传图片
     </div>
     <div
       class="t-upload t-upload--grid"
-      data-v-6b9ad65a=""
+      data-v-d2f4ec5d=""
     >
       
       <div
@@ -4372,17 +4372,17 @@ exports[`Upload > Upload themeVue demo works fine 1`] = `
   
   <div
     class="upload-demo"
-    data-v-60aa7fa7=""
+    data-v-b2203add=""
   >
     <div
       class="upload-title"
-      data-v-60aa7fa7=""
+      data-v-b2203add=""
     >
       宫格布局上传
     </div>
     <div
       class="t-upload t-upload--grid"
-      data-v-60aa7fa7=""
+      data-v-b2203add=""
     >
       
       <div
@@ -5533,17 +5533,17 @@ exports[`Upload > Upload themeVue demo works fine 1`] = `
   </div>
   <div
     class="upload-demo"
-    data-v-60aa7fa7=""
+    data-v-b2203add=""
   >
     <div
       class="upload-title"
-      data-v-60aa7fa7=""
+      data-v-b2203add=""
     >
       列表布局上传
     </div>
     <div
       class="t-upload t-upload--list"
-      data-v-60aa7fa7=""
+      data-v-b2203add=""
     >
       
       <div

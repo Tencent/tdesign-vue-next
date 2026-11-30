@@ -67,7 +67,7 @@ export default function generateLlmsPlugin() {
 
       // 基于 config.root 推导路径，避免依赖 __dirname 多层回溯
       const siteRoot = config.root;
-      const componentsRoot = path.resolve(siteRoot, '../src');
+      const componentsRoot = path.resolve(siteRoot, '../../mobile-components');
       // common 子仓文档根目录（组件文档为 docs/mobile/api/<slug>.md，含 frontmatter 与 {{ demo }} 占位符）
       const docsRoot = path.resolve(siteRoot, '../../common/docs');
       // 产物输出目录：从 config.build.outDir 推导，避免硬编码 dist

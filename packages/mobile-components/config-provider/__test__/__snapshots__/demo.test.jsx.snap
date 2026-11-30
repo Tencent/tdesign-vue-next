@@ -39,11 +39,11 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
       
       <div
         class="upload-demo"
-        data-v-52e2c190=""
+        data-v-df284052=""
       >
         <div
           class="t-upload t-upload--grid"
-          data-v-52e2c190=""
+          data-v-df284052=""
         >
           
           <div
@@ -766,17 +766,17 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-075292d6=""
+        data-v-b640ad1a=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-075292d6=""
+          data-v-b640ad1a=""
         >
           Rating
         </div>
         <div
           class="t-rate"
-          data-v-075292d6=""
+          data-v-b640ad1a=""
         >
           <div
             class="t-rate__wrapper"
@@ -888,7 +888,7 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
         </div>
       </div>
       <div
-        data-v-075292d6=""
+        data-v-b640ad1a=""
       >
         <!--teleport start-->
         
@@ -3464,7 +3464,7 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-cell"
-        data-v-075292d6=""
+        data-v-b640ad1a=""
       >
         <div
           class="t-cell__left"
@@ -3515,7 +3515,7 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-cell"
-        data-v-075292d6=""
+        data-v-b640ad1a=""
       >
         <div
           class="t-cell__left"
@@ -3557,7 +3557,7 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
         
         <div
           class="t-picker t-date-time-picker"
-          data-v-075292d6=""
+          data-v-b640ad1a=""
         >
           <div
             class="t-picker__toolbar"
@@ -4048,11 +4048,11 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <div
         class="comment-demo"
-        data-v-075292d6=""
+        data-v-b640ad1a=""
       >
         <div
           class="t-comment"
-          data-v-075292d6=""
+          data-v-b640ad1a=""
         >
           <div
             class="t-comment__inner"
@@ -4166,7 +4166,7 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
                 
                 <div
                   class="t-comment"
-                  data-v-075292d6=""
+                  data-v-b640ad1a=""
                 >
                   <div
                     class="t-comment__inner"
@@ -4334,17 +4334,17 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
   
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-075292d6=""
+    data-v-b640ad1a=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-075292d6=""
+      data-v-b640ad1a=""
     >
       Rating
     </div>
     <div
       class="t-rate"
-      data-v-075292d6=""
+      data-v-b640ad1a=""
     >
       <div
         class="t-rate__wrapper"
@@ -4456,7 +4456,7 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
     </div>
   </div>
   <div
-    data-v-075292d6=""
+    data-v-b640ad1a=""
   >
     <!--teleport start-->
     
@@ -7032,7 +7032,7 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
   </div>
   <div
     class="t-cell"
-    data-v-075292d6=""
+    data-v-b640ad1a=""
   >
     <div
       class="t-cell__left"
@@ -7083,7 +7083,7 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
   </div>
   <div
     class="t-cell"
-    data-v-075292d6=""
+    data-v-b640ad1a=""
   >
     <div
       class="t-cell__left"
@@ -7125,7 +7125,7 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
     
     <div
       class="t-picker t-date-time-picker"
-      data-v-075292d6=""
+      data-v-b640ad1a=""
     >
       <div
         class="t-picker__toolbar"
@@ -7616,11 +7616,11 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
   <!--teleport end-->
   <div
     class="comment-demo"
-    data-v-075292d6=""
+    data-v-b640ad1a=""
   >
     <div
       class="t-comment"
-      data-v-075292d6=""
+      data-v-b640ad1a=""
     >
       <div
         class="t-comment__inner"
@@ -7734,7 +7734,7 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
             
             <div
               class="t-comment"
-              data-v-075292d6=""
+              data-v-b640ad1a=""
             >
               <div
                 class="t-comment__inner"
@@ -8203,11 +8203,11 @@ exports[`ConfigProvider > ConfigProvider uploadEnVue demo works fine 1`] = `
   
   <div
     class="upload-demo"
-    data-v-52e2c190=""
+    data-v-df284052=""
   >
     <div
       class="t-upload t-upload--grid"
-      data-v-52e2c190=""
+      data-v-df284052=""
     >
       
       <div

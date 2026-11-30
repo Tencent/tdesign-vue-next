@@ -1,5 +1,5 @@
 <template>
-  <div @touchstart.stop class="tdesign-demo-page">
+  <div class="tdesign-demo-page" @touchstart.stop>
     <tdesign-header />
     <div class="tdesign-demo-main">
       <router-view />
@@ -17,9 +17,9 @@ export default defineComponent({
       const parent = window.parent;
       if (!parent) return;
 
-      const mode = parent.document.documentElement.getAttribute('theme-mode') || 'light'
+      const mode = parent.document.documentElement.getAttribute('theme-mode') || 'light';
       document.documentElement.setAttribute('theme-mode', mode);
-    }
-  }
+    },
+  },
 });
 </script>

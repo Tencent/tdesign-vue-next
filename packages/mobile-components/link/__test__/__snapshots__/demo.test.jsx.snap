@@ -3,12 +3,12 @@
 exports[`Link > Link baseVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-link-demo"
-  data-v-6433c7b8=""
+  data-v-3bd99ea6=""
 >
   <a
     aria-disabled="false"
     class="t-link t-link--primary t-link--medium"
-    data-v-6433c7b8=""
+    data-v-3bd99ea6=""
     href="/mobile-vue/overview"
     target=""
   >
@@ -25,7 +25,7 @@ exports[`Link > Link baseVue demo works fine 1`] = `
   <a
     aria-disabled="false"
     class="t-link t-link--default t-link--medium t-link--hover"
-    data-v-6433c7b8=""
+    data-v-3bd99ea6=""
     target=""
   >
     <!---->
@@ -44,12 +44,12 @@ exports[`Link > Link baseVue demo works fine 1`] = `
 exports[`Link > Link linkSizeVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-link-demo"
-  data-v-019c4688=""
+  data-v-37bc465b=""
 >
   <a
     aria-disabled="false"
     class="t-link t-link--primary t-link--small"
-    data-v-019c4688=""
+    data-v-37bc465b=""
     target=""
   >
     <!---->
@@ -66,7 +66,7 @@ exports[`Link > Link linkSizeVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-jump"
-        data-v-019c4688=""
+        data-v-37bc465b=""
         fill="none"
         height="1em"
         style="fill: none;"
@@ -98,7 +98,7 @@ exports[`Link > Link linkSizeVue demo works fine 1`] = `
   <a
     aria-disabled="false"
     class="t-link t-link--primary t-link--medium"
-    data-v-019c4688=""
+    data-v-37bc465b=""
     target=""
   >
     <!---->
@@ -115,7 +115,7 @@ exports[`Link > Link linkSizeVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-jump"
-        data-v-019c4688=""
+        data-v-37bc465b=""
         fill="none"
         height="1em"
         style="fill: none;"
@@ -147,7 +147,7 @@ exports[`Link > Link linkSizeVue demo works fine 1`] = `
   <a
     aria-disabled="false"
     class="t-link t-link--primary t-link--large"
-    data-v-019c4688=""
+    data-v-37bc465b=""
     target=""
   >
     <!---->
@@ -164,7 +164,7 @@ exports[`Link > Link linkSizeVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-jump"
-        data-v-019c4688=""
+        data-v-37bc465b=""
         fill="none"
         height="1em"
         style="fill: none;"
@@ -233,12 +233,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-link-demo"
-        data-v-6433c7b8=""
+        data-v-3bd99ea6=""
       >
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--medium"
-          data-v-6433c7b8=""
+          data-v-3bd99ea6=""
           href="/mobile-vue/overview"
           target=""
         >
@@ -255,7 +255,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--default t-link--medium t-link--hover"
-          data-v-6433c7b8=""
+          data-v-3bd99ea6=""
           target=""
         >
           <!---->
@@ -291,12 +291,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-link-demo"
-        data-v-215729b2=""
+        data-v-d877f6a2=""
       >
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--medium t-link--underline"
-          data-v-215729b2=""
+          data-v-d877f6a2=""
           target=""
         >
           <!---->
@@ -312,7 +312,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--default t-link--medium t-link--underline t-link--hover"
-          data-v-215729b2=""
+          data-v-d877f6a2=""
           target=""
         >
           <!---->
@@ -348,12 +348,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-link-demo"
-        data-v-00ec48a6=""
+        data-v-da070477=""
       >
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--medium t-link--hover"
-          data-v-00ec48a6=""
+          data-v-da070477=""
           target=""
         >
           <span
@@ -362,7 +362,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-link"
-              data-v-00ec48a6=""
+              data-v-da070477=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -395,7 +395,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--default t-link--medium"
-          data-v-00ec48a6=""
+          data-v-da070477=""
           target=""
         >
           <span
@@ -404,7 +404,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-link"
-              data-v-00ec48a6=""
+              data-v-da070477=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -457,12 +457,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-link-demo"
-        data-v-a3d673c9=""
+        data-v-556b4151=""
       >
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--medium"
-          data-v-a3d673c9=""
+          data-v-556b4151=""
           target=""
         >
           <!---->
@@ -479,7 +479,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-a3d673c9=""
+              data-v-556b4151=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -511,7 +511,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--default t-link--medium"
-          data-v-a3d673c9=""
+          data-v-556b4151=""
           target=""
         >
           <!---->
@@ -528,7 +528,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-a3d673c9=""
+              data-v-556b4151=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -585,12 +585,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-link-demo"
-        data-v-f45dd796=""
+        data-v-00263744=""
       >
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--medium"
-          data-v-f45dd796=""
+          data-v-00263744=""
           target=""
         >
           <!---->
@@ -607,7 +607,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-f45dd796=""
+              data-v-00263744=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -639,7 +639,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--default t-link--medium"
-          data-v-f45dd796=""
+          data-v-00263744=""
           target=""
         >
           <!---->
@@ -656,7 +656,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-f45dd796=""
+              data-v-00263744=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -688,7 +688,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--danger t-link--medium"
-          data-v-f45dd796=""
+          data-v-00263744=""
           target=""
         >
           <!---->
@@ -705,7 +705,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-f45dd796=""
+              data-v-00263744=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -737,12 +737,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       </div>
       <div
         class="tdesign-mobile-link-demo"
-        data-v-f45dd796=""
+        data-v-00263744=""
       >
         <a
           aria-disabled="false"
           class="t-link t-link--success t-link--medium"
-          data-v-f45dd796=""
+          data-v-00263744=""
           target=""
         >
           <!---->
@@ -759,7 +759,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-f45dd796=""
+              data-v-00263744=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -791,7 +791,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--warning t-link--medium"
-          data-v-f45dd796=""
+          data-v-00263744=""
           target=""
         >
           <!---->
@@ -808,7 +808,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-f45dd796=""
+              data-v-00263744=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -862,12 +862,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-link-demo"
-        data-v-ecea4a30=""
+        data-v-68836c89=""
       >
         <a
           aria-disabled="true"
           class="t-link t-link--primary t-link--medium t-link--disabled"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           target=""
         >
           <!---->
@@ -884,7 +884,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-ecea4a30=""
+              data-v-68836c89=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -916,7 +916,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="true"
           class="t-link t-link--default t-link--medium t-link--disabled"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           target=""
         >
           <!---->
@@ -933,7 +933,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-ecea4a30=""
+              data-v-68836c89=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -965,7 +965,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="true"
           class="t-link t-link--danger t-link--medium t-link--disabled"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           target=""
         >
           <!---->
@@ -982,7 +982,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-ecea4a30=""
+              data-v-68836c89=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -1014,12 +1014,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       </div>
       <div
         class="tdesign-mobile-link-demo"
-        data-v-ecea4a30=""
+        data-v-68836c89=""
       >
         <a
           aria-disabled="true"
           class="t-link t-link--success t-link--medium t-link--disabled"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           target=""
         >
           <!---->
@@ -1036,7 +1036,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-ecea4a30=""
+              data-v-68836c89=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -1068,7 +1068,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="true"
           class="t-link t-link--warning t-link--medium t-link--disabled"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           target=""
         >
           <!---->
@@ -1085,7 +1085,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-ecea4a30=""
+              data-v-68836c89=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -1142,12 +1142,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-link-demo"
-        data-v-019c4688=""
+        data-v-37bc465b=""
       >
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--small"
-          data-v-019c4688=""
+          data-v-37bc465b=""
           target=""
         >
           <!---->
@@ -1164,7 +1164,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-019c4688=""
+              data-v-37bc465b=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -1196,7 +1196,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--medium"
-          data-v-019c4688=""
+          data-v-37bc465b=""
           target=""
         >
           <!---->
@@ -1213,7 +1213,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-019c4688=""
+              data-v-37bc465b=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -1245,7 +1245,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
         <a
           aria-disabled="false"
           class="t-link t-link--primary t-link--large"
-          data-v-019c4688=""
+          data-v-37bc465b=""
           target=""
         >
           <!---->
@@ -1262,7 +1262,7 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-jump"
-              data-v-019c4688=""
+              data-v-37bc465b=""
               fill="none"
               height="1em"
               style="fill: none;"
@@ -1301,12 +1301,12 @@ exports[`Link > Link mobileVue demo works fine 1`] = `
 exports[`Link > Link prefixVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-link-demo"
-  data-v-00ec48a6=""
+  data-v-da070477=""
 >
   <a
     aria-disabled="false"
     class="t-link t-link--primary t-link--medium t-link--hover"
-    data-v-00ec48a6=""
+    data-v-da070477=""
     target=""
   >
     <span
@@ -1315,7 +1315,7 @@ exports[`Link > Link prefixVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-link"
-        data-v-00ec48a6=""
+        data-v-da070477=""
         fill="none"
         height="1em"
         style="fill: none;"
@@ -1348,7 +1348,7 @@ exports[`Link > Link prefixVue demo works fine 1`] = `
   <a
     aria-disabled="false"
     class="t-link t-link--default t-link--medium"
-    data-v-00ec48a6=""
+    data-v-da070477=""
     target=""
   >
     <span
@@ -1357,7 +1357,7 @@ exports[`Link > Link prefixVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-link"
-        data-v-00ec48a6=""
+        data-v-da070477=""
         fill="none"
         height="1em"
         style="fill: none;"
@@ -1397,12 +1397,12 @@ exports[`Link > Link statusVue demo works fine 1`] = `
   
   <div
     class="tdesign-mobile-link-demo"
-    data-v-ecea4a30=""
+    data-v-68836c89=""
   >
     <a
       aria-disabled="true"
       class="t-link t-link--primary t-link--medium t-link--disabled"
-      data-v-ecea4a30=""
+      data-v-68836c89=""
       target=""
     >
       <!---->
@@ -1419,7 +1419,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1451,7 +1451,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
     <a
       aria-disabled="true"
       class="t-link t-link--default t-link--medium t-link--disabled"
-      data-v-ecea4a30=""
+      data-v-68836c89=""
       target=""
     >
       <!---->
@@ -1468,7 +1468,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1500,7 +1500,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
     <a
       aria-disabled="true"
       class="t-link t-link--danger t-link--medium t-link--disabled"
-      data-v-ecea4a30=""
+      data-v-68836c89=""
       target=""
     >
       <!---->
@@ -1517,7 +1517,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1549,12 +1549,12 @@ exports[`Link > Link statusVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-link-demo"
-    data-v-ecea4a30=""
+    data-v-68836c89=""
   >
     <a
       aria-disabled="true"
       class="t-link t-link--success t-link--medium t-link--disabled"
-      data-v-ecea4a30=""
+      data-v-68836c89=""
       target=""
     >
       <!---->
@@ -1571,7 +1571,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1603,7 +1603,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
     <a
       aria-disabled="true"
       class="t-link t-link--warning t-link--medium t-link--disabled"
-      data-v-ecea4a30=""
+      data-v-68836c89=""
       target=""
     >
       <!---->
@@ -1620,7 +1620,7 @@ exports[`Link > Link statusVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-ecea4a30=""
+          data-v-68836c89=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1657,12 +1657,12 @@ exports[`Link > Link statusVue demo works fine 1`] = `
 exports[`Link > Link suffixVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-link-demo"
-  data-v-a3d673c9=""
+  data-v-556b4151=""
 >
   <a
     aria-disabled="false"
     class="t-link t-link--primary t-link--medium"
-    data-v-a3d673c9=""
+    data-v-556b4151=""
     target=""
   >
     <!---->
@@ -1679,7 +1679,7 @@ exports[`Link > Link suffixVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-jump"
-        data-v-a3d673c9=""
+        data-v-556b4151=""
         fill="none"
         height="1em"
         style="fill: none;"
@@ -1711,7 +1711,7 @@ exports[`Link > Link suffixVue demo works fine 1`] = `
   <a
     aria-disabled="false"
     class="t-link t-link--default t-link--medium"
-    data-v-a3d673c9=""
+    data-v-556b4151=""
     target=""
   >
     <!---->
@@ -1728,7 +1728,7 @@ exports[`Link > Link suffixVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-jump"
-        data-v-a3d673c9=""
+        data-v-556b4151=""
         fill="none"
         height="1em"
         style="fill: none;"
@@ -1767,12 +1767,12 @@ exports[`Link > Link themeVue demo works fine 1`] = `
   
   <div
     class="tdesign-mobile-link-demo"
-    data-v-f45dd796=""
+    data-v-00263744=""
   >
     <a
       aria-disabled="false"
       class="t-link t-link--primary t-link--medium"
-      data-v-f45dd796=""
+      data-v-00263744=""
       target=""
     >
       <!---->
@@ -1789,7 +1789,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-f45dd796=""
+          data-v-00263744=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1821,7 +1821,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
     <a
       aria-disabled="false"
       class="t-link t-link--default t-link--medium"
-      data-v-f45dd796=""
+      data-v-00263744=""
       target=""
     >
       <!---->
@@ -1838,7 +1838,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-f45dd796=""
+          data-v-00263744=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1870,7 +1870,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
     <a
       aria-disabled="false"
       class="t-link t-link--danger t-link--medium"
-      data-v-f45dd796=""
+      data-v-00263744=""
       target=""
     >
       <!---->
@@ -1887,7 +1887,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-f45dd796=""
+          data-v-00263744=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1919,12 +1919,12 @@ exports[`Link > Link themeVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-link-demo"
-    data-v-f45dd796=""
+    data-v-00263744=""
   >
     <a
       aria-disabled="false"
       class="t-link t-link--success t-link--medium"
-      data-v-f45dd796=""
+      data-v-00263744=""
       target=""
     >
       <!---->
@@ -1941,7 +1941,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-f45dd796=""
+          data-v-00263744=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -1973,7 +1973,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
     <a
       aria-disabled="false"
       class="t-link t-link--warning t-link--medium"
-      data-v-f45dd796=""
+      data-v-00263744=""
       target=""
     >
       <!---->
@@ -1990,7 +1990,7 @@ exports[`Link > Link themeVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-jump"
-          data-v-f45dd796=""
+          data-v-00263744=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -2027,12 +2027,12 @@ exports[`Link > Link themeVue demo works fine 1`] = `
 exports[`Link > Link underlineVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-link-demo"
-  data-v-215729b2=""
+  data-v-d877f6a2=""
 >
   <a
     aria-disabled="false"
     class="t-link t-link--primary t-link--medium t-link--underline"
-    data-v-215729b2=""
+    data-v-d877f6a2=""
     target=""
   >
     <!---->
@@ -2048,7 +2048,7 @@ exports[`Link > Link underlineVue demo works fine 1`] = `
   <a
     aria-disabled="false"
     class="t-link t-link--default t-link--medium t-link--underline t-link--hover"
-    data-v-215729b2=""
+    data-v-d877f6a2=""
     target=""
   >
     <!---->

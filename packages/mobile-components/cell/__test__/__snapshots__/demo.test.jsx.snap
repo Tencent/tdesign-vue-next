@@ -501,23 +501,23 @@ exports[`Cell > Cell groupVue demo works fine 1`] = `
 exports[`Cell > Cell mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-45d5c39d=""
+  data-v-cd4e96d0=""
 >
   <h1
     class="title"
-    data-v-45d5c39d=""
+    data-v-cd4e96d0=""
   >
     Cell 单元格
   </h1>
   <p
     class="summary"
-    data-v-45d5c39d=""
+    data-v-cd4e96d0=""
   >
     用于各个类别行的信息展示。
   </p>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-45d5c39d=""
+    data-v-cd4e96d0=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -538,7 +538,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
     >
       
       <div
-        data-v-45d5c39d=""
+        data-v-cd4e96d0=""
       >
         <!---->
         <div
@@ -981,7 +981,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-45d5c39d=""
+    data-v-cd4e96d0=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -998,7 +998,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
     >
       
       <div
-        data-v-45d5c39d=""
+        data-v-cd4e96d0=""
       >
         <!---->
         <div
@@ -1649,7 +1649,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-45d5c39d=""
+    data-v-cd4e96d0=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1670,7 +1670,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
     >
       
       <div
-        data-v-45d5c39d=""
+        data-v-cd4e96d0=""
       >
         <!---->
         <div

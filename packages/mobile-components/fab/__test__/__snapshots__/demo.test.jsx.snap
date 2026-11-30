@@ -87,22 +87,22 @@ exports[`Fab > Fab baseVue demo works fine 1`] = `
 exports[`Fab > Fab collapsibleVue demo works fine 1`] = `
 <div
   class="t-fab"
-  data-v-dd5afc13=""
+  data-v-a071e0c9=""
   style="right: 16px; bottom: 24px;"
 >
   <div>
     
     <div
       class="wrap"
-      data-v-dd5afc13=""
+      data-v-a071e0c9=""
     >
       <div
         class="item"
-        data-v-dd5afc13=""
+        data-v-a071e0c9=""
       >
         <svg
           class="t-icon t-icon-add-circle"
-          data-v-dd5afc13=""
+          data-v-a071e0c9=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -177,18 +177,18 @@ exports[`Fab > Fab collapsibleVue demo works fine 1`] = `
         </svg>
         <span
           class="text"
-          data-v-dd5afc13=""
+          data-v-a071e0c9=""
         >
           添加
         </span>
       </div>
       <div
         class="item"
-        data-v-dd5afc13=""
+        data-v-a071e0c9=""
       >
         <svg
           class="t-icon t-icon-star"
-          data-v-dd5afc13=""
+          data-v-a071e0c9=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -242,18 +242,18 @@ exports[`Fab > Fab collapsibleVue demo works fine 1`] = `
         </svg>
         <span
           class="text"
-          data-v-dd5afc13=""
+          data-v-a071e0c9=""
         >
           收藏
         </span>
       </div>
       <div
         class="item"
-        data-v-dd5afc13=""
+        data-v-a071e0c9=""
       >
         <svg
           class="t-icon t-icon-jump"
-          data-v-dd5afc13=""
+          data-v-a071e0c9=""
           fill="none"
           height="1em"
           style="fill: none;"
@@ -281,7 +281,7 @@ exports[`Fab > Fab collapsibleVue demo works fine 1`] = `
         </svg>
         <span
           class="text"
-          data-v-dd5afc13=""
+          data-v-a071e0c9=""
         >
           分享
         </span>
@@ -337,23 +337,23 @@ exports[`Fab > Fab draggableVue demo works fine 1`] = `
 exports[`Fab > Fab mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-760ddee4=""
+  data-v-50ee6b7c=""
 >
   <h1
     class="title"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
   >
     Fab 悬浮按钮
   </h1>
   <p
     class="summary"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
   >
     当功能使用图标即可表意清楚时，可使用纯图标悬浮按钮，例如：添加、发布。
   </p>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -375,7 +375,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
       
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-760ddee4=""
+        data-v-50ee6b7c=""
         tabindex="0"
         type="button"
       >
@@ -394,7 +394,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -412,7 +412,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
       
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-760ddee4=""
+        data-v-50ee6b7c=""
         tabindex="0"
         type="button"
       >
@@ -431,7 +431,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -453,7 +453,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
       
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-760ddee4=""
+        data-v-50ee6b7c=""
         tabindex="0"
         type="button"
       >
@@ -472,7 +472,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -490,7 +490,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
       
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-760ddee4=""
+        data-v-50ee6b7c=""
         tabindex="0"
         type="button"
       >
@@ -509,7 +509,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
   >
     <!--v-if-->
     <div
@@ -519,11 +519,11 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
       
       <div
         class="group"
-        data-v-760ddee4=""
+        data-v-50ee6b7c=""
       >
         <div
           class="t-skeleton"
-          data-v-760ddee4=""
+          data-v-50ee6b7c=""
         >
           
           
@@ -567,7 +567,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton"
-          data-v-760ddee4=""
+          data-v-50ee6b7c=""
         >
           
           
@@ -612,11 +612,11 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
       </div>
       <div
         class="group"
-        data-v-760ddee4=""
+        data-v-50ee6b7c=""
       >
         <div
           class="t-skeleton"
-          data-v-760ddee4=""
+          data-v-50ee6b7c=""
         >
           
           
@@ -660,7 +660,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton"
-          data-v-760ddee4=""
+          data-v-50ee6b7c=""
         >
           
           
@@ -709,7 +709,7 @@ exports[`Fab > Fab mobileVue demo works fine 1`] = `
   </div>
   <div
     class="t-fab"
-    data-v-760ddee4=""
+    data-v-50ee6b7c=""
     style="right: 16px; bottom: 32px;"
   >
     <button

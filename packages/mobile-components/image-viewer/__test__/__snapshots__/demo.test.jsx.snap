@@ -53,23 +53,23 @@ exports[`ImageViewer > ImageViewer baseVue demo works fine 1`] = `
 exports[`ImageViewer > ImageViewer mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-c1082d12=""
+  data-v-7fec93c0=""
 >
   <h1
     class="title"
-    data-v-c1082d12=""
+    data-v-7fec93c0=""
   >
     ImageViewer 图片预览
   </h1>
   <p
     class="summary"
-    data-v-c1082d12=""
+    data-v-7fec93c0=""
   >
     用于图片内容的缩略展示与查看。
   </p>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-c1082d12=""
+    data-v-7fec93c0=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -112,7 +112,7 @@ exports[`ImageViewer > ImageViewer mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-c1082d12=""
+    data-v-7fec93c0=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -155,7 +155,7 @@ exports[`ImageViewer > ImageViewer mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-c1082d12=""
+    data-v-7fec93c0=""
   >
     <div
       class="tdesign-mobile-demo-block__header"

@@ -3,11 +3,11 @@
 exports[`Guide > Guide baseVue demo works fine 1`] = `
 <div
   class="guide-demo"
-  data-v-4e055ece=""
+  data-v-0094cad6=""
 >
   <button
     class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-    data-v-4e055ece=""
+    data-v-0094cad6=""
     tabindex="0"
     type="button"
   >
@@ -26,11 +26,11 @@ exports[`Guide > Guide baseVue demo works fine 1`] = `
 exports[`Guide > Guide customPopoverVue demo works fine 1`] = `
 <div
   class="guide-demo"
-  data-v-760ff522=""
+  data-v-a5ac6316=""
 >
   <button
     class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-    data-v-760ff522=""
+    data-v-a5ac6316=""
     tabindex="0"
     type="button"
   >
@@ -51,20 +51,20 @@ exports[`Guide > Guide customPopoverVue demo works fine 1`] = `
 exports[`Guide > Guide dialogBodyVue demo works fine 1`] = `
 <div
   class="dialog-body"
-  data-v-172a4578=""
+  data-v-17d25e96=""
 >
   <p
-    data-v-172a4578=""
+    data-v-17d25e96=""
   >
     用户引导的说明文案
   </p>
   <div
     class="img-wrapper"
-    data-v-172a4578=""
+    data-v-17d25e96=""
   >
     <img
       alt="demo"
-      data-v-172a4578=""
+      data-v-17d25e96=""
       src="https://tdesign.gtimg.com/demo/demo-image-1.png"
     />
   </div>
@@ -74,11 +74,11 @@ exports[`Guide > Guide dialogBodyVue demo works fine 1`] = `
 exports[`Guide > Guide dialogVue demo works fine 1`] = `
 <div
   class="guide-demo"
-  data-v-365702ae=""
+  data-v-eb7679c6=""
 >
   <button
     class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-    data-v-365702ae=""
+    data-v-eb7679c6=""
     tabindex="0"
     type="button"
   >
@@ -133,11 +133,11 @@ exports[`Guide > Guide mobileVue demo works fine 1`] = `
       
       <div
         class="guide-demo"
-        data-v-4e055ece=""
+        data-v-0094cad6=""
       >
         <button
           class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-          data-v-4e055ece=""
+          data-v-0094cad6=""
           tabindex="0"
           type="button"
         >
@@ -173,11 +173,11 @@ exports[`Guide > Guide mobileVue demo works fine 1`] = `
       
       <div
         class="guide-demo"
-        data-v-230fbba9=""
+        data-v-30cb800c=""
       >
         <button
           class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-          data-v-230fbba9=""
+          data-v-30cb800c=""
           tabindex="0"
           type="button"
         >
@@ -215,11 +215,11 @@ exports[`Guide > Guide mobileVue demo works fine 1`] = `
       
       <div
         class="guide-demo"
-        data-v-365702ae=""
+        data-v-eb7679c6=""
       >
         <button
           class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-          data-v-365702ae=""
+          data-v-eb7679c6=""
           tabindex="0"
           type="button"
         >
@@ -257,11 +257,11 @@ exports[`Guide > Guide mobileVue demo works fine 1`] = `
       
       <div
         class="guide-demo"
-        data-v-45f2f5e4=""
+        data-v-d1310e03=""
       >
         <button
           class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-          data-v-45f2f5e4=""
+          data-v-d1310e03=""
           tabindex="0"
           type="button"
         >
@@ -299,11 +299,11 @@ exports[`Guide > Guide mobileVue demo works fine 1`] = `
       
       <div
         class="guide-demo"
-        data-v-760ff522=""
+        data-v-a5ac6316=""
       >
         <button
           class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-          data-v-760ff522=""
+          data-v-a5ac6316=""
           tabindex="0"
           type="button"
         >
@@ -328,11 +328,11 @@ exports[`Guide > Guide mobileVue demo works fine 1`] = `
 exports[`Guide > Guide myPopoverVue demo works fine 1`] = `
 <div
   class="my-popover"
-  data-v-eb2238b1=""
+  data-v-6436b4d8=""
 >
   <svg
     class="t-icon t-icon-arrow-up pop-icon"
-    data-v-eb2238b1=""
+    data-v-6436b4d8=""
     fill="none"
     height="1em"
     style="fill: none;"
@@ -353,17 +353,17 @@ exports[`Guide > Guide myPopoverVue demo works fine 1`] = `
   </svg>
   <p
     class="popover-desc"
-    data-v-eb2238b1=""
+    data-v-6436b4d8=""
   >
     自定义的图形或说明文案，用来解释或指导该功能使用。
   </p>
   <div
     class="popover-action"
-    data-v-eb2238b1=""
+    data-v-6436b4d8=""
   >
     <button
       class="t-button t-button--size-extra-small t-button--base t-button--light t-button--rectangle"
-      data-v-eb2238b1=""
+      data-v-6436b4d8=""
       tabindex="0"
       type="button"
     >
@@ -387,11 +387,11 @@ exports[`Guide > Guide myPopoverVue demo works fine 1`] = `
 exports[`Guide > Guide noMaskVue demo works fine 1`] = `
 <div
   class="guide-demo"
-  data-v-230fbba9=""
+  data-v-30cb800c=""
 >
   <button
     class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-    data-v-230fbba9=""
+    data-v-30cb800c=""
     tabindex="0"
     type="button"
   >
@@ -412,11 +412,11 @@ exports[`Guide > Guide noMaskVue demo works fine 1`] = `
 exports[`Guide > Guide popoverDialogVue demo works fine 1`] = `
 <div
   class="guide-demo"
-  data-v-45f2f5e4=""
+  data-v-d1310e03=""
 >
   <button
     class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-    data-v-45f2f5e4=""
+    data-v-d1310e03=""
     tabindex="0"
     type="button"
   >

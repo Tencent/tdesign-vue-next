@@ -26,5 +26,7 @@ jobs:
       - run: pnpm run '/build:*/'
 
       - run: node ./script/workflows/pkg-pr-new-generate-template.mjs
+      - run: TARGET=mobile-vue node ./script/workflows/pkg-pr-new-generate-template.mjs
 
       - run: pnpm dlx pkg-pr-new publish './packages/*' --pnpm --template ./tdesign-vue-next-demo
+      - run: pnpm dlx pkg-pr-new publish './packages/tdesign-mobile-vue' --pnpm --template ./tdesign-mobile-vue-demo

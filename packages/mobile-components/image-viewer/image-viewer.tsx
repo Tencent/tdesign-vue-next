@@ -446,7 +446,9 @@ export default defineComponent({
                         const imageSlotParams: ImageSlotParams = {
                           className: `${imageViewerClass.value}__img`,
                           style: `
-                            transform: ${index === state.touchIndex ? imageTransform.value : 'matrix(1, 0, 0, 1, 0, 0)'};
+                            transform: ${
+                              index === state.touchIndex ? imageTransform.value : 'matrix(1, 0, 0, 1, 0, 0)'
+                            };
                             ${index === state.touchIndex ? imageTransitionDuration.value : 'transition-duration: 0s;'};
                           `,
                           src: info.image.url,

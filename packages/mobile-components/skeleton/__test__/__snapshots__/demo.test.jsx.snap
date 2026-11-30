@@ -6,21 +6,21 @@ exports[`Skeleton > Skeleton animationVue demo works fine 1`] = `
 >
   
   <div
-    data-v-bb2beb16=""
+    data-v-0928bf2d=""
   >
     <div
       class="demo-section__desc"
-      data-v-bb2beb16=""
+      data-v-0928bf2d=""
     >
       渐变加载效果
     </div>
     <div
       class="demo-section__content"
-      data-v-bb2beb16=""
+      data-v-0928bf2d=""
     >
       <div
         class="t-skeleton"
-        data-v-bb2beb16=""
+        data-v-0928bf2d=""
       >
         
         
@@ -75,21 +75,21 @@ exports[`Skeleton > Skeleton animationVue demo works fine 1`] = `
     </div>
   </div>
   <div
-    data-v-bb2beb16=""
+    data-v-0928bf2d=""
   >
     <div
       class="demo-section__desc"
-      data-v-bb2beb16=""
+      data-v-0928bf2d=""
     >
       闪烁加载效果
     </div>
     <div
       class="demo-section__content"
-      data-v-bb2beb16=""
+      data-v-0928bf2d=""
     >
       <div
         class="t-skeleton"
-        data-v-bb2beb16=""
+        data-v-0928bf2d=""
       >
         
         
@@ -154,11 +154,11 @@ exports[`Skeleton > Skeleton cellGroupVue demo works fine 1`] = `
   
   <div
     class="group"
-    data-v-292616d7=""
+    data-v-d9bfd65a=""
   >
     <div
       class="t-skeleton group-avatar"
-      data-v-292616d7=""
+      data-v-d9bfd65a=""
     >
       
       
@@ -179,7 +179,7 @@ exports[`Skeleton > Skeleton cellGroupVue demo works fine 1`] = `
     </div>
     <div
       class="t-skeleton group-content"
-      data-v-292616d7=""
+      data-v-d9bfd65a=""
     >
       
       
@@ -213,11 +213,11 @@ exports[`Skeleton > Skeleton cellGroupVue demo works fine 1`] = `
   </div>
   <div
     class="group"
-    data-v-292616d7=""
+    data-v-d9bfd65a=""
   >
     <div
       class="t-skeleton group-avatar"
-      data-v-292616d7=""
+      data-v-d9bfd65a=""
     >
       
       
@@ -238,7 +238,7 @@ exports[`Skeleton > Skeleton cellGroupVue demo works fine 1`] = `
     </div>
     <div
       class="t-skeleton group-content"
-      data-v-292616d7=""
+      data-v-d9bfd65a=""
     >
       
       
@@ -360,11 +360,11 @@ exports[`Skeleton > Skeleton gridVue demo works fine 1`] = `
 exports[`Skeleton > Skeleton imageGroupVue demo works fine 1`] = `
 <div
   class="group"
-  data-v-ad78cd75=""
+  data-v-05de347b=""
 >
   <div
     class="t-skeleton"
-    data-v-ad78cd75=""
+    data-v-05de347b=""
   >
     
     
@@ -408,7 +408,7 @@ exports[`Skeleton > Skeleton imageGroupVue demo works fine 1`] = `
   </div>
   <div
     class="t-skeleton"
-    data-v-ad78cd75=""
+    data-v-05de347b=""
   >
     
     
@@ -486,21 +486,21 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
       
       
       <div
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         <div
           class="demo-section__desc"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           头像骨架屏
         </div>
         <div
           class="demo-section__content"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           <div
             class="t-skeleton"
-            data-v-3d9f6e27=""
+            data-v-e3142363=""
           >
             
             
@@ -522,21 +522,21 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
         </div>
       </div>
       <div
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         <div
           class="demo-section__desc"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           图片骨架屏
         </div>
         <div
           class="demo-section__content"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           <div
             class="t-skeleton"
-            data-v-3d9f6e27=""
+            data-v-e3142363=""
           >
             
             
@@ -558,21 +558,21 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
         </div>
       </div>
       <div
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         <div
           class="demo-section__desc"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           文本骨架屏
         </div>
         <div
           class="demo-section__content"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           <div
             class="t-skeleton"
-            data-v-3d9f6e27=""
+            data-v-e3142363=""
           >
             
             
@@ -611,21 +611,21 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
         </div>
       </div>
       <div
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         <div
           class="demo-section__desc"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           段落骨架屏
         </div>
         <div
           class="demo-section__content"
-          data-v-3d9f6e27=""
+          data-v-e3142363=""
         >
           <div
             class="t-skeleton"
-            data-v-3d9f6e27=""
+            data-v-e3142363=""
           >
             
             
@@ -703,11 +703,11 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
       
       <div
         class="group"
-        data-v-292616d7=""
+        data-v-d9bfd65a=""
       >
         <div
           class="t-skeleton group-avatar"
-          data-v-292616d7=""
+          data-v-d9bfd65a=""
         >
           
           
@@ -728,7 +728,7 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton group-content"
-          data-v-292616d7=""
+          data-v-d9bfd65a=""
         >
           
           
@@ -762,11 +762,11 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
       </div>
       <div
         class="group"
-        data-v-292616d7=""
+        data-v-d9bfd65a=""
       >
         <div
           class="t-skeleton group-avatar"
-          data-v-292616d7=""
+          data-v-d9bfd65a=""
         >
           
           
@@ -787,7 +787,7 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton group-content"
-          data-v-292616d7=""
+          data-v-d9bfd65a=""
         >
           
           
@@ -942,11 +942,11 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
       
       <div
         class="group"
-        data-v-ad78cd75=""
+        data-v-05de347b=""
       >
         <div
           class="t-skeleton"
-          data-v-ad78cd75=""
+          data-v-05de347b=""
         >
           
           
@@ -990,7 +990,7 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-skeleton"
-          data-v-ad78cd75=""
+          data-v-05de347b=""
         >
           
           
@@ -1055,21 +1055,21 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
       
       
       <div
-        data-v-bb2beb16=""
+        data-v-0928bf2d=""
       >
         <div
           class="demo-section__desc"
-          data-v-bb2beb16=""
+          data-v-0928bf2d=""
         >
           渐变加载效果
         </div>
         <div
           class="demo-section__content"
-          data-v-bb2beb16=""
+          data-v-0928bf2d=""
         >
           <div
             class="t-skeleton"
-            data-v-bb2beb16=""
+            data-v-0928bf2d=""
           >
             
             
@@ -1124,21 +1124,21 @@ exports[`Skeleton > Skeleton mobileVue demo works fine 1`] = `
         </div>
       </div>
       <div
-        data-v-bb2beb16=""
+        data-v-0928bf2d=""
       >
         <div
           class="demo-section__desc"
-          data-v-bb2beb16=""
+          data-v-0928bf2d=""
         >
           闪烁加载效果
         </div>
         <div
           class="demo-section__content"
-          data-v-bb2beb16=""
+          data-v-0928bf2d=""
         >
           <div
             class="t-skeleton"
-            data-v-bb2beb16=""
+            data-v-0928bf2d=""
           >
             
             
@@ -1205,21 +1205,21 @@ exports[`Skeleton > Skeleton themeVue demo works fine 1`] = `
 >
   
   <div
-    data-v-3d9f6e27=""
+    data-v-e3142363=""
   >
     <div
       class="demo-section__desc"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       头像骨架屏
     </div>
     <div
       class="demo-section__content"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       <div
         class="t-skeleton"
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         
         
@@ -1241,21 +1241,21 @@ exports[`Skeleton > Skeleton themeVue demo works fine 1`] = `
     </div>
   </div>
   <div
-    data-v-3d9f6e27=""
+    data-v-e3142363=""
   >
     <div
       class="demo-section__desc"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       图片骨架屏
     </div>
     <div
       class="demo-section__content"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       <div
         class="t-skeleton"
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         
         
@@ -1277,21 +1277,21 @@ exports[`Skeleton > Skeleton themeVue demo works fine 1`] = `
     </div>
   </div>
   <div
-    data-v-3d9f6e27=""
+    data-v-e3142363=""
   >
     <div
       class="demo-section__desc"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       文本骨架屏
     </div>
     <div
       class="demo-section__content"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       <div
         class="t-skeleton"
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         
         
@@ -1330,21 +1330,21 @@ exports[`Skeleton > Skeleton themeVue demo works fine 1`] = `
     </div>
   </div>
   <div
-    data-v-3d9f6e27=""
+    data-v-e3142363=""
   >
     <div
       class="demo-section__desc"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       段落骨架屏
     </div>
     <div
       class="demo-section__content"
-      data-v-3d9f6e27=""
+      data-v-e3142363=""
     >
       <div
         class="t-skeleton"
-        data-v-3d9f6e27=""
+        data-v-e3142363=""
       >
         
         

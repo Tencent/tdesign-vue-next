@@ -17,7 +17,7 @@ export const docs = [
         titleEn: 'CHANGELOG',
         name: 'changelog',
         path: '/mobile-vue/changelog',
-        component: () => import('@/../CHANGELOG.md'),
+        component: () => import('../CHANGELOG.md'),
       },
       {
         title: '组件概览',

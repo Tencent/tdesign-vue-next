@@ -1,6 +1,11 @@
 import { computed, defineComponent, ref, toRefs } from 'vue';
 import { QRCodeSubComponentProps } from './props';
-import { DEFAULT_NEED_MARGIN, DEFAULT_MINVERSION, excavateModules, generatePath } from '@tdesign/common-js/qrcode/utils';
+import {
+  DEFAULT_NEED_MARGIN,
+  DEFAULT_MINVERSION,
+  excavateModules,
+  generatePath,
+} from '@tdesign/common-js/qrcode/utils';
 import { useQRCode } from '../hooks/useQRCode';
 
 export default defineComponent({

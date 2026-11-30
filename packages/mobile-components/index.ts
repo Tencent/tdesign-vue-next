@@ -9,8 +9,7 @@ const install = function (app: App, option?: Record<string, unknown>): void {
   });
 };
 
-// eslint-disable-next-line no-undef
-const version = typeof __VERSION__ === 'undefined' ? '' : __VERSION__;
+const version = typeof PKG_VERSION === 'undefined' ? '' : PKG_VERSION; // eslint-disable-line
 
 export { install, version };
 export * from './plugins';

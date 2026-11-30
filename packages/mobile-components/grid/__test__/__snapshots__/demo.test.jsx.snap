@@ -357,13 +357,13 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
   
   <div
     class="t-grid grid-demo"
-    data-v-4922780e=""
+    data-v-8c956caf=""
     style="grid-template-columns: repeat(5, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 20%;"
     >
       <div
@@ -430,7 +430,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 20%;"
     >
       <div
@@ -497,7 +497,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 20%;"
     >
       <div
@@ -564,7 +564,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 20%;"
     >
       <div
@@ -631,7 +631,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 20%;"
     >
       <div
@@ -700,13 +700,13 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid grid-demo"
-    data-v-4922780e=""
+    data-v-8c956caf=""
     style="grid-template-columns: repeat(4, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -773,7 +773,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -840,7 +840,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -907,7 +907,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -976,13 +976,13 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid grid-demo"
-    data-v-4922780e=""
+    data-v-8c956caf=""
     style="grid-template-columns: repeat(3, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -1049,7 +1049,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -1116,7 +1116,7 @@ exports[`Grid > Grid baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-4922780e=""
+      data-v-8c956caf=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -1194,13 +1194,13 @@ exports[`Grid > Grid borderedVue demo works fine 1`] = `
   
   <div
     class="t-grid t-grid--bordered grid-demo"
-    data-v-9f3166f0=""
+    data-v-1e495171=""
     style="grid-template-columns: repeat(3, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--vertical t-grid-item--bordered"
-      data-v-9f3166f0=""
+      data-v-1e495171=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -1267,7 +1267,7 @@ exports[`Grid > Grid borderedVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical t-grid-item--bordered"
-      data-v-9f3166f0=""
+      data-v-1e495171=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -1334,7 +1334,7 @@ exports[`Grid > Grid borderedVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical t-grid-item--bordered"
-      data-v-9f3166f0=""
+      data-v-1e495171=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -1403,13 +1403,13 @@ exports[`Grid > Grid borderedVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid t-grid--bordered grid-demo"
-    data-v-9f3166f0=""
+    data-v-1e495171=""
     style="grid-template-columns: repeat(2, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--horizontal t-grid-item--bordered"
-      data-v-9f3166f0=""
+      data-v-1e495171=""
       style="text-align: center; flex-basis: 50%;"
     >
       <div
@@ -1476,7 +1476,7 @@ exports[`Grid > Grid borderedVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--horizontal t-grid-item--bordered"
-      data-v-9f3166f0=""
+      data-v-1e495171=""
       style="text-align: center; flex-basis: 50%;"
     >
       <div
@@ -1554,13 +1554,13 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
   
   <div
     class="t-grid t-grid--card grid-demo"
-    data-v-2ea8f064=""
+    data-v-2541039d=""
     style="grid-template-columns: repeat(4, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -1627,7 +1627,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -1694,7 +1694,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -1761,7 +1761,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -1828,7 +1828,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -1895,7 +1895,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -1962,7 +1962,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -2029,7 +2029,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 25%;"
     >
       <div
@@ -2098,13 +2098,13 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid t-grid--card grid-demo"
-    data-v-2ea8f064=""
+    data-v-2541039d=""
     style="grid-template-columns: repeat(2, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--horizontal"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 50%;"
     >
       <div
@@ -2171,7 +2171,7 @@ exports[`Grid > Grid cardVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--horizontal"
-      data-v-2ea8f064=""
+      data-v-2541039d=""
       style="text-align: center; flex-basis: 50%;"
     >
       <div
@@ -2249,13 +2249,13 @@ exports[`Grid > Grid descVue demo works fine 1`] = `
   
   <div
     class="t-grid grid-demo"
-    data-v-0dfa696f=""
+    data-v-dce7fe84=""
     style="grid-template-columns: repeat(3, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-0dfa696f=""
+      data-v-dce7fe84=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -2322,7 +2322,7 @@ exports[`Grid > Grid descVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-0dfa696f=""
+      data-v-dce7fe84=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -2389,7 +2389,7 @@ exports[`Grid > Grid descVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--vertical"
-      data-v-0dfa696f=""
+      data-v-dce7fe84=""
       style="text-align: center; flex-basis: 33.333333333333336%;"
     >
       <div
@@ -2458,13 +2458,13 @@ exports[`Grid > Grid descVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid grid-demo"
-    data-v-0dfa696f=""
+    data-v-dce7fe84=""
     style="grid-template-columns: repeat(2, 1fr);"
   >
     
     <div
       class="t-grid-item t-grid-item--horizontal"
-      data-v-0dfa696f=""
+      data-v-dce7fe84=""
       style="text-align: center; flex-basis: 50%;"
     >
       <div
@@ -2531,7 +2531,7 @@ exports[`Grid > Grid descVue demo works fine 1`] = `
     </div>
     <div
       class="t-grid-item t-grid-item--horizontal"
-      data-v-0dfa696f=""
+      data-v-dce7fe84=""
       style="text-align: center; flex-basis: 50%;"
     >
       <div
@@ -2977,13 +2977,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       
       <div
         class="t-grid grid-demo"
-        data-v-4922780e=""
+        data-v-8c956caf=""
         style="grid-template-columns: repeat(5, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 20%;"
         >
           <div
@@ -3050,7 +3050,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 20%;"
         >
           <div
@@ -3117,7 +3117,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 20%;"
         >
           <div
@@ -3184,7 +3184,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 20%;"
         >
           <div
@@ -3251,7 +3251,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 20%;"
         >
           <div
@@ -3320,13 +3320,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-grid grid-demo"
-        data-v-4922780e=""
+        data-v-8c956caf=""
         style="grid-template-columns: repeat(4, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -3393,7 +3393,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -3460,7 +3460,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -3527,7 +3527,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -3596,13 +3596,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-grid grid-demo"
-        data-v-4922780e=""
+        data-v-8c956caf=""
         style="grid-template-columns: repeat(3, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -3669,7 +3669,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -3736,7 +3736,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-4922780e=""
+          data-v-8c956caf=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -3827,13 +3827,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       
       <div
         class="t-grid grid-demo"
-        data-v-0dfa696f=""
+        data-v-dce7fe84=""
         style="grid-template-columns: repeat(3, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-0dfa696f=""
+          data-v-dce7fe84=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -3900,7 +3900,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-0dfa696f=""
+          data-v-dce7fe84=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -3967,7 +3967,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-0dfa696f=""
+          data-v-dce7fe84=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -4036,13 +4036,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-grid grid-demo"
-        data-v-0dfa696f=""
+        data-v-dce7fe84=""
         style="grid-template-columns: repeat(2, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--horizontal"
-          data-v-0dfa696f=""
+          data-v-dce7fe84=""
           style="text-align: center; flex-basis: 50%;"
         >
           <div
@@ -4109,7 +4109,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--horizontal"
-          data-v-0dfa696f=""
+          data-v-dce7fe84=""
           style="text-align: center; flex-basis: 50%;"
         >
           <div
@@ -4200,13 +4200,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       
       <div
         class="t-grid t-grid--bordered grid-demo"
-        data-v-9f3166f0=""
+        data-v-1e495171=""
         style="grid-template-columns: repeat(3, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--vertical t-grid-item--bordered"
-          data-v-9f3166f0=""
+          data-v-1e495171=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -4273,7 +4273,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical t-grid-item--bordered"
-          data-v-9f3166f0=""
+          data-v-1e495171=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -4340,7 +4340,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical t-grid-item--bordered"
-          data-v-9f3166f0=""
+          data-v-1e495171=""
           style="text-align: center; flex-basis: 33.333333333333336%;"
         >
           <div
@@ -4409,13 +4409,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-grid t-grid--bordered grid-demo"
-        data-v-9f3166f0=""
+        data-v-1e495171=""
         style="grid-template-columns: repeat(2, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--horizontal t-grid-item--bordered"
-          data-v-9f3166f0=""
+          data-v-1e495171=""
           style="text-align: center; flex-basis: 50%;"
         >
           <div
@@ -4482,7 +4482,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--horizontal t-grid-item--bordered"
-          data-v-9f3166f0=""
+          data-v-1e495171=""
           style="text-align: center; flex-basis: 50%;"
         >
           <div
@@ -4939,13 +4939,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       
       <div
         class="t-grid t-grid--auto-size grid-demo"
-        data-v-9ca1501d=""
+        data-v-aa1bf43c=""
       >
         
         
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5012,7 +5012,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5079,7 +5079,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5146,7 +5146,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5213,7 +5213,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5280,7 +5280,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5347,7 +5347,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5414,7 +5414,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5481,7 +5481,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5548,7 +5548,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9ca1501d=""
+          data-v-aa1bf43c=""
           style="text-align: center;"
         >
           <div
@@ -5996,13 +5996,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       
       <div
         class="t-grid grid-demo"
-        data-v-9af91aa5=""
+        data-v-6399a2a0=""
         style="grid-template-columns: repeat(4, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6069,7 +6069,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6136,7 +6136,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6203,7 +6203,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6270,7 +6270,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6337,7 +6337,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6404,7 +6404,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6471,7 +6471,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-9af91aa5=""
+          data-v-6399a2a0=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6561,13 +6561,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       
       <div
         class="t-grid t-grid--card grid-demo"
-        data-v-2ea8f064=""
+        data-v-2541039d=""
         style="grid-template-columns: repeat(4, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6634,7 +6634,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6701,7 +6701,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6768,7 +6768,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6835,7 +6835,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6902,7 +6902,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -6969,7 +6969,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -7036,7 +7036,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--vertical"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 25%;"
         >
           <div
@@ -7105,13 +7105,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-grid t-grid--card grid-demo"
-        data-v-2ea8f064=""
+        data-v-2541039d=""
         style="grid-template-columns: repeat(2, 1fr);"
       >
         
         <div
           class="t-grid-item t-grid-item--horizontal"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 50%;"
         >
           <div
@@ -7178,7 +7178,7 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-grid-item t-grid-item--horizontal"
-          data-v-2ea8f064=""
+          data-v-2541039d=""
           style="text-align: center; flex-basis: 50%;"
         >
           <div
@@ -7255,13 +7255,13 @@ exports[`Grid > Grid mobileVue demo works fine 1`] = `
 exports[`Grid > Grid multipleVue demo works fine 1`] = `
 <div
   class="t-grid grid-demo"
-  data-v-9af91aa5=""
+  data-v-6399a2a0=""
   style="grid-template-columns: repeat(4, 1fr);"
 >
   
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7328,7 +7328,7 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7395,7 +7395,7 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7462,7 +7462,7 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7529,7 +7529,7 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7596,7 +7596,7 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7663,7 +7663,7 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7730,7 +7730,7 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9af91aa5=""
+    data-v-6399a2a0=""
     style="text-align: center; flex-basis: 25%;"
   >
     <div
@@ -7802,13 +7802,13 @@ exports[`Grid > Grid multipleVue demo works fine 1`] = `
 exports[`Grid > Grid scrollVue demo works fine 1`] = `
 <div
   class="t-grid t-grid--auto-size grid-demo"
-  data-v-9ca1501d=""
+  data-v-aa1bf43c=""
 >
   
   
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -7875,7 +7875,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -7942,7 +7942,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -8009,7 +8009,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -8076,7 +8076,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -8143,7 +8143,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -8210,7 +8210,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -8277,7 +8277,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -8344,7 +8344,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div
@@ -8411,7 +8411,7 @@ exports[`Grid > Grid scrollVue demo works fine 1`] = `
   </div>
   <div
     class="t-grid-item t-grid-item--vertical"
-    data-v-9ca1501d=""
+    data-v-aa1bf43c=""
     style="text-align: center;"
   >
     <div

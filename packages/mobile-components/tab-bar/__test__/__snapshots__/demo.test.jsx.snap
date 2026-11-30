@@ -7,11 +7,11 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
   
   <div
     class="bar-wrapper"
-    data-v-56c81c82=""
+    data-v-5f10afad=""
   >
     <div
       class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-      data-v-56c81c82=""
+      data-v-5f10afad=""
       role="tablist"
       style="z-index: 1;"
     >
@@ -20,7 +20,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="首页，有16条消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -43,7 +43,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="软件，有新的消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -66,7 +66,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="聊天，New"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -89,7 +89,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="我的，有很多消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -115,11 +115,11 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
   </div>
   <div
     class="bar-wrapper"
-    data-v-56c81c82=""
+    data-v-5f10afad=""
   >
     <div
       class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-      data-v-56c81c82=""
+      data-v-5f10afad=""
       role="tablist"
       style="z-index: 1;"
     >
@@ -128,7 +128,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="首页，有16条消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -150,7 +150,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-home"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -183,7 +183,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="软件，有新的消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -205,7 +205,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-app"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -238,7 +238,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="聊天，New"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -260,7 +260,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-chat"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -293,7 +293,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="我的，有很多消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -315,7 +315,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-user"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -351,11 +351,11 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
   </div>
   <div
     class="bar-wrapper"
-    data-v-56c81c82=""
+    data-v-5f10afad=""
   >
     <div
       class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-      data-v-56c81c82=""
+      data-v-5f10afad=""
       role="tablist"
       style="z-index: 1;"
     >
@@ -364,7 +364,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="首页，有16条消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -386,7 +386,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-home"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -421,7 +421,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="软件，有新的消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -443,7 +443,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-app"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -478,7 +478,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="聊天，New"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -500,7 +500,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-chat"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -535,7 +535,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
       <div
         aria-label="我的，有很多消息"
         class="t-tab-bar-item t-tab-bar-item--normal"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           aria-expanded="false"
@@ -557,7 +557,7 @@ exports[`TabBar > TabBar badgePropsVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-user"
-                  data-v-56c81c82=""
+                  data-v-5f10afad=""
                   style="font-size: 20px;"
                 >
                   <use
@@ -753,7 +753,7 @@ exports[`TabBar > TabBar baseVue demo works fine 1`] = `
 exports[`TabBar > TabBar customVue demo works fine 1`] = `
 <div
   class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal wrapper"
-  data-v-d74bfed2=""
+  data-v-9a7c602d=""
   role="tablist"
   style="z-index: 1;"
 >
@@ -761,7 +761,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
   
   <div
     class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-    data-v-d74bfed2=""
+    data-v-9a7c602d=""
   >
     <div
       aria-expanded="false"
@@ -776,7 +776,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-home"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
           style="font-size: 20px;"
         >
           <use
@@ -796,7 +796,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
   </div>
   <div
     class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-    data-v-d74bfed2=""
+    data-v-9a7c602d=""
   >
     <div
       aria-expanded="false"
@@ -811,7 +811,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-app"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
           style="font-size: 20px;"
         >
           <use
@@ -831,7 +831,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
   </div>
   <div
     class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-    data-v-d74bfed2=""
+    data-v-9a7c602d=""
   >
     <div
       aria-expanded="false"
@@ -846,7 +846,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-chat"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
           style="font-size: 20px;"
         >
           <use
@@ -866,7 +866,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
   </div>
   <div
     class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-    data-v-d74bfed2=""
+    data-v-9a7c602d=""
   >
     <div
       aria-expanded="false"
@@ -881,7 +881,7 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-user"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
           style="font-size: 20px;"
         >
           <use
@@ -907,23 +907,23 @@ exports[`TabBar > TabBar customVue demo works fine 1`] = `
 exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-8bf7e573=""
+  data-v-5fd794b8=""
 >
   <h1
     class="title"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     TabBar 底部标签栏
   </h1>
   <p
     class="summary"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     用于在不同功能模块之间进行快速切换，位于页面底部。
   </p>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -945,7 +945,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       
       <div
         class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-        data-v-8bf7e573=""
+        data-v-5fd794b8=""
         role="tablist"
         style="z-index: 1;"
       >
@@ -1043,7 +1043,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1061,7 +1061,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       
       <div
         class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-        data-v-8bf7e573=""
+        data-v-5fd794b8=""
         role="tablist"
         style="z-index: 1;"
       >
@@ -1215,7 +1215,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1233,7 +1233,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       
       <div
         class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-        data-v-8bf7e573=""
+        data-v-5fd794b8=""
         role="tablist"
         style="z-index: 1;"
       >
@@ -1379,7 +1379,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1397,7 +1397,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       
       <div
         class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-        data-v-8bf7e573=""
+        data-v-5fd794b8=""
         role="tablist"
         style="z-index: 1;"
       >
@@ -1493,7 +1493,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1516,11 +1516,11 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       
       <div
         class="bar-wrapper"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-          data-v-56c81c82=""
+          data-v-5f10afad=""
           role="tablist"
           style="z-index: 1;"
         >
@@ -1529,7 +1529,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="首页，有16条消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1552,7 +1552,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="软件，有新的消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1575,7 +1575,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="聊天，New"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1598,7 +1598,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="我的，有很多消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1624,11 +1624,11 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       </div>
       <div
         class="bar-wrapper"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-          data-v-56c81c82=""
+          data-v-5f10afad=""
           role="tablist"
           style="z-index: 1;"
         >
@@ -1637,7 +1637,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="首页，有16条消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1659,7 +1659,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-home"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -1692,7 +1692,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="软件，有新的消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1714,7 +1714,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-app"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -1747,7 +1747,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="聊天，New"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1769,7 +1769,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-chat"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -1802,7 +1802,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="我的，有很多消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1824,7 +1824,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-user"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -1860,11 +1860,11 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       </div>
       <div
         class="bar-wrapper"
-        data-v-56c81c82=""
+        data-v-5f10afad=""
       >
         <div
           class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal"
-          data-v-56c81c82=""
+          data-v-5f10afad=""
           role="tablist"
           style="z-index: 1;"
         >
@@ -1873,7 +1873,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="首页，有16条消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1895,7 +1895,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-home"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -1930,7 +1930,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="软件，有新的消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -1952,7 +1952,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-app"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -1987,7 +1987,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="聊天，New"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -2009,7 +2009,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-chat"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -2044,7 +2044,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
           <div
             aria-label="我的，有很多消息"
             class="t-tab-bar-item t-tab-bar-item--normal"
-            data-v-56c81c82=""
+            data-v-5f10afad=""
           >
             <div
               aria-expanded="false"
@@ -2066,7 +2066,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
                     
                     <svg
                       class="t-icon t-icon-user"
-                      data-v-56c81c82=""
+                      data-v-5f10afad=""
                       style="font-size: 20px;"
                     >
                       <use
@@ -2108,7 +2108,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -2126,7 +2126,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       
       <div
         class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--round"
-        data-v-8bf7e573=""
+        data-v-5fd794b8=""
         role="tablist"
         style="z-index: 1;"
       >
@@ -2272,7 +2272,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-8bf7e573=""
+    data-v-5fd794b8=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -2294,8 +2294,8 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
       
       <div
         class="t-tab-bar t-tab-bar--bordered t-tab-bar--safe t-tab-bar--normal wrapper"
-        data-v-8bf7e573=""
-        data-v-d74bfed2=""
+        data-v-5fd794b8=""
+        data-v-9a7c602d=""
         role="tablist"
         style="z-index: 1;"
       >
@@ -2303,7 +2303,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
         
         <div
           class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
         >
           <div
             aria-expanded="false"
@@ -2318,7 +2318,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
               
               <svg
                 class="t-icon t-icon-home"
-                data-v-d74bfed2=""
+                data-v-9a7c602d=""
                 style="font-size: 20px;"
               >
                 <use
@@ -2338,7 +2338,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
         >
           <div
             aria-expanded="false"
@@ -2353,7 +2353,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
               
               <svg
                 class="t-icon t-icon-app"
-                data-v-d74bfed2=""
+                data-v-9a7c602d=""
                 style="font-size: 20px;"
               >
                 <use
@@ -2373,7 +2373,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
         >
           <div
             aria-expanded="false"
@@ -2388,7 +2388,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
               
               <svg
                 class="t-icon t-icon-chat"
-                data-v-d74bfed2=""
+                data-v-9a7c602d=""
                 style="font-size: 20px;"
               >
                 <use
@@ -2408,7 +2408,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-tab-bar-item t-tab-bar-item--split t-tab-bar-item--normal"
-          data-v-d74bfed2=""
+          data-v-9a7c602d=""
         >
           <div
             aria-expanded="false"
@@ -2423,7 +2423,7 @@ exports[`TabBar > TabBar mobileVue demo works fine 1`] = `
               
               <svg
                 class="t-icon t-icon-user"
-                data-v-d74bfed2=""
+                data-v-9a7c602d=""
                 style="font-size: 20px;"
               >
                 <use

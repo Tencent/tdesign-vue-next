@@ -339,12 +339,12 @@ exports[`Checkbox > Checkbox baseVue demo works fine 1`] = `
 exports[`Checkbox > Checkbox cardVue demo works fine 1`] = `
 <div
   class="t-checkbox-group t-checkbox-group--vertical theme-card"
-  data-v-4404dc4f=""
+  data-v-3d979aea=""
 >
   
   <div
     class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
-    data-v-4404dc4f=""
+    data-v-3d979aea=""
   >
     <div
       class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -387,7 +387,7 @@ exports[`Checkbox > Checkbox cardVue demo works fine 1`] = `
   </div>
   <div
     class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
-    data-v-4404dc4f=""
+    data-v-3d979aea=""
   >
     <div
       class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -430,7 +430,7 @@ exports[`Checkbox > Checkbox cardVue demo works fine 1`] = `
   </div>
   <div
     class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
-    data-v-4404dc4f=""
+    data-v-3d979aea=""
   >
     <div
       class="t-checkbox__icon t-checkbox__icon--left"
@@ -466,12 +466,12 @@ exports[`Checkbox > Checkbox cardVue demo works fine 1`] = `
 exports[`Checkbox > Checkbox horizontalVue demo works fine 1`] = `
 <div
   class="t-checkbox-group t-checkbox-group--horizontal box"
-  data-v-86c4f40b=""
+  data-v-a8a9417c=""
 >
   
   <div
     class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
-    data-v-86c4f40b=""
+    data-v-a8a9417c=""
   >
     <div
       class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -512,7 +512,7 @@ exports[`Checkbox > Checkbox horizontalVue demo works fine 1`] = `
   </div>
   <div
     class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
-    data-v-86c4f40b=""
+    data-v-a8a9417c=""
   >
     <div
       class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -553,7 +553,7 @@ exports[`Checkbox > Checkbox horizontalVue demo works fine 1`] = `
   </div>
   <div
     class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--horizontal"
-    data-v-86c4f40b=""
+    data-v-a8a9417c=""
   >
     <div
       class="t-checkbox__icon t-checkbox__icon--left"
@@ -794,12 +794,12 @@ exports[`Checkbox > Checkbox mobileVue demo works fine 1`] = `
         
         <div
           class="t-checkbox-group t-checkbox-group--horizontal box"
-          data-v-86c4f40b=""
+          data-v-a8a9417c=""
         >
           
           <div
             class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
-            data-v-86c4f40b=""
+            data-v-a8a9417c=""
           >
             <div
               class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -840,7 +840,7 @@ exports[`Checkbox > Checkbox mobileVue demo works fine 1`] = `
           </div>
           <div
             class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
-            data-v-86c4f40b=""
+            data-v-a8a9417c=""
           >
             <div
               class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -881,7 +881,7 @@ exports[`Checkbox > Checkbox mobileVue demo works fine 1`] = `
           </div>
           <div
             class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--horizontal"
-            data-v-86c4f40b=""
+            data-v-a8a9417c=""
           >
             <div
               class="t-checkbox__icon t-checkbox__icon--left"
@@ -1494,12 +1494,12 @@ exports[`Checkbox > Checkbox mobileVue demo works fine 1`] = `
         
         <div
           class="t-checkbox-group t-checkbox-group--vertical theme-card"
-          data-v-4404dc4f=""
+          data-v-3d979aea=""
         >
           
           <div
             class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
-            data-v-4404dc4f=""
+            data-v-3d979aea=""
           >
             <div
               class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -1542,7 +1542,7 @@ exports[`Checkbox > Checkbox mobileVue demo works fine 1`] = `
           </div>
           <div
             class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
-            data-v-4404dc4f=""
+            data-v-3d979aea=""
           >
             <div
               class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
@@ -1585,7 +1585,7 @@ exports[`Checkbox > Checkbox mobileVue demo works fine 1`] = `
           </div>
           <div
             class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
-            data-v-4404dc4f=""
+            data-v-3d979aea=""
           >
             <div
               class="t-checkbox__icon t-checkbox__icon--left"

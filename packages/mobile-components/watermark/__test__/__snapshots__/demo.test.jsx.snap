@@ -10,7 +10,7 @@ exports[`Watermark > Watermark baseVue demo works fine 1`] = `
   />
   
   <div
-    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
+    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHwAAABsCAYAAACoyNYlAAAABmJLR0QA/wD/AP+gvaeTAAAASklEQVR4nO3BMQEAAADCoPVP7WkJoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABu0awAATUqAbcAAAAASUVORK5CYII=); animation: none;"
   />
 </div>
 `;
@@ -24,9 +24,6 @@ exports[`Watermark > Watermark grayVue demo works fine 1`] = `
     style="height: 300px;"
   />
   
-  <div
-    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-  />
 </div>
 `;
 
@@ -39,9 +36,6 @@ exports[`Watermark > Watermark imageVue demo works fine 1`] = `
     style="height: 300px;"
   />
   
-  <div
-    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-  />
 </div>
 `;
 
@@ -65,7 +59,7 @@ exports[`Watermark > Watermark layoutVue demo works fine 1`] = `
     />
     
     <div
-      style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
+      style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHwAAABsCAYAAACoyNYlAAAABmJLR0QA/wD/AP+gvaeTAAAASklEQVR4nO3BMQEAAADCoPVP7WkJoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABu0awAATUqAbcAAAAASUVORK5CYII=); animation: none;"
     />
   </div>
   <div
@@ -83,7 +77,7 @@ exports[`Watermark > Watermark layoutVue demo works fine 1`] = `
     />
     
     <div
-      style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
+      style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 226px; pointer-events: none; background-repeat: repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAADYCAYAAADGfS49AAAABmJLR0QA/wD/AP+gvaeTAAAA50lEQVR4nO3BMQEAAADCoPVPbQo/oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICXAUYFAAF2Vze8AAAAAElFTkSuQmCC); animation: none;"
     />
   </div>
   
@@ -134,7 +128,7 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
         />
         
         <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
+          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHwAAABsCAYAAACoyNYlAAAABmJLR0QA/wD/AP+gvaeTAAAASklEQVR4nO3BMQEAAADCoPVP7WkJoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABu0awAATUqAbcAAAAASUVORK5CYII=); animation: none;"
         />
       </div>
       
@@ -165,9 +159,6 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
           style="height: 300px;"
         />
         
-        <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-        />
       </div>
       
     </div>
@@ -197,9 +188,6 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
           style="height: 300px;"
         />
         
-        <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-        />
       </div>
       
     </div>
@@ -229,9 +217,6 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
           style="height: 300px;"
         />
         
-        <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-        />
       </div>
       
     </div>
@@ -261,9 +246,6 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
           style="height: 300px;"
         />
         
-        <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-        />
       </div>
       
     </div>
@@ -294,7 +276,7 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
         />
         
         <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 120px; pointer-events: none; background-repeat: no-repeat; background-image: url(); animation: watermark infinite 200s;"
+          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 120px; pointer-events: none; background-repeat: no-repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAA8CAYAAACtrX6oAAAABmJLR0QA/wD/AP+gvaeTAAAAMklEQVR4nO3BAQ0AAADCoPdPbQ8HFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPBscLwAAWEkY6YAAAAASUVORK5CYII=); animation: watermark infinite 200s;"
         />
       </div>
       
@@ -325,9 +307,6 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
           style="height: 300px;"
         />
         
-        <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 158px; pointer-events: none; background-repeat: no-repeat; background-image: url(); animation: watermark infinite 200s;"
-        />
       </div>
       
     </div>
@@ -365,7 +344,7 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
         />
         
         <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
+          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHwAAABsCAYAAACoyNYlAAAABmJLR0QA/wD/AP+gvaeTAAAASklEQVR4nO3BMQEAAADCoPVP7WkJoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABu0awAATUqAbcAAAAASUVORK5CYII=); animation: none;"
         />
       </div>
       <div
@@ -383,7 +362,7 @@ exports[`Watermark > Watermark mobileVue demo works fine 1`] = `
         />
         
         <div
-          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 124px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
+          style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 226px; pointer-events: none; background-repeat: repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAADYCAYAAADGfS49AAAABmJLR0QA/wD/AP+gvaeTAAAA50lEQVR4nO3BMQEAAADCoPVPbQo/oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICXAUYFAAF2Vze8AAAAAElFTkSuQmCC); animation: none;"
         />
       </div>
       
@@ -402,9 +381,6 @@ exports[`Watermark > Watermark movingImageVue demo works fine 1`] = `
     style="height: 300px;"
   />
   
-  <div
-    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 158px; pointer-events: none; background-repeat: no-repeat; background-image: url(); animation: watermark infinite 200s;"
-  />
 </div>
 `;
 
@@ -418,7 +394,7 @@ exports[`Watermark > Watermark movingTextVue demo works fine 1`] = `
   />
   
   <div
-    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 120px; pointer-events: none; background-repeat: no-repeat; background-image: url(); animation: watermark infinite 200s;"
+    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 120px; pointer-events: none; background-repeat: no-repeat; background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAA8CAYAAACtrX6oAAAABmJLR0QA/wD/AP+gvaeTAAAAMklEQVR4nO3BAQ0AAADCoPdPbQ8HFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPBscLwAAWEkY6YAAAAASUVORK5CYII=); animation: watermark infinite 200s;"
   />
 </div>
 `;
@@ -432,9 +408,6 @@ exports[`Watermark > Watermark multiLineGrayVue demo works fine 1`] = `
     style="height: 300px;"
   />
   
-  <div
-    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-  />
 </div>
 `;
 
@@ -447,8 +420,5 @@ exports[`Watermark > Watermark multiLineVue demo works fine 1`] = `
     style="height: 300px;"
   />
   
-  <div
-    style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; width: 100%; height: 100%; background-size: 176px; pointer-events: none; background-repeat: repeat; background-image: url(); animation: none;"
-  />
 </div>
 `;

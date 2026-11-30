@@ -2,8 +2,8 @@ import { RouteRecordRaw, createRouter, createWebHistory, RouterOptions } from 'v
 import config from '../docs.config';
 import { sortDocs } from './utils';
 
-const docs = sortDocs(config.docs);
-const enDocs = sortDocs(config.enDocs);
+const docs = sortDocs(config.docs as any);
+const enDocs = sortDocs(config.enDocs as any);
 
 function getDocsRoutes(docs: any[], type: string): RouteRecordRaw[] {
   let docsRoutes: Array<RouteRecordRaw> = [];
@@ -12,7 +12,7 @@ function getDocsRoutes(docs: any[], type: string): RouteRecordRaw[] {
   docs.forEach((item) => {
     const docType = item.type || type;
     if (docType === type) {
-      let { children } = item;
+      const { children } = item;
       if (children) {
         docsRoutes = docsRoutes.concat(getDocsRoutes(children, docType));
       } else {

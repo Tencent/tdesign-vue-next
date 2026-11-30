@@ -7,12 +7,12 @@ exports[`Form > Form baseVue demo works fine 1`] = `
   
   <form
     class="t-form"
-    data-v-e70af1b9=""
+    data-v-cb8b8a58=""
   >
     
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__name"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -39,7 +39,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-input t-input--layout-horizontal"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 <div
                   class="t-input__wrap--prefix"
@@ -85,7 +85,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__password"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -112,7 +112,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-input t-input--layout-horizontal"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 <div
                   class="t-input__wrap--prefix"
@@ -216,7 +216,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__gender"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -243,14 +243,14 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-radio-group t-radio-group--horizontal"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
                 role="radiogroup"
               >
                 <!---->
                 
                 <div
                   class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                  data-v-e70af1b9=""
+                  data-v-cb8b8a58=""
                 >
                   <input
                     checked=""
@@ -295,7 +295,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
                 </div>
                 <div
                   class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                  data-v-e70af1b9=""
+                  data-v-cb8b8a58=""
                 >
                   <input
                     class="t-radio__original"
@@ -327,7 +327,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
                 </div>
                 <div
                   class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                  data-v-e70af1b9=""
+                  data-v-cb8b8a58=""
                 >
                   <input
                     class="t-radio__original"
@@ -369,7 +369,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__birth"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -396,7 +396,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-input t-input--layout-horizontal"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 <div
                   class="t-input__wrap--prefix"
@@ -462,7 +462,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__place"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -489,7 +489,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-input t-input--layout-horizontal"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 <div
                   class="t-input__wrap--prefix"
@@ -555,7 +555,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__age"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -582,7 +582,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-stepper t-stepper--medium"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 <div
                   class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
@@ -650,7 +650,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__description"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -677,7 +677,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-rate"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 <div
                   class="t-rate__wrapper"
@@ -873,7 +873,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__resume"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -900,7 +900,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-textarea t-textarea--layout-horizontal textarea"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 <!---->
                 <div
@@ -931,7 +931,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__photo"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-form__item-main"
@@ -958,7 +958,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
               
               <div
                 class="t-upload t-upload--grid"
-                data-v-e70af1b9=""
+                data-v-cb8b8a58=""
               >
                 
                 <div
@@ -1151,11 +1151,11 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     </div>
     <div
       class="button-group"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <button
         class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-        data-v-e70af1b9=""
+        data-v-cb8b8a58=""
         tabindex="0"
         type="reset"
       >
@@ -1171,7 +1171,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
       </button>
       <button
         class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-        data-v-e70af1b9=""
+        data-v-cb8b8a58=""
         tabindex="0"
         type="submit"
       >
@@ -1204,7 +1204,7 @@ exports[`Form > Form baseVue demo works fine 1`] = `
     
     <div
       class="t-picker t-date-time-picker"
-      data-v-e70af1b9=""
+      data-v-cb8b8a58=""
     >
       <div
         class="t-picker__toolbar"
@@ -4675,12 +4675,12 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
       
       <form
         class="t-form"
-        data-v-e70af1b9=""
+        data-v-cb8b8a58=""
       >
         
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__name"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -4709,7 +4709,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-input t-input--layout-horizontal"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     <div
                       class="t-input__wrap--prefix"
@@ -4755,7 +4755,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__password"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -4784,7 +4784,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-input t-input--layout-horizontal"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     <div
                       class="t-input__wrap--prefix"
@@ -4888,7 +4888,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__gender"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -4917,14 +4917,14 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-radio-group t-radio-group--horizontal"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                     role="radiogroup"
                   >
                     <!---->
                     
                     <div
                       class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                      data-v-e70af1b9=""
+                      data-v-cb8b8a58=""
                     >
                       <input
                         checked=""
@@ -4969,7 +4969,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                     </div>
                     <div
                       class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                      data-v-e70af1b9=""
+                      data-v-cb8b8a58=""
                     >
                       <input
                         class="t-radio__original"
@@ -5001,7 +5001,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                     </div>
                     <div
                       class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                      data-v-e70af1b9=""
+                      data-v-cb8b8a58=""
                     >
                       <input
                         class="t-radio__original"
@@ -5043,7 +5043,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__birth"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -5072,7 +5072,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-input t-input--layout-horizontal"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     <div
                       class="t-input__wrap--prefix"
@@ -5138,7 +5138,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__place"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -5167,7 +5167,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-input t-input--layout-horizontal"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     <div
                       class="t-input__wrap--prefix"
@@ -5233,7 +5233,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__age"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -5262,7 +5262,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-stepper t-stepper--medium"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     <div
                       class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
@@ -5330,7 +5330,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__description"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -5359,7 +5359,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-rate"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     <div
                       class="t-rate__wrapper"
@@ -5555,7 +5555,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__resume"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -5584,7 +5584,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-textarea t-textarea--layout-horizontal textarea"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     <!---->
                     <div
@@ -5615,7 +5615,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__photo"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-form__item-main"
@@ -5644,7 +5644,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-upload t-upload--grid"
-                    data-v-e70af1b9=""
+                    data-v-cb8b8a58=""
                   >
                     
                     <div
@@ -5837,11 +5837,11 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="button-group"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <button
             class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-            data-v-e70af1b9=""
+            data-v-cb8b8a58=""
             tabindex="0"
             type="reset"
           >
@@ -5857,7 +5857,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-            data-v-e70af1b9=""
+            data-v-cb8b8a58=""
             tabindex="0"
             type="submit"
           >
@@ -5890,7 +5890,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         
         <div
           class="t-picker t-date-time-picker"
-          data-v-e70af1b9=""
+          data-v-cb8b8a58=""
         >
           <div
             class="t-picker__toolbar"
@@ -7641,12 +7641,12 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
       
       <form
         class="t-form"
-        data-v-8f07db94=""
+        data-v-ccff389c=""
       >
         
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__name"
-          data-v-8f07db94=""
+          data-v-ccff389c=""
         >
           <div
             class="t-form__item-main"
@@ -7675,7 +7675,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-input t-input--layout-horizontal"
-                    data-v-8f07db94=""
+                    data-v-ccff389c=""
                   >
                     <div
                       class="t-input__wrap--prefix"
@@ -7721,7 +7721,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__gender"
-          data-v-8f07db94=""
+          data-v-ccff389c=""
         >
           <div
             class="t-form__item-main"
@@ -7750,14 +7750,14 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-radio-group t-radio-group--horizontal"
-                    data-v-8f07db94=""
+                    data-v-ccff389c=""
                     role="radiogroup"
                   >
                     <!---->
                     
                     <div
                       class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                      data-v-8f07db94=""
+                      data-v-ccff389c=""
                     >
                       <input
                         class="t-radio__original"
@@ -7789,7 +7789,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                     </div>
                     <div
                       class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                      data-v-8f07db94=""
+                      data-v-ccff389c=""
                     >
                       <input
                         class="t-radio__original"
@@ -7821,7 +7821,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                     </div>
                     <div
                       class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                      data-v-8f07db94=""
+                      data-v-ccff389c=""
                     >
                       <input
                         class="t-radio__original"
@@ -7863,7 +7863,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__birth"
-          data-v-8f07db94=""
+          data-v-ccff389c=""
         >
           <div
             class="t-form__item-main"
@@ -7892,7 +7892,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-input t-input--layout-horizontal"
-                    data-v-8f07db94=""
+                    data-v-ccff389c=""
                   >
                     <div
                       class="t-input__wrap--prefix"
@@ -7958,7 +7958,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-form__item t-form__item--bordered t-form--left t-form-item__age"
-          data-v-8f07db94=""
+          data-v-ccff389c=""
         >
           <div
             class="t-form__item-main"
@@ -7987,7 +7987,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
                   
                   <div
                     class="t-stepper t-stepper--medium"
-                    data-v-8f07db94=""
+                    data-v-ccff389c=""
                   >
                     <div
                       class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
@@ -8055,11 +8055,11 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         </div>
         <div
           class="button-group"
-          data-v-8f07db94=""
+          data-v-ccff389c=""
         >
           <button
             class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-            data-v-8f07db94=""
+            data-v-ccff389c=""
             tabindex="0"
             type="reset"
           >
@@ -8075,7 +8075,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
           </button>
           <button
             class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-            data-v-8f07db94=""
+            data-v-ccff389c=""
             tabindex="0"
             type="submit"
           >
@@ -8108,7 +8108,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         
         <div
           class="t-picker t-date-time-picker"
-          data-v-8f07db94=""
+          data-v-ccff389c=""
         >
           <div
             class="t-picker__toolbar"
@@ -10932,12 +10932,12 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
   
   <form
     class="t-form"
-    data-v-8f07db94=""
+    data-v-ccff389c=""
   >
     
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__name"
-      data-v-8f07db94=""
+      data-v-ccff389c=""
     >
       <div
         class="t-form__item-main"
@@ -10964,7 +10964,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
               
               <div
                 class="t-input t-input--layout-horizontal"
-                data-v-8f07db94=""
+                data-v-ccff389c=""
               >
                 <div
                   class="t-input__wrap--prefix"
@@ -11010,7 +11010,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__gender"
-      data-v-8f07db94=""
+      data-v-ccff389c=""
     >
       <div
         class="t-form__item-main"
@@ -11037,14 +11037,14 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
               
               <div
                 class="t-radio-group t-radio-group--horizontal"
-                data-v-8f07db94=""
+                data-v-ccff389c=""
                 role="radiogroup"
               >
                 <!---->
                 
                 <div
                   class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                  data-v-8f07db94=""
+                  data-v-ccff389c=""
                 >
                   <input
                     class="t-radio__original"
@@ -11076,7 +11076,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
                 </div>
                 <div
                   class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                  data-v-8f07db94=""
+                  data-v-ccff389c=""
                 >
                   <input
                     class="t-radio__original"
@@ -11108,7 +11108,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
                 </div>
                 <div
                   class="t-radio t-radio--left t-radio--block t-radio--horizontal"
-                  data-v-8f07db94=""
+                  data-v-ccff389c=""
                 >
                   <input
                     class="t-radio__original"
@@ -11150,7 +11150,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__birth"
-      data-v-8f07db94=""
+      data-v-ccff389c=""
     >
       <div
         class="t-form__item-main"
@@ -11177,7 +11177,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
               
               <div
                 class="t-input t-input--layout-horizontal"
-                data-v-8f07db94=""
+                data-v-ccff389c=""
               >
                 <div
                   class="t-input__wrap--prefix"
@@ -11243,7 +11243,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
     </div>
     <div
       class="t-form__item t-form__item--bordered t-form--top t-form-item__age"
-      data-v-8f07db94=""
+      data-v-ccff389c=""
     >
       <div
         class="t-form__item-main"
@@ -11270,7 +11270,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
               
               <div
                 class="t-stepper t-stepper--medium"
-                data-v-8f07db94=""
+                data-v-ccff389c=""
               >
                 <div
                   class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
@@ -11338,11 +11338,11 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
     </div>
     <div
       class="button-group"
-      data-v-8f07db94=""
+      data-v-ccff389c=""
     >
       <button
         class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
-        data-v-8f07db94=""
+        data-v-ccff389c=""
         tabindex="0"
         type="reset"
       >
@@ -11358,7 +11358,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
       </button>
       <button
         class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle"
-        data-v-8f07db94=""
+        data-v-ccff389c=""
         tabindex="0"
         type="submit"
       >
@@ -11391,7 +11391,7 @@ exports[`Form > Form rulesVue demo works fine 1`] = `
     
     <div
       class="t-picker t-date-time-picker"
-      data-v-8f07db94=""
+      data-v-ccff389c=""
     >
       <div
         class="t-picker__toolbar"

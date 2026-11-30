@@ -1,4 +1,5 @@
-import orgPkg from '../../../../package.json';
+import { catalogs } from '@tdesign/internal-utils/catalogs';
+import { tdesignMobileVuePackageJson } from '@tdesign/internal-utils/package-json';
 
 export const htmlContent = `
   <!DOCTYPE html>
@@ -93,15 +94,15 @@ export const packageJSONContent = JSON.stringify(
       serve: 'vite preview',
     },
     dependencies: {
-      less: orgPkg.devDependencies['less'],
-      vue: orgPkg.devDependencies.vue,
-      'tdesign-mobile-vue': orgPkg.version,
-      'tdesign-icons-vue-next': orgPkg.dependencies['tdesign-icons-vue-next'],
+      less: catalogs.bundle.less,
+      vue: catalogs.deps.vue,
+      'tdesign-mobile-vue': tdesignMobileVuePackageJson.version,
+      'tdesign-icons-vue-next': catalogs.tdesign['tdesign-icons-vue-next'],
     },
     devDependencies: {
-      vite: orgPkg.devDependencies.vite,
-      '@vitejs/plugin-vue': orgPkg.devDependencies['@vitejs/plugin-vue'],
-      '@vitejs/plugin-vue-jsx': orgPkg.devDependencies['@vitejs/plugin-vue-jsx'],
+      vite: catalogs.bundle.vite,
+      '@vitejs/plugin-vue': catalogs.bundle['@vitejs/plugin-vue'],
+      '@vitejs/plugin-vue-jsx': catalogs.bundle['@vitejs/plugin-vue-jsx'],
     },
   },
   null,

@@ -4,7 +4,9 @@ import { createApp } from 'vue';
 import TDesign from '@/index';
 import 'tdesign-mobile-vue/style/index.js';
 
+// @ts-ignore
 import '@tdesign/site-components';
+// @ts-ignore
 import { registerLocaleChange } from '@tdesign/site-components';
 import '@tdesign/site-components/lib/styles/prism-theme-dark.less';
 import '@tdesign/site-components/lib/styles/prism-theme.less';

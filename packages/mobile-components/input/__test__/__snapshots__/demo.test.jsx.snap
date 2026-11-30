@@ -120,7 +120,7 @@ exports[`Input > Input alignVue demo works fine 1`] = `
 exports[`Input > Input bannerVue demo works fine 1`] = `
 <div
   class="t-input t-input--layout-horizontal t-input--border input-demo"
-  data-v-6c136f2f=""
+  data-v-5eb9af23=""
 >
   <div
     class="t-input__wrap--prefix"
@@ -283,17 +283,17 @@ exports[`Input > Input baseVue demo works fine 1`] = `
 exports[`Input > Input borderedVue demo works fine 1`] = `
 <div
   class="input-demo"
-  data-v-f23aff25=""
+  data-v-1edb9e2a=""
 >
   <div
     class="input-demo__summary"
-    data-v-f23aff25=""
+    data-v-1edb9e2a=""
   >
     标签文字
   </div>
   <div
     class="t-input t-input--layout-horizontal custom-input"
-    data-v-f23aff25=""
+    data-v-1edb9e2a=""
   >
     <div
       class="t-input__wrap--prefix"
@@ -328,7 +328,7 @@ exports[`Input > Input borderedVue demo works fine 1`] = `
           
           <svg
             class="t-icon t-icon-error-circle-filled"
-            data-v-f23aff25=""
+            data-v-1edb9e2a=""
             fill="none"
             height="1em"
             style="fill: none;"
@@ -353,11 +353,11 @@ exports[`Input > Input borderedVue demo works fine 1`] = `
 exports[`Input > Input customVue demo works fine 1`] = `
 <div
   class="input-demo"
-  data-v-c3916633=""
+  data-v-4416c2f4=""
 >
   <div
     class="t-input t-input--layout-horizontal t-input--border"
-    data-v-c3916633=""
+    data-v-4416c2f4=""
   >
     <div
       class="t-input__wrap--prefix"
@@ -494,11 +494,11 @@ exports[`Input > Input layoutVue demo works fine 1`] = `
 exports[`Input > Input maxLengthVue demo works fine 1`] = `
 <div
   class="input-demo"
-  data-v-8ca18de4=""
+  data-v-66081e4a=""
 >
   <div
     class="t-input t-input--layout-horizontal t-input--border"
-    data-v-8ca18de4=""
+    data-v-66081e4a=""
   >
     <div
       class="t-input__wrap--prefix"
@@ -539,7 +539,7 @@ exports[`Input > Input maxLengthVue demo works fine 1`] = `
   </div>
   <div
     class="t-input t-input--layout-horizontal t-input--border"
-    data-v-8ca18de4=""
+    data-v-66081e4a=""
   >
     <div
       class="t-input__wrap--prefix"
@@ -754,11 +754,11 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
       
       <div
         class="input-demo"
-        data-v-8ca18de4=""
+        data-v-66081e4a=""
       >
         <div
           class="t-input t-input--layout-horizontal t-input--border"
-          data-v-8ca18de4=""
+          data-v-66081e4a=""
         >
           <div
             class="t-input__wrap--prefix"
@@ -799,7 +799,7 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-input t-input--layout-horizontal t-input--border"
-          data-v-8ca18de4=""
+          data-v-66081e4a=""
         >
           <div
             class="t-input__wrap--prefix"
@@ -1855,11 +1855,11 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
       
       <div
         class="input-demo"
-        data-v-c6218609=""
+        data-v-4d8261dd=""
       >
         <div
           class="t-input t-input--layout-horizontal t-input--border"
-          data-v-c6218609=""
+          data-v-4d8261dd=""
         >
           <div
             class="t-input__wrap--prefix"
@@ -1895,7 +1895,7 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-close"
-                  data-v-c6218609=""
+                  data-v-4d8261dd=""
                   fill="none"
                   height="1em"
                   style="fill: none; color: rgb(213, 73, 65);"
@@ -1927,7 +1927,7 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-input t-input--layout-horizontal t-input--border"
-          data-v-c6218609=""
+          data-v-4d8261dd=""
         >
           <div
             class="t-input__wrap--prefix"
@@ -2250,7 +2250,7 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
       
       <div
         class="t-input t-input--layout-horizontal t-input--border input-demo"
-        data-v-6c136f2f=""
+        data-v-5eb9af23=""
       >
         <div
           class="t-input__wrap--prefix"
@@ -2307,17 +2307,17 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
       
       <div
         class="input-demo"
-        data-v-f23aff25=""
+        data-v-1edb9e2a=""
       >
         <div
           class="input-demo__summary"
-          data-v-f23aff25=""
+          data-v-1edb9e2a=""
         >
           标签文字
         </div>
         <div
           class="t-input t-input--layout-horizontal custom-input"
-          data-v-f23aff25=""
+          data-v-1edb9e2a=""
         >
           <div
             class="t-input__wrap--prefix"
@@ -2352,7 +2352,7 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
                 
                 <svg
                   class="t-icon t-icon-error-circle-filled"
-                  data-v-f23aff25=""
+                  data-v-1edb9e2a=""
                   fill="none"
                   height="1em"
                   style="fill: none;"
@@ -2394,11 +2394,11 @@ exports[`Input > Input mobileVue demo works fine 1`] = `
       
       <div
         class="input-demo"
-        data-v-c3916633=""
+        data-v-4416c2f4=""
       >
         <div
           class="t-input t-input--layout-horizontal t-input--border"
-          data-v-c3916633=""
+          data-v-4416c2f4=""
         >
           <div
             class="t-input__wrap--prefix"
@@ -3081,11 +3081,11 @@ exports[`Input > Input specialVue demo works fine 1`] = `
 exports[`Input > Input statusVue demo works fine 1`] = `
 <div
   class="input-demo"
-  data-v-c6218609=""
+  data-v-4d8261dd=""
 >
   <div
     class="t-input t-input--layout-horizontal t-input--border"
-    data-v-c6218609=""
+    data-v-4d8261dd=""
   >
     <div
       class="t-input__wrap--prefix"
@@ -3121,7 +3121,7 @@ exports[`Input > Input statusVue demo works fine 1`] = `
           
           <svg
             class="t-icon t-icon-close"
-            data-v-c6218609=""
+            data-v-4d8261dd=""
             fill="none"
             height="1em"
             style="fill: none; color: rgb(213, 73, 65);"
@@ -3153,7 +3153,7 @@ exports[`Input > Input statusVue demo works fine 1`] = `
   </div>
   <div
     class="t-input t-input--layout-horizontal t-input--border"
-    data-v-c6218609=""
+    data-v-4d8261dd=""
   >
     <div
       class="t-input__wrap--prefix"

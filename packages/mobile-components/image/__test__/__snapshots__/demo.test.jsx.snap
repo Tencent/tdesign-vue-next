@@ -3,37 +3,37 @@
 exports[`Image > Image baseVue demo works fine 1`] = `
 <div
   class="image-example"
-  data-v-5ce5face=""
+  data-v-8a590541=""
 >
   <div
     class="image-example-title"
-    data-v-5ce5face=""
+    data-v-8a590541=""
   >
     不同填充模式的图片
   </div>
   <div
     class="image-example-desc"
-    data-v-5ce5face=""
+    data-v-8a590541=""
   >
     提供 fill、contain、cover、none、scale-down 5 种填充类型。
   </div>
   <div
     class="image-group"
-    data-v-5ce5face=""
+    data-v-8a590541=""
   >
     <div
       class="image-demo"
-      data-v-5ce5face=""
+      data-v-8a590541=""
     >
       <p
         class="image-demo-tip"
-        data-v-5ce5face=""
+        data-v-8a590541=""
       >
         fill
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-5ce5face=""
+        data-v-8a590541=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -79,17 +79,17 @@ exports[`Image > Image baseVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-5ce5face=""
+      data-v-8a590541=""
     >
       <p
         class="image-demo-tip"
-        data-v-5ce5face=""
+        data-v-8a590541=""
       >
         contain
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-5ce5face=""
+        data-v-8a590541=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -135,17 +135,17 @@ exports[`Image > Image baseVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-5ce5face=""
+      data-v-8a590541=""
     >
       <p
         class="image-demo-tip"
-        data-v-5ce5face=""
+        data-v-8a590541=""
       >
         cover
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-5ce5face=""
+        data-v-8a590541=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -191,17 +191,17 @@ exports[`Image > Image baseVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-5ce5face=""
+      data-v-8a590541=""
     >
       <p
         class="image-demo-tip"
-        data-v-5ce5face=""
+        data-v-8a590541=""
       >
         none
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-5ce5face=""
+        data-v-8a590541=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -247,17 +247,17 @@ exports[`Image > Image baseVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-5ce5face=""
+      data-v-8a590541=""
     >
       <p
         class="image-demo-tip"
-        data-v-5ce5face=""
+        data-v-8a590541=""
       >
         scale-down
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-5ce5face=""
+        data-v-8a590541=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -338,37 +338,37 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
       
       <div
         class="image-example"
-        data-v-5ce5face=""
+        data-v-8a590541=""
       >
         <div
           class="image-example-title"
-          data-v-5ce5face=""
+          data-v-8a590541=""
         >
           不同填充模式的图片
         </div>
         <div
           class="image-example-desc"
-          data-v-5ce5face=""
+          data-v-8a590541=""
         >
           提供 fill、contain、cover、none、scale-down 5 种填充类型。
         </div>
         <div
           class="image-group"
-          data-v-5ce5face=""
+          data-v-8a590541=""
         >
           <div
             class="image-demo"
-            data-v-5ce5face=""
+            data-v-8a590541=""
           >
             <p
               class="image-demo-tip"
-              data-v-5ce5face=""
+              data-v-8a590541=""
             >
               fill
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-5ce5face=""
+              data-v-8a590541=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -414,17 +414,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-5ce5face=""
+            data-v-8a590541=""
           >
             <p
               class="image-demo-tip"
-              data-v-5ce5face=""
+              data-v-8a590541=""
             >
               contain
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-5ce5face=""
+              data-v-8a590541=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -470,17 +470,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-5ce5face=""
+            data-v-8a590541=""
           >
             <p
               class="image-demo-tip"
-              data-v-5ce5face=""
+              data-v-8a590541=""
             >
               cover
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-5ce5face=""
+              data-v-8a590541=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -526,17 +526,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-5ce5face=""
+            data-v-8a590541=""
           >
             <p
               class="image-demo-tip"
-              data-v-5ce5face=""
+              data-v-8a590541=""
             >
               none
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-5ce5face=""
+              data-v-8a590541=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -582,17 +582,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-5ce5face=""
+            data-v-8a590541=""
           >
             <p
               class="image-demo-tip"
-              data-v-5ce5face=""
+              data-v-8a590541=""
             >
               scale-down
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-5ce5face=""
+              data-v-8a590541=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -640,37 +640,37 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
       </div>
       <div
         class="image-example"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         <div
           class="image-example-title"
-          data-v-326dc1df=""
+          data-v-bf312c7b=""
         >
           不同填充位置的图片
         </div>
         <div
           class="image-example-desc"
-          data-v-326dc1df=""
+          data-v-bf312c7b=""
         >
           当图片过大时，提供显示图片的局部左侧对齐、或右侧对齐的不同位置。
         </div>
         <div
           class="image-group"
-          data-v-326dc1df=""
+          data-v-bf312c7b=""
         >
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               cover center
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -716,17 +716,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               cover left
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -772,17 +772,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               cover right
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 72px; height: 72px;"
             >
               <div
@@ -828,17 +828,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               cover top
             </p>
             <div
               class="t-image t-image--square"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 240px; height: 80px;"
             >
               <div
@@ -884,17 +884,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               cover bottom
             </p>
             <div
               class="t-image t-image--square"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 240px; height: 80px;"
             >
               <div
@@ -940,17 +940,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               contain top
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 72px; height: 80px;"
             >
               <div
@@ -996,17 +996,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               contain bottom
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 72px; height: 80px;"
             >
               <div
@@ -1052,17 +1052,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               contain center
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 72px; height: 80px;"
             >
               <div
@@ -1108,17 +1108,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               contain left
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 180px; height: 80px;"
             >
               <div
@@ -1164,17 +1164,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-326dc1df=""
+            data-v-bf312c7b=""
           >
             <p
               class="image-demo-tip"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
             >
               contain right
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-326dc1df=""
+              data-v-bf312c7b=""
               style="width: 180px; height: 80px;"
             >
               <div
@@ -1222,37 +1222,37 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
       </div>
       <div
         class="image-example"
-        data-v-3132a520=""
+        data-v-9d212e3c=""
       >
         <div
           class="image-example-title"
-          data-v-3132a520=""
+          data-v-9d212e3c=""
         >
           不同形状的图片
         </div>
         <div
           class="image-example-desc"
-          data-v-3132a520=""
+          data-v-9d212e3c=""
         >
            提供方形、圆角方形、圆角 3 种形状。 当图片长宽不相等时，无法使用 circle 展示一个正圆。 
         </div>
         <div
           class="image-group"
-          data-v-3132a520=""
+          data-v-9d212e3c=""
         >
           <div
             class="image-demo"
-            data-v-3132a520=""
+            data-v-9d212e3c=""
           >
             <p
               class="image-demo-tip"
-              data-v-3132a520=""
+              data-v-9d212e3c=""
             >
               方形
             </p>
             <div
               class="t-image t-image--square image-container"
-              data-v-3132a520=""
+              data-v-9d212e3c=""
             >
               <div
                 class="t-image__mask"
@@ -1297,17 +1297,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-3132a520=""
+            data-v-9d212e3c=""
           >
             <p
               class="image-demo-tip"
-              data-v-3132a520=""
+              data-v-9d212e3c=""
             >
               圆角方形
             </p>
             <div
               class="t-image t-image--round image-container"
-              data-v-3132a520=""
+              data-v-9d212e3c=""
             >
               <div
                 class="t-image__mask"
@@ -1352,17 +1352,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
           </div>
           <div
             class="image-demo"
-            data-v-3132a520=""
+            data-v-9d212e3c=""
           >
             <p
               class="image-demo-tip"
-              data-v-3132a520=""
+              data-v-9d212e3c=""
             >
               圆形
             </p>
             <div
               class="t-image t-image--circle image-container"
-              data-v-3132a520=""
+              data-v-9d212e3c=""
             >
               <div
                 class="t-image__mask"
@@ -1430,21 +1430,21 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
       
       <div
         class="row"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         <div
           class="col"
-          data-v-9e0dbbd1=""
+          data-v-a87e3406=""
         >
           <p
             class="tips"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             加载默认提示
           </p>
           <div
             class="t-image t-image--round image-container"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             <div
               class="t-image__mask"
@@ -1489,17 +1489,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
         </div>
         <div
           class="col"
-          data-v-9e0dbbd1=""
+          data-v-a87e3406=""
         >
           <p
             class="tips"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             加载自定义提示
           </p>
           <div
             class="t-image t-image--round image-container"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             <div
               class="t-image__mask"
@@ -1507,7 +1507,7 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
               
               <div
                 class="t-loading"
-                data-v-9e0dbbd1=""
+                data-v-a87e3406=""
                 style="font-size: 20px;"
               >
                 <svg
@@ -1549,21 +1549,21 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
       </div>
       <div
         class="row"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         <div
           class="col"
-          data-v-9e0dbbd1=""
+          data-v-a87e3406=""
         >
           <p
             class="tips"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             失败默认提示
           </p>
           <div
             class="t-image t-image--round image-container"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             <div
               class="t-image__mask"
@@ -1608,17 +1608,17 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
         </div>
         <div
           class="col"
-          data-v-9e0dbbd1=""
+          data-v-a87e3406=""
         >
           <p
             class="tips"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             失败自定义提示
           </p>
           <div
             class="t-image t-image--round image-container"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
           >
             <div
               class="t-image__mask"
@@ -1672,37 +1672,37 @@ exports[`Image > Image mobileVue demo works fine 1`] = `
 exports[`Image > Image positionVue demo works fine 1`] = `
 <div
   class="image-example"
-  data-v-326dc1df=""
+  data-v-bf312c7b=""
 >
   <div
     class="image-example-title"
-    data-v-326dc1df=""
+    data-v-bf312c7b=""
   >
     不同填充位置的图片
   </div>
   <div
     class="image-example-desc"
-    data-v-326dc1df=""
+    data-v-bf312c7b=""
   >
     当图片过大时，提供显示图片的局部左侧对齐、或右侧对齐的不同位置。
   </div>
   <div
     class="image-group"
-    data-v-326dc1df=""
+    data-v-bf312c7b=""
   >
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         cover center
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -1748,17 +1748,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         cover left
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -1804,17 +1804,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         cover right
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 72px; height: 72px;"
       >
         <div
@@ -1860,17 +1860,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         cover top
       </p>
       <div
         class="t-image t-image--square"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 240px; height: 80px;"
       >
         <div
@@ -1916,17 +1916,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         cover bottom
       </p>
       <div
         class="t-image t-image--square"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 240px; height: 80px;"
       >
         <div
@@ -1972,17 +1972,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         contain top
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 72px; height: 80px;"
       >
         <div
@@ -2028,17 +2028,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         contain bottom
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 72px; height: 80px;"
       >
         <div
@@ -2084,17 +2084,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         contain center
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 72px; height: 80px;"
       >
         <div
@@ -2140,17 +2140,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         contain left
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 180px; height: 80px;"
       >
         <div
@@ -2196,17 +2196,17 @@ exports[`Image > Image positionVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-326dc1df=""
+      data-v-bf312c7b=""
     >
       <p
         class="image-demo-tip"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
       >
         contain right
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-326dc1df=""
+        data-v-bf312c7b=""
         style="width: 180px; height: 80px;"
       >
         <div
@@ -2257,37 +2257,37 @@ exports[`Image > Image positionVue demo works fine 1`] = `
 exports[`Image > Image shapeVue demo works fine 1`] = `
 <div
   class="image-example"
-  data-v-3132a520=""
+  data-v-9d212e3c=""
 >
   <div
     class="image-example-title"
-    data-v-3132a520=""
+    data-v-9d212e3c=""
   >
     不同形状的图片
   </div>
   <div
     class="image-example-desc"
-    data-v-3132a520=""
+    data-v-9d212e3c=""
   >
      提供方形、圆角方形、圆角 3 种形状。 当图片长宽不相等时，无法使用 circle 展示一个正圆。 
   </div>
   <div
     class="image-group"
-    data-v-3132a520=""
+    data-v-9d212e3c=""
   >
     <div
       class="image-demo"
-      data-v-3132a520=""
+      data-v-9d212e3c=""
     >
       <p
         class="image-demo-tip"
-        data-v-3132a520=""
+        data-v-9d212e3c=""
       >
         方形
       </p>
       <div
         class="t-image t-image--square image-container"
-        data-v-3132a520=""
+        data-v-9d212e3c=""
       >
         <div
           class="t-image__mask"
@@ -2332,17 +2332,17 @@ exports[`Image > Image shapeVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-3132a520=""
+      data-v-9d212e3c=""
     >
       <p
         class="image-demo-tip"
-        data-v-3132a520=""
+        data-v-9d212e3c=""
       >
         圆角方形
       </p>
       <div
         class="t-image t-image--round image-container"
-        data-v-3132a520=""
+        data-v-9d212e3c=""
       >
         <div
           class="t-image__mask"
@@ -2387,17 +2387,17 @@ exports[`Image > Image shapeVue demo works fine 1`] = `
     </div>
     <div
       class="image-demo"
-      data-v-3132a520=""
+      data-v-9d212e3c=""
     >
       <p
         class="image-demo-tip"
-        data-v-3132a520=""
+        data-v-9d212e3c=""
       >
         圆形
       </p>
       <div
         class="t-image t-image--circle image-container"
-        data-v-3132a520=""
+        data-v-9d212e3c=""
       >
         <div
           class="t-image__mask"
@@ -2451,21 +2451,21 @@ exports[`Image > Image statusVue demo works fine 1`] = `
   
   <div
     class="row"
-    data-v-9e0dbbd1=""
+    data-v-a87e3406=""
   >
     <div
       class="col"
-      data-v-9e0dbbd1=""
+      data-v-a87e3406=""
     >
       <p
         class="tips"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         加载默认提示
       </p>
       <div
         class="t-image t-image--round image-container"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         <div
           class="t-image__mask"
@@ -2510,17 +2510,17 @@ exports[`Image > Image statusVue demo works fine 1`] = `
     </div>
     <div
       class="col"
-      data-v-9e0dbbd1=""
+      data-v-a87e3406=""
     >
       <p
         class="tips"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         加载自定义提示
       </p>
       <div
         class="t-image t-image--round image-container"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         <div
           class="t-image__mask"
@@ -2528,7 +2528,7 @@ exports[`Image > Image statusVue demo works fine 1`] = `
           
           <div
             class="t-loading"
-            data-v-9e0dbbd1=""
+            data-v-a87e3406=""
             style="font-size: 20px;"
           >
             <svg
@@ -2570,21 +2570,21 @@ exports[`Image > Image statusVue demo works fine 1`] = `
   </div>
   <div
     class="row"
-    data-v-9e0dbbd1=""
+    data-v-a87e3406=""
   >
     <div
       class="col"
-      data-v-9e0dbbd1=""
+      data-v-a87e3406=""
     >
       <p
         class="tips"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         失败默认提示
       </p>
       <div
         class="t-image t-image--round image-container"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         <div
           class="t-image__mask"
@@ -2629,17 +2629,17 @@ exports[`Image > Image statusVue demo works fine 1`] = `
     </div>
     <div
       class="col"
-      data-v-9e0dbbd1=""
+      data-v-a87e3406=""
     >
       <p
         class="tips"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         失败自定义提示
       </p>
       <div
         class="t-image t-image--round image-container"
-        data-v-9e0dbbd1=""
+        data-v-a87e3406=""
       >
         <div
           class="t-image__mask"

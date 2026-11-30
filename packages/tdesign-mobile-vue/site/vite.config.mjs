@@ -1,4 +1,6 @@
 import * as path from 'path';
+import { dirname } from 'path';
+import { fileURLToPath } from 'url';
 import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
 import vueJsx from '@vitejs/plugin-vue-jsx';
@@ -7,6 +9,8 @@ import changelog2Json from './web/plugins/changelog-to-json';
 import tdocPlugin from './web/plugins/plugin-tdoc';
 import generateLlms from './web/plugins/generate-llms';
 
+// eslint-disable-next-line no-underscore-dangle
+const __dirname = dirname(fileURLToPath(import.meta.url));
 const resolvePath = (r) => path.resolve(__dirname, r);
 
 const publicPathMap = {
@@ -34,10 +38,10 @@ export default ({ mode }) => {
     root: '.',
     resolve: {
       alias: {
-        '@': resolvePath('../src'),
+        '@': resolvePath('../../mobile-components'),
         '@docs': resolvePath('./docs'),
-        'tdesign-mobile-vue/es': resolvePath('../src'),
-        'tdesign-mobile-vue': resolvePath('../src'),
+        'tdesign-mobile-vue/es': resolvePath('../../mobile-components'),
+        'tdesign-mobile-vue': resolvePath('../../mobile-components'),
       },
     },
     server: {

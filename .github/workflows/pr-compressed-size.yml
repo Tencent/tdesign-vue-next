@@ -99,3 +99,27 @@ jobs:
           repo-token: '${{ secrets.GITHUB_TOKEN }}'
           pattern: './packages/tdesign-vue-next-nuxt/dist/*.{d.ts,d.mts,mjs}'
           comment-key: tdesign-vue-next-nuxt
+
+  tdesign-mobile-vue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          submodules: recursive
+
+      - name: Keep submodules in sync when switching revisions
+        run: git config --local submodule.recurse true
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .node-version
+
+      - uses: preactjs/compressed-size-action@v2
+        with:
+          install-script: 'pnpm install --no-frozen-lockfile'
+          build-script: 'build:mobile'
+          repo-token: '${{ secrets.GITHUB_TOKEN }}'
+          pattern: './packages/tdesign-mobile-vue/dist/**/*.{js,css}'
+          comment-key: tdesign-mobile-vue

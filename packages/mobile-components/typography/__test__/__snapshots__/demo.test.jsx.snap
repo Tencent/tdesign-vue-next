@@ -3,11 +3,11 @@
 exports[`Typography > Typography baseVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-typography-demo"
-  data-v-386b3a5d=""
+  data-v-f3ab5d5c=""
 >
   <span
     class="t-typography"
-    data-v-386b3a5d=""
+    data-v-f3ab5d5c=""
   >
     
      TDesign 是腾讯各业务团队在服务业务过程中沉淀的一套企业级设计体系。 
@@ -20,7 +20,7 @@ exports[`Typography > Typography baseVue demo works fine 1`] = `
 exports[`Typography > Typography combinationVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-typography-demo"
-  data-v-2fb66ace=""
+  data-v-ccbf15dc=""
 >
   
   <h1
@@ -31,7 +31,7 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
   
   <span
     class="t-typography"
-    data-v-2fb66ace=""
+    data-v-ccbf15dc=""
   >
     <mark>
       
@@ -42,12 +42,12 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
   </span>
   <p
     class="t-typography"
-    data-v-2fb66ace=""
+    data-v-ccbf15dc=""
   >
     
     <span
       class="t-typography"
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <strong>
         
@@ -68,13 +68,13 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
   
   <p
     class="t-typography"
-    data-v-2fb66ace=""
+    data-v-ccbf15dc=""
   >
     
      TDesign Support 
     <span
       class="t-typography"
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <code>
         
@@ -86,7 +86,7 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
     , 
     <span
       class="t-typography"
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <code>
         
@@ -98,7 +98,7 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
     , 
     <span
       class="t-typography"
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <code>
         
@@ -110,7 +110,7 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
      components for Desktop Application and 
     <span
       class="t-typography"
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <code>
         
@@ -122,7 +122,7 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
     , 
     <span
       class="t-typography"
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <code>
         
@@ -136,38 +136,38 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
   </p>
   <p
     class="t-typography"
-    data-v-2fb66ace=""
+    data-v-ccbf15dc=""
   >
     
     <ul
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <li
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         Features
       </li>
       <li
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         Comprehensive
       </li>
       <ul
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         <li
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           Consistency
         </li>
         <li
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           Usability
         </li>
       </ul>
       <li
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         Join TDesign
       </li>
@@ -176,38 +176,38 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
   </p>
   <p
     class="t-typography"
-    data-v-2fb66ace=""
+    data-v-ccbf15dc=""
   >
     
     <ol
-      data-v-2fb66ace=""
+      data-v-ccbf15dc=""
     >
       <li
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         Features
       </li>
       <li
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         Comprehensive
       </li>
       <ol
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         <li
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           Consistency
         </li>
         <li
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           Usability
         </li>
       </ol>
       <li
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         Join TDesign
       </li>
@@ -219,15 +219,15 @@ exports[`Typography > Typography combinationVue demo works fine 1`] = `
 
 exports[`Typography > Typography copyableVue demo works fine 1`] = `
 <div
-  data-v-4d87d309=""
+  data-v-539c3c52=""
 >
   <div
     class="tdesign-mobile-typography-demo"
-    data-v-4d87d309=""
+    data-v-539c3c52=""
   >
     <span
       class="t-typography"
-      data-v-4d87d309=""
+      data-v-539c3c52=""
     >
       
       这是一段可复制的文本
@@ -300,11 +300,11 @@ exports[`Typography > Typography copyableVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-typography-demo"
-    data-v-4d87d309=""
+    data-v-539c3c52=""
   >
     <span
       class="t-typography"
-      data-v-4d87d309=""
+      data-v-539c3c52=""
     >
       
        这是一段带自定义图标的可复制的文本 
@@ -393,18 +393,18 @@ exports[`Typography > Typography ellipsisVue demo works fine 1`] = `
   
   <div
     class="typography-ellipsis-demo"
-    data-v-8db72384=""
+    data-v-4b0fe6c7=""
   />
   <div
-    data-v-8db72384=""
+    data-v-4b0fe6c7=""
   >
     <div
       class="tdesign-mobile-typography-demo"
-      data-v-8db72384=""
+      data-v-4b0fe6c7=""
     >
       <div
         class="t-typography"
-        data-v-8db72384=""
+        data-v-4b0fe6c7=""
         style="display: flex; align-items: flex-end;"
       >
         <p
@@ -422,11 +422,11 @@ exports[`Typography > Typography ellipsisVue demo works fine 1`] = `
     </div>
     <div
       class="tdesign-mobile-typography-demo"
-      data-v-8db72384=""
+      data-v-4b0fe6c7=""
     >
       <div
         class="t-typography"
-        data-v-8db72384=""
+        data-v-4b0fe6c7=""
         style="display: flex; align-items: flex-end;"
       >
         <p
@@ -449,11 +449,11 @@ exports[`Typography > Typography ellipsisVue demo works fine 1`] = `
     </div>
     <div
       class="tdesign-mobile-typography-demo"
-      data-v-8db72384=""
+      data-v-4b0fe6c7=""
     >
       <div
         class="t-typography"
-        data-v-8db72384=""
+        data-v-4b0fe6c7=""
         style="display: flex; align-items: flex-end;"
       >
         <p
@@ -535,11 +535,11 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-typography-demo"
-        data-v-386b3a5d=""
+        data-v-f3ab5d5c=""
       >
         <span
           class="t-typography"
-          data-v-386b3a5d=""
+          data-v-f3ab5d5c=""
         >
           
            TDesign 是腾讯各业务团队在服务业务过程中沉淀的一套企业级设计体系。 
@@ -569,7 +569,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-typography-demo"
-        data-v-2fb66ace=""
+        data-v-ccbf15dc=""
       >
         
         <h1
@@ -580,7 +580,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         
         <span
           class="t-typography"
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           <mark>
             
@@ -591,12 +591,12 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </span>
         <p
           class="t-typography"
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           
           <span
             class="t-typography"
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <strong>
               
@@ -617,13 +617,13 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         
         <p
           class="t-typography"
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           
            TDesign Support 
           <span
             class="t-typography"
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <code>
               
@@ -635,7 +635,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
           , 
           <span
             class="t-typography"
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <code>
               
@@ -647,7 +647,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
           , 
           <span
             class="t-typography"
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <code>
               
@@ -659,7 +659,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
            components for Desktop Application and 
           <span
             class="t-typography"
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <code>
               
@@ -671,7 +671,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
           , 
           <span
             class="t-typography"
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <code>
               
@@ -685,38 +685,38 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </p>
         <p
           class="t-typography"
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           
           <ul
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <li
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               Features
             </li>
             <li
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               Comprehensive
             </li>
             <ul
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               <li
-                data-v-2fb66ace=""
+                data-v-ccbf15dc=""
               >
                 Consistency
               </li>
               <li
-                data-v-2fb66ace=""
+                data-v-ccbf15dc=""
               >
                 Usability
               </li>
             </ul>
             <li
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               Join TDesign
             </li>
@@ -725,38 +725,38 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </p>
         <p
           class="t-typography"
-          data-v-2fb66ace=""
+          data-v-ccbf15dc=""
         >
           
           <ol
-            data-v-2fb66ace=""
+            data-v-ccbf15dc=""
           >
             <li
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               Features
             </li>
             <li
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               Comprehensive
             </li>
             <ol
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               <li
-                data-v-2fb66ace=""
+                data-v-ccbf15dc=""
               >
                 Consistency
               </li>
               <li
-                data-v-2fb66ace=""
+                data-v-ccbf15dc=""
               >
                 Usability
               </li>
             </ol>
             <li
-              data-v-2fb66ace=""
+              data-v-ccbf15dc=""
             >
               Join TDesign
             </li>
@@ -786,11 +786,11 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-typography-demo"
-        data-v-f9971b8c=""
+        data-v-48076d63=""
       >
         <span
           class="t-typography t-typography--primary"
-          data-v-f9971b8c=""
+          data-v-48076d63=""
         >
           
           主色
@@ -799,7 +799,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </span>
         <span
           class="t-typography t-typography--success"
-          data-v-f9971b8c=""
+          data-v-48076d63=""
         >
           
           成功
@@ -808,7 +808,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </span>
         <span
           class="t-typography t-typography--warning"
-          data-v-f9971b8c=""
+          data-v-48076d63=""
         >
           
           警告
@@ -817,7 +817,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </span>
         <span
           class="t-typography t-typography--error"
-          data-v-f9971b8c=""
+          data-v-48076d63=""
         >
           
           错误
@@ -826,7 +826,7 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </span>
         <span
           class="t-typography"
-          data-v-f9971b8c=""
+          data-v-48076d63=""
         >
           <mark>
             
@@ -857,15 +857,15 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
     >
       
       <div
-        data-v-4d87d309=""
+        data-v-539c3c52=""
       >
         <div
           class="tdesign-mobile-typography-demo"
-          data-v-4d87d309=""
+          data-v-539c3c52=""
         >
           <span
             class="t-typography"
-            data-v-4d87d309=""
+            data-v-539c3c52=""
           >
             
             这是一段可复制的文本
@@ -938,11 +938,11 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </div>
         <div
           class="tdesign-mobile-typography-demo"
-          data-v-4d87d309=""
+          data-v-539c3c52=""
         >
           <span
             class="t-typography"
-            data-v-4d87d309=""
+            data-v-539c3c52=""
           >
             
              这是一段带自定义图标的可复制的文本 
@@ -1045,18 +1045,18 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
       
       <div
         class="typography-ellipsis-demo"
-        data-v-8db72384=""
+        data-v-4b0fe6c7=""
       />
       <div
-        data-v-8db72384=""
+        data-v-4b0fe6c7=""
       >
         <div
           class="tdesign-mobile-typography-demo"
-          data-v-8db72384=""
+          data-v-4b0fe6c7=""
         >
           <div
             class="t-typography"
-            data-v-8db72384=""
+            data-v-4b0fe6c7=""
             style="display: flex; align-items: flex-end;"
           >
             <p
@@ -1074,11 +1074,11 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </div>
         <div
           class="tdesign-mobile-typography-demo"
-          data-v-8db72384=""
+          data-v-4b0fe6c7=""
         >
           <div
             class="t-typography"
-            data-v-8db72384=""
+            data-v-4b0fe6c7=""
             style="display: flex; align-items: flex-end;"
           >
             <p
@@ -1101,11 +1101,11 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
         </div>
         <div
           class="tdesign-mobile-typography-demo"
-          data-v-8db72384=""
+          data-v-4b0fe6c7=""
         >
           <div
             class="t-typography"
-            data-v-8db72384=""
+            data-v-4b0fe6c7=""
             style="display: flex; align-items: flex-end;"
           >
             <p
@@ -1156,11 +1156,11 @@ exports[`Typography > Typography mobileVue demo works fine 1`] = `
 exports[`Typography > Typography themeVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-typography-demo"
-  data-v-f9971b8c=""
+  data-v-48076d63=""
 >
   <span
     class="t-typography t-typography--primary"
-    data-v-f9971b8c=""
+    data-v-48076d63=""
   >
     
     主色
@@ -1169,7 +1169,7 @@ exports[`Typography > Typography themeVue demo works fine 1`] = `
   </span>
   <span
     class="t-typography t-typography--success"
-    data-v-f9971b8c=""
+    data-v-48076d63=""
   >
     
     成功
@@ -1178,7 +1178,7 @@ exports[`Typography > Typography themeVue demo works fine 1`] = `
   </span>
   <span
     class="t-typography t-typography--warning"
-    data-v-f9971b8c=""
+    data-v-48076d63=""
   >
     
     警告
@@ -1187,7 +1187,7 @@ exports[`Typography > Typography themeVue demo works fine 1`] = `
   </span>
   <span
     class="t-typography t-typography--error"
-    data-v-f9971b8c=""
+    data-v-48076d63=""
   >
     
     错误
@@ -1196,7 +1196,7 @@ exports[`Typography > Typography themeVue demo works fine 1`] = `
   </span>
   <span
     class="t-typography"
-    data-v-f9971b8c=""
+    data-v-48076d63=""
   >
     <mark>
       

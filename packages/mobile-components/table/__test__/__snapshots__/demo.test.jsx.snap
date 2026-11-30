@@ -9734,17 +9734,17 @@ exports[`Table > Table filterSortVue demo works fine 1`] = `
 exports[`Table > Table loadingVue demo works fine 1`] = `
 <div
   class="loading-example-table"
-  data-v-bc505c8a=""
+  data-v-5f4453f4=""
 >
   <div
     class="loading-example-title"
-    data-v-bc505c8a=""
+    data-v-5f4453f4=""
   >
     上拉加载
   </div>
   <div
     class="t-table t-vertical-align-middle"
-    data-v-bc505c8a=""
+    data-v-5f4453f4=""
     defaultexpandedrowkeys=""
     defaultselectedrowkeys=""
     expandicon="true"
@@ -10605,13 +10605,13 @@ exports[`Table > Table loadingVue demo works fine 1`] = `
   </div>
   <div
     class="loading-example-title"
-    data-v-bc505c8a=""
+    data-v-5f4453f4=""
   >
     分页加载
   </div>
   <div
     class="t-table t-vertical-align-middle"
-    data-v-bc505c8a=""
+    data-v-5f4453f4=""
     defaultexpandedrowkeys=""
     defaultselectedrowkeys=""
     expandicon="true"
@@ -25355,17 +25355,17 @@ exports[`Table > Table mobileVue demo works fine 1`] = `
       
       <div
         class="loading-example-table"
-        data-v-bc505c8a=""
+        data-v-5f4453f4=""
       >
         <div
           class="loading-example-title"
-          data-v-bc505c8a=""
+          data-v-5f4453f4=""
         >
           上拉加载
         </div>
         <div
           class="t-table t-vertical-align-middle"
-          data-v-bc505c8a=""
+          data-v-5f4453f4=""
           defaultexpandedrowkeys=""
           defaultselectedrowkeys=""
           expandicon="true"
@@ -26226,13 +26226,13 @@ exports[`Table > Table mobileVue demo works fine 1`] = `
         </div>
         <div
           class="loading-example-title"
-          data-v-bc505c8a=""
+          data-v-5f4453f4=""
         >
           分页加载
         </div>
         <div
           class="t-table t-vertical-align-middle"
-          data-v-bc505c8a=""
+          data-v-5f4453f4=""
           defaultexpandedrowkeys=""
           defaultselectedrowkeys=""
           expandicon="true"
@@ -27167,17 +27167,17 @@ exports[`Table > Table mobileVue demo works fine 1`] = `
       
       <div
         class="loading-example-table select-example"
-        data-v-94037b2f=""
+        data-v-06a29900=""
       >
         <div
           class="loading-example-title"
-          data-v-94037b2f=""
+          data-v-06a29900=""
         >
           单选
         </div>
         <div
           class="t-table t-vertical-align-middle"
-          data-v-94037b2f=""
+          data-v-06a29900=""
           defaultexpandedrowkeys=""
           defaultselectedrowkeys=""
           expandicon="true"
@@ -27813,13 +27813,13 @@ exports[`Table > Table mobileVue demo works fine 1`] = `
         </div>
         <div
           class="loading-example-title"
-          data-v-94037b2f=""
+          data-v-06a29900=""
         >
           多选
         </div>
         <div
           class="t-table t-vertical-align-middle"
-          data-v-94037b2f=""
+          data-v-06a29900=""
           defaultexpandedrowkeys=""
           defaultselectedrowkeys=""
           expandicon="true"
@@ -29727,17 +29727,17 @@ exports[`Table > Table scrollVue demo works fine 1`] = `
 exports[`Table > Table selectVue demo works fine 1`] = `
 <div
   class="loading-example-table select-example"
-  data-v-94037b2f=""
+  data-v-06a29900=""
 >
   <div
     class="loading-example-title"
-    data-v-94037b2f=""
+    data-v-06a29900=""
   >
     单选
   </div>
   <div
     class="t-table t-vertical-align-middle"
-    data-v-94037b2f=""
+    data-v-06a29900=""
     defaultexpandedrowkeys=""
     defaultselectedrowkeys=""
     expandicon="true"
@@ -30373,13 +30373,13 @@ exports[`Table > Table selectVue demo works fine 1`] = `
   </div>
   <div
     class="loading-example-title"
-    data-v-94037b2f=""
+    data-v-06a29900=""
   >
     多选
   </div>
   <div
     class="t-table t-vertical-align-middle"
-    data-v-94037b2f=""
+    data-v-06a29900=""
     defaultexpandedrowkeys=""
     defaultselectedrowkeys=""
     expandicon="true"

@@ -3,15 +3,15 @@
 exports[`Progress > Progress baseVue demo works fine 1`] = `
 <div
   class="example-progress"
-  data-v-6bf735e8=""
+  data-v-622dfdad=""
 >
   <div
     class="example-progress__item"
-    data-v-6bf735e8=""
+    data-v-622dfdad=""
   >
     <div
       class="t-progress"
-      data-v-6bf735e8=""
+      data-v-622dfdad=""
     >
       <div
         class="t-progress--thin t-progress--status-default"
@@ -36,17 +36,17 @@ exports[`Progress > Progress baseVue demo works fine 1`] = `
   </div>
   <div
     class="summary"
-    data-v-6bf735e8=""
+    data-v-622dfdad=""
   >
     百分比内显
   </div>
   <div
     class="example-progress__item"
-    data-v-6bf735e8=""
+    data-v-622dfdad=""
   >
     <div
       class="t-progress"
-      data-v-6bf735e8=""
+      data-v-622dfdad=""
     >
       <!---->
       <div
@@ -69,17 +69,17 @@ exports[`Progress > Progress baseVue demo works fine 1`] = `
   </div>
   <div
     class="summary"
-    data-v-6bf735e8=""
+    data-v-622dfdad=""
   >
     环形进度条
   </div>
   <div
     class="example-progress__item"
-    data-v-6bf735e8=""
+    data-v-622dfdad=""
   >
     <div
       class="t-progress"
-      data-v-6bf735e8=""
+      data-v-622dfdad=""
     >
       <!---->
       <!---->
@@ -122,17 +122,17 @@ exports[`Progress > Progress baseVue demo works fine 1`] = `
   </div>
   <div
     class="summary"
-    data-v-6bf735e8=""
+    data-v-622dfdad=""
   >
     微型环形进度条
   </div>
   <div
     class="example-progress__item"
-    data-v-6bf735e8=""
+    data-v-622dfdad=""
   >
     <div
       class="t-progress"
-      data-v-6bf735e8=""
+      data-v-622dfdad=""
     >
       <!---->
       <!---->
@@ -175,15 +175,15 @@ exports[`Progress > Progress baseVue demo works fine 1`] = `
 exports[`Progress > Progress circleVue demo works fine 1`] = `
 <div
   class="example-progress"
-  data-v-bde2731b=""
+  data-v-b65f0da1=""
 >
   <div
     class="example-progress__item"
-    data-v-bde2731b=""
+    data-v-b65f0da1=""
   >
     <div
       class="t-progress"
-      data-v-bde2731b=""
+      data-v-b65f0da1=""
     >
       <!---->
       <!---->
@@ -226,11 +226,11 @@ exports[`Progress > Progress circleVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-bde2731b=""
+    data-v-b65f0da1=""
   >
     <div
       class="t-progress"
-      data-v-bde2731b=""
+      data-v-b65f0da1=""
     >
       <!---->
       <!---->
@@ -292,11 +292,11 @@ exports[`Progress > Progress circleVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-bde2731b=""
+    data-v-b65f0da1=""
   >
     <div
       class="t-progress"
-      data-v-bde2731b=""
+      data-v-b65f0da1=""
     >
       <!---->
       <!---->
@@ -358,11 +358,11 @@ exports[`Progress > Progress circleVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-bde2731b=""
+    data-v-b65f0da1=""
   >
     <div
       class="t-progress"
-      data-v-bde2731b=""
+      data-v-b65f0da1=""
     >
       <!---->
       <!---->
@@ -428,15 +428,15 @@ exports[`Progress > Progress circleVue demo works fine 1`] = `
 exports[`Progress > Progress lineVue demo works fine 1`] = `
 <div
   class="example-progress"
-  data-v-fdfcc2a1=""
+  data-v-abc9ac06=""
 >
   <div
     class="example-progress__item"
-    data-v-fdfcc2a1=""
+    data-v-abc9ac06=""
   >
     <div
       class="t-progress"
-      data-v-fdfcc2a1=""
+      data-v-abc9ac06=""
     >
       <div
         class="t-progress--thin t-progress--status-default"
@@ -461,11 +461,11 @@ exports[`Progress > Progress lineVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-fdfcc2a1=""
+    data-v-abc9ac06=""
   >
     <div
       class="t-progress"
-      data-v-fdfcc2a1=""
+      data-v-abc9ac06=""
     >
       <div
         class="t-progress--thin t-progress--status-warning"
@@ -502,11 +502,11 @@ exports[`Progress > Progress lineVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-fdfcc2a1=""
+    data-v-abc9ac06=""
   >
     <div
       class="t-progress"
-      data-v-fdfcc2a1=""
+      data-v-abc9ac06=""
     >
       <div
         class="t-progress--thin t-progress--status-error"
@@ -543,11 +543,11 @@ exports[`Progress > Progress lineVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-fdfcc2a1=""
+    data-v-abc9ac06=""
   >
     <div
       class="t-progress"
-      data-v-fdfcc2a1=""
+      data-v-abc9ac06=""
     >
       <div
         class="t-progress--thin t-progress--status-success"
@@ -584,11 +584,11 @@ exports[`Progress > Progress lineVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-fdfcc2a1=""
+    data-v-abc9ac06=""
   >
     <div
       class="t-progress"
-      data-v-fdfcc2a1=""
+      data-v-abc9ac06=""
     >
       <div
         class="t-progress--thin t-progress--status-active"
@@ -651,15 +651,15 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
       
       <div
         class="example-progress"
-        data-v-6bf735e8=""
+        data-v-622dfdad=""
       >
         <div
           class="example-progress__item"
-          data-v-6bf735e8=""
+          data-v-622dfdad=""
         >
           <div
             class="t-progress"
-            data-v-6bf735e8=""
+            data-v-622dfdad=""
           >
             <div
               class="t-progress--thin t-progress--status-default"
@@ -684,17 +684,17 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="summary"
-          data-v-6bf735e8=""
+          data-v-622dfdad=""
         >
           百分比内显
         </div>
         <div
           class="example-progress__item"
-          data-v-6bf735e8=""
+          data-v-622dfdad=""
         >
           <div
             class="t-progress"
-            data-v-6bf735e8=""
+            data-v-622dfdad=""
           >
             <!---->
             <div
@@ -717,17 +717,17 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="summary"
-          data-v-6bf735e8=""
+          data-v-622dfdad=""
         >
           环形进度条
         </div>
         <div
           class="example-progress__item"
-          data-v-6bf735e8=""
+          data-v-622dfdad=""
         >
           <div
             class="t-progress"
-            data-v-6bf735e8=""
+            data-v-622dfdad=""
           >
             <!---->
             <!---->
@@ -770,17 +770,17 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="summary"
-          data-v-6bf735e8=""
+          data-v-622dfdad=""
         >
           微型环形进度条
         </div>
         <div
           class="example-progress__item"
-          data-v-6bf735e8=""
+          data-v-622dfdad=""
         >
           <div
             class="t-progress"
-            data-v-6bf735e8=""
+            data-v-622dfdad=""
           >
             <!---->
             <!---->
@@ -844,15 +844,15 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
       
       <div
         class="example-progress"
-        data-v-fdfcc2a1=""
+        data-v-abc9ac06=""
       >
         <div
           class="example-progress__item"
-          data-v-fdfcc2a1=""
+          data-v-abc9ac06=""
         >
           <div
             class="t-progress"
-            data-v-fdfcc2a1=""
+            data-v-abc9ac06=""
           >
             <div
               class="t-progress--thin t-progress--status-default"
@@ -877,11 +877,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-fdfcc2a1=""
+          data-v-abc9ac06=""
         >
           <div
             class="t-progress"
-            data-v-fdfcc2a1=""
+            data-v-abc9ac06=""
           >
             <div
               class="t-progress--thin t-progress--status-warning"
@@ -918,11 +918,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-fdfcc2a1=""
+          data-v-abc9ac06=""
         >
           <div
             class="t-progress"
-            data-v-fdfcc2a1=""
+            data-v-abc9ac06=""
           >
             <div
               class="t-progress--thin t-progress--status-error"
@@ -959,11 +959,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-fdfcc2a1=""
+          data-v-abc9ac06=""
         >
           <div
             class="t-progress"
-            data-v-fdfcc2a1=""
+            data-v-abc9ac06=""
           >
             <div
               class="t-progress--thin t-progress--status-success"
@@ -1000,11 +1000,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-fdfcc2a1=""
+          data-v-abc9ac06=""
         >
           <div
             class="t-progress"
-            data-v-fdfcc2a1=""
+            data-v-abc9ac06=""
           >
             <div
               class="t-progress--thin t-progress--status-active"
@@ -1050,15 +1050,15 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
       
       <div
         class="example-progress"
-        data-v-119b6ec1=""
+        data-v-bff6b00a=""
       >
         <div
           class="example-progress__item"
-          data-v-119b6ec1=""
+          data-v-bff6b00a=""
         >
           <div
             class="t-progress"
-            data-v-119b6ec1=""
+            data-v-bff6b00a=""
           >
             <!---->
             <div
@@ -1081,11 +1081,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-119b6ec1=""
+          data-v-bff6b00a=""
         >
           <div
             class="t-progress"
-            data-v-119b6ec1=""
+            data-v-bff6b00a=""
           >
             <!---->
             <div
@@ -1108,11 +1108,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-119b6ec1=""
+          data-v-bff6b00a=""
         >
           <div
             class="t-progress"
-            data-v-119b6ec1=""
+            data-v-bff6b00a=""
           >
             <!---->
             <div
@@ -1135,11 +1135,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-119b6ec1=""
+          data-v-bff6b00a=""
         >
           <div
             class="t-progress"
-            data-v-119b6ec1=""
+            data-v-bff6b00a=""
           >
             <!---->
             <div
@@ -1162,11 +1162,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-119b6ec1=""
+          data-v-bff6b00a=""
         >
           <div
             class="t-progress"
-            data-v-119b6ec1=""
+            data-v-bff6b00a=""
           >
             <!---->
             <div
@@ -1210,15 +1210,15 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
       
       <div
         class="example-progress"
-        data-v-bde2731b=""
+        data-v-b65f0da1=""
       >
         <div
           class="example-progress__item"
-          data-v-bde2731b=""
+          data-v-b65f0da1=""
         >
           <div
             class="t-progress"
-            data-v-bde2731b=""
+            data-v-b65f0da1=""
           >
             <!---->
             <!---->
@@ -1261,11 +1261,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-bde2731b=""
+          data-v-b65f0da1=""
         >
           <div
             class="t-progress"
-            data-v-bde2731b=""
+            data-v-b65f0da1=""
           >
             <!---->
             <!---->
@@ -1327,11 +1327,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-bde2731b=""
+          data-v-b65f0da1=""
         >
           <div
             class="t-progress"
-            data-v-bde2731b=""
+            data-v-b65f0da1=""
           >
             <!---->
             <!---->
@@ -1393,11 +1393,11 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-progress__item"
-          data-v-bde2731b=""
+          data-v-b65f0da1=""
         >
           <div
             class="t-progress"
-            data-v-bde2731b=""
+            data-v-b65f0da1=""
           >
             <!---->
             <!---->
@@ -1467,15 +1467,15 @@ exports[`Progress > Progress mobileVue demo works fine 1`] = `
 exports[`Progress > Progress plumpVue demo works fine 1`] = `
 <div
   class="example-progress"
-  data-v-119b6ec1=""
+  data-v-bff6b00a=""
 >
   <div
     class="example-progress__item"
-    data-v-119b6ec1=""
+    data-v-bff6b00a=""
   >
     <div
       class="t-progress"
-      data-v-119b6ec1=""
+      data-v-bff6b00a=""
     >
       <!---->
       <div
@@ -1498,11 +1498,11 @@ exports[`Progress > Progress plumpVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-119b6ec1=""
+    data-v-bff6b00a=""
   >
     <div
       class="t-progress"
-      data-v-119b6ec1=""
+      data-v-bff6b00a=""
     >
       <!---->
       <div
@@ -1525,11 +1525,11 @@ exports[`Progress > Progress plumpVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-119b6ec1=""
+    data-v-bff6b00a=""
   >
     <div
       class="t-progress"
-      data-v-119b6ec1=""
+      data-v-bff6b00a=""
     >
       <!---->
       <div
@@ -1552,11 +1552,11 @@ exports[`Progress > Progress plumpVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-119b6ec1=""
+    data-v-bff6b00a=""
   >
     <div
       class="t-progress"
-      data-v-119b6ec1=""
+      data-v-bff6b00a=""
     >
       <!---->
       <div
@@ -1579,11 +1579,11 @@ exports[`Progress > Progress plumpVue demo works fine 1`] = `
   </div>
   <div
     class="example-progress__item"
-    data-v-119b6ec1=""
+    data-v-bff6b00a=""
   >
     <div
       class="t-progress"
-      data-v-119b6ec1=""
+      data-v-bff6b00a=""
     >
       <!---->
       <div

@@ -3,15 +3,15 @@
 exports[`Segmented > Segmented baseVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-2de7982e=""
+  data-v-12ce28d0=""
 >
   <div
     class="example-segmented"
-    data-v-2de7982e=""
+    data-v-12ce28d0=""
   >
     <div
       class="t-segmented"
-      data-v-2de7982e=""
+      data-v-12ce28d0=""
     >
       <div
         class="t-segmented__group"
@@ -68,11 +68,11 @@ exports[`Segmented > Segmented baseVue demo works fine 1`] = `
   </div>
   <div
     class="example-segmented"
-    data-v-2de7982e=""
+    data-v-12ce28d0=""
   >
     <div
       class="t-segmented"
-      data-v-2de7982e=""
+      data-v-12ce28d0=""
     >
       <div
         class="t-segmented__group"
@@ -550,15 +550,15 @@ exports[`Segmented > Segmented baseVue demo works fine 1`] = `
 exports[`Segmented > Segmented blockVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-7b7a58bb=""
+  data-v-fd6a8411=""
 >
   <div
     class="example-segmented"
-    data-v-7b7a58bb=""
+    data-v-fd6a8411=""
   >
     <div
       class="t-segmented t-segmented--block"
-      data-v-7b7a58bb=""
+      data-v-fd6a8411=""
     >
       <div
         class="t-segmented__group"
@@ -615,11 +615,11 @@ exports[`Segmented > Segmented blockVue demo works fine 1`] = `
   </div>
   <div
     class="example-segmented"
-    data-v-7b7a58bb=""
+    data-v-fd6a8411=""
   >
     <div
       class="t-segmented t-segmented--block"
-      data-v-7b7a58bb=""
+      data-v-fd6a8411=""
     >
       <div
         class="t-segmented__group"
@@ -1097,15 +1097,15 @@ exports[`Segmented > Segmented blockVue demo works fine 1`] = `
 exports[`Segmented > Segmented disabledVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-3ddafa08=""
+  data-v-fe8ec393=""
 >
   <div
     class="example-segmented"
-    data-v-3ddafa08=""
+    data-v-fe8ec393=""
   >
     <div
       class="t-segmented"
-      data-v-3ddafa08=""
+      data-v-fe8ec393=""
     >
       <div
         class="t-segmented__group"
@@ -1200,15 +1200,15 @@ exports[`Segmented > Segmented mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-demo"
-        data-v-2de7982e=""
+        data-v-12ce28d0=""
       >
         <div
           class="example-segmented"
-          data-v-2de7982e=""
+          data-v-12ce28d0=""
         >
           <div
             class="t-segmented"
-            data-v-2de7982e=""
+            data-v-12ce28d0=""
           >
             <div
               class="t-segmented__group"
@@ -1265,11 +1265,11 @@ exports[`Segmented > Segmented mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-segmented"
-          data-v-2de7982e=""
+          data-v-12ce28d0=""
         >
           <div
             class="t-segmented"
-            data-v-2de7982e=""
+            data-v-12ce28d0=""
           >
             <div
               class="t-segmented__group"
@@ -1764,15 +1764,15 @@ exports[`Segmented > Segmented mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-demo"
-        data-v-7b7a58bb=""
+        data-v-fd6a8411=""
       >
         <div
           class="example-segmented"
-          data-v-7b7a58bb=""
+          data-v-fd6a8411=""
         >
           <div
             class="t-segmented t-segmented--block"
-            data-v-7b7a58bb=""
+            data-v-fd6a8411=""
           >
             <div
               class="t-segmented__group"
@@ -1829,11 +1829,11 @@ exports[`Segmented > Segmented mobileVue demo works fine 1`] = `
         </div>
         <div
           class="example-segmented"
-          data-v-7b7a58bb=""
+          data-v-fd6a8411=""
         >
           <div
             class="t-segmented t-segmented--block"
-            data-v-7b7a58bb=""
+            data-v-fd6a8411=""
           >
             <div
               class="t-segmented__group"
@@ -2332,15 +2332,15 @@ exports[`Segmented > Segmented mobileVue demo works fine 1`] = `
       
       <div
         class="tdesign-mobile-demo"
-        data-v-3ddafa08=""
+        data-v-fe8ec393=""
       >
         <div
           class="example-segmented"
-          data-v-3ddafa08=""
+          data-v-fe8ec393=""
         >
           <div
             class="t-segmented"
-            data-v-3ddafa08=""
+            data-v-fe8ec393=""
           >
             <div
               class="t-segmented__group"

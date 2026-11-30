@@ -37,8 +37,8 @@ export default defineComponent({
         src: props.icon,
         x: undefined,
         y: undefined,
-        height: isNumber(props.iconSize) ? props.iconSize : (props.iconSize?.height ?? 40),
-        width: isNumber(props.iconSize) ? props.iconSize : (props.iconSize?.width ?? 40),
+        height: isNumber(props.iconSize) ? props.iconSize : props.iconSize?.height ?? 40,
+        width: isNumber(props.iconSize) ? props.iconSize : props.iconSize?.width ?? 40,
         excavate: true,
         crossOrigin: 'anonymous',
       };

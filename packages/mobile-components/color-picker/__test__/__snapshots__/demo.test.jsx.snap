@@ -117,16 +117,16 @@ exports[`ColorPicker > ColorPicker formatVue demo works fine 1`] = `
   
   <div
     class="format-line"
-    data-v-eee8fcd5=""
+    data-v-13d9b907=""
   >
     
     <div
       class="format-item active"
-      data-v-eee8fcd5=""
+      data-v-13d9b907=""
     >
       <svg
         class="t-icon t-icon-check"
-        data-v-eee8fcd5=""
+        data-v-13d9b907=""
         style="position: absolute; left: 2.5px; top: 2.1px; z-index: 1; color: rgb(255, 255, 255);"
       >
         <use
@@ -137,14 +137,14 @@ exports[`ColorPicker > ColorPicker formatVue demo works fine 1`] = `
     </div>
     <div
       class="format-item"
-      data-v-eee8fcd5=""
+      data-v-13d9b907=""
     >
       <!--v-if-->
        HEX
     </div>
     <div
       class="format-item"
-      data-v-eee8fcd5=""
+      data-v-13d9b907=""
     >
       <!--v-if-->
        RGB
@@ -153,26 +153,26 @@ exports[`ColorPicker > ColorPicker formatVue demo works fine 1`] = `
   </div>
   <div
     class="format-line"
-    data-v-eee8fcd5=""
+    data-v-13d9b907=""
   >
     
     <div
       class="format-item"
-      data-v-eee8fcd5=""
+      data-v-13d9b907=""
     >
       <!--v-if-->
        HSL
     </div>
     <div
       class="format-item"
-      data-v-eee8fcd5=""
+      data-v-13d9b907=""
     >
       <!--v-if-->
        HSV
     </div>
     <div
       class="format-item"
-      data-v-eee8fcd5=""
+      data-v-13d9b907=""
     >
       <!--v-if-->
        CMYK
@@ -182,7 +182,7 @@ exports[`ColorPicker > ColorPicker formatVue demo works fine 1`] = `
   
   <div
     class="t-color-picker__panel"
-    data-v-eee8fcd5=""
+    data-v-13d9b907=""
   >
     <div
       class="t-color-picker__body t-color-picker__body--multiple"
@@ -1012,16 +1012,16 @@ exports[`ColorPicker > ColorPicker mobileVue demo works fine 1`] = `
       
       <div
         class="format-line"
-        data-v-eee8fcd5=""
+        data-v-13d9b907=""
       >
         
         <div
           class="format-item active"
-          data-v-eee8fcd5=""
+          data-v-13d9b907=""
         >
           <svg
             class="t-icon t-icon-check"
-            data-v-eee8fcd5=""
+            data-v-13d9b907=""
             style="position: absolute; left: 2.5px; top: 2.1px; z-index: 1; color: rgb(255, 255, 255);"
           >
             <use
@@ -1032,14 +1032,14 @@ exports[`ColorPicker > ColorPicker mobileVue demo works fine 1`] = `
         </div>
         <div
           class="format-item"
-          data-v-eee8fcd5=""
+          data-v-13d9b907=""
         >
           <!--v-if-->
            HEX
         </div>
         <div
           class="format-item"
-          data-v-eee8fcd5=""
+          data-v-13d9b907=""
         >
           <!--v-if-->
            RGB
@@ -1048,26 +1048,26 @@ exports[`ColorPicker > ColorPicker mobileVue demo works fine 1`] = `
       </div>
       <div
         class="format-line"
-        data-v-eee8fcd5=""
+        data-v-13d9b907=""
       >
         
         <div
           class="format-item"
-          data-v-eee8fcd5=""
+          data-v-13d9b907=""
         >
           <!--v-if-->
            HSL
         </div>
         <div
           class="format-item"
-          data-v-eee8fcd5=""
+          data-v-13d9b907=""
         >
           <!--v-if-->
            HSV
         </div>
         <div
           class="format-item"
-          data-v-eee8fcd5=""
+          data-v-13d9b907=""
         >
           <!--v-if-->
            CMYK
@@ -1077,7 +1077,7 @@ exports[`ColorPicker > ColorPicker mobileVue demo works fine 1`] = `
       
       <div
         class="t-color-picker__panel"
-        data-v-eee8fcd5=""
+        data-v-13d9b907=""
       >
         <div
           class="t-color-picker__body t-color-picker__body--multiple"

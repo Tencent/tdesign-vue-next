@@ -8,9 +8,7 @@ function resolveCwd(...args) {
   return path.join(...args);
 }
 
-const pkg = require(resolveCwd('package.json'));
-
-const framework = pkg.name;
+const framework = 'tdesign-mobile-vue';
 
 const fixedDateComponentList = ['config-provider', 'time-picker', 'date-picker', 'table', 'form', 'calendar']; // 需要在测试阶段固定日期的组件，table中因为有filter例子 渲染datepicker需要固定
 
@@ -27,8 +25,8 @@ const CONFIG = {
     defaultTemplate: "import { mount } from '@vue/test-utils';",
   },
   'tdesign-mobile-vue': {
-    sourcePath: path.resolve(__dirname, resolveCwd('src')),
-    targetPath: path.resolve(__dirname, resolveCwd(`src`)),
+    sourcePath: path.resolve(__dirname, resolveCwd('../../mobile-components')),
+    targetPath: path.resolve(__dirname, resolveCwd('../../mobile-components')),
     defaultTemplate: "import { mount } from '@vue/test-utils';",
   },
 };

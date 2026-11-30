@@ -6,7 +6,7 @@ interface DocType {
 }
 
 export function sortDocs(docs: DocType[]): DocType[] {
-  let innerDocs: DocType[] = [];
+  const innerDocs: DocType[] = [];
   docs.forEach((item: DocType) => {
     let { children } = item;
     if (item.type === 'component') {
@@ -26,7 +26,7 @@ export function sortDocs(docs: DocType[]): DocType[] {
   return innerDocs;
 }
 
-function compareVersion(version1, version2) {
+function compareVersion(version1: string, version2: string) {
   const v1 = version1.split('.');
   const v2 = version2.split('.');
   const len = Math.max(v1.length, v2.length);
@@ -53,11 +53,11 @@ function compareVersion(version1, version2) {
   return 0;
 }
 
-function filterStableVersions(versionList) {
-  return versionList.filter((version) => !version.includes('-'));
+function filterStableVersions(versionList: string[]) {
+  return versionList.filter((version: string) => !version.includes('-'));
 }
 
 // 过滤小版本 + 版本号排序
-export function filterVersions(versions) {
+export function filterVersions(versions: string[]) {
   return filterStableVersions(versions).sort(compareVersion);
 }

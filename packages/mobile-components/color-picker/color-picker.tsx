@@ -297,7 +297,11 @@ export default defineComponent({
                   <div class={`${colorPickerClass.value}__format-inputs`}>
                     {formatList.value[1].map((formatItem, formatIndex) => (
                       <div
-                        class={`${colorPickerClass.value}__format-input ${colorPickerClass.value}__format-input--${formatIndex === formatList.value[1].length - 1 && formatList.value[1].length === 2 ? 'fixed' : 'base'}`}
+                        class={`${colorPickerClass.value}__format-input ${colorPickerClass.value}__format-input--${
+                          formatIndex === formatList.value[1].length - 1 && formatList.value[1].length === 2
+                            ? 'fixed'
+                            : 'base'
+                        }`}
                         key={formatIndex}
                       >
                         {formatItem}

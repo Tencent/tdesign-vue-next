@@ -2,16 +2,30 @@ import { execSync } from 'child_process';
 import { join } from 'path';
 import { rmSync, writeFileSync, readFileSync, existsSync } from 'fs';
 
-// 常量定义
-const PROJECT_NAME = 'tdesign-vue-next-demo';
+// 通过环境变量 TARGET 指定目标包：vue-next | mobile-vue
+const TARGET = process.env.TARGET || 'vue-next';
+
+// 各目标包的模板配置
+const TARGETS = {
+  'vue-next': {
+    projectName: 'tdesign-vue-next-demo',
+    packageName: 'tdesign-vue-next',
+  },
+  'mobile-vue': {
+    projectName: 'tdesign-mobile-vue-demo',
+    packageName: 'tdesign-mobile-vue',
+  },
+};
+
+const { projectName, packageName } = TARGETS[TARGET] ?? TARGETS['vue-next'];
 
 // 文件模板
 const TEMPLATES = {
   MAIN_TS: `
 import { createApp } from 'vue';
-import TDesign from 'tdesign-vue-next';
+import TDesign from '${packageName}';
 import App from './App.vue';
-import 'tdesign-vue-next/es/style/index.css';
+import '${packageName}/es/style/index.css';
 
 const app = createApp(App);
 app.use(TDesign).mount('#app');
@@ -25,7 +39,7 @@ app.use(TDesign).mount('#app');
 </template>
 
 <script setup lang="ts">
-import zh_CN from 'tdesign-vue-next/es/locale/zh_CN';
+import zh_CN from '${packageName}/es/locale/zh_CN';
 import Demo from "./Demo.vue";
 </script>
 
@@ -66,7 +80,7 @@ function buildExample(projectName, extraDeps = {}) {
   const pkg = JSON.parse(readFileSync(paths.packageJson, 'utf8'));
   pkg.dependencies = {
     ...pkg.dependencies,
-    'tdesign-vue-next': 'latest',
+    [packageName]: 'latest',
     'tdesign-icons-vue-next': 'latest',
     ...extraDeps,
   };
@@ -86,7 +100,7 @@ function buildExample(projectName, extraDeps = {}) {
 }
 
 try {
-  buildExample(PROJECT_NAME, {
+  buildExample(projectName, {
     '@vitejs/plugin-vue-jsx': 'latest',
   });
 } catch (error) {

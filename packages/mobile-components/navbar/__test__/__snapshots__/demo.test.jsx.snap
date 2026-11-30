@@ -7,7 +7,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
   
   <div
     class="t-navbar t-navbar--visible-animation"
-    data-v-fcc0cda1=""
+    data-v-99b0b6a3=""
     style="z-index: 1;"
   >
     <!---->
@@ -54,7 +54,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
   </div>
   <div
     class="t-navbar t-navbar--visible-animation"
-    data-v-fcc0cda1=""
+    data-v-99b0b6a3=""
     style="z-index: 1;"
   >
     <!---->
@@ -87,7 +87,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-close"
-          data-v-fcc0cda1=""
+          data-v-99b0b6a3=""
           style="font-size: 24px;"
         >
           <use
@@ -112,7 +112,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-ellipsis"
-          data-v-fcc0cda1=""
+          data-v-99b0b6a3=""
           style="font-size: 24px;"
         >
           <use
@@ -125,7 +125,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
   </div>
   <div
     class="t-navbar t-navbar--visible-animation"
-    data-v-fcc0cda1=""
+    data-v-99b0b6a3=""
     style="z-index: 1;"
   >
     <!---->
@@ -173,7 +173,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-home"
-          data-v-fcc0cda1=""
+          data-v-99b0b6a3=""
           style="font-size: 24px;"
         >
           <use
@@ -182,7 +182,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
         </svg>
         <svg
           class="t-icon t-icon-ellipsis"
-          data-v-fcc0cda1=""
+          data-v-99b0b6a3=""
           style="font-size: 24px;"
         >
           <use
@@ -200,7 +200,7 @@ exports[`Navbar > Navbar baseVue demo works fine 1`] = `
 exports[`Navbar > Navbar customColorVue demo works fine 1`] = `
 <div
   class="t-navbar t-navbar--visible-animation custom-navbar"
-  data-v-3ef3b10f=""
+  data-v-a4089a34=""
   style="z-index: 1;"
 >
   <!---->
@@ -248,7 +248,7 @@ exports[`Navbar > Navbar customColorVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-ellipsis"
-        data-v-3ef3b10f=""
+        data-v-a4089a34=""
         style="font-size: 24px;"
       >
         <use
@@ -264,7 +264,7 @@ exports[`Navbar > Navbar customColorVue demo works fine 1`] = `
 exports[`Navbar > Navbar imgVue demo works fine 1`] = `
 <div
   class="t-navbar t-navbar--visible-animation"
-  data-v-ed0b13d1=""
+  data-v-9d9e5b7b=""
   style="z-index: 1;"
 >
   <!---->
@@ -278,7 +278,7 @@ exports[`Navbar > Navbar imgVue demo works fine 1`] = `
       
       <div
         class="t-image t-image--square logo"
-        data-v-ed0b13d1=""
+        data-v-9d9e5b7b=""
       >
         <div
           class="t-image__mask"
@@ -330,7 +330,7 @@ exports[`Navbar > Navbar imgVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-home"
-        data-v-ed0b13d1=""
+        data-v-9d9e5b7b=""
         style="font-size: 24px;"
       >
         <use
@@ -339,7 +339,7 @@ exports[`Navbar > Navbar imgVue demo works fine 1`] = `
       </svg>
       <svg
         class="t-icon t-icon-ellipsis"
-        data-v-ed0b13d1=""
+        data-v-9d9e5b7b=""
         style="font-size: 24px;"
       >
         <use
@@ -359,7 +359,7 @@ exports[`Navbar > Navbar leftTitleVue demo works fine 1`] = `
   
   <div
     class="t-navbar t-navbar--visible-animation"
-    data-v-593dba5f=""
+    data-v-0b4932a3=""
     style="z-index: 1;"
   >
     <!---->
@@ -407,7 +407,7 @@ exports[`Navbar > Navbar leftTitleVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-ellipsis"
-          data-v-593dba5f=""
+          data-v-0b4932a3=""
           style="font-size: 24px;"
         >
           <use
@@ -420,7 +420,7 @@ exports[`Navbar > Navbar leftTitleVue demo works fine 1`] = `
   </div>
   <div
     class="t-navbar t-navbar--visible-animation"
-    data-v-593dba5f=""
+    data-v-0b4932a3=""
     style="z-index: 1;"
   >
     <!---->
@@ -453,7 +453,7 @@ exports[`Navbar > Navbar leftTitleVue demo works fine 1`] = `
         
         <span
           class="custom-title"
-          data-v-593dba5f=""
+          data-v-0b4932a3=""
         >
           标题左对齐
         </span>
@@ -467,7 +467,7 @@ exports[`Navbar > Navbar leftTitleVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-home"
-          data-v-593dba5f=""
+          data-v-0b4932a3=""
           style="font-size: 24px;"
         >
           <use
@@ -476,7 +476,7 @@ exports[`Navbar > Navbar leftTitleVue demo works fine 1`] = `
         </svg>
         <svg
           class="t-icon t-icon-ellipsis"
-          data-v-593dba5f=""
+          data-v-0b4932a3=""
           style="font-size: 24px;"
         >
           <use
@@ -494,23 +494,23 @@ exports[`Navbar > Navbar leftTitleVue demo works fine 1`] = `
 exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-0270c729=""
+  data-v-5f3cb65f=""
 >
   <h1
     class="title"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     NavBar 导航栏
   </h1>
   <p
     class="summary"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     用于不同页面之间切换或者跳转，位于内容区的上方，系统状态栏的下方。
   </p>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -533,7 +533,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-fcc0cda1=""
+        data-v-99b0b6a3=""
         style="z-index: 1;"
       >
         <!---->
@@ -580,7 +580,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-fcc0cda1=""
+        data-v-99b0b6a3=""
         style="z-index: 1;"
       >
         <!---->
@@ -613,7 +613,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-close"
-              data-v-fcc0cda1=""
+              data-v-99b0b6a3=""
               style="font-size: 24px;"
             >
               <use
@@ -638,7 +638,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-fcc0cda1=""
+              data-v-99b0b6a3=""
               style="font-size: 24px;"
             >
               <use
@@ -651,7 +651,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-fcc0cda1=""
+        data-v-99b0b6a3=""
         style="z-index: 1;"
       >
         <!---->
@@ -699,7 +699,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-home"
-              data-v-fcc0cda1=""
+              data-v-99b0b6a3=""
               style="font-size: 24px;"
             >
               <use
@@ -708,7 +708,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             </svg>
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-fcc0cda1=""
+              data-v-99b0b6a3=""
               style="font-size: 24px;"
             >
               <use
@@ -725,7 +725,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -743,8 +743,8 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-0270c729=""
-        data-v-614a1e54=""
+        data-v-3a5f5e20=""
+        data-v-5f3cb65f=""
         style="z-index: 1;"
       >
         <!---->
@@ -758,7 +758,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <div
               class="navbar-search"
-              data-v-614a1e54=""
+              data-v-3a5f5e20=""
             >
               <div
                 class="t-search"
@@ -883,7 +883,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-home"
-              data-v-614a1e54=""
+              data-v-3a5f5e20=""
               style="font-size: 24px;"
             >
               <use
@@ -892,7 +892,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             </svg>
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-614a1e54=""
+              data-v-3a5f5e20=""
               style="font-size: 24px;"
             >
               <use
@@ -908,7 +908,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -926,8 +926,8 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-0270c729=""
-        data-v-ed0b13d1=""
+        data-v-5f3cb65f=""
+        data-v-9d9e5b7b=""
         style="z-index: 1;"
       >
         <!---->
@@ -941,7 +941,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <div
               class="t-image t-image--square logo"
-              data-v-ed0b13d1=""
+              data-v-9d9e5b7b=""
             >
               <div
                 class="t-image__mask"
@@ -993,7 +993,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-home"
-              data-v-ed0b13d1=""
+              data-v-9d9e5b7b=""
               style="font-size: 24px;"
             >
               <use
@@ -1002,7 +1002,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             </svg>
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-ed0b13d1=""
+              data-v-9d9e5b7b=""
               style="font-size: 24px;"
             >
               <use
@@ -1018,7 +1018,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1041,7 +1041,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-593dba5f=""
+        data-v-0b4932a3=""
         style="z-index: 1;"
       >
         <!---->
@@ -1089,7 +1089,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-593dba5f=""
+              data-v-0b4932a3=""
               style="font-size: 24px;"
             >
               <use
@@ -1102,7 +1102,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-593dba5f=""
+        data-v-0b4932a3=""
         style="z-index: 1;"
       >
         <!---->
@@ -1135,7 +1135,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <span
               class="custom-title"
-              data-v-593dba5f=""
+              data-v-0b4932a3=""
             >
               标题左对齐
             </span>
@@ -1149,7 +1149,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-home"
-              data-v-593dba5f=""
+              data-v-0b4932a3=""
               style="font-size: 24px;"
             >
               <use
@@ -1158,7 +1158,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             </svg>
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-593dba5f=""
+              data-v-0b4932a3=""
               style="font-size: 24px;"
             >
               <use
@@ -1175,7 +1175,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1194,7 +1194,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       
       <div
         class="t-navbar t-navbar--visible-animation"
-        data-v-f6e31b98=""
+        data-v-d42b7392=""
         style="z-index: 1;"
       >
         <!---->
@@ -1242,7 +1242,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-f6e31b98=""
+              data-v-d42b7392=""
               style="font-size: 24px;"
             >
               <use
@@ -1255,7 +1255,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       </div>
       <div
         class="t-navbar t-navbar--visible-animation custom-navbar"
-        data-v-f6e31b98=""
+        data-v-d42b7392=""
         style="z-index: 1;"
       >
         <!---->
@@ -1295,7 +1295,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-home"
-              data-v-f6e31b98=""
+              data-v-d42b7392=""
               style="font-size: 24px;"
             >
               <use
@@ -1304,7 +1304,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             </svg>
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-f6e31b98=""
+              data-v-d42b7392=""
               style="font-size: 24px;"
             >
               <use
@@ -1317,7 +1317,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       </div>
       <div
         class="header-title"
-        data-v-f6e31b98=""
+        data-v-d42b7392=""
       >
         大尺寸标题
       </div>
@@ -1327,7 +1327,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-0270c729=""
+    data-v-5f3cb65f=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -1345,8 +1345,8 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
       
       <div
         class="t-navbar t-navbar--visible-animation custom-navbar"
-        data-v-0270c729=""
-        data-v-3ef3b10f=""
+        data-v-5f3cb65f=""
+        data-v-a4089a34=""
         style="z-index: 1;"
       >
         <!---->
@@ -1394,7 +1394,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
             
             <svg
               class="t-icon t-icon-ellipsis"
-              data-v-3ef3b10f=""
+              data-v-a4089a34=""
               style="font-size: 24px;"
             >
               <use
@@ -1414,7 +1414,7 @@ exports[`Navbar > Navbar mobileVue demo works fine 1`] = `
 exports[`Navbar > Navbar searchVue demo works fine 1`] = `
 <div
   class="t-navbar t-navbar--visible-animation"
-  data-v-614a1e54=""
+  data-v-3a5f5e20=""
   style="z-index: 1;"
 >
   <!---->
@@ -1428,7 +1428,7 @@ exports[`Navbar > Navbar searchVue demo works fine 1`] = `
       
       <div
         class="navbar-search"
-        data-v-614a1e54=""
+        data-v-3a5f5e20=""
       >
         <div
           class="t-search"
@@ -1553,7 +1553,7 @@ exports[`Navbar > Navbar searchVue demo works fine 1`] = `
       
       <svg
         class="t-icon t-icon-home"
-        data-v-614a1e54=""
+        data-v-3a5f5e20=""
         style="font-size: 24px;"
       >
         <use
@@ -1562,7 +1562,7 @@ exports[`Navbar > Navbar searchVue demo works fine 1`] = `
       </svg>
       <svg
         class="t-icon t-icon-ellipsis"
-        data-v-614a1e54=""
+        data-v-3a5f5e20=""
         style="font-size: 24px;"
       >
         <use
@@ -1582,7 +1582,7 @@ exports[`Navbar > Navbar sizeVue demo works fine 1`] = `
   
   <div
     class="t-navbar t-navbar--visible-animation"
-    data-v-f6e31b98=""
+    data-v-d42b7392=""
     style="z-index: 1;"
   >
     <!---->
@@ -1630,7 +1630,7 @@ exports[`Navbar > Navbar sizeVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-ellipsis"
-          data-v-f6e31b98=""
+          data-v-d42b7392=""
           style="font-size: 24px;"
         >
           <use
@@ -1643,7 +1643,7 @@ exports[`Navbar > Navbar sizeVue demo works fine 1`] = `
   </div>
   <div
     class="t-navbar t-navbar--visible-animation custom-navbar"
-    data-v-f6e31b98=""
+    data-v-d42b7392=""
     style="z-index: 1;"
   >
     <!---->
@@ -1683,7 +1683,7 @@ exports[`Navbar > Navbar sizeVue demo works fine 1`] = `
         
         <svg
           class="t-icon t-icon-home"
-          data-v-f6e31b98=""
+          data-v-d42b7392=""
           style="font-size: 24px;"
         >
           <use
@@ -1692,7 +1692,7 @@ exports[`Navbar > Navbar sizeVue demo works fine 1`] = `
         </svg>
         <svg
           class="t-icon t-icon-ellipsis"
-          data-v-f6e31b98=""
+          data-v-d42b7392=""
           style="font-size: 24px;"
         >
           <use
@@ -1705,7 +1705,7 @@ exports[`Navbar > Navbar sizeVue demo works fine 1`] = `
   </div>
   <div
     class="header-title"
-    data-v-f6e31b98=""
+    data-v-d42b7392=""
   >
     大尺寸标题
   </div>

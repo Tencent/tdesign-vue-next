@@ -59,5 +59,5 @@ export const normalizeDefaultValue = (
   if (range) {
     return Array.isArray(defaultValue) ? defaultValue : [min, max];
   }
-  return Array.isArray(defaultValue) ? min : (defaultValue ?? min);
+  return Array.isArray(defaultValue) ? min : defaultValue ?? min;
 };

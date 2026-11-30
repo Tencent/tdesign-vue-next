@@ -3,7 +3,7 @@
 exports[`Sticky > Sticky baseVue demo works fine 1`] = `
 <div
   class="t-sticky"
-  data-v-1c640d71=""
+  data-v-17382870=""
   style="height: 0px;"
 >
   <div
@@ -13,7 +13,7 @@ exports[`Sticky > Sticky baseVue demo works fine 1`] = `
     
     <button
       class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle common-button"
-      data-v-1c640d71=""
+      data-v-17382870=""
       tabindex="0"
       type="button"
     >
@@ -35,11 +35,11 @@ exports[`Sticky > Sticky baseVue demo works fine 1`] = `
 exports[`Sticky > Sticky containerVue demo works fine 1`] = `
 <div
   class="sticky-demo"
-  data-v-e0d52be3=""
+  data-v-9849e962=""
 >
   <div
     class="t-sticky"
-    data-v-e0d52be3=""
+    data-v-9849e962=""
     style="height: 0px;"
   >
     <div
@@ -49,7 +49,7 @@ exports[`Sticky > Sticky containerVue demo works fine 1`] = `
       
       <button
         class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle common-button green-button"
-        data-v-e0d52be3=""
+        data-v-9849e962=""
         tabindex="0"
         type="button"
       >
@@ -72,23 +72,23 @@ exports[`Sticky > Sticky containerVue demo works fine 1`] = `
 exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo sticky-demo-container"
-  data-v-8783f7c8=""
+  data-v-575e2f07=""
 >
   <h1
     class="title"
-    data-v-8783f7c8=""
+    data-v-575e2f07=""
   >
     Sticky 吸顶容器
   </h1>
   <p
     class="summary"
-    data-v-8783f7c8=""
+    data-v-575e2f07=""
   >
     用于常驻页面顶部的信息、操作展示。
   </p>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-8783f7c8=""
+    data-v-575e2f07=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -106,8 +106,8 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
       
       <div
         class="t-sticky"
-        data-v-1c640d71=""
-        data-v-8783f7c8=""
+        data-v-17382870=""
+        data-v-575e2f07=""
         style="height: 0px;"
       >
         <div
@@ -117,7 +117,7 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
           
           <button
             class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle common-button"
-            data-v-1c640d71=""
+            data-v-17382870=""
             tabindex="0"
             type="button"
           >
@@ -139,7 +139,7 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-8783f7c8=""
+    data-v-575e2f07=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -157,8 +157,8 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
       
       <div
         class="t-sticky"
-        data-v-8783f7c8=""
-        data-v-dc78acf3=""
+        data-v-575e2f07=""
+        data-v-f345f6ee=""
         style="height: 0px;"
       >
         <div
@@ -168,7 +168,7 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
           
           <button
             class="t-button t-button--size-large t-button--base t-button--danger t-button--rectangle common-button"
-            data-v-dc78acf3=""
+            data-v-f345f6ee=""
             tabindex="0"
             type="button"
           >
@@ -190,7 +190,7 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-8783f7c8=""
+    data-v-575e2f07=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -208,12 +208,12 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
       
       <div
         class="sticky-demo"
-        data-v-8783f7c8=""
-        data-v-e0d52be3=""
+        data-v-575e2f07=""
+        data-v-9849e962=""
       >
         <div
           class="t-sticky"
-          data-v-e0d52be3=""
+          data-v-9849e962=""
           style="height: 0px;"
         >
           <div
@@ -223,7 +223,7 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
             
             <button
               class="t-button t-button--size-large t-button--base t-button--default t-button--rectangle common-button green-button"
-              data-v-e0d52be3=""
+              data-v-9849e962=""
               tabindex="0"
               type="button"
             >
@@ -250,7 +250,7 @@ exports[`Sticky > Sticky mobileVue demo works fine 1`] = `
 exports[`Sticky > Sticky offsetVue demo works fine 1`] = `
 <div
   class="t-sticky"
-  data-v-dc78acf3=""
+  data-v-f345f6ee=""
   style="height: 0px;"
 >
   <div
@@ -260,7 +260,7 @@ exports[`Sticky > Sticky offsetVue demo works fine 1`] = `
     
     <button
       class="t-button t-button--size-large t-button--base t-button--danger t-button--rectangle common-button"
-      data-v-dc78acf3=""
+      data-v-f345f6ee=""
       tabindex="0"
       type="button"
     >

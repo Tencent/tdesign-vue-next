@@ -254,7 +254,7 @@ exports[`Cascader > Cascader checkStrictlyVue demo works fine 1`] = `
   
   <div
     class="t-cell"
-    data-v-089206a7=""
+    data-v-6bbd5bb1=""
   >
     <div
       class="t-cell__left"
@@ -335,7 +335,7 @@ exports[`Cascader > Cascader checkStrictlyVue demo works fine 1`] = `
         
         <span
           class="confirm-btn"
-          data-v-089206a7=""
+          data-v-6bbd5bb1=""
         >
           确定
         </span>
@@ -2484,7 +2484,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       
       <div
         class="t-cell"
-        data-v-089206a7=""
+        data-v-6bbd5bb1=""
       >
         <div
           class="t-cell__left"
@@ -2565,7 +2565,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
             
             <span
               class="confirm-btn"
-              data-v-089206a7=""
+              data-v-6bbd5bb1=""
             >
               确定
             </span>

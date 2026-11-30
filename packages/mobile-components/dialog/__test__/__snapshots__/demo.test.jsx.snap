@@ -525,7 +525,7 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
   
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
     tabindex="0"
     type="button"
   >
@@ -559,7 +559,7 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
       
       <div
         class="t-image t-image--square"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       >
         <div
           class="t-image__mask"
@@ -660,11 +660,11 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
   <!--teleport end-->
   <div
     class="btn-gap"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
   />
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
     tabindex="0"
     type="button"
   >
@@ -698,7 +698,7 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
       
       <div
         class="t-image t-image--square"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       >
         <div
           class="t-image__mask"
@@ -795,11 +795,11 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
   <!--teleport end-->
   <div
     class="btn-gap"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
   />
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
     tabindex="0"
     type="button"
   >
@@ -833,7 +833,7 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
       
       <div
         class="t-image t-image--square"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       >
         <div
           class="t-image__mask"
@@ -926,11 +926,11 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
   <!--teleport end-->
   <div
     class="btn-gap"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
   />
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
     tabindex="0"
     type="button"
   >
@@ -964,7 +964,7 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
       
       <div
         class="t-image t-image--square"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       >
         <div
           class="t-image__mask"
@@ -1053,11 +1053,11 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
   <!--teleport end-->
   <div
     class="btn-gap"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
   />
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
     tabindex="0"
     type="button"
   >
@@ -1111,7 +1111,7 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
       
       <div
         class="t-image t-image--square image"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       >
         <div
           class="t-image__mask"
@@ -1192,11 +1192,11 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
   <!--teleport end-->
   <div
     class="btn-gap"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
   />
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-11e94e26=""
+    data-v-3f18837e=""
     tabindex="0"
     type="button"
   >
@@ -1242,7 +1242,7 @@ exports[`Dialog > Dialog imageDialogVue demo works fine 1`] = `
       
       <div
         class="t-image t-image--square image"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       >
         <div
           class="t-image__mask"
@@ -1332,7 +1332,7 @@ exports[`Dialog > Dialog inputVue demo works fine 1`] = `
   
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-5e3ce9ff=""
+    data-v-fd4d01ef=""
     tabindex="0"
     type="button"
   >
@@ -1382,7 +1382,7 @@ exports[`Dialog > Dialog inputVue demo works fine 1`] = `
             
             <div
               class="t-input t-input--layout-horizontal t-input--border"
-              data-v-5e3ce9ff=""
+              data-v-fd4d01ef=""
             >
               <div
                 class="t-input__wrap--prefix"
@@ -1460,11 +1460,11 @@ exports[`Dialog > Dialog inputVue demo works fine 1`] = `
   <!--teleport end-->
   <div
     class="btn-gap"
-    data-v-5e3ce9ff=""
+    data-v-fd4d01ef=""
   />
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-5e3ce9ff=""
+    data-v-fd4d01ef=""
     tabindex="0"
     type="button"
   >
@@ -1513,13 +1513,13 @@ exports[`Dialog > Dialog inputVue demo works fine 1`] = `
           >
             
             <p
-              data-v-5e3ce9ff=""
+              data-v-fd4d01ef=""
             >
               告知当前状态、信息和解决方法等，描述文案尽可能控制在三行内
             </p>
             <div
               class="t-input t-input--layout-horizontal t-input--border dialog-desc__input"
-              data-v-5e3ce9ff=""
+              data-v-fd4d01ef=""
             >
               <div
                 class="t-input__wrap--prefix"
@@ -2181,7 +2181,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-5e3ce9ff=""
+        data-v-fd4d01ef=""
         tabindex="0"
         type="button"
       >
@@ -2231,7 +2231,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
                 
                 <div
                   class="t-input t-input--layout-horizontal t-input--border"
-                  data-v-5e3ce9ff=""
+                  data-v-fd4d01ef=""
                 >
                   <div
                     class="t-input__wrap--prefix"
@@ -2309,11 +2309,11 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <div
         class="btn-gap"
-        data-v-5e3ce9ff=""
+        data-v-fd4d01ef=""
       />
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-5e3ce9ff=""
+        data-v-fd4d01ef=""
         tabindex="0"
         type="button"
       >
@@ -2362,13 +2362,13 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
               >
                 
                 <p
-                  data-v-5e3ce9ff=""
+                  data-v-fd4d01ef=""
                 >
                   告知当前状态、信息和解决方法等，描述文案尽可能控制在三行内
                 </p>
                 <div
                   class="t-input t-input--layout-horizontal t-input--border dialog-desc__input"
-                  data-v-5e3ce9ff=""
+                  data-v-fd4d01ef=""
                 >
                   <div
                     class="t-input__wrap--prefix"
@@ -2468,7 +2468,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
         tabindex="0"
         type="button"
       >
@@ -2502,7 +2502,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
           
           <div
             class="t-image t-image--square"
-            data-v-11e94e26=""
+            data-v-3f18837e=""
           >
             <div
               class="t-image__mask"
@@ -2603,11 +2603,11 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <div
         class="btn-gap"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       />
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
         tabindex="0"
         type="button"
       >
@@ -2641,7 +2641,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
           
           <div
             class="t-image t-image--square"
-            data-v-11e94e26=""
+            data-v-3f18837e=""
           >
             <div
               class="t-image__mask"
@@ -2738,11 +2738,11 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <div
         class="btn-gap"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       />
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
         tabindex="0"
         type="button"
       >
@@ -2776,7 +2776,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
           
           <div
             class="t-image t-image--square"
-            data-v-11e94e26=""
+            data-v-3f18837e=""
           >
             <div
               class="t-image__mask"
@@ -2869,11 +2869,11 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <div
         class="btn-gap"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       />
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
         tabindex="0"
         type="button"
       >
@@ -2907,7 +2907,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
           
           <div
             class="t-image t-image--square"
-            data-v-11e94e26=""
+            data-v-3f18837e=""
           >
             <div
               class="t-image__mask"
@@ -2996,11 +2996,11 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <div
         class="btn-gap"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       />
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
         tabindex="0"
         type="button"
       >
@@ -3054,7 +3054,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
           
           <div
             class="t-image t-image--square image"
-            data-v-11e94e26=""
+            data-v-3f18837e=""
           >
             <div
               class="t-image__mask"
@@ -3135,11 +3135,11 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
       <!--teleport end-->
       <div
         class="btn-gap"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
       />
       <button
         class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-        data-v-11e94e26=""
+        data-v-3f18837e=""
         tabindex="0"
         type="button"
       >
@@ -3185,7 +3185,7 @@ exports[`Dialog > Dialog mobileVue demo works fine 1`] = `
           
           <div
             class="t-image t-image--square image"
-            data-v-11e94e26=""
+            data-v-3f18837e=""
           >
             <div
               class="t-image__mask"

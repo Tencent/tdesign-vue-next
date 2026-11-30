@@ -3,11 +3,11 @@
 exports[`Loading > Loading attachVue demo works fine 1`] = `
 <div
   class="loading-demo"
-  data-v-322a8e53=""
+  data-v-ad6f47cc=""
 >
   <div
     class="loading-attach-demo__title"
-    data-v-322a8e53=""
+    data-v-ad6f47cc=""
     id="alice"
   >
     Hello, I'm Alice. I'm going to be a front-end developer.
@@ -15,7 +15,7 @@ exports[`Loading > Loading attachVue demo works fine 1`] = `
   <!---->
   <div
     class="t-switch t-switch--small"
-    data-v-322a8e53=""
+    data-v-ad6f47cc=""
   >
     <div
       class="t-switch__dot t-switch__dot--small"
@@ -37,7 +37,7 @@ exports[`Loading > Loading baseVue demo works fine 1`] = `
   
   <div
     class="t-loading"
-    data-v-ed539936=""
+    data-v-10c58266=""
     style="font-size: 20px;"
   >
     <svg
@@ -65,7 +65,7 @@ exports[`Loading > Loading baseVue demo works fine 1`] = `
   </div>
   <div
     class="t-loading"
-    data-v-ed539936=""
+    data-v-10c58266=""
     style="font-size: 20px;"
   >
     <span
@@ -116,7 +116,7 @@ exports[`Loading > Loading baseVue demo works fine 1`] = `
   </div>
   <div
     class="t-loading"
-    data-v-ed539936=""
+    data-v-10c58266=""
     style="font-size: 40px;"
   >
     <div
@@ -152,11 +152,11 @@ exports[`Loading > Loading delayVue demo works fine 1`] = `
   
   <div
     class="switch-wrap"
-    data-v-c584110f=""
+    data-v-63aab7b3=""
   >
     <div
       class="t-switch t-switch--medium"
-      data-v-c584110f=""
+      data-v-63aab7b3=""
     >
       <div
         class="t-switch__dot t-switch__dot--medium t-switch__dot--plain"
@@ -169,14 +169,14 @@ exports[`Loading > Loading delayVue demo works fine 1`] = `
       </div>
     </div>
     <div
-      data-v-c584110f=""
+      data-v-63aab7b3=""
     >
       请求结束，隐藏loading
     </div>
   </div>
   <div
     class="t-loading"
-    data-v-c584110f=""
+    data-v-63aab7b3=""
     style="font-size: 20px;"
   >
     <!---->
@@ -190,16 +190,16 @@ exports[`Loading > Loading delayVue demo works fine 1`] = `
 exports[`Loading > Loading fullscreenVue demo works fine 1`] = `
 <div
   class="loading-demo"
-  data-v-f91db58e=""
+  data-v-d51c13a0=""
 >
   <!---->
   <div
-    data-v-f91db58e=""
+    data-v-d51c13a0=""
   >
      全局加载开关（开启加载1秒后自动归位）： 
     <div
       class="t-switch t-switch--small"
-      data-v-f91db58e=""
+      data-v-d51c13a0=""
     >
       <div
         class="t-switch__dot t-switch__dot--small t-switch__dot--plain"
@@ -222,7 +222,7 @@ exports[`Loading > Loading horzVue demo works fine 1`] = `
   
   <div
     class="t-loading"
-    data-v-9d98c19e=""
+    data-v-4c9f16a4=""
     style="font-size: 20px;"
   >
     <svg
@@ -254,7 +254,7 @@ exports[`Loading > Loading horzVue demo works fine 1`] = `
   </div>
   <div
     class="t-loading"
-    data-v-9d98c19e=""
+    data-v-4c9f16a4=""
     style="font-size: 20px;"
   >
     <span
@@ -314,23 +314,23 @@ exports[`Loading > Loading horzVue demo works fine 1`] = `
 exports[`Loading > Loading mobileVue demo works fine 1`] = `
 <div
   class="tdesign-mobile-demo"
-  data-v-e4d4f46b=""
+  data-v-aa228a14=""
 >
   <h1
     class="title"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     Loading 加载
   </h1>
   <p
     class="summary"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     用于表示页面或操作的加载状态，给予用户反馈的同时减缓等待的焦虑感，由一个或一组反馈动效组成。
   </p>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -352,12 +352,12 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       
       <div
         class="loading-demo--flex"
-        data-v-e4d4f46b=""
+        data-v-aa228a14=""
       >
         
         <div
           class="t-loading"
-          data-v-ed539936=""
+          data-v-10c58266=""
           style="font-size: 20px;"
         >
           <svg
@@ -385,7 +385,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-loading"
-          data-v-ed539936=""
+          data-v-10c58266=""
           style="font-size: 20px;"
         >
           <span
@@ -436,7 +436,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-loading"
-          data-v-ed539936=""
+          data-v-10c58266=""
           style="font-size: 40px;"
         >
           <div
@@ -468,7 +468,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -486,12 +486,12 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       
       <div
         class="loading-demo--flex"
-        data-v-e4d4f46b=""
+        data-v-aa228a14=""
       >
         
         <div
           class="t-loading"
-          data-v-9d98c19e=""
+          data-v-4c9f16a4=""
           style="font-size: 20px;"
         >
           <svg
@@ -523,7 +523,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
         </div>
         <div
           class="t-loading"
-          data-v-9d98c19e=""
+          data-v-4c9f16a4=""
           style="font-size: 20px;"
         >
           <span
@@ -583,7 +583,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -601,16 +601,16 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       
       <div
         class="loading-demo--flex"
-        data-v-e4d4f46b=""
+        data-v-aa228a14=""
       >
         <div
           class="container"
-          data-v-a2ea6ccb=""
-          data-v-e4d4f46b=""
+          data-v-2864d751=""
+          data-v-aa228a14=""
         >
           <div
             class="t-loading t-loading--vertical"
-            data-v-a2ea6ccb=""
+            data-v-2864d751=""
             style="font-size: 20px;"
           >
             <svg
@@ -642,7 +642,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
           </div>
           <div
             class="t-loading t-loading--vertical"
-            data-v-a2ea6ccb=""
+            data-v-2864d751=""
             style="font-size: 20px;"
           >
             <span
@@ -702,7 +702,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -720,11 +720,11 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       
       <div
         class="loading-demo--flex"
-        data-v-e4d4f46b=""
+        data-v-aa228a14=""
       >
         <div
           class="t-loading"
-          data-v-e4d4f46b=""
+          data-v-aa228a14=""
           style="font-size: 20px;"
         >
           <!---->
@@ -741,7 +741,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -760,17 +760,17 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       
       <div
         class="loading-demo"
-        data-v-8b49e899=""
+        data-v-7f9d54ea=""
       >
         <div
           class="loading-demo__summary mb-16"
-          data-v-8b49e899=""
+          data-v-7f9d54ea=""
         >
           大尺寸
         </div>
         <div
           class="t-loading"
-          data-v-8b49e899=""
+          data-v-7f9d54ea=""
           style="font-size: 26px;"
         >
           <svg
@@ -803,17 +803,17 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       </div>
       <div
         class="loading-demo"
-        data-v-8b49e899=""
+        data-v-7f9d54ea=""
       >
         <div
           class="loading-demo__summary mt-24 mb-16"
-          data-v-8b49e899=""
+          data-v-7f9d54ea=""
         >
           中尺寸
         </div>
         <div
           class="t-loading"
-          data-v-8b49e899=""
+          data-v-7f9d54ea=""
           style="font-size: 22px;"
         >
           <svg
@@ -846,17 +846,17 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       </div>
       <div
         class="loading-demo"
-        data-v-8b49e899=""
+        data-v-7f9d54ea=""
       >
         <div
           class="loading-demo__summary mt-24 mb-16"
-          data-v-8b49e899=""
+          data-v-7f9d54ea=""
         >
           小尺寸
         </div>
         <div
           class="t-loading"
-          data-v-8b49e899=""
+          data-v-7f9d54ea=""
           style="font-size: 20px;"
         >
           <svg
@@ -893,7 +893,7 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
   </div>
   <div
     class="tdesign-mobile-demo-block"
-    data-v-e4d4f46b=""
+    data-v-aa228a14=""
   >
     <div
       class="tdesign-mobile-demo-block__header"
@@ -916,11 +916,11 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       
       <div
         class="loading-demo"
-        data-v-4a5d8906=""
+        data-v-ae68bb62=""
       >
         <div
           class="t-loading"
-          data-v-4a5d8906=""
+          data-v-ae68bb62=""
           style="font-size: 20px;"
         >
           <svg
@@ -953,11 +953,11 @@ exports[`Loading > Loading mobileVue demo works fine 1`] = `
       </div>
       <div
         class="slider-wrap"
-        data-v-4a5d8906=""
+        data-v-ae68bb62=""
       >
         <div
           class="t-slider"
-          data-v-4a5d8906=""
+          data-v-ae68bb62=""
         >
           <!---->
           <div
@@ -1019,22 +1019,22 @@ exports[`Loading > Loading pureTextVue demo works fine 1`] = `
 exports[`Loading > Loading serviceVue demo works fine 1`] = `
 <div
   class="loading-demo"
-  data-v-3c7f36de=""
+  data-v-f82fc013=""
 >
   <div
     class="loading-service-demo"
-    data-v-3c7f36de=""
+    data-v-f82fc013=""
     id="loading-service-demo"
   >
     Loading 挂载容器
   </div>
   <div
     class="space"
-    data-v-3c7f36de=""
+    data-v-f82fc013=""
   >
     <button
       class="t-button t-button--size-small t-button--base t-button--default t-button--rectangle t-loading__btn"
-      data-v-3c7f36de=""
+      data-v-f82fc013=""
       tabindex="0"
       type="button"
     >
@@ -1050,7 +1050,7 @@ exports[`Loading > Loading serviceVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-small t-button--base t-button--default t-button--rectangle"
-      data-v-3c7f36de=""
+      data-v-f82fc013=""
       tabindex="0"
       type="button"
     >
@@ -1075,17 +1075,17 @@ exports[`Loading > Loading sizeVue demo works fine 1`] = `
   
   <div
     class="loading-demo"
-    data-v-8b49e899=""
+    data-v-7f9d54ea=""
   >
     <div
       class="loading-demo__summary mb-16"
-      data-v-8b49e899=""
+      data-v-7f9d54ea=""
     >
       大尺寸
     </div>
     <div
       class="t-loading"
-      data-v-8b49e899=""
+      data-v-7f9d54ea=""
       style="font-size: 26px;"
     >
       <svg
@@ -1118,17 +1118,17 @@ exports[`Loading > Loading sizeVue demo works fine 1`] = `
   </div>
   <div
     class="loading-demo"
-    data-v-8b49e899=""
+    data-v-7f9d54ea=""
   >
     <div
       class="loading-demo__summary mt-24 mb-16"
-      data-v-8b49e899=""
+      data-v-7f9d54ea=""
     >
       中尺寸
     </div>
     <div
       class="t-loading"
-      data-v-8b49e899=""
+      data-v-7f9d54ea=""
       style="font-size: 22px;"
     >
       <svg
@@ -1161,17 +1161,17 @@ exports[`Loading > Loading sizeVue demo works fine 1`] = `
   </div>
   <div
     class="loading-demo"
-    data-v-8b49e899=""
+    data-v-7f9d54ea=""
   >
     <div
       class="loading-demo__summary mt-24 mb-16"
-      data-v-8b49e899=""
+      data-v-7f9d54ea=""
     >
       小尺寸
     </div>
     <div
       class="t-loading"
-      data-v-8b49e899=""
+      data-v-7f9d54ea=""
       style="font-size: 20px;"
     >
       <svg
@@ -1213,11 +1213,11 @@ exports[`Loading > Loading speedVue demo works fine 1`] = `
   
   <div
     class="loading-demo"
-    data-v-4a5d8906=""
+    data-v-ae68bb62=""
   >
     <div
       class="t-loading"
-      data-v-4a5d8906=""
+      data-v-ae68bb62=""
       style="font-size: 20px;"
     >
       <svg
@@ -1250,11 +1250,11 @@ exports[`Loading > Loading speedVue demo works fine 1`] = `
   </div>
   <div
     class="slider-wrap"
-    data-v-4a5d8906=""
+    data-v-ae68bb62=""
   >
     <div
       class="t-slider"
-      data-v-4a5d8906=""
+      data-v-ae68bb62=""
     >
       <!---->
       <div
@@ -1285,11 +1285,11 @@ exports[`Loading > Loading speedVue demo works fine 1`] = `
 exports[`Loading > Loading vertVue demo works fine 1`] = `
 <div
   class="container"
-  data-v-a2ea6ccb=""
+  data-v-2864d751=""
 >
   <div
     class="t-loading t-loading--vertical"
-    data-v-a2ea6ccb=""
+    data-v-2864d751=""
     style="font-size: 20px;"
   >
     <svg
@@ -1321,7 +1321,7 @@ exports[`Loading > Loading vertVue demo works fine 1`] = `
   </div>
   <div
     class="t-loading t-loading--vertical"
-    data-v-a2ea6ccb=""
+    data-v-2864d751=""
     style="font-size: 20px;"
   >
     <span

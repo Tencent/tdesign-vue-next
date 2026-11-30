@@ -3,12 +3,12 @@
 exports[`Popup > Popup baseVue demo works fine 1`] = `
 <div
   class="popup-demo"
-  data-v-c0baf305=""
+  data-v-41d2e3c8=""
 >
   
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-c0baf305=""
+    data-v-41d2e3c8=""
     tabindex="0"
     type="button"
   >
@@ -24,7 +24,7 @@ exports[`Popup > Popup baseVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-c0baf305=""
+    data-v-41d2e3c8=""
     tabindex="0"
     type="button"
   >
@@ -40,7 +40,7 @@ exports[`Popup > Popup baseVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-c0baf305=""
+    data-v-41d2e3c8=""
     tabindex="0"
     type="button"
   >
@@ -56,7 +56,7 @@ exports[`Popup > Popup baseVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-c0baf305=""
+    data-v-41d2e3c8=""
     tabindex="0"
     type="button"
   >
@@ -72,7 +72,7 @@ exports[`Popup > Popup baseVue demo works fine 1`] = `
   </button>
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-c0baf305=""
+    data-v-41d2e3c8=""
     tabindex="0"
     type="button"
   >
@@ -192,12 +192,12 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
       
       <div
         class="popup-demo"
-        data-v-c0baf305=""
+        data-v-41d2e3c8=""
       >
         
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-c0baf305=""
+          data-v-41d2e3c8=""
           tabindex="0"
           type="button"
         >
@@ -213,7 +213,7 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-c0baf305=""
+          data-v-41d2e3c8=""
           tabindex="0"
           type="button"
         >
@@ -229,7 +229,7 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-c0baf305=""
+          data-v-41d2e3c8=""
           tabindex="0"
           type="button"
         >
@@ -245,7 +245,7 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-c0baf305=""
+          data-v-41d2e3c8=""
           tabindex="0"
           type="button"
         >
@@ -261,7 +261,7 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
         </button>
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-c0baf305=""
+          data-v-41d2e3c8=""
           tabindex="0"
           type="button"
         >
@@ -320,11 +320,11 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
       
       <div
         class="popup-demo"
-        data-v-342d27ca=""
+        data-v-7890601b=""
       >
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-342d27ca=""
+          data-v-7890601b=""
           tabindex="0"
           type="button"
         >
@@ -354,25 +354,25 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
           
           <div
             class="header"
-            data-v-342d27ca=""
+            data-v-7890601b=""
           >
             <div
               aria-role="button"
               class="btn btn--cancel"
-              data-v-342d27ca=""
+              data-v-7890601b=""
             >
               取消
             </div>
             <div
               class="title"
-              data-v-342d27ca=""
+              data-v-7890601b=""
             >
               标题文字
             </div>
             <div
               aria-role="button"
               class="btn btn--confirm"
-              data-v-342d27ca=""
+              data-v-7890601b=""
             >
               确定
             </div>
@@ -453,11 +453,11 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
       
       <div
         class="popup-nested-demo"
-        data-v-4d689919=""
+        data-v-71aedb54=""
       >
         <button
           class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-          data-v-4d689919=""
+          data-v-71aedb54=""
           tabindex="0"
           type="button"
         >
@@ -488,23 +488,23 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
           
           <div
             class="parent-popup-content"
-            data-v-4d689919=""
+            data-v-71aedb54=""
           >
             <h3
               class="popup-title"
-              data-v-4d689919=""
+              data-v-71aedb54=""
             >
               筛选面板（父弹窗）
             </h3>
             <p
               class="popup-desc"
-              data-v-4d689919=""
+              data-v-71aedb54=""
             >
               这是第一层 Popup，点击下方按钮可打开子弹窗。
             </p>
             <button
               class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
-              data-v-4d689919=""
+              data-v-71aedb54=""
               tabindex="0"
               type="button"
             >
@@ -535,23 +535,23 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
               
               <div
                 class="child-popup-content"
-                data-v-4d689919=""
+                data-v-71aedb54=""
               >
                 <h3
                   class="popup-title"
-                  data-v-4d689919=""
+                  data-v-71aedb54=""
                 >
                   选择器（子弹窗）
                 </h3>
                 <p
                   class="popup-desc"
-                  data-v-4d689919=""
+                  data-v-71aedb54=""
                 >
                   这是第二层 Popup，通过将 attach 指向父 Popup 内部的 DOM 容器，实现正确的嵌套层级。
                 </p>
                 <button
                   class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
-                  data-v-4d689919=""
+                  data-v-71aedb54=""
                   tabindex="0"
                   type="button"
                 >
@@ -585,11 +585,11 @@ exports[`Popup > Popup mobileVue demo works fine 1`] = `
 exports[`Popup > Popup nestedVue demo works fine 1`] = `
 <div
   class="popup-nested-demo"
-  data-v-4d689919=""
+  data-v-71aedb54=""
 >
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-4d689919=""
+    data-v-71aedb54=""
     tabindex="0"
     type="button"
   >
@@ -620,23 +620,23 @@ exports[`Popup > Popup nestedVue demo works fine 1`] = `
     
     <div
       class="parent-popup-content"
-      data-v-4d689919=""
+      data-v-71aedb54=""
     >
       <h3
         class="popup-title"
-        data-v-4d689919=""
+        data-v-71aedb54=""
       >
         筛选面板（父弹窗）
       </h3>
       <p
         class="popup-desc"
-        data-v-4d689919=""
+        data-v-71aedb54=""
       >
         这是第一层 Popup，点击下方按钮可打开子弹窗。
       </p>
       <button
         class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
-        data-v-4d689919=""
+        data-v-71aedb54=""
         tabindex="0"
         type="button"
       >
@@ -667,23 +667,23 @@ exports[`Popup > Popup nestedVue demo works fine 1`] = `
         
         <div
           class="child-popup-content"
-          data-v-4d689919=""
+          data-v-71aedb54=""
         >
           <h3
             class="popup-title"
-            data-v-4d689919=""
+            data-v-71aedb54=""
           >
             选择器（子弹窗）
           </h3>
           <p
             class="popup-desc"
-            data-v-4d689919=""
+            data-v-71aedb54=""
           >
             这是第二层 Popup，通过将 attach 指向父 Popup 内部的 DOM 容器，实现正确的嵌套层级。
           </p>
           <button
             class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
-            data-v-4d689919=""
+            data-v-71aedb54=""
             tabindex="0"
             type="button"
           >
@@ -713,11 +713,11 @@ exports[`Popup > Popup nestedVue demo works fine 1`] = `
 exports[`Popup > Popup withTitleVue demo works fine 1`] = `
 <div
   class="popup-demo"
-  data-v-342d27ca=""
+  data-v-7890601b=""
 >
   <button
     class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
-    data-v-342d27ca=""
+    data-v-7890601b=""
     tabindex="0"
     type="button"
   >
@@ -747,25 +747,25 @@ exports[`Popup > Popup withTitleVue demo works fine 1`] = `
     
     <div
       class="header"
-      data-v-342d27ca=""
+      data-v-7890601b=""
     >
       <div
         aria-role="button"
         class="btn btn--cancel"
-        data-v-342d27ca=""
+        data-v-7890601b=""
       >
         取消
       </div>
       <div
         class="title"
-        data-v-342d27ca=""
+        data-v-7890601b=""
       >
         标题文字
       </div>
       <div
         aria-role="button"
         class="btn btn--confirm"
-        data-v-342d27ca=""
+        data-v-7890601b=""
       >
         确定
       </div>

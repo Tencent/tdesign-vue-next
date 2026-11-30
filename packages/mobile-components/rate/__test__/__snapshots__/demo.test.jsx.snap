@@ -7,23 +7,23 @@ exports[`Rate > Rate actionVue demo works fine 1`] = `
   
   <p
     class="summary"
-    data-v-37523d08=""
+    data-v-03e9ae8b=""
   >
     只可选全星时
   </p>
   <div
     class="rate-demo-cell"
-    data-v-37523d08=""
+    data-v-03e9ae8b=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-37523d08=""
+      data-v-03e9ae8b=""
     >
       点击或滑动
     </div>
     <div
       class="t-rate"
-      data-v-37523d08=""
+      data-v-03e9ae8b=""
     >
       <div
         class="t-rate__wrapper"
@@ -132,23 +132,23 @@ exports[`Rate > Rate actionVue demo works fine 1`] = `
   </div>
   <p
     class="summary"
-    data-v-37523d08=""
+    data-v-03e9ae8b=""
   >
     可选半星时
   </p>
   <div
     class="rate-demo-cell"
-    data-v-37523d08=""
+    data-v-03e9ae8b=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-37523d08=""
+      data-v-03e9ae8b=""
     >
       点击或滑动
     </div>
     <div
       class="t-rate"
-      data-v-37523d08=""
+      data-v-03e9ae8b=""
     >
       <div
         class="t-rate__wrapper"
@@ -342,17 +342,17 @@ exports[`Rate > Rate actionVue demo works fine 1`] = `
 exports[`Rate > Rate baseVue demo works fine 1`] = `
 <div
   class="rate-demo-cell"
-  data-v-bdafbd22=""
+  data-v-5749b11e=""
 >
   <div
     class="rate-demo-cell__label"
-    data-v-bdafbd22=""
+    data-v-5749b11e=""
   >
     实心评分
   </div>
   <div
     class="t-rate"
-    data-v-bdafbd22=""
+    data-v-5749b11e=""
     variant="filled"
   >
     <div
@@ -469,17 +469,17 @@ exports[`Rate > Rate colorVue demo works fine 1`] = `
   
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-8fc68b22=""
+    data-v-0cd92014=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-8fc68b22=""
+      data-v-0cd92014=""
     >
       填充评分
     </div>
     <div
       class="t-rate"
-      data-v-8fc68b22=""
+      data-v-0cd92014=""
       variant="filled"
     >
       <div
@@ -669,17 +669,17 @@ exports[`Rate > Rate colorVue demo works fine 1`] = `
   </div>
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-8fc68b22=""
+    data-v-0cd92014=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-8fc68b22=""
+      data-v-0cd92014=""
     >
       线描评分
     </div>
     <div
       class="t-rate"
-      data-v-8fc68b22=""
+      data-v-0cd92014=""
     >
       <div
         class="t-rate__wrapper"
@@ -873,17 +873,17 @@ exports[`Rate > Rate colorVue demo works fine 1`] = `
 exports[`Rate > Rate countVue demo works fine 1`] = `
 <div
   class="rate-demo-cell"
-  data-v-7fdef922=""
+  data-v-571e9196=""
 >
   <div
     class="rate-demo-cell__label"
-    data-v-7fdef922=""
+    data-v-571e9196=""
   >
     自定义评分数量
   </div>
   <div
     class="t-rate"
-    data-v-7fdef922=""
+    data-v-571e9196=""
     variant="filled"
   >
     <div
@@ -958,17 +958,17 @@ exports[`Rate > Rate countVue demo works fine 1`] = `
 exports[`Rate > Rate customVue demo works fine 1`] = `
 <div
   class="rate-demo-cell"
-  data-v-baea1373=""
+  data-v-777f3d24=""
 >
   <div
     class="rate-demo-cell__label"
-    data-v-baea1373=""
+    data-v-777f3d24=""
   >
     自定义评分
   </div>
   <div
     class="t-rate"
-    data-v-baea1373=""
+    data-v-777f3d24=""
   >
     <div
       class="t-rate__wrapper"
@@ -1314,17 +1314,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell"
-        data-v-bdafbd22=""
+        data-v-5749b11e=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-bdafbd22=""
+          data-v-5749b11e=""
         >
           实心评分
         </div>
         <div
           class="t-rate"
-          data-v-bdafbd22=""
+          data-v-5749b11e=""
           variant="filled"
         >
           <div
@@ -1454,17 +1454,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell"
-        data-v-baea1373=""
+        data-v-777f3d24=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-baea1373=""
+          data-v-777f3d24=""
         >
           自定义评分
         </div>
         <div
           class="t-rate"
-          data-v-baea1373=""
+          data-v-777f3d24=""
         >
           <div
             class="t-rate__wrapper"
@@ -1793,17 +1793,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell"
-        data-v-7fdef922=""
+        data-v-571e9196=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-7fdef922=""
+          data-v-571e9196=""
         >
           自定义评分数量
         </div>
         <div
           class="t-rate"
-          data-v-7fdef922=""
+          data-v-571e9196=""
           variant="filled"
         >
           <div
@@ -1896,17 +1896,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-7e39111c=""
+        data-v-a1ca4944=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-7e39111c=""
+          data-v-a1ca4944=""
         >
           带描述评分
         </div>
         <div
           class="t-rate"
-          data-v-7e39111c=""
+          data-v-a1ca4944=""
           variant="filled"
         >
           <div
@@ -2020,17 +2020,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       </div>
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-7e39111c=""
+        data-v-a1ca4944=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-7e39111c=""
+          data-v-a1ca4944=""
         >
           带描述评分
         </div>
         <div
           class="t-rate"
-          data-v-7e39111c=""
+          data-v-a1ca4944=""
           variant="filled"
         >
           <div
@@ -2144,17 +2144,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       </div>
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-7e39111c=""
+        data-v-a1ca4944=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-7e39111c=""
+          data-v-a1ca4944=""
         >
           带描述评分
         </div>
         <div
           class="t-rate"
-          data-v-7e39111c=""
+          data-v-a1ca4944=""
           variant="filled"
         >
           <div
@@ -2290,17 +2290,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-7a19b5d8=""
+        data-v-f461df59=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-7a19b5d8=""
+          data-v-f461df59=""
         >
           顶部显示
         </div>
         <div
           class="t-rate"
-          data-v-7a19b5d8=""
+          data-v-f461df59=""
         >
           <div
             class="t-rate__wrapper"
@@ -2409,17 +2409,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       </div>
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-7a19b5d8=""
+        data-v-f461df59=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-7a19b5d8=""
+          data-v-f461df59=""
         >
           底部显示
         </div>
         <div
           class="t-rate"
-          data-v-7a19b5d8=""
+          data-v-f461df59=""
         >
           <div
             class="t-rate__wrapper"
@@ -2528,17 +2528,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       </div>
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-7a19b5d8=""
+        data-v-f461df59=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-7a19b5d8=""
+          data-v-f461df59=""
         >
           不显示
         </div>
         <div
           class="t-rate"
-          data-v-7a19b5d8=""
+          data-v-f461df59=""
         >
           <div
             class="t-rate__wrapper"
@@ -2669,23 +2669,23 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <p
         class="summary"
-        data-v-37523d08=""
+        data-v-03e9ae8b=""
       >
         只可选全星时
       </p>
       <div
         class="rate-demo-cell"
-        data-v-37523d08=""
+        data-v-03e9ae8b=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-37523d08=""
+          data-v-03e9ae8b=""
         >
           点击或滑动
         </div>
         <div
           class="t-rate"
-          data-v-37523d08=""
+          data-v-03e9ae8b=""
         >
           <div
             class="t-rate__wrapper"
@@ -2794,23 +2794,23 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       </div>
       <p
         class="summary"
-        data-v-37523d08=""
+        data-v-03e9ae8b=""
       >
         可选半星时
       </p>
       <div
         class="rate-demo-cell"
-        data-v-37523d08=""
+        data-v-03e9ae8b=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-37523d08=""
+          data-v-03e9ae8b=""
         >
           点击或滑动
         </div>
         <div
           class="t-rate"
-          data-v-37523d08=""
+          data-v-03e9ae8b=""
         >
           <div
             class="t-rate__wrapper"
@@ -3025,17 +3025,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-d34612ea=""
+        data-v-156bf5c5=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-d34612ea=""
+          data-v-156bf5c5=""
         >
           大尺寸 24
         </div>
         <div
           class="t-rate"
-          data-v-d34612ea=""
+          data-v-156bf5c5=""
           variant="filled"
         >
           <div
@@ -3145,17 +3145,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       </div>
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-d34612ea=""
+        data-v-156bf5c5=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-d34612ea=""
+          data-v-156bf5c5=""
         >
           小尺寸 20
         </div>
         <div
           class="t-rate"
-          data-v-d34612ea=""
+          data-v-156bf5c5=""
           variant="filled"
         >
           <div
@@ -3287,17 +3287,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-8fc68b22=""
+        data-v-0cd92014=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-8fc68b22=""
+          data-v-0cd92014=""
         >
           填充评分
         </div>
         <div
           class="t-rate"
-          data-v-8fc68b22=""
+          data-v-0cd92014=""
           variant="filled"
         >
           <div
@@ -3487,17 +3487,17 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       </div>
       <div
         class="rate-demo-cell rate-demo-cell--space"
-        data-v-8fc68b22=""
+        data-v-0cd92014=""
       >
         <div
           class="rate-demo-cell__label"
-          data-v-8fc68b22=""
+          data-v-0cd92014=""
         >
           线描评分
         </div>
         <div
           class="t-rate"
-          data-v-8fc68b22=""
+          data-v-0cd92014=""
         >
           <div
             class="t-rate__wrapper"
@@ -3711,11 +3711,11 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
       
       <div
         class="rate-demo-cell space"
-        data-v-29365340=""
+        data-v-f3be6272=""
       >
         <div
           class="t-rate"
-          data-v-29365340=""
+          data-v-f3be6272=""
           variant="filled"
         >
           <div
@@ -3824,7 +3824,7 @@ exports[`Rate > Rate mobileVue demo works fine 1`] = `
         </div>
         <div
           class="desc desc--{{value > 3 ? 'active' : ''}}"
-          data-v-29365340=""
+          data-v-f3be6272=""
         >
           可以前往
         </div>
@@ -3842,17 +3842,17 @@ exports[`Rate > Rate placementVue demo works fine 1`] = `
   
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-7a19b5d8=""
+    data-v-f461df59=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-7a19b5d8=""
+      data-v-f461df59=""
     >
       顶部显示
     </div>
     <div
       class="t-rate"
-      data-v-7a19b5d8=""
+      data-v-f461df59=""
     >
       <div
         class="t-rate__wrapper"
@@ -3961,17 +3961,17 @@ exports[`Rate > Rate placementVue demo works fine 1`] = `
   </div>
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-7a19b5d8=""
+    data-v-f461df59=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-7a19b5d8=""
+      data-v-f461df59=""
     >
       底部显示
     </div>
     <div
       class="t-rate"
-      data-v-7a19b5d8=""
+      data-v-f461df59=""
     >
       <div
         class="t-rate__wrapper"
@@ -4080,17 +4080,17 @@ exports[`Rate > Rate placementVue demo works fine 1`] = `
   </div>
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-7a19b5d8=""
+    data-v-f461df59=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-7a19b5d8=""
+      data-v-f461df59=""
     >
       不显示
     </div>
     <div
       class="t-rate"
-      data-v-7a19b5d8=""
+      data-v-f461df59=""
     >
       <div
         class="t-rate__wrapper"
@@ -4208,17 +4208,17 @@ exports[`Rate > Rate showTextVue demo works fine 1`] = `
   
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-7e39111c=""
+    data-v-a1ca4944=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-7e39111c=""
+      data-v-a1ca4944=""
     >
       带描述评分
     </div>
     <div
       class="t-rate"
-      data-v-7e39111c=""
+      data-v-a1ca4944=""
       variant="filled"
     >
       <div
@@ -4332,17 +4332,17 @@ exports[`Rate > Rate showTextVue demo works fine 1`] = `
   </div>
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-7e39111c=""
+    data-v-a1ca4944=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-7e39111c=""
+      data-v-a1ca4944=""
     >
       带描述评分
     </div>
     <div
       class="t-rate"
-      data-v-7e39111c=""
+      data-v-a1ca4944=""
       variant="filled"
     >
       <div
@@ -4456,17 +4456,17 @@ exports[`Rate > Rate showTextVue demo works fine 1`] = `
   </div>
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-7e39111c=""
+    data-v-a1ca4944=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-7e39111c=""
+      data-v-a1ca4944=""
     >
       带描述评分
     </div>
     <div
       class="t-rate"
-      data-v-7e39111c=""
+      data-v-a1ca4944=""
       variant="filled"
     >
       <div
@@ -4589,17 +4589,17 @@ exports[`Rate > Rate sizeVue demo works fine 1`] = `
   
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-d34612ea=""
+    data-v-156bf5c5=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-d34612ea=""
+      data-v-156bf5c5=""
     >
       大尺寸 24
     </div>
     <div
       class="t-rate"
-      data-v-d34612ea=""
+      data-v-156bf5c5=""
       variant="filled"
     >
       <div
@@ -4709,17 +4709,17 @@ exports[`Rate > Rate sizeVue demo works fine 1`] = `
   </div>
   <div
     class="rate-demo-cell rate-demo-cell--space"
-    data-v-d34612ea=""
+    data-v-156bf5c5=""
   >
     <div
       class="rate-demo-cell__label"
-      data-v-d34612ea=""
+      data-v-156bf5c5=""
     >
       小尺寸 20
     </div>
     <div
       class="t-rate"
-      data-v-d34612ea=""
+      data-v-156bf5c5=""
       variant="filled"
     >
       <div
@@ -4834,11 +4834,11 @@ exports[`Rate > Rate sizeVue demo works fine 1`] = `
 exports[`Rate > Rate specialVue demo works fine 1`] = `
 <div
   class="rate-demo-cell space"
-  data-v-29365340=""
+  data-v-f3be6272=""
 >
   <div
     class="t-rate"
-    data-v-29365340=""
+    data-v-f3be6272=""
     variant="filled"
   >
     <div
@@ -4947,7 +4947,7 @@ exports[`Rate > Rate specialVue demo works fine 1`] = `
   </div>
   <div
     class="desc desc--{{value > 3 ? 'active' : ''}}"
-    data-v-29365340=""
+    data-v-f3be6272=""
   >
     可以前往
   </div>

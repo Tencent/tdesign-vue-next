@@ -10,7 +10,9 @@ exports[`Qrcode > Qrcode baseVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -28,7 +30,9 @@ exports[`Qrcode > Qrcode borderlessVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -48,7 +52,9 @@ exports[`Qrcode > Qrcode colorVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -66,7 +72,9 @@ exports[`Qrcode > Qrcode colorVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -76,17 +84,17 @@ exports[`Qrcode > Qrcode colorVue demo works fine 1`] = `
 
 exports[`Qrcode > Qrcode downloadVue demo works fine 1`] = `
 <div
-  data-v-848000e9=""
+  data-v-f25b9a12=""
   style="display: flex; flex-direction: column;"
 >
   <div
     class="button-group"
-    data-v-848000e9=""
+    data-v-f25b9a12=""
   >
     
     <button
       class="t-button t-button--size-medium t-button--base t-button--light t-button--round"
-      data-v-848000e9=""
+      data-v-f25b9a12=""
       tabindex="0"
       type="button"
     >
@@ -102,7 +110,7 @@ exports[`Qrcode > Qrcode downloadVue demo works fine 1`] = `
     </button>
     <button
       class="t-button t-button--size-medium t-button--base t-button--default t-button--round"
-      data-v-848000e9=""
+      data-v-f25b9a12=""
       tabindex="0"
       type="button"
     >
@@ -120,7 +128,7 @@ exports[`Qrcode > Qrcode downloadVue demo works fine 1`] = `
   </div>
   <div
     class="t-qrcode"
-    data-v-848000e9=""
+    data-v-f25b9a12=""
     id="QRCode"
     level="M"
     style="background-color: transparent; width: 160px; height: 160px;"
@@ -128,9 +136,12 @@ exports[`Qrcode > Qrcode downloadVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <img
+      crossorigin="anonymous"
       src="https://tdesign.gtimg.com/site/tdesign-logo.png"
       style="display: none;"
     />
@@ -138,11 +149,11 @@ exports[`Qrcode > Qrcode downloadVue demo works fine 1`] = `
   </div>
   <div
     class="button-group"
-    data-v-848000e9=""
+    data-v-f25b9a12=""
   >
     <button
       class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
-      data-v-848000e9=""
+      data-v-f25b9a12=""
       tabindex="0"
       type="button"
     >
@@ -170,9 +181,12 @@ exports[`Qrcode > Qrcode iconVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <img
+      crossorigin="anonymous"
       src="https://tdesign.gtimg.com/site/tdesign-logo.png"
       style="display: none;"
     />
@@ -221,7 +235,9 @@ exports[`Qrcode > Qrcode levelVue demo works fine 1`] = `
       <!---->
       
       <canvas
+        height="160"
         role="img"
+        width="160"
       />
       <!---->
       
@@ -275,7 +291,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           <!---->
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -310,9 +328,12 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           <!---->
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <img
+            crossorigin="anonymous"
             src="https://tdesign.gtimg.com/site/tdesign-logo.png"
             style="display: none;"
           />
@@ -348,7 +369,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           <!---->
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -410,7 +433,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           <!---->
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -456,7 +481,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           <!---->
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -511,7 +538,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           </div>
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -561,7 +590,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           </div>
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -602,7 +633,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           </div>
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -647,7 +680,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           <!---->
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -665,7 +700,9 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           <!---->
           
           <canvas
+            height="160"
             role="img"
+            width="160"
           />
           <!---->
           
@@ -692,16 +729,16 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
     >
       
       <div
-        data-v-55577f76=""
+        data-v-18cce635=""
         style="display: flex; flex-direction: column;"
       >
         <div
           class="button-group"
-          data-v-55577f76=""
+          data-v-18cce635=""
         >
           <button
             class="t-button t-button--size-medium t-button--text t-button--default t-button--rectangle button"
-            data-v-55577f76=""
+            data-v-18cce635=""
             tabindex="0"
             type="button"
           >
@@ -717,11 +754,11 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
           </button>
           <div
             class="line"
-            data-v-55577f76=""
+            data-v-18cce635=""
           />
           <button
             class="t-button t-button--size-medium t-button--text t-button--default t-button--rectangle button"
-            data-v-55577f76=""
+            data-v-18cce635=""
             tabindex="0"
             type="button"
           >
@@ -738,18 +775,20 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
         </div>
         <div
           class="container"
-          data-v-55577f76=""
+          data-v-18cce635=""
         >
           <div
             class="t-qrcode"
-            data-v-55577f76=""
+            data-v-18cce635=""
             level="M"
             style="background-color: transparent; width: 160px; height: 160px;"
           >
             <!---->
             
             <canvas
+              height="160"
               role="img"
+              width="160"
             />
             <!---->
             
@@ -767,16 +806,16 @@ exports[`Qrcode > Qrcode mobileVue demo works fine 1`] = `
 
 exports[`Qrcode > Qrcode sizeVue demo works fine 1`] = `
 <div
-  data-v-55577f76=""
+  data-v-18cce635=""
   style="display: flex; flex-direction: column;"
 >
   <div
     class="button-group"
-    data-v-55577f76=""
+    data-v-18cce635=""
   >
     <button
       class="t-button t-button--size-medium t-button--text t-button--default t-button--rectangle button"
-      data-v-55577f76=""
+      data-v-18cce635=""
       tabindex="0"
       type="button"
     >
@@ -792,11 +831,11 @@ exports[`Qrcode > Qrcode sizeVue demo works fine 1`] = `
     </button>
     <div
       class="line"
-      data-v-55577f76=""
+      data-v-18cce635=""
     />
     <button
       class="t-button t-button--size-medium t-button--text t-button--default t-button--rectangle button"
-      data-v-55577f76=""
+      data-v-18cce635=""
       tabindex="0"
       type="button"
     >
@@ -813,18 +852,20 @@ exports[`Qrcode > Qrcode sizeVue demo works fine 1`] = `
   </div>
   <div
     class="container"
-    data-v-55577f76=""
+    data-v-18cce635=""
   >
     <div
       class="t-qrcode"
-      data-v-55577f76=""
+      data-v-18cce635=""
       level="M"
       style="background-color: transparent; width: 160px; height: 160px;"
     >
       <!---->
       
       <canvas
+        height="160"
         role="img"
+        width="160"
       />
       <!---->
       
@@ -883,7 +924,9 @@ exports[`Qrcode > Qrcode statusRenderVue demo works fine 1`] = `
     </div>
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -955,7 +998,9 @@ exports[`Qrcode > Qrcode statusRenderVue demo works fine 1`] = `
     </div>
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -992,7 +1037,9 @@ exports[`Qrcode > Qrcode statusRenderVue demo works fine 1`] = `
     </div>
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -1012,7 +1059,9 @@ exports[`Qrcode > Qrcode statusVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -1067,7 +1116,9 @@ exports[`Qrcode > Qrcode statusVue demo works fine 1`] = `
     </div>
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -1117,7 +1168,9 @@ exports[`Qrcode > Qrcode statusVue demo works fine 1`] = `
     </div>
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -1158,7 +1211,9 @@ exports[`Qrcode > Qrcode statusVue demo works fine 1`] = `
     </div>
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
@@ -1176,7 +1231,9 @@ exports[`Qrcode > Qrcode typeVue demo works fine 1`] = `
     <!---->
     
     <canvas
+      height="160"
       role="img"
+      width="160"
     />
     <!---->
     
