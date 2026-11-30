@@ -1,0 +1,2182 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CountDown > CountDown baseVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      时分秒
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带毫秒
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          000
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带方形底
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--square t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带圆形底
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带单位
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          时
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          分
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          秒
+        </span>
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      无底色带单位
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--medium custom"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          时
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          分
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          秒
+        </span>
+        
+        
+      </div>
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`CountDown > CountDown mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    CountDown 倒计时
+  </h1>
+  <p
+    class="summary"
+  >
+    用于实时展示倒计时数值。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot with-padding"
+    >
+      
+      
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          时分秒
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带毫秒
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              000
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带方形底
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--square t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带圆形底
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带单位
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              时
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              分
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              秒
+            </span>
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          无底色带单位
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--medium custom"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              时
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              分
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              秒
+            </span>
+            
+            
+          </div>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件尺寸
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        倒计时 large/medium/small 尺寸
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot with-padding"
+    >
+      
+      
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          时分秒
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--small"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--large"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带毫秒
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--small"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              000
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              000
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--default t-count-down--large"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              000
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带方形底
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--square t-count-down--small"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--square t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--square t-count-down--large"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带圆形底
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--small"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--large"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--dot"
+            >
+              :
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <!---->
+            
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo-count-down"
+      >
+        <div
+          class="demo-count-down-desc"
+        >
+          带单位
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--small"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              时
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              分
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              秒
+            </span>
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--medium"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              时
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              分
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              秒
+            </span>
+            
+            
+          </div>
+        </div>
+        <div
+          class="demo-count-down-content"
+        >
+          <div
+            class="t-count-down t-count-down--round t-count-down--large"
+          >
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              01
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              时
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              36
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              分
+            </span>
+            
+            
+            <span
+              class="t-count-down__item"
+            >
+              00
+            </span>
+            <span
+              class="t-count-down__split t-count-down__split--text"
+            >
+              秒
+            </span>
+            
+            
+          </div>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CountDown > CountDown sizeVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      时分秒
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--small"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--large"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带毫秒
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--small"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          000
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          000
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--default t-count-down--large"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          000
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带方形底
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--square t-count-down--small"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--square t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--square t-count-down--large"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带圆形底
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--small"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--large"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--dot"
+        >
+          :
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <!---->
+        
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo-count-down"
+  >
+    <div
+      class="demo-count-down-desc"
+    >
+      带单位
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--small"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          时
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          分
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          秒
+        </span>
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--medium"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          时
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          分
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          秒
+        </span>
+        
+        
+      </div>
+    </div>
+    <div
+      class="demo-count-down-content"
+    >
+      <div
+        class="t-count-down t-count-down--round t-count-down--large"
+      >
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          01
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          时
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          36
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          分
+        </span>
+        
+        
+        <span
+          class="t-count-down__item"
+        >
+          00
+        </span>
+        <span
+          class="t-count-down__split t-count-down__split--text"
+        >
+          秒
+        </span>
+        
+        
+      </div>
+    </div>
+  </div>
+  
+</div>
+`;

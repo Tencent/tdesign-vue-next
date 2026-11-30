@@ -1,0 +1,155 @@
+@import '../vars.less';
+@import '../mixins/index.less';
+@import './components.less';
+@import './demo.less';
+
+
+:root[theme-mode="dark"] {
+  --bg-color-scroll: #434343;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+  background: transparent;
+}
+
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track {
+  background: var(--td-bg-color-page);
+}
+
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+  border-radius: 8px;
+  border: 4px solid transparent;
+  background-clip: content-box;
+  background-color: var(--bg-color-scroll);
+}
+
+html::-webkit-scrollbar-corner,
+body::-webkit-scrollbar-corner {
+  width: 0;
+}
+
+
+body {
+  background-color: var(--td-bg-color-page);
+  color: var(--bg-color-tab);
+}
+
+
+#app {
+  height: 100%;
+  z-index: 0;
+}
+
+.tdesign-demo-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.tdesign-demo-main {
+  flex: 1;
+  overflow-y: scroll;
+}
+
+.tdesign-mobile-home {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 24px;
+
+  & p {
+    padding-top: 16px;
+    opacity: 1;
+    color: rgba(0, 0, 0, 0.4);
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "PingFang SC";
+    line-height: 22px;
+  }
+
+  &-navlink {
+    position: relative;
+    display: flex;
+    width: 100%;
+    padding-left: 20px;
+  }
+
+  &-navs {
+    position: relative;
+    display: flex;
+    margin: 0 0 12px;
+    color: #323233;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 40px;
+    background: #f7f8fa;
+
+    & a {
+      text-decoration: none;
+      color: #323233
+    }
+  }
+
+  .tdesign-mobile-logo {
+    padding-bottom: 24px;
+
+    img {
+      width: 126px;
+    }
+  }
+
+  .t-collapse {
+    margin-bottom: 12px;
+    background-color: #fff;
+
+    &-panel {
+      &--active {
+        .t-collapse-panel__title {
+          color: rgba(0, 0, 0, 0.4)
+        }
+      }
+
+      &__body {
+        padding: 0;
+
+        &-slot {
+          padding: 0;
+        }
+      }
+
+      &__content {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+    }
+  }
+}
+
+
+.tdesign-demo-topnav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  background-color: var(--td-bg-color-page);
+
+  &-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--td-text-color-primary);
+  }
+
+  &__back {
+    position: absolute;
+    left: 16px;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--td-text-color-primary);
+  }
+}
