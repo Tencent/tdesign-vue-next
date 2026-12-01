@@ -134,7 +134,7 @@ Dialog.install = (app: App, name = '') => {
   app.provide('$dialog', Dialog);
 };
 
-type DialogApi = {
+export type DialogApi = {
   /** 通用对话框 */
   show: (options: Partial<TdDialogProps> | string) => DialogInstance;
   /** 基础对话框 */
@@ -145,10 +145,3 @@ type DialogApi = {
 
 export const DialogPlugin = Dialog as typeof Dialog & DialogApi;
 export default DialogPlugin;
-
-declare module 'vue' {
-  // Bind to `this` keyword
-  export interface ComponentCustomProperties {
-    $dialog: DialogApi;
-  }
-}

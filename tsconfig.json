@@ -18,7 +18,7 @@
     "allowJs": true,
 
     /* Emit */
-    "declaration": true,  
+    "declaration": true,
     "outDir": "lib",
     "removeComments": true,
 
@@ -58,11 +58,11 @@
   ],
   "exclude": [
     "node_modules",
-    "dist",
-    "lib",
-    "cjs",
-    "esm",
-    "es",
-    "global.d.ts"
+    "**/dist",
+    "**/lib",
+    "**/cjs",
+    "**/esm",
+    "**/es",
+    "packages/mobile-components/global.d.ts"
   ]
 }

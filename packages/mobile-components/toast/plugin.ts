@@ -82,10 +82,3 @@ ToastPlugin.install = (app: App) => {
 };
 
 export default ToastPlugin;
-
-declare module 'vue' {
-  // Bind to `this` keyword
-  export interface ComponentCustomProperties {
-    $toast: typeof ToastPlugin;
-  }
-}

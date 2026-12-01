@@ -9,13 +9,7 @@
   ],
   "exclude": [
     "node_modules",
-    "dist",
-    "lib",
-    "cjs",
-    "esm",
-    "es",
-    "mobile-vue",
     "**/__test__/**",
-    "**/_example/**"
+    "**/demos/**"
   ]
 }

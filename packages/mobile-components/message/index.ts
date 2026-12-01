@@ -64,13 +64,6 @@ Message.install = (app: App, name = '') => {
 export const MessagePlugin = Message;
 export default MessagePlugin;
 
-declare module 'vue' {
-  // Bind to `this` keyword
-  export interface ComponentCustomProperties {
-    $message: typeof Message;
-  }
-}
-
 function destroy(context: Element, root: Element) {
   if (context.contains(root)) {
     context.removeChild(root);
