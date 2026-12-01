@@ -1,4 +1,4 @@
-name: pkg-pr-new
+name: Publish_Any_Commit
 on:
   push:
     branches: [develop]
@@ -11,22 +11,20 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: recursive
-      - uses: pnpm/action-setup@v4
 
-      - uses: actions/setup-node@v4
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .node-version
-          cache: 'pnpm'
 
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install
 
       - run: pnpm run '/build:*/'
 
       - run: node ./script/workflows/pkg-pr-new-generate-template.mjs
-      - run: TARGET=mobile-vue node ./script/workflows/pkg-pr-new-generate-template.mjs
 
-      - run: pnpm dlx pkg-pr-new publish './packages/*' --pnpm --template ./tdesign-vue-next-demo
-      - run: pnpm dlx pkg-pr-new publish './packages/tdesign-mobile-vue' --pnpm --template ./tdesign-mobile-vue-demo
+      - run: pnpm dlx pkg-pr-new publish './packages/tdesign-vue-next' './packages/tdesign-mobile-vue' './packages/tdesign-vue-next-chat' './packages/auto-import-resolver' './packages/tdesign-vue-next-nuxt' --pnpm --template './tdesign-*-demo' --no-compact
