@@ -134,7 +134,7 @@ jobs:
         run: pnpm run ${{ matrix.script }}
 
   build:
-    # 任务显示名：build (pc) / build (mobile) / build (chat) / build (nuxt) / build (auto-resolver)
+    # 任务显示名：build (pc) / build (mobile) / build (chat) / build (nuxt) / build (auto-import-resolver)
     name: build (${{ matrix.scope }})
     # 在最新版本的 Ubuntu 环境中运行
     runs-on: ubuntu-latest
@@ -156,7 +156,7 @@ jobs:
           - scope: nuxt
             script: build:nuxt
             package: '@tdesign-vue-next/nuxt'
-          - scope: auto-resolver
+          - scope: auto-import-resolver
             script: build:auto-import-resolver
             package: '@tdesign-vue-next/auto-import-resolver'
     steps:
