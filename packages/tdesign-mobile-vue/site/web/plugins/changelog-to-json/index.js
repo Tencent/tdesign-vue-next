@@ -3,7 +3,7 @@ import { promises } from 'fs';
 import generateChangelogJson from '@tdesign/common-docs/plugins/changelog-to-json';
 import { joinTdesignMobileVueRoot } from '@tdesign/internal-utils';
 
-const outputPath = joinTdesignMobileVueRoot('_site/changelog.json');
+const outputPath = joinTdesignMobileVueRoot('site/dist/changelog.json');
 const changelogPath = joinTdesignMobileVueRoot('CHANGELOG.md');
 
 export default function changelog2Json() {

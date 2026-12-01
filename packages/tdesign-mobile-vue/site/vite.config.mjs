@@ -51,7 +51,7 @@ export default ({ mode }) => {
       https: false,
     },
     build: {
-      outDir: '../_site',
+      outDir: 'dist',
       rollupOptions: {
         input: {
           sites: 'index.html',
