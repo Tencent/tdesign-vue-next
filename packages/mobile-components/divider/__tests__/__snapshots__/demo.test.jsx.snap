@@ -1,0 +1,390 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Divider > Divider baseVue demo works fine 1`] = `
+<div
+  data-v-113e83f4=""
+>
+  <div
+    class="divider-demo__title"
+    data-v-113e83f4=""
+  >
+    水平分割线
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--center"
+    data-v-113e83f4=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      <!---->
+    </div>
+  </div>
+  <div
+    class="divider-demo__title"
+    data-v-113e83f4=""
+  >
+    带文字水平分割线
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--left"
+    data-v-113e83f4=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      文字信息
+    </div>
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--center"
+    data-v-113e83f4=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      文字信息
+    </div>
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--right"
+    data-v-113e83f4=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      文字信息
+    </div>
+  </div>
+  <div
+    class="divider-demo__title"
+    data-v-113e83f4=""
+    style="margin-bottom: 10px;"
+  >
+    垂直分割线
+  </div>
+  <div
+    class="divider-wrapper"
+    data-v-113e83f4=""
+  >
+    <span
+      data-v-113e83f4=""
+    >
+      文字信息
+    </span>
+    <div
+      class="t-divider t-divider--vertical t-divider--center"
+      data-v-113e83f4=""
+      role="separator"
+    >
+      <div
+        class="t-divider__content"
+      >
+        <!---->
+      </div>
+    </div>
+    <span
+      data-v-113e83f4=""
+    >
+      文字信息
+    </span>
+    <div
+      class="t-divider t-divider--vertical t-divider--center"
+      data-v-113e83f4=""
+      role="separator"
+    >
+      <div
+        class="t-divider__content"
+      >
+        <!---->
+      </div>
+    </div>
+    <span
+      data-v-113e83f4=""
+    >
+      文字信息
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Divider > Divider mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Divider 分割线
+  </h1>
+  <p
+    class="summary"
+  >
+    用于分割、组织、细化有一定逻辑的组织元素内容和页面结构。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        data-v-113e83f4=""
+      >
+        <div
+          class="divider-demo__title"
+          data-v-113e83f4=""
+        >
+          水平分割线
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--center"
+          data-v-113e83f4=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            <!---->
+          </div>
+        </div>
+        <div
+          class="divider-demo__title"
+          data-v-113e83f4=""
+        >
+          带文字水平分割线
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--left"
+          data-v-113e83f4=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            文字信息
+          </div>
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--center"
+          data-v-113e83f4=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            文字信息
+          </div>
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--right"
+          data-v-113e83f4=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            文字信息
+          </div>
+        </div>
+        <div
+          class="divider-demo__title"
+          data-v-113e83f4=""
+          style="margin-bottom: 10px;"
+        >
+          垂直分割线
+        </div>
+        <div
+          class="divider-wrapper"
+          data-v-113e83f4=""
+        >
+          <span
+            data-v-113e83f4=""
+          >
+            文字信息
+          </span>
+          <div
+            class="t-divider t-divider--vertical t-divider--center"
+            data-v-113e83f4=""
+            role="separator"
+          >
+            <div
+              class="t-divider__content"
+            >
+              <!---->
+            </div>
+          </div>
+          <span
+            data-v-113e83f4=""
+          >
+            文字信息
+          </span>
+          <div
+            class="t-divider t-divider--vertical t-divider--center"
+            data-v-113e83f4=""
+            role="separator"
+          >
+            <div
+              class="t-divider__content"
+            >
+              <!---->
+            </div>
+          </div>
+          <span
+            data-v-113e83f4=""
+          >
+            文字信息
+          </span>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件状态
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        data-v-617ca2b5=""
+      >
+        <div
+          class="divider-demo__title"
+          data-v-617ca2b5=""
+        >
+          虚线样式
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--center t-divider--dashed"
+          data-v-617ca2b5=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            <!---->
+          </div>
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--left t-divider--dashed"
+          data-v-617ca2b5=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            文字信息
+          </div>
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--center t-divider--dashed"
+          data-v-617ca2b5=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            文字信息
+          </div>
+        </div>
+        <div
+          class="t-divider t-divider--horizontal t-divider--right t-divider--dashed"
+          data-v-617ca2b5=""
+          role="separator"
+        >
+          <div
+            class="t-divider__content"
+          >
+            文字信息
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Divider > Divider themeVue demo works fine 1`] = `
+<div
+  data-v-617ca2b5=""
+>
+  <div
+    class="divider-demo__title"
+    data-v-617ca2b5=""
+  >
+    虚线样式
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--center t-divider--dashed"
+    data-v-617ca2b5=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      <!---->
+    </div>
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--left t-divider--dashed"
+    data-v-617ca2b5=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      文字信息
+    </div>
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--center t-divider--dashed"
+    data-v-617ca2b5=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      文字信息
+    </div>
+  </div>
+  <div
+    class="t-divider t-divider--horizontal t-divider--right t-divider--dashed"
+    data-v-617ca2b5=""
+    role="separator"
+  >
+    <div
+      class="t-divider__content"
+    >
+      文字信息
+    </div>
+  </div>
+</div>
+`;

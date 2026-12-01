@@ -3,18 +3,18 @@ import path from 'path';
 
 import generateLlmsDocs, { createComponentDocParser } from '@tdesign/common-docs/plugins/generate-llms';
 
-/** 列出 demo 的候选路径：demos/<demoName>.vue（含 kebab/camelCase 双写）与 demos/<demoName>/index.vue。 */
+/** 列出 demo 的候选路径：_example/<demoName>.vue（含 kebab/camelCase 双写）与 _example/<demoName>/index.vue。 */
 function demoCandidates(componentDir, demoName) {
   const camelName = demoName.includes('-') ? demoName.replace(/-([a-z0-9])/g, (_m, c) => c.toUpperCase()) : demoName;
   const names = camelName === demoName ? [demoName] : [demoName, camelName];
   return names.flatMap((name) => [
-    path.join(componentDir, 'demos', `${name}.vue`),
-    path.join(componentDir, 'demos', name, 'index.vue'),
+    path.join(componentDir, '_example', `${name}.vue`),
+    path.join(componentDir, '_example', name, 'index.vue'),
   ]);
 }
 
 /**
- * 读取组件目录下的 demo 源码：demos/<demoName>.vue，回退 demos/<demoName>/index.vue。
+ * 读取组件目录下的 demo 源码：_example/<demoName>.vue，回退 _example/<demoName>/index.vue。
  * 输出 Vue SFC 代码块。
  */
 function readVueDemo(componentDir, demoName) {
@@ -30,7 +30,7 @@ function readVueDemo(componentDir, demoName) {
 }
 
 /**
- * 判断是否为 demo 占位符：匹配 demos/<demoName>.vue 或 demos/<demoName>/index.vue。
+ * 判断是否为 demo 占位符：匹配 _example/<demoName>.vue 或 _example/<demoName>/index.vue。
  * 本仓库 demo 为扁平 .vue 文件（非目录），默认目录判断不命中，需自定义以正确替换 {{ demo }}。
  */
 function isDemoSlot(componentDir, demoName) {

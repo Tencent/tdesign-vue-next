@@ -8,7 +8,7 @@ import { joinMobileComponentsRoot, getRelativeWorkspaceRootPath } from '@tdesign
 MockDate.set('2020-12-28 00:00:00');
 
 function runTest() {
-  const files = globSync(joinMobileComponentsRoot('**/demos/*.vue'));
+  const files = globSync(joinMobileComponentsRoot('**/_example/*.vue'));
   const { createSSRApp } = config.global;
 
   describe('ssr snapshot test', () => {

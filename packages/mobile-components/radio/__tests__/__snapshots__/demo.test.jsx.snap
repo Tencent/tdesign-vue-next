@@ -1,0 +1,2089 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Radio > Radio baseVue demo works fine 1`] = `
+<div>
+  <div
+    class="t-radio-group t-radio-group--vertical radio-group-demo"
+    role="radiogroup"
+  >
+    <!---->
+    
+    <div
+      class="t-radio t-radio--left t-radio--block t-radio--vertical"
+    >
+      <input
+        class="t-radio__original"
+        name="radio"
+        type="radio"
+        value="1"
+      />
+      <div
+        class="t-radio__icon t-radio__icon--left"
+      >
+        <div
+          class="t-radio__icon-circle"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-radio__content"
+      >
+        <div
+          class="t-radio__title"
+          style=""
+        >
+          单选
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-radio__border t-radio__border--left"
+      />
+    </div>
+    <div
+      class="t-radio t-radio--left t-radio--block t-radio--vertical"
+    >
+      <input
+        class="t-radio__original"
+        name="radio"
+        type="radio"
+        value="2"
+      />
+      <div
+        class="t-radio__icon t-radio__icon--left"
+      >
+        <div
+          class="t-radio__icon-circle"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-radio__content"
+      >
+        <div
+          class="t-radio__title"
+          style=""
+        >
+          单选
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-radio__border t-radio__border--left"
+      />
+    </div>
+    <div
+      class="t-radio t-radio--left t-radio--block t-radio--vertical"
+    >
+      <input
+        checked=""
+        class="t-radio__original"
+        name="radio"
+        type="radio"
+        value="3"
+      />
+      <div
+        class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+      >
+        <div
+          class="t-radio__icon-circle t-radio__icon-circle--checked"
+        >
+          <svg
+            class="t-icon t-icon-check-1"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        class="t-radio__content"
+      >
+        <div
+          class="t-radio__title"
+          style=""
+        >
+          单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-radio__border t-radio__border--left"
+      />
+    </div>
+    <div
+      class="t-radio t-radio--left t-radio--block t-radio--vertical"
+    >
+      <input
+        class="t-radio__original"
+        name="radio"
+        type="radio"
+        value="4"
+      />
+      <div
+        class="t-radio__icon t-radio__icon--left"
+      >
+        <div
+          class="t-radio__icon-circle"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-radio__content"
+      >
+        <div
+          class="t-radio__title"
+          style=""
+        >
+          单选
+        </div>
+        <div
+          class="t-radio__description"
+          style=""
+        >
+          描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息
+        </div>
+      </div>
+      <div
+        class="t-radio__border t-radio__border--left"
+      />
+    </div>
+    
+  </div>
+</div>
+`;
+
+exports[`Radio > Radio cardVue demo works fine 1`] = `
+<div>
+  <div
+    class="t-radio-group t-radio-group--vertical theme-card"
+    role="radiogroup"
+  >
+    <!---->
+    
+    <div
+      class="t-radio t-radio--left t-radio--block t-radio--vertical"
+    >
+      <input
+        checked=""
+        class="t-radio__original"
+        name="radio3"
+        type="radio"
+        value="1"
+      />
+      <div
+        class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+      >
+        <div
+          class="t-radio__icon-circle t-radio__icon-circle--checked"
+        >
+          <svg
+            class="t-icon t-icon-check-1"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        class="t-radio__content"
+      >
+        <div
+          class="t-radio__title"
+          style=""
+        >
+          单选
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-radio__border t-radio__border--left"
+      />
+    </div>
+    <div
+      class="t-radio t-radio--left t-radio--block t-radio--vertical"
+    >
+      <input
+        class="t-radio__original"
+        name="radio3"
+        type="radio"
+        value="2"
+      />
+      <div
+        class="t-radio__icon t-radio__icon--left"
+      >
+        <div
+          class="t-radio__icon-circle"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-radio__content"
+      >
+        <div
+          class="t-radio__title"
+          style=""
+        >
+          单选
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-radio__border t-radio__border--left"
+      />
+    </div>
+    <div
+      class="t-radio t-radio--left t-radio--block t-radio--vertical"
+    >
+      <input
+        class="t-radio__original"
+        name="radio3"
+        type="radio"
+        value="4"
+      />
+      <div
+        class="t-radio__icon t-radio__icon--left"
+      >
+        <div
+          class="t-radio__icon-circle"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-radio__content"
+      >
+        <div
+          class="t-radio__title"
+          style=""
+        >
+          单选标题多行单选标题多行单选标题多行单选标题多行单选标题多行
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-radio__border t-radio__border--left"
+      />
+    </div>
+    
+  </div>
+</div>
+`;
+
+exports[`Radio > Radio customVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-radio-group t-radio-group--vertical"
+    data-v-cc2d1234=""
+    role="radiogroup"
+  >
+    <!---->
+    
+    
+    <div
+      class="card card--active"
+      data-v-cc2d1234=""
+    >
+      <svg
+        class="t-icon t-icon-check card__icon"
+        data-v-cc2d1234=""
+      >
+        <use
+          href="#t-icon-check"
+        />
+      </svg>
+      <div
+        class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        data-v-cc2d1234=""
+      >
+        <input
+          checked=""
+          class="t-radio__original"
+          name=""
+          type="radio"
+          value="0"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <div
+            class="t-radio__description"
+            style=""
+          >
+            描述信息描述信息描述信息描述信息描述信息
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card"
+      data-v-cc2d1234=""
+    >
+      <!--v-if-->
+      <div
+        class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        data-v-cc2d1234=""
+      >
+        <input
+          class="t-radio__original"
+          name=""
+          type="radio"
+          value="1"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <div
+            class="t-radio__description"
+            style=""
+          >
+            描述信息描述信息描述信息描述信息描述信息
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card"
+      data-v-cc2d1234=""
+    >
+      <!--v-if-->
+      <div
+        class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        data-v-cc2d1234=""
+      >
+        <input
+          class="t-radio__original"
+          name=""
+          type="radio"
+          value="2"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <div
+            class="t-radio__description"
+            style=""
+          >
+            描述信息描述信息描述信息描述信息描述信息
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    
+    
+  </div>
+  <div
+    class="demo-desc"
+    data-v-cc2d1234=""
+    style="margin: 24px 16px 16px;"
+  >
+    横向卡片单选框
+  </div>
+  <div
+    class="t-radio-group t-radio-group--vertical horizontal-box"
+    data-v-cc2d1234=""
+    role="radiogroup"
+  >
+    <!---->
+    
+    
+    <div
+      class="card card--active"
+      data-v-cc2d1234=""
+    >
+      <svg
+        class="t-icon t-icon-check card__icon"
+        data-v-cc2d1234=""
+      >
+        <use
+          href="#t-icon-check"
+        />
+      </svg>
+      <div
+        class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        data-v-cc2d1234=""
+      >
+        <input
+          checked=""
+          class="t-radio__original"
+          name=""
+          type="radio"
+          value="0"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <!---->
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card"
+      data-v-cc2d1234=""
+    >
+      <!--v-if-->
+      <div
+        class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        data-v-cc2d1234=""
+      >
+        <input
+          class="t-radio__original"
+          name=""
+          type="radio"
+          value="1"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <!---->
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card"
+      data-v-cc2d1234=""
+    >
+      <!--v-if-->
+      <div
+        class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        data-v-cc2d1234=""
+      >
+        <input
+          class="t-radio__original"
+          name=""
+          type="radio"
+          value="2"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <!---->
+        </div>
+        <!---->
+      </div>
+    </div>
+    
+    
+  </div>
+  
+</div>
+`;
+
+exports[`Radio > Radio horizontalVue demo works fine 1`] = `
+<div
+  class="t-radio-group t-radio-group--horizontal box"
+  data-v-6b10e4c8=""
+  role="radiogroup"
+>
+  <!---->
+  
+  <div
+    class="t-radio t-radio--left t-radio--block t-radio--horizontal"
+    data-v-6b10e4c8=""
+  >
+    <input
+      class="t-radio__original"
+      name="radio"
+      type="radio"
+      value="1"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left"
+    >
+      <div
+        class="t-radio__icon-circle"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title"
+        style=""
+      >
+        单选标题
+      </div>
+      <!---->
+    </div>
+    <!---->
+  </div>
+  <div
+    class="t-radio t-radio--left t-radio--block t-radio--horizontal"
+    data-v-6b10e4c8=""
+  >
+    <input
+      class="t-radio__original"
+      name="radio"
+      type="radio"
+      value="2"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left"
+    >
+      <div
+        class="t-radio__icon-circle"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title"
+        style=""
+      >
+        单选标题
+      </div>
+      <!---->
+    </div>
+    <!---->
+  </div>
+  <div
+    class="t-radio t-radio--left t-radio--block t-radio--horizontal"
+    data-v-6b10e4c8=""
+  >
+    <input
+      checked=""
+      class="t-radio__original"
+      name="radio"
+      type="radio"
+      value="3"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+    >
+      <div
+        class="t-radio__icon-circle t-radio__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title"
+        style=""
+      >
+        单选标题
+      </div>
+      <!---->
+    </div>
+    <!---->
+  </div>
+  
+</div>
+`;
+
+exports[`Radio > Radio iconVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-radio t-radio--left t-radio--block block"
+    data-v-d2a17ee1=""
+  >
+    <input
+      checked=""
+      class="t-radio__original"
+      name=""
+      type="radio"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+    >
+      <div
+        class="t-radio__icon-line"
+      >
+        <svg
+          class="t-icon t-icon-check"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <g
+            id="check"
+          >
+            <path
+              d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+              id="stroke1"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title"
+        style=""
+      >
+        单选
+      </div>
+      <!---->
+    </div>
+    <div
+      class="t-radio__border t-radio__border--left"
+    />
+  </div>
+  <div
+    class="t-radio t-radio--left t-radio--block block"
+    data-v-d2a17ee1=""
+  >
+    <input
+      checked=""
+      class="t-radio__original"
+      name=""
+      type="radio"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+    >
+      <div
+        class="t-radio__icon-dot t-radio__icon-dot--checked"
+      >
+        <div
+          class="t-radio__icon-dot-inner"
+        />
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title"
+        style=""
+      >
+        单选
+      </div>
+      <!---->
+    </div>
+    <div
+      class="t-radio__border t-radio__border--left"
+    />
+  </div>
+  
+</div>
+`;
+
+exports[`Radio > Radio mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Radio 单选框
+  </h1>
+  <p
+    class="summary"
+  >
+    用于在预设的一组选项中执行单项选择，并呈现选择结果。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        纵向单选框
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div>
+        <div
+          class="t-radio-group t-radio-group--vertical radio-group-demo"
+          role="radiogroup"
+        >
+          <!---->
+          
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+          >
+            <input
+              class="t-radio__original"
+              name="radio"
+              type="radio"
+              value="1"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <div
+                class="t-radio__icon-circle"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-radio__border t-radio__border--left"
+            />
+          </div>
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+          >
+            <input
+              class="t-radio__original"
+              name="radio"
+              type="radio"
+              value="2"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <div
+                class="t-radio__icon-circle"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-radio__border t-radio__border--left"
+            />
+          </div>
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+          >
+            <input
+              checked=""
+              class="t-radio__original"
+              name="radio"
+              type="radio"
+              value="3"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+            >
+              <div
+                class="t-radio__icon-circle t-radio__icon-circle--checked"
+              >
+                <svg
+                  class="t-icon t-icon-check-1"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选单选
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-radio__border t-radio__border--left"
+            />
+          </div>
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+          >
+            <input
+              class="t-radio__original"
+              name="radio"
+              type="radio"
+              value="4"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <div
+                class="t-radio__icon-circle"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <div
+                class="t-radio__description"
+                style=""
+              >
+                描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息
+              </div>
+            </div>
+            <div
+              class="t-radio__border t-radio__border--left"
+            />
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        横向单选框
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="t-radio-group t-radio-group--horizontal box"
+        data-v-6b10e4c8=""
+        role="radiogroup"
+      >
+        <!---->
+        
+        <div
+          class="t-radio t-radio--left t-radio--block t-radio--horizontal"
+          data-v-6b10e4c8=""
+        >
+          <input
+            class="t-radio__original"
+            name="radio"
+            type="radio"
+            value="1"
+          />
+          <div
+            class="t-radio__icon t-radio__icon--left"
+          >
+            <div
+              class="t-radio__icon-circle"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-radio__content"
+          >
+            <div
+              class="t-radio__title"
+              style=""
+            >
+              单选标题
+            </div>
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <div
+          class="t-radio t-radio--left t-radio--block t-radio--horizontal"
+          data-v-6b10e4c8=""
+        >
+          <input
+            class="t-radio__original"
+            name="radio"
+            type="radio"
+            value="2"
+          />
+          <div
+            class="t-radio__icon t-radio__icon--left"
+          >
+            <div
+              class="t-radio__icon-circle"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-radio__content"
+          >
+            <div
+              class="t-radio__title"
+              style=""
+            >
+              单选标题
+            </div>
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <div
+          class="t-radio t-radio--left t-radio--block t-radio--horizontal"
+          data-v-6b10e4c8=""
+        >
+          <input
+            checked=""
+            class="t-radio__original"
+            name="radio"
+            type="radio"
+            value="3"
+          />
+          <div
+            class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+          >
+            <div
+              class="t-radio__icon-circle t-radio__icon-circle--checked"
+            >
+              <svg
+                class="t-icon t-icon-check-1"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+          <div
+            class="t-radio__content"
+          >
+            <div
+              class="t-radio__title"
+              style=""
+            >
+              单选标题
+            </div>
+            <!---->
+          </div>
+          <!---->
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件状态
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        单选框禁用态
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="t-radio-group t-radio-group--vertical radio-group-demo space"
+        data-v-68d2f681=""
+        role="radiogroup"
+      >
+        
+        <div
+          class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        >
+          <input
+            checked=""
+            class="t-radio__original"
+            disabled=""
+            name=""
+            type="radio"
+            value="1"
+          />
+          <div
+            class="t-radio__icon t-radio__icon--left t-radio__icon--checked t-radio__icon--disabled"
+          >
+            <div
+              class="t-radio__icon-circle t-radio__icon-circle--checked t-radio__icon-circle--disabled"
+            >
+              <svg
+                class="t-icon t-icon-check-1"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+          <div
+            class="t-radio__content"
+          >
+            <div
+              class="t-radio__title t-radio__title--disabled"
+              style=""
+            >
+              选项禁用-已选
+            </div>
+            <!---->
+          </div>
+          <div
+            class="t-radio__border t-radio__border--left"
+          />
+        </div>
+        <div
+          class="t-radio t-radio--left t-radio--block t-radio--vertical"
+        >
+          <input
+            class="t-radio__original"
+            disabled=""
+            name=""
+            type="radio"
+            value="2"
+          />
+          <div
+            class="t-radio__icon t-radio__icon--left t-radio__icon--disabled"
+          >
+            <div
+              class="t-radio__icon-circle t-radio__icon-circle--disabled"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-radio__content"
+          >
+            <div
+              class="t-radio__title t-radio__title--disabled"
+              style=""
+            >
+              选项禁用-默认
+            </div>
+            <!---->
+          </div>
+          <div
+            class="t-radio__border t-radio__border--left"
+          />
+        </div>
+        
+        <!---->
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        03 组件样式
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        勾选样式
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="t-radio t-radio--left t-radio--block block"
+        data-v-d2a17ee1=""
+      >
+        <input
+          checked=""
+          class="t-radio__original"
+          name=""
+          type="radio"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+        >
+          <div
+            class="t-radio__icon-line"
+          >
+            <svg
+              class="t-icon t-icon-check"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="check"
+              >
+                <path
+                  d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <!---->
+        </div>
+        <div
+          class="t-radio__border t-radio__border--left"
+        />
+      </div>
+      <div
+        class="t-radio t-radio--left t-radio--block block"
+        data-v-d2a17ee1=""
+      >
+        <input
+          checked=""
+          class="t-radio__original"
+          name=""
+          type="radio"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+        >
+          <div
+            class="t-radio__icon-dot t-radio__icon-dot--checked"
+          >
+            <div
+              class="t-radio__icon-dot-inner"
+            />
+          </div>
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <!---->
+        </div>
+        <div
+          class="t-radio__border t-radio__border--left"
+        />
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        勾选显示位置
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="t-radio t-radio--left t-radio--block block"
+        data-v-6c8a9cac=""
+      >
+        <input
+          checked=""
+          class="t-radio__original"
+          name=""
+          type="radio"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+        >
+          <div
+            class="t-radio__icon-circle t-radio__icon-circle--checked"
+          >
+            <svg
+              class="t-icon t-icon-check-1"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <!---->
+        </div>
+        <div
+          class="t-radio__border t-radio__border--left"
+        />
+      </div>
+      <div
+        class="t-radio t-radio--right t-radio--block block"
+        data-v-6c8a9cac=""
+      >
+        <input
+          checked=""
+          class="t-radio__original"
+          name=""
+          type="radio"
+        />
+        <div
+          class="t-radio__icon t-radio__icon--right t-radio__icon--checked"
+        >
+          <div
+            class="t-radio__icon-circle t-radio__icon-circle--checked"
+          >
+            <svg
+              class="t-icon t-icon-check-1"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-radio__content"
+        >
+          <div
+            class="t-radio__title"
+            style=""
+          >
+            单选
+          </div>
+          <!---->
+        </div>
+        <div
+          class="t-radio__border t-radio__border--right"
+        />
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        非通栏单选样式
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div>
+        <div
+          class="t-radio-group t-radio-group--vertical theme-card"
+          role="radiogroup"
+        >
+          <!---->
+          
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+          >
+            <input
+              checked=""
+              class="t-radio__original"
+              name="radio3"
+              type="radio"
+              value="1"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+            >
+              <div
+                class="t-radio__icon-circle t-radio__icon-circle--checked"
+              >
+                <svg
+                  class="t-icon t-icon-check-1"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-radio__border t-radio__border--left"
+            />
+          </div>
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+          >
+            <input
+              class="t-radio__original"
+              name="radio3"
+              type="radio"
+              value="2"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <div
+                class="t-radio__icon-circle"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-radio__border t-radio__border--left"
+            />
+          </div>
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+          >
+            <input
+              class="t-radio__original"
+              name="radio3"
+              type="radio"
+              value="4"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <div
+                class="t-radio__icon-circle"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选标题多行单选标题多行单选标题多行单选标题多行单选标题多行
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-radio__border t-radio__border--left"
+            />
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        04 特殊样式
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        单选框尺寸规格
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="t-radio-group t-radio-group--vertical"
+        data-v-cc2d1234=""
+        role="radiogroup"
+      >
+        <!---->
+        
+        
+        <div
+          class="card card--active"
+          data-v-cc2d1234=""
+        >
+          <svg
+            class="t-icon t-icon-check card__icon"
+            data-v-cc2d1234=""
+          >
+            <use
+              href="#t-icon-check"
+            />
+          </svg>
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+            data-v-cc2d1234=""
+          >
+            <input
+              checked=""
+              class="t-radio__original"
+              name=""
+              type="radio"
+              value="0"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+            >
+              <!---->
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <div
+                class="t-radio__description"
+                style=""
+              >
+                描述信息描述信息描述信息描述信息描述信息
+              </div>
+            </div>
+            <!---->
+          </div>
+        </div>
+        <div
+          class="card"
+          data-v-cc2d1234=""
+        >
+          <!--v-if-->
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+            data-v-cc2d1234=""
+          >
+            <input
+              class="t-radio__original"
+              name=""
+              type="radio"
+              value="1"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <!---->
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <div
+                class="t-radio__description"
+                style=""
+              >
+                描述信息描述信息描述信息描述信息描述信息
+              </div>
+            </div>
+            <!---->
+          </div>
+        </div>
+        <div
+          class="card"
+          data-v-cc2d1234=""
+        >
+          <!--v-if-->
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+            data-v-cc2d1234=""
+          >
+            <input
+              class="t-radio__original"
+              name=""
+              type="radio"
+              value="2"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <!---->
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <div
+                class="t-radio__description"
+                style=""
+              >
+                描述信息描述信息描述信息描述信息描述信息
+              </div>
+            </div>
+            <!---->
+          </div>
+        </div>
+        
+        
+      </div>
+      <div
+        class="demo-desc"
+        data-v-cc2d1234=""
+        style="margin: 24px 16px 16px;"
+      >
+        横向卡片单选框
+      </div>
+      <div
+        class="t-radio-group t-radio-group--vertical horizontal-box"
+        data-v-cc2d1234=""
+        role="radiogroup"
+      >
+        <!---->
+        
+        
+        <div
+          class="card card--active"
+          data-v-cc2d1234=""
+        >
+          <svg
+            class="t-icon t-icon-check card__icon"
+            data-v-cc2d1234=""
+          >
+            <use
+              href="#t-icon-check"
+            />
+          </svg>
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+            data-v-cc2d1234=""
+          >
+            <input
+              checked=""
+              class="t-radio__original"
+              name=""
+              type="radio"
+              value="0"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+            >
+              <!---->
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <!---->
+            </div>
+            <!---->
+          </div>
+        </div>
+        <div
+          class="card"
+          data-v-cc2d1234=""
+        >
+          <!--v-if-->
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+            data-v-cc2d1234=""
+          >
+            <input
+              class="t-radio__original"
+              name=""
+              type="radio"
+              value="1"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <!---->
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <!---->
+            </div>
+            <!---->
+          </div>
+        </div>
+        <div
+          class="card"
+          data-v-cc2d1234=""
+        >
+          <!--v-if-->
+          <div
+            class="t-radio t-radio--left t-radio--block t-radio--vertical"
+            data-v-cc2d1234=""
+          >
+            <input
+              class="t-radio__original"
+              name=""
+              type="radio"
+              value="2"
+            />
+            <div
+              class="t-radio__icon t-radio__icon--left"
+            >
+              <!---->
+            </div>
+            <div
+              class="t-radio__content"
+            >
+              <div
+                class="t-radio__title"
+                style=""
+              >
+                单选
+              </div>
+              <!---->
+            </div>
+            <!---->
+          </div>
+        </div>
+        
+        
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Radio > Radio placementVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-radio t-radio--left t-radio--block block"
+    data-v-6c8a9cac=""
+  >
+    <input
+      checked=""
+      class="t-radio__original"
+      name=""
+      type="radio"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left t-radio__icon--checked"
+    >
+      <div
+        class="t-radio__icon-circle t-radio__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title"
+        style=""
+      >
+        单选
+      </div>
+      <!---->
+    </div>
+    <div
+      class="t-radio__border t-radio__border--left"
+    />
+  </div>
+  <div
+    class="t-radio t-radio--right t-radio--block block"
+    data-v-6c8a9cac=""
+  >
+    <input
+      checked=""
+      class="t-radio__original"
+      name=""
+      type="radio"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--right t-radio__icon--checked"
+    >
+      <div
+        class="t-radio__icon-circle t-radio__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title"
+        style=""
+      >
+        单选
+      </div>
+      <!---->
+    </div>
+    <div
+      class="t-radio__border t-radio__border--right"
+    />
+  </div>
+  
+</div>
+`;
+
+exports[`Radio > Radio statusVue demo works fine 1`] = `
+<div
+  class="t-radio-group t-radio-group--vertical radio-group-demo space"
+  data-v-68d2f681=""
+  role="radiogroup"
+>
+  
+  <div
+    class="t-radio t-radio--left t-radio--block t-radio--vertical"
+  >
+    <input
+      checked=""
+      class="t-radio__original"
+      disabled=""
+      name=""
+      type="radio"
+      value="1"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left t-radio__icon--checked t-radio__icon--disabled"
+    >
+      <div
+        class="t-radio__icon-circle t-radio__icon-circle--checked t-radio__icon-circle--disabled"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title t-radio__title--disabled"
+        style=""
+      >
+        选项禁用-已选
+      </div>
+      <!---->
+    </div>
+    <div
+      class="t-radio__border t-radio__border--left"
+    />
+  </div>
+  <div
+    class="t-radio t-radio--left t-radio--block t-radio--vertical"
+  >
+    <input
+      class="t-radio__original"
+      disabled=""
+      name=""
+      type="radio"
+      value="2"
+    />
+    <div
+      class="t-radio__icon t-radio__icon--left t-radio__icon--disabled"
+    >
+      <div
+        class="t-radio__icon-circle t-radio__icon-circle--disabled"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-radio__content"
+    >
+      <div
+        class="t-radio__title t-radio__title--disabled"
+        style=""
+      >
+        选项禁用-默认
+      </div>
+      <!---->
+    </div>
+    <div
+      class="t-radio__border t-radio__border--left"
+    />
+  </div>
+  
+  <!---->
+</div>
+`;

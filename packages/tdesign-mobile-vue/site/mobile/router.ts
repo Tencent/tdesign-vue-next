@@ -6,7 +6,7 @@ const { docs } = siteConfig;
 
 // 引入所有views下.vue文件
 // @ts-ignore
-const demoModules = import.meta.glob('../../../mobile-components/**/demos/*.vue');
+const demoModules = import.meta.glob('../../../mobile-components/**/_example/*.vue');
 
 function getDocsRoutes(docs: any[]): RouteRecordRaw[] {
   let docsRoutes: Array<RouteRecordRaw> = [];
@@ -28,7 +28,7 @@ function getDocsRoutes(docs: any[]): RouteRecordRaw[] {
         path: `/${item.name}`,
         name: item.name,
         meta: { title: item.titleEn },
-        component: demoModules[`../../../mobile-components/${item.name}/demos/mobile.vue`],
+        component: demoModules[`../../../mobile-components/${item.name}/_example/mobile.vue`],
       });
     }
   });
@@ -41,7 +41,7 @@ const demoRouteGenerator = (compName: string, demos: string[], title: string) =>
   const ans = demos.map((demo: string) => ({
     path: `/${compName}/${demo}`,
     meta: { title },
-    component: demoModules[`../../../mobile-components/${compName}/demos/${demo}.vue`],
+    component: demoModules[`../../../mobile-components/${compName}/_example/${demo}.vue`],
   }));
 
   componentInnerRoutes.push(...ans);

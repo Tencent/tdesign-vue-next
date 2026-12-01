@@ -64,7 +64,7 @@ describe('${newComponent}', () => {
 }
 
 function outputOneComponentTestFile(component, demoFiles) {
-  const outputPath = `${targetPath}/${component}/__test__`;
+  const outputPath = `${targetPath}/${component}/__tests__`;
   const imports = [];
   const demos = ['\nconst mapper = {'];
 
@@ -72,7 +72,7 @@ function outputOneComponentTestFile(component, demoFiles) {
     if (filterCom.includes(component) && filterDemo[component].includes(demo.replace('.vue', ''))) return;
 
     const name = camelCase(demo);
-    imports.push(`import ${name} from '@/${component}/demos/${demo}';`);
+    imports.push(`import ${name} from '@/${component}/_example/${demo}';`);
     demos.push(`  ${name},`);
   });
   if (fixedDateComponentList.includes(component)) {
@@ -103,7 +103,7 @@ function main() {
       console.log('Error', err);
     } else {
       files.forEach((componentFolder) => {
-        const demoPath = `${sourcePath}/${componentFolder}/demos`;
+        const demoPath = `${sourcePath}/${componentFolder}/_example`;
         fs.readdir(demoPath, (err1, demoFiles) => {
           if (err1) {
             console.log('Error', err1);

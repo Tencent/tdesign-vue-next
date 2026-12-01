@@ -1,6 +1,6 @@
 // Vitest Snapshot v1
 
-exports[`csr snapshot test > csr test ./src/action-sheet/demos/grid.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/action-sheet/_example/grid.vue 1`] = `
 <div
   class="action-sheet-base"
 >
@@ -390,7 +390,7 @@ exports[`csr snapshot test > csr test ./src/action-sheet/demos/grid.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/action-sheet/demos/list.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/action-sheet/_example/list.vue 1`] = `
 <div
   class="action-sheet-base"
 >
@@ -741,7 +741,7 @@ exports[`csr snapshot test > csr test ./src/action-sheet/demos/list.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/action-sheet/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/action-sheet/_example/mobile.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -1595,7 +1595,7 @@ exports[`csr snapshot test > csr test ./src/action-sheet/demos/mobile.vue 1`] = 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/avatar/demos/adjust.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/avatar/_example/adjust.vue 1`] = `
 <div
   class="tdesign-demo-block"
   data-v-df42478a=""
@@ -1653,7 +1653,7 @@ exports[`csr snapshot test > csr test ./src/avatar/demos/adjust.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/avatar/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/avatar/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   style="background-color: rgb(255, 255, 255);"
@@ -2588,7 +2588,7 @@ exports[`csr snapshot test > csr test ./src/avatar/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/avatar/demos/shape.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/avatar/_example/shape.vue 1`] = `
 <div>
   <div
     class="tdesign-demo-block"
@@ -2625,7 +2625,7 @@ exports[`csr snapshot test > csr test ./src/avatar/demos/shape.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/avatar/demos/size.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/avatar/_example/size.vue 1`] = `
 <div
   class="tdesign-demo-avatar"
   data-v-a1c55ea6=""
@@ -2765,7 +2765,7 @@ exports[`csr snapshot test > csr test ./src/avatar/demos/size.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/avatar/demos/type.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/avatar/_example/type.vue 1`] = `
 <div
   class="tdesign-demo-block"
 >
@@ -2839,7 +2839,7 @@ exports[`csr snapshot test > csr test ./src/avatar/demos/type.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/back-top/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/back-top/_example/base.vue 1`] = `
 <div>
   <div
     class="tdesign-demo-block"
@@ -2867,7 +2867,7 @@ exports[`csr snapshot test > csr test ./src/back-top/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/back-top/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/back-top/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-806aae90=""
@@ -3170,7 +3170,7 @@ exports[`csr snapshot test > csr test ./src/back-top/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/back-top/demos/target.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/back-top/_example/target.vue 1`] = `
 <div>
   <span />
   <div
@@ -3199,7 +3199,7 @@ exports[`csr snapshot test > csr test ./src/back-top/demos/target.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/back-top/demos/theme.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/back-top/_example/theme.vue 1`] = `
 <div>
   <div
     class="tdesign-demo-block"
@@ -3242,7 +3242,7 @@ exports[`csr snapshot test > csr test ./src/back-top/demos/theme.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/basic.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/basic.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -3320,7 +3320,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/basic.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/color.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/color.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -3423,7 +3423,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/color.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/dist.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/dist.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-03ebeeaa=""
@@ -3517,7 +3517,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/dist.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/max-count.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/max-count.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -3676,7 +3676,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/max-count.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -4104,7 +4104,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/offset.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/offset.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -4247,7 +4247,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/offset.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/shape.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/shape.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -4379,7 +4379,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/shape.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/badge/demos/text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/badge/_example/text.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-9223ea9e=""
@@ -4513,7 +4513,7 @@ exports[`csr snapshot test > csr test ./src/badge/demos/text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/base.vue 1`] = `
 <div>
   <button
     aria-disabled="false"
@@ -4614,7 +4614,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/icon.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -4727,7 +4727,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/loading.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/loading.vue 1`] = `
 <div
   class="button-demo flex"
 >
@@ -4798,7 +4798,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/loading.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -5914,7 +5914,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/other.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/other.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -6009,7 +6009,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/other.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/shape.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/shape.vue 1`] = `
 <div>
   <button
     aria-disabled="false"
@@ -6070,7 +6070,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/shape.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/size.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/size.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -6362,7 +6362,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/size.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/button/demos/test.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/button/_example/test.vue 1`] = `
 <div>
   <p>
     正确
@@ -6438,7 +6438,7 @@ exports[`csr snapshot test > csr test ./src/button/demos/test.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/cell/demos/border.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/cell/_example/border.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -6524,7 +6524,7 @@ exports[`csr snapshot test > csr test ./src/cell/demos/border.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/cell/demos/click.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/cell/_example/click.vue 1`] = `
 <div
   class="t-cell-group"
 >
@@ -6606,7 +6606,7 @@ exports[`csr snapshot test > csr test ./src/cell/demos/click.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/cell/demos/group.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/cell/_example/group.vue 1`] = `
 <div>
   <div
     class="t-cell-group"
@@ -6683,7 +6683,7 @@ exports[`csr snapshot test > csr test ./src/cell/demos/group.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/cell/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/cell/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -7210,7 +7210,7 @@ exports[`csr snapshot test > csr test ./src/cell/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/cell/demos/multiple.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/cell/_example/multiple.vue 1`] = `
 <div>
   <div
     class="t-cell-group"
@@ -7429,7 +7429,7 @@ exports[`csr snapshot test > csr test ./src/cell/demos/multiple.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/cell/demos/single.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/cell/_example/single.vue 1`] = `
 <div>
   <div
     class="t-cell-group"
@@ -7698,7 +7698,7 @@ exports[`csr snapshot test > csr test ./src/cell/demos/single.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/base.vue 1`] = `
 <div
   data-v-11729813=""
 >
@@ -7955,7 +7955,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/disable.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/disable.vue 1`] = `
 <div
   class="checkbox-demo"
   data-v-3fba2a16=""
@@ -8153,7 +8153,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/disable.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/group.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/group.vue 1`] = `
 <div
   data-v-336087ad=""
 >
@@ -8356,7 +8356,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/group.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/icon.vue 1`] = `
 <div
   data-v-4c12b9bb=""
 >
@@ -8513,7 +8513,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/indeterminate.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/indeterminate.vue 1`] = `
 <div
   class="checkbox-demo"
   data-v-72ea89e9=""
@@ -8569,7 +8569,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/indeterminate.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/max.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/max.vue 1`] = `
 <div
   data-v-cd906cdc=""
 >
@@ -8726,7 +8726,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/max.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/mobile.vue 1`] = `
 <div>
   <div
     class="tdesign-mobile-demo"
@@ -10166,7 +10166,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/right.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/right.vue 1`] = `
 <div
   data-v-2e3e3cca=""
 >
@@ -10370,7 +10370,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/right.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/checkbox/demos/size.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/checkbox/_example/size.vue 1`] = `
 <div
   data-v-aaeb4d7a=""
 >
@@ -10471,7 +10471,7 @@ exports[`csr snapshot test > csr test ./src/checkbox/demos/size.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/collapse/demos/accordion.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/collapse/_example/accordion.vue 1`] = `
 <div
   class="accordion-demo"
   data-v-3a4dbde0=""
@@ -10630,7 +10630,7 @@ exports[`csr snapshot test > csr test ./src/collapse/demos/accordion.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/collapse/demos/action.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/collapse/_example/action.vue 1`] = `
 <div
   class="accordion-demo"
   data-v-5fdf8864=""
@@ -10698,7 +10698,7 @@ exports[`csr snapshot test > csr test ./src/collapse/demos/action.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/collapse/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/collapse/_example/base.vue 1`] = `
 <div
   class="accordion-demo"
   data-v-78207ee9=""
@@ -10760,7 +10760,7 @@ exports[`csr snapshot test > csr test ./src/collapse/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/collapse/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/collapse/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -11094,7 +11094,7 @@ exports[`csr snapshot test > csr test ./src/collapse/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/count-down/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/count-down/_example/base.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -11721,7 +11721,7 @@ exports[`csr snapshot test > csr test ./src/count-down/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/count-down/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/count-down/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -12348,7 +12348,7 @@ exports[`csr snapshot test > csr test ./src/count-down/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/count-down/demos/specs.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/count-down/_example/specs.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -12633,7 +12633,7 @@ exports[`csr snapshot test > csr test ./src/count-down/demos/specs.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/date-time-picker/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/date-time-picker/_example/base.vue 1`] = `
 <div
   class="tdesign-mobile-demo-block"
 >
@@ -13882,7 +13882,7 @@ exports[`csr snapshot test > csr test ./src/date-time-picker/demos/base.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/date-time-picker/demos/hour-minute.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/date-time-picker/_example/hour-minute.vue 1`] = `
 <div
   class="tdesign-mobile-demo-block"
 >
@@ -14467,7 +14467,7 @@ exports[`csr snapshot test > csr test ./src/date-time-picker/demos/hour-minute.v
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/date-time-picker/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/date-time-picker/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -19524,7 +19524,7 @@ exports[`csr snapshot test > csr test ./src/date-time-picker/demos/mobile.vue 1`
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/date-time-picker/demos/render-label-date.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/date-time-picker/_example/render-label-date.vue 1`] = `
 <div
   class="tdesign-mobile-demo-block"
 >
@@ -20020,7 +20020,7 @@ exports[`csr snapshot test > csr test ./src/date-time-picker/demos/render-label-
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/date-time-picker/demos/start-end-date.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/date-time-picker/_example/start-end-date.vue 1`] = `
 <div
   class="tdesign-mobile-demo-block"
 >
@@ -20416,7 +20416,7 @@ exports[`csr snapshot test > csr test ./src/date-time-picker/demos/start-end-dat
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dialog/demos/confirm.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dialog/_example/confirm.vue 1`] = `
 <div
   class="undefined"
   data-v-25064f1a=""
@@ -20614,7 +20614,7 @@ exports[`csr snapshot test > csr test ./src/dialog/demos/confirm.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dialog/demos/feedback.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dialog/_example/feedback.vue 1`] = `
 <div
   class="dialog-base"
 >
@@ -21002,7 +21002,7 @@ exports[`csr snapshot test > csr test ./src/dialog/demos/feedback.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dialog/demos/input.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dialog/_example/input.vue 1`] = `
 <div
   class="undefined"
   data-v-4a76bf3d=""
@@ -21180,7 +21180,7 @@ exports[`csr snapshot test > csr test ./src/dialog/demos/input.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dialog/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dialog/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-35efb3bf=""
@@ -22000,7 +22000,7 @@ exports[`csr snapshot test > csr test ./src/dialog/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/divider/demos/align.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/divider/_example/align.vue 1`] = `
 <div
   class="demo-6"
 >
@@ -22043,7 +22043,7 @@ exports[`csr snapshot test > csr test ./src/divider/demos/align.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/divider/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/divider/_example/base.vue 1`] = `
 <div
   class="demo-6"
 >
@@ -22062,7 +22062,7 @@ exports[`csr snapshot test > csr test ./src/divider/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/divider/demos/horizontal.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/divider/_example/horizontal.vue 1`] = `
 <div
   class="demo-6"
 >
@@ -22099,7 +22099,7 @@ exports[`csr snapshot test > csr test ./src/divider/demos/horizontal.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/divider/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/divider/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-bf2b60a0=""
@@ -22269,7 +22269,7 @@ exports[`csr snapshot test > csr test ./src/divider/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/divider/demos/vertical.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/divider/_example/vertical.vue 1`] = `
 <div
   class="demo-6"
   data-v-0851d1f8=""
@@ -22318,7 +22318,7 @@ exports[`csr snapshot test > csr test ./src/divider/demos/vertical.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/drawer/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/drawer/_example/base.vue 1`] = `
 <div
   data-v-2da634e5=""
 >
@@ -22448,7 +22448,7 @@ exports[`csr snapshot test > csr test ./src/drawer/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/drawer/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/drawer/_example/icon.vue 1`] = `
 <div
   data-v-6846568d=""
 >
@@ -22674,7 +22674,7 @@ exports[`csr snapshot test > csr test ./src/drawer/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/drawer/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/drawer/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-4e345f36=""
@@ -23034,7 +23034,7 @@ exports[`csr snapshot test > csr test ./src/drawer/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/customized-menu.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/customized-menu.vue 1`] = `
 <div
   class="tdesign-demo-dropdown-menu"
 >
@@ -23119,7 +23119,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/customized-menu.
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/demo-container.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/demo-container.vue 1`] = `
 <div
   class="tdesign-demo-dropdown-menu"
 >
@@ -23128,7 +23128,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/demo-container.v
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/disabled.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/disabled.vue 1`] = `
 <div
   class="tdesign-demo-dropdown-menu"
 >
@@ -23198,7 +23198,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/disabled.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/events.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/events.vue 1`] = `
 <div
   class="tdesign-demo-dropdown-menu"
 >
@@ -23277,7 +23277,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/events.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -23658,7 +23658,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/mobile.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/multiple.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/multiple.vue 1`] = `
 <div
   class="t-dropdown-menu"
 >
@@ -23742,7 +23742,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/multiple.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/options-layout.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/options-layout.vue 1`] = `
 <div
   class="tdesign-demo-dropdown-menu"
   data-v-fde09476=""
@@ -23860,7 +23860,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/options-layout.v
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/single.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/single.vue 1`] = `
 <div
   class="t-dropdown-menu"
 >
@@ -23967,7 +23967,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/single.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/tree.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/dropdown-menu/_example/tree.vue 1`] = `
 <div
   class="t-dropdown-menu"
 >
@@ -24028,7 +24028,7 @@ exports[`csr snapshot test > csr test ./src/dropdown-menu/demos/tree.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/fab/demos/display.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/fab/_example/display.vue 1`] = `
 <div>
   <button
     aria-disabled="false"
@@ -24061,7 +24061,7 @@ exports[`csr snapshot test > csr test ./src/fab/demos/display.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/fab/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/fab/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -24124,7 +24124,7 @@ exports[`csr snapshot test > csr test ./src/fab/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/fab/demos/text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/fab/_example/text.vue 1`] = `
 <div>
   <button
     aria-disabled="false"
@@ -24161,7 +24161,7 @@ exports[`csr snapshot test > csr test ./src/fab/demos/text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/grid/demos/badge.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/grid/_example/badge.vue 1`] = `
 <div>
   <div
     class="t-grid"
@@ -24344,7 +24344,7 @@ exports[`csr snapshot test > csr test ./src/grid/demos/badge.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/grid/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/grid/_example/base.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -24962,7 +24962,7 @@ exports[`csr snapshot test > csr test ./src/grid/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/grid/demos/desc.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/grid/_example/desc.vue 1`] = `
 <div>
   <div
     class="t-grid"
@@ -25069,7 +25069,7 @@ exports[`csr snapshot test > csr test ./src/grid/demos/desc.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/grid/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/grid/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-2417457e=""
@@ -26126,7 +26126,7 @@ exports[`csr snapshot test > csr test ./src/grid/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/icon/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/icon/_example/base.vue 1`] = `
 <div
   class="t-demo-iconfont"
 >
@@ -26237,7 +26237,7 @@ exports[`csr snapshot test > csr test ./src/icon/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/icon/demos/enhanced.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/icon/_example/enhanced.vue 1`] = `
 <div
   class="t-demo-iconfont"
 >
@@ -26318,7 +26318,7 @@ exports[`csr snapshot test > csr test ./src/icon/demos/enhanced.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/icon/demos/iconfont.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/icon/_example/iconfont.vue 1`] = `
 <div
   class="t-demo-iconfont"
 >
@@ -26380,7 +26380,7 @@ exports[`csr snapshot test > csr test ./src/icon/demos/iconfont.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/icon/demos/iconfont-enhanced.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/icon/_example/iconfont-enhanced.vue 1`] = `
 <div
   class="t-demo-iconfont"
 >
@@ -26426,7 +26426,7 @@ exports[`csr snapshot test > csr test ./src/icon/demos/iconfont-enhanced.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/icon/demos/single.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/icon/_example/single.vue 1`] = `
 <div
   class="t-demo-iconfont"
 >
@@ -26608,7 +26608,7 @@ exports[`csr snapshot test > csr test ./src/icon/demos/single.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/base.vue 1`] = `
 <div
   data-v-37d8259d=""
 >
@@ -26648,7 +26648,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/error.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/error.vue 1`] = `
 <div
   class="image-group"
 >
@@ -26727,7 +26727,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/error.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/fit.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/fit.vue 1`] = `
 <div
   data-v-77a82af5=""
 >
@@ -26762,7 +26762,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/fit.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/lazy.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/lazy.vue 1`] = `
 <div
   data-v-53afa8c0=""
 >
@@ -26797,7 +26797,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/lazy.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/loading.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/loading.vue 1`] = `
 <div
   class="image-group"
 >
@@ -26866,7 +26866,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/loading.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-d8a5fc24=""
@@ -27524,7 +27524,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/position.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/position.vue 1`] = `
 <div
   data-v-2d6651f5=""
 >
@@ -27559,7 +27559,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/position.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image/demos/shape.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image/_example/shape.vue 1`] = `
 <div
   data-v-5f48b8f6=""
 >
@@ -27594,7 +27594,7 @@ exports[`csr snapshot test > csr test ./src/image/demos/shape.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image-viewer/demos/background.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image-viewer/_example/background.vue 1`] = `
 <div>
   <div
     class="t-cell-group dialog-type-title"
@@ -27661,7 +27661,7 @@ exports[`csr snapshot test > csr test ./src/image-viewer/demos/background.vue 1`
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image-viewer/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image-viewer/_example/base.vue 1`] = `
 <div>
   <div
     class="t-cell-group dialog-type-title"
@@ -27727,7 +27727,7 @@ exports[`csr snapshot test > csr test ./src/image-viewer/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image-viewer/demos/closeBtn.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image-viewer/_example/closeBtn.vue 1`] = `
 <div>
   <div
     class="t-cell-group dialog-type-title"
@@ -27793,7 +27793,7 @@ exports[`csr snapshot test > csr test ./src/image-viewer/demos/closeBtn.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image-viewer/demos/closeEvent.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image-viewer/_example/closeEvent.vue 1`] = `
 <div>
   <div
     class="t-cell-group dialog-type-title"
@@ -27859,7 +27859,7 @@ exports[`csr snapshot test > csr test ./src/image-viewer/demos/closeEvent.vue 1`
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image-viewer/demos/imageList.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image-viewer/_example/imageList.vue 1`] = `
 <div>
   <div
     class="t-cell-group dialog-type-title"
@@ -27925,7 +27925,7 @@ exports[`csr snapshot test > csr test ./src/image-viewer/demos/imageList.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image-viewer/demos/initialIndex.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image-viewer/_example/initialIndex.vue 1`] = `
 <div>
   <div
     class="t-cell-group dialog-type-title"
@@ -27991,7 +27991,7 @@ exports[`csr snapshot test > csr test ./src/image-viewer/demos/initialIndex.vue 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/image-viewer/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/image-viewer/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-ef8302fa=""
@@ -28114,7 +28114,7 @@ exports[`csr snapshot test > csr test ./src/image-viewer/demos/mobile.vue 1`] = 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/indexes/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/indexes/_example/base.vue 1`] = `
 <div
   class="component-wrap"
 >
@@ -28699,7 +28699,7 @@ exports[`csr snapshot test > csr test ./src/indexes/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/indexes/demos/demo-indexes.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/indexes/_example/demo-indexes.vue 1`] = `
 <div
   class="component-wrap"
 >
@@ -30578,7 +30578,7 @@ exports[`csr snapshot test > csr test ./src/indexes/demos/demo-indexes.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/indexes/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/indexes/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -30643,7 +30643,7 @@ exports[`csr snapshot test > csr test ./src/indexes/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/input/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/input/_example/base.vue 1`] = `
 <div>
   <div
     class="t-cell-group"
@@ -30927,7 +30927,7 @@ exports[`csr snapshot test > csr test ./src/input/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/input/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/input/_example/mobile.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -32191,7 +32191,7 @@ exports[`csr snapshot test > csr test ./src/input/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/input/demos/other.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/input/_example/other.vue 1`] = `
 <div>
   <div
     class="t-cell-group"
@@ -32476,7 +32476,7 @@ exports[`csr snapshot test > csr test ./src/input/demos/other.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/list/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/list/_example/base.vue 1`] = `
 <div
   class="t-list"
 >
@@ -32490,7 +32490,7 @@ exports[`csr snapshot test > csr test ./src/list/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/list/demos/err-tip.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/list/_example/err-tip.vue 1`] = `
 <div
   class="t-list"
 >
@@ -32506,7 +32506,7 @@ exports[`csr snapshot test > csr test ./src/list/demos/err-tip.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/list/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/list/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -32590,7 +32590,7 @@ exports[`csr snapshot test > csr test ./src/list/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/list/demos/pull-refresh.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/list/_example/pull-refresh.vue 1`] = `
 <div
   class="t-pull-down-refresh"
 >
@@ -32626,7 +32626,7 @@ exports[`csr snapshot test > csr test ./src/list/demos/pull-refresh.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/bar.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/bar.vue 1`] = `
 <div>
   <div
     class="t-loading t-loading--bar"
@@ -32651,7 +32651,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/bar.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/base.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -32763,7 +32763,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/delay.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/delay.vue 1`] = `
 <div>
   <div
     class="switch-wrap"
@@ -32794,7 +32794,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/delay.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/horz.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/horz.vue 1`] = `
 <div>
   <div
     class="t-loading"
@@ -32892,7 +32892,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/horz.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-448d2bed=""
@@ -33499,7 +33499,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/pure-text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/pure-text.vue 1`] = `
 <div>
   <div
     class="t-loading"
@@ -33553,7 +33553,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/pure-text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/size.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/size.vue 1`] = `
 <div>
   <div
     class="t-loading t-size-l"
@@ -33663,7 +33663,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/size.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/loading/demos/vert.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/loading/_example/vert.vue 1`] = `
 <div>
   <div
     class="t-loading t-loading--vertical"
@@ -33703,7 +33703,7 @@ exports[`csr snapshot test > csr test ./src/loading/demos/vert.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/align.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/align.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -33733,7 +33733,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/align.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/close.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/close.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -33780,7 +33780,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/close.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/duration.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/duration.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -33810,7 +33810,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/duration.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/function.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/function.vue 1`] = `
 <div
   class="tdesign-demo-block"
 >
@@ -33876,7 +33876,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/function.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -34071,7 +34071,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/offset.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/offset.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -34102,7 +34102,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/offset.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/text.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -34211,7 +34211,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/message/demos/theme.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/message/_example/theme.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -34295,7 +34295,7 @@ exports[`csr snapshot test > csr test ./src/message/demos/theme.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/navbar/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/navbar/_example/base.vue 1`] = `
 <div>
   <div
     class="tdesign-demo-block"
@@ -34364,7 +34364,7 @@ exports[`csr snapshot test > csr test ./src/navbar/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/navbar/demos/event.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/navbar/_example/event.vue 1`] = `
 <div>
   <div
     class="tdesign-demo-block"
@@ -34436,7 +34436,7 @@ exports[`csr snapshot test > csr test ./src/navbar/demos/event.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/navbar/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/navbar/_example/icon.vue 1`] = `
 <div>
   <div
     class="tdesign-demo-block"
@@ -34523,7 +34523,7 @@ exports[`csr snapshot test > csr test ./src/navbar/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/navbar/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/navbar/_example/mobile.vue 1`] = `
 <div
   class="t-navbar-base-demo"
   data-v-16defdf7=""
@@ -34715,7 +34715,7 @@ exports[`csr snapshot test > csr test ./src/navbar/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/controller.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/controller.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -34828,7 +34828,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/controller.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/event.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/event.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -34926,7 +34926,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/event.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/icon.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -34990,7 +34990,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/mobile.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -35727,7 +35727,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/multi-line.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/multi-line.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -35946,7 +35946,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/multi-line.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/scrolling.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/scrolling.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -36039,7 +36039,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/scrolling.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/static.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/static.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -36128,7 +36128,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/static.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/notice-bar/demos/theme.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/notice-bar/_example/theme.vue 1`] = `
 <div
   class="noticebar-demo"
 >
@@ -36327,7 +36327,7 @@ exports[`csr snapshot test > csr test ./src/notice-bar/demos/theme.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/overlay/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/overlay/_example/base.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -36392,7 +36392,7 @@ exports[`csr snapshot test > csr test ./src/overlay/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/overlay/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/overlay/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -36487,7 +36487,7 @@ exports[`csr snapshot test > csr test ./src/overlay/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/picker/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/picker/_example/base.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -37332,7 +37332,7 @@ exports[`csr snapshot test > csr test ./src/picker/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/picker/demos/cascade.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/picker/_example/cascade.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -37527,7 +37527,7 @@ exports[`csr snapshot test > csr test ./src/picker/demos/cascade.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/picker/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/picker/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -38602,7 +38602,7 @@ exports[`csr snapshot test > csr test ./src/picker/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/custom-animation.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/custom-animation.vue 1`] = `
 <div>
   <button
     aria-disabled="false"
@@ -38650,7 +38650,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/custom-animation.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/mobile.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -38911,7 +38911,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/placement.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/placement.vue 1`] = `
 <div
   class="popup-base"
 >
@@ -39133,7 +39133,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/placement.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/placement-bottom.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/placement-bottom.vue 1`] = `
 <div
   class="popup-base"
 >
@@ -39183,7 +39183,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/placement-bottom.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/placement-center.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/placement-center.vue 1`] = `
 <div
   class="popup-base"
 >
@@ -39233,7 +39233,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/placement-center.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/placement-left.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/placement-left.vue 1`] = `
 <div
   class="popup-base"
 >
@@ -39283,7 +39283,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/placement-left.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/placement-right.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/placement-right.vue 1`] = `
 <div
   class="popup-base"
 >
@@ -39333,7 +39333,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/placement-right.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/popup/demos/placement-top.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/popup/_example/placement-top.vue 1`] = `
 <div
   class="popup-base"
 >
@@ -39383,7 +39383,7 @@ exports[`csr snapshot test > csr test ./src/popup/demos/placement-top.vue 1`] = 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/progress/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/progress/_example/base.vue 1`] = `
 <div
   data-v-0843df2e=""
 >
@@ -39471,7 +39471,7 @@ exports[`csr snapshot test > csr test ./src/progress/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/progress/demos/color.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/progress/_example/color.vue 1`] = `
 <div
   data-v-64db40fb=""
 >
@@ -39652,7 +39652,7 @@ exports[`csr snapshot test > csr test ./src/progress/demos/color.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/progress/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/progress/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-6de369ba=""
@@ -40147,7 +40147,7 @@ exports[`csr snapshot test > csr test ./src/progress/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/progress/demos/text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/progress/_example/text.vue 1`] = `
 <div
   data-v-26a7c0c5=""
 >
@@ -40204,7 +40204,7 @@ exports[`csr snapshot test > csr test ./src/progress/demos/text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/progress/demos/type.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/progress/_example/type.vue 1`] = `
 <div
   class="progress-demo"
   data-v-3a2a3c52=""
@@ -40242,7 +40242,7 @@ exports[`csr snapshot test > csr test ./src/progress/demos/type.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/pull-down-refresh/_example/base.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -40280,7 +40280,7 @@ exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/base.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/loading-texts.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/pull-down-refresh/_example/loading-texts.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -40318,7 +40318,7 @@ exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/loading-text
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/pull-down-refresh/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-43d0a031=""
@@ -40522,7 +40522,7 @@ exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/mobile.vue 1
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/timeout.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/pull-down-refresh/_example/timeout.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -40560,7 +40560,7 @@ exports[`csr snapshot test > csr test ./src/pull-down-refresh/demos/timeout.vue 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/base.vue 1`] = `
 <div>
   <div
     class="t-radio-group radio-group-demo"
@@ -40741,7 +40741,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/group.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/group.vue 1`] = `
 <div>
   <div
     class="t-radio-group"
@@ -40910,7 +40910,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/group.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/icon.vue 1`] = `
 <div
   data-v-9c2f6eb6=""
 >
@@ -41033,7 +41033,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/leftStrokeLine.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/leftStrokeLine.vue 1`] = `
 <div>
   <div
     class="t-radio-group radio-group-demo"
@@ -41214,7 +41214,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/leftStrokeLine.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -42664,7 +42664,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/right.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/right.vue 1`] = `
 <div>
   <div
     class="t-radio-group radio-group-demo"
@@ -42841,7 +42841,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/right.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/rightStrovkeLine.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/rightStrovkeLine.vue 1`] = `
 <div>
   <div
     class="t-radio-group radio-group-demo"
@@ -43018,7 +43018,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/rightStrovkeLine.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/size.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/size.vue 1`] = `
 <div
   data-v-105fe82d=""
 >
@@ -43124,7 +43124,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/size.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/radio/demos/status.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/radio/_example/status.vue 1`] = `
 <div
   data-v-4455429e=""
 >
@@ -43533,7 +43533,7 @@ exports[`csr snapshot test > csr test ./src/radio/demos/status.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/allow-half.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/allow-half.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -43870,7 +43870,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/allow-half.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/base.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -44103,7 +44103,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/color.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/color.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -44342,7 +44342,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/color.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/count.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/count.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -44617,7 +44617,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/count.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/disabled.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/disabled.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -44848,7 +44848,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/disabled.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/icon.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -45182,7 +45182,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -48680,7 +48680,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/size.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/size.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -48911,7 +48911,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/size.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/rate/demos/text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/rate/_example/text.vue 1`] = `
 <div
   class="t-rate"
 >
@@ -49146,7 +49146,7 @@ exports[`csr snapshot test > csr test ./src/rate/demos/text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/result/demos/custom.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/result/_example/custom.vue 1`] = `
 <div
   class="t-result t-result--theme-default"
 >
@@ -49206,7 +49206,7 @@ exports[`csr snapshot test > csr test ./src/result/demos/custom.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/result/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/result/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-772b64ec=""
@@ -49553,7 +49553,7 @@ exports[`csr snapshot test > csr test ./src/result/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/result/demos/theme.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/result/_example/theme.vue 1`] = `
 <div
   class="t-result t-result--theme-default"
 >
@@ -49586,7 +49586,7 @@ exports[`csr snapshot test > csr test ./src/result/demos/theme.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/search/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/search/_example/base.vue 1`] = `
 <div>
   <div
     class="t-search"
@@ -49686,7 +49686,7 @@ exports[`csr snapshot test > csr test ./src/search/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/search/demos/color.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/search/_example/color.vue 1`] = `
 <div>
   <div
     class="t-search"
@@ -49787,7 +49787,7 @@ exports[`csr snapshot test > csr test ./src/search/demos/color.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/search/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/search/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -50258,7 +50258,7 @@ exports[`csr snapshot test > csr test ./src/search/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/avatar-text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/avatar-text.vue 1`] = `
 <div
   class="group"
   data-v-3ed9d44e=""
@@ -50278,7 +50278,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/avatar-text.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/base.vue 1`] = `
 <div
   class="t-skeleton"
 >
@@ -50286,7 +50286,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/flashed.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/flashed.vue 1`] = `
 <div
   class="group"
   data-v-51a62a47=""
@@ -50306,7 +50306,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/flashed.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/gradient.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/gradient.vue 1`] = `
 <div
   class="t-skeleton"
 >
@@ -50314,7 +50314,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/gradient.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/grid.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/grid.vue 1`] = `
 <div
   class="t-skeleton"
 >
@@ -50322,7 +50322,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/grid.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/image-group.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/image-group.vue 1`] = `
 <div
   class="group"
   data-v-ac6b2376=""
@@ -50342,7 +50342,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/image-group.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-9b6b90cc=""
@@ -51116,7 +51116,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/skeleton/demos/pic-text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/skeleton/_example/pic-text.vue 1`] = `
 <div
   class="group"
   data-v-58b278f0=""
@@ -51136,7 +51136,7 @@ exports[`csr snapshot test > csr test ./src/skeleton/demos/pic-text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/slider/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/slider/_example/base.vue 1`] = `
 <div
   class="t-slider-wrap"
 >
@@ -51172,7 +51172,7 @@ exports[`csr snapshot test > csr test ./src/slider/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/slider/demos/disable.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/slider/_example/disable.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -51367,7 +51367,7 @@ exports[`csr snapshot test > csr test ./src/slider/demos/disable.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/slider/demos/mark.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/slider/_example/mark.vue 1`] = `
 <div
   class="t-slider-wrap t-is-mark"
 >
@@ -51421,7 +51421,7 @@ exports[`csr snapshot test > csr test ./src/slider/demos/mark.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/slider/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/slider/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-98828574=""
@@ -51947,7 +51947,7 @@ exports[`csr snapshot test > csr test ./src/slider/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/slider/demos/range.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/slider/_example/range.vue 1`] = `
 <div
   class="t-slider-wrap"
   show-value=""
@@ -51988,7 +51988,7 @@ exports[`csr snapshot test > csr test ./src/slider/demos/range.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/slider/demos/value.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/slider/_example/value.vue 1`] = `
 <div
   class="t-slider-wrap"
   show-value=""
@@ -52025,7 +52025,7 @@ exports[`csr snapshot test > csr test ./src/slider/demos/value.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/stepper/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/stepper/_example/base.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -52117,7 +52117,7 @@ exports[`csr snapshot test > csr test ./src/stepper/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/stepper/demos/disable-input.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/stepper/_example/disable-input.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -52211,7 +52211,7 @@ exports[`csr snapshot test > csr test ./src/stepper/demos/disable-input.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/stepper/demos/disabled.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/stepper/_example/disabled.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -52304,7 +52304,7 @@ exports[`csr snapshot test > csr test ./src/stepper/demos/disabled.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/stepper/demos/event.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/stepper/_example/event.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -52397,7 +52397,7 @@ exports[`csr snapshot test > csr test ./src/stepper/demos/event.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/stepper/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/stepper/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -53088,7 +53088,7 @@ exports[`csr snapshot test > csr test ./src/stepper/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/steps/demos/click.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/steps/_example/click.vue 1`] = `
 <div
   class="cell-base"
   data-v-196bdfb8=""
@@ -53216,7 +53216,7 @@ exports[`csr snapshot test > csr test ./src/steps/demos/click.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/steps/demos/content.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/steps/_example/content.vue 1`] = `
 <div
   class="cell-base"
   data-v-45ade829=""
@@ -53353,7 +53353,7 @@ exports[`csr snapshot test > csr test ./src/steps/demos/content.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/steps/demos/horizontal.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/steps/_example/horizontal.vue 1`] = `
 <div
   class="demo-steps-base"
   data-v-4c8fa024=""
@@ -53442,7 +53442,7 @@ exports[`csr snapshot test > csr test ./src/steps/demos/horizontal.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/steps/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/steps/_example/icon.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -53615,7 +53615,7 @@ exports[`csr snapshot test > csr test ./src/steps/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/steps/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/steps/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-72d7acbc=""
@@ -55568,7 +55568,7 @@ exports[`csr snapshot test > csr test ./src/steps/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/steps/demos/vertical.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/steps/_example/vertical.vue 1`] = `
 <div
   class="cell-base"
   data-v-3ef23c76=""
@@ -55694,7 +55694,7 @@ exports[`csr snapshot test > csr test ./src/steps/demos/vertical.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/sticky/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/sticky/_example/base.vue 1`] = `
 <div
   class="t-sticky"
   style="height: 0px;"
@@ -55723,7 +55723,7 @@ exports[`csr snapshot test > csr test ./src/sticky/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/sticky/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/sticky/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo sticky-demo"
   data-v-3246353e=""
@@ -55876,7 +55876,7 @@ exports[`csr snapshot test > csr test ./src/sticky/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/bind.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/bind.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -55993,7 +55993,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/bind.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/btns.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/btns.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -56096,7 +56096,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/btns.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/content.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/content.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -56158,7 +56158,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/content.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/disabled.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/disabled.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -56279,7 +56279,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/disabled.vue 1`] = 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/event.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/event.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -56386,7 +56386,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/event.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-card.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/left-card.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -56562,7 +56562,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-card.vue 1`] =
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-more-menu.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/left-more-menu.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -56786,7 +56786,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-more-menu.vue 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-one-menu.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/left-one-menu.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -56952,7 +56952,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-one-menu.vue 1
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-two-menu.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/left-two-menu.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -57152,7 +57152,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/left-two-menu.vue 1
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -58172,7 +58172,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swipe-cell/demos/right-menu.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swipe-cell/_example/right-menu.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -58340,7 +58340,7 @@ exports[`csr snapshot test > csr test ./src/swipe-cell/demos/right-menu.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/async.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/async.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -58410,7 +58410,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/async.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/base.vue 1`] = `
 <div
   class="t-swiper"
   style="overflow: hidden;"
@@ -58465,7 +58465,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/control.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/control.vue 1`] = `
 <div
   data-v-7617ffc0=""
 >
@@ -58615,7 +58615,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/control.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/controlled.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/controlled.vue 1`] = `
 <div
   class="t-swiper"
   style="overflow: hidden;"
@@ -58701,7 +58701,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/controlled.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/direction.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/direction.vue 1`] = `
 <div
   class="t-swiper"
   style="height: 180px; overflow: hidden;"
@@ -58757,7 +58757,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/direction.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -59118,7 +59118,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/navigation-type.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/navigation-type.vue 1`] = `
 <div
   class="t-swiper"
   style="overflow: hidden;"
@@ -59173,7 +59173,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/navigation-type.vue 1`]
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/swiper/demos/no-loop.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/swiper/_example/no-loop.vue 1`] = `
 <div
   class="t-swiper"
   style="overflow: hidden;"
@@ -59259,7 +59259,7 @@ exports[`csr snapshot test > csr test ./src/swiper/demos/no-loop.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/switch/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/switch/_example/base.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -59349,7 +59349,7 @@ exports[`csr snapshot test > csr test ./src/switch/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/switch/demos/desc.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/switch/_example/desc.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -59447,7 +59447,7 @@ exports[`csr snapshot test > csr test ./src/switch/demos/desc.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/switch/demos/disabled.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/switch/_example/disabled.vue 1`] = `
 <div
   class="cell-base"
 >
@@ -59541,7 +59541,7 @@ exports[`csr snapshot test > csr test ./src/switch/demos/disabled.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/switch/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/switch/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -60018,7 +60018,7 @@ exports[`csr snapshot test > csr test ./src/switch/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tab-bar/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tab-bar/_example/base.vue 1`] = `
 <div
   class="demo-tab-bar"
   data-v-8231d646=""
@@ -60283,7 +60283,7 @@ exports[`csr snapshot test > csr test ./src/tab-bar/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tab-bar/demos/icon-text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tab-bar/_example/icon-text.vue 1`] = `
 <div
   class="demo-tab-bar"
   data-v-5ffa04a5=""
@@ -61057,7 +61057,7 @@ exports[`csr snapshot test > csr test ./src/tab-bar/demos/icon-text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tab-bar/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tab-bar/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-da85bda4=""
@@ -62932,7 +62932,7 @@ exports[`csr snapshot test > csr test ./src/tab-bar/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tab-bar/demos/pure-icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tab-bar/_example/pure-icon.vue 1`] = `
 <div
   class="demo-tab-bar"
   data-v-b0073b5c=""
@@ -63500,7 +63500,7 @@ exports[`csr snapshot test > csr test ./src/tab-bar/demos/pure-icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tab-bar/demos/text-spread.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tab-bar/_example/text-spread.vue 1`] = `
 <div
   class="demo-tab-bar is-activated"
   data-v-9b73f692=""
@@ -63596,7 +63596,7 @@ exports[`csr snapshot test > csr test ./src/tab-bar/demos/text-spread.vue 1`] = 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tabs/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tabs/_example/base.vue 1`] = `
 <div
   class="demo-tab-bar"
   data-v-47b21a78=""
@@ -63880,7 +63880,7 @@ exports[`csr snapshot test > csr test ./src/tabs/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tabs/demos/horizontal.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tabs/_example/horizontal.vue 1`] = `
 <div
   class="demo-tab-bar"
   data-v-7033170b=""
@@ -64004,7 +64004,7 @@ exports[`csr snapshot test > csr test ./src/tabs/demos/horizontal.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tabs/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tabs/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-14dd2c09=""
@@ -65387,7 +65387,7 @@ exports[`csr snapshot test > csr test ./src/tabs/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tabs/demos/scroll.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tabs/_example/scroll.vue 1`] = `
 <div
   class="demo-tab-bar"
   data-v-d1891698=""
@@ -65599,7 +65599,7 @@ exports[`csr snapshot test > csr test ./src/tabs/demos/scroll.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/checkable.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/checkable.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -65663,7 +65663,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/checkable.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/closable.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/closable.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -65754,7 +65754,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/closable.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/ellipsis.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/ellipsis.vue 1`] = `
 <span
   aria-disabled="false"
   class="t-tag t-tag--theme-default t-tag--shape-square t-tag--variant-dark t-tag--size-medium"
@@ -65777,7 +65777,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/ellipsis.vue 1`] = `
 </span>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/icon.vue 1`] = `
 <span
   aria-disabled="false"
   class="t-tag t-tag--theme-primary t-tag--shape-square t-tag--variant-dark t-tag--size-medium"
@@ -65811,7 +65811,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/icon.vue 1`] = `
 </span>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -66445,7 +66445,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/shape.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/shape.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -66492,7 +66492,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/shape.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/size.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/size.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -66539,7 +66539,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/size.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/theme.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/theme.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -66643,7 +66643,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/theme.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/tag/demos/variant.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/tag/_example/variant.vue 1`] = `
 <div
   data-v-app=""
 >
@@ -66728,7 +66728,7 @@ exports[`csr snapshot test > csr test ./src/tag/demos/variant.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/autosize.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/autosize.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -66754,7 +66754,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/autosize.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/base.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/base.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -66775,7 +66775,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/base.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/events.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/events.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -66801,7 +66801,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/events.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/label.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/label.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -66822,7 +66822,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/label.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/maxcharacter.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/maxcharacter.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -66852,7 +66852,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/maxcharacter.vue 1`] 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/maxlength.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/maxlength.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -66882,7 +66882,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/maxlength.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -67141,7 +67141,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/textarea/demos/type.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/textarea/_example/type.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -67168,7 +67168,7 @@ exports[`csr snapshot test > csr test ./src/textarea/demos/type.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/toast/demos/icon.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/toast/_example/icon.vue 1`] = `
 <div
   class="tdesign-demo-block"
 >
@@ -67233,7 +67233,7 @@ exports[`csr snapshot test > csr test ./src/toast/demos/icon.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/toast/demos/iconText.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/toast/_example/iconText.vue 1`] = `
 <div
   class="tdesign-demo-block"
 >
@@ -67298,7 +67298,7 @@ exports[`csr snapshot test > csr test ./src/toast/demos/iconText.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/toast/demos/mask.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/toast/_example/mask.vue 1`] = `
 <div
   class="tdesign-demo-block"
 >
@@ -67319,7 +67319,7 @@ exports[`csr snapshot test > csr test ./src/toast/demos/mask.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/toast/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/toast/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
 >
@@ -67676,7 +67676,7 @@ exports[`csr snapshot test > csr test ./src/toast/demos/mobile.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/toast/demos/position.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/toast/_example/position.vue 1`] = `
 <div
   class="tdesign-demo-block"
 >
@@ -67726,7 +67726,7 @@ exports[`csr snapshot test > csr test ./src/toast/demos/position.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/toast/demos/text.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/toast/_example/text.vue 1`] = `
 <div
   class="tdesign-demo-block"
 >
@@ -67761,7 +67761,7 @@ exports[`csr snapshot test > csr test ./src/toast/demos/text.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/upload/demos/baseMultiple.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/upload/_example/baseMultiple.vue 1`] = `
 <div
   data-v-0c024305=""
 >
@@ -67839,7 +67839,7 @@ exports[`csr snapshot test > csr test ./src/upload/demos/baseMultiple.vue 1`] = 
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/upload/demos/baseSingle.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/upload/_example/baseSingle.vue 1`] = `
 <div
   data-v-1b7b387d=""
 >
@@ -67911,7 +67911,7 @@ exports[`csr snapshot test > csr test ./src/upload/demos/baseSingle.vue 1`] = `
 </div>
 `;
 
-exports[`csr snapshot test > csr test ./src/upload/demos/mobile.vue 1`] = `
+exports[`csr snapshot test > csr test ./src/upload/_example/mobile.vue 1`] = `
 <div
   class="tdesign-mobile-demo"
   data-v-f557e7b4=""

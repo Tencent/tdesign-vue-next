@@ -48,11 +48,11 @@ const inputList = [
   joinMobileComponentsRoot('**/*.ts'),
   joinMobileComponentsRoot('**/*.tsx'),
   joinMobileComponentsRoot('**/*.vue'),
-  `!${joinMobileComponentsRoot('**/demos')}`,
+  `!${joinMobileComponentsRoot('**/_example')}`,
   `!${joinMobileComponentsRoot('**/*.d.ts')}`,
   `!${joinMobileComponentsRoot('**/type.ts')}`,
   `!${joinMobileComponentsRoot('**/types.ts')}`,
-  `!${joinMobileComponentsRoot('**/__test__')}`,
+  `!${joinMobileComponentsRoot('**/__tests__')}`,
   `!${joinMobileComponentsRoot('**/node_modules')}`,
 ];
 

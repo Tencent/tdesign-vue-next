@@ -9,7 +9,7 @@
   ],
   "exclude": [
     "node_modules",
-    "**/__test__/**",
-    "**/demos/**"
+    "**/__tests__/**",
+    "**/_example/**"
   ]
 }

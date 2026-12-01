@@ -32,10 +32,10 @@ const generateTargetTypes = async (target: 'es' | 'esm' | 'lib' | 'cjs') => {
     filter: (srcPath) => {
       // 将路径解析为标准化格式，避免跨平台路径分隔符问题
       const normalizedPath = path.normalize(srcPath);
-      // 判断路径中是否包含 __test__ 目录（匹配完整目录名，避免误判）
-      const hasTestsDir = normalizedPath.split(path.sep).includes('__test__');
+      // 判断路径中是否包含 __tests__ 目录（匹配完整目录名，避免误判）
+      const hasTestsDir = normalizedPath.split(path.sep).includes('__tests__');
 
-      // 包含 __test__ 忽略
+      // 包含 __tests__ 忽略
       return !hasTestsDir;
     },
   });

@@ -15,8 +15,8 @@ export default defineConfig({
   test: {
     include:
       process.env.TEST_TARGET === 'snap'
-        ? [joinMobileComponentsRoot('**/__test__/demo.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}')]
-        : [joinMobileComponentsRoot('**/__test__/!(demo).{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}')],
+        ? [joinMobileComponentsRoot('**/__tests__/demo.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}')]
+        : [joinMobileComponentsRoot('**/__tests__/!(demo).{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}')],
     globals: true,
     environment: 'jsdom',
     testTimeout: 5000,
@@ -27,7 +27,7 @@ export default defineConfig({
       allowExternal: true,
       reportOnFailure: true,
       include: [joinMobileComponentsRoot()],
-      exclude: ['**/{__test__,demos,style}/**', '**/_util/**', '**/shared/**'],
+      exclude: ['**/{__tests__,_example,style}/**', '**/_util/**', '**/shared/**'],
     },
   },
 });
