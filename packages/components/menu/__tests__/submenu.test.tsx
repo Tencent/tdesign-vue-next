@@ -377,7 +377,7 @@ describe('Submenu', () => {
         second.element.addEventListener('click', onClick, { once: true });
         await second.trigger('pointerdown', { clientX: 160, clientY: 160 });
         await second.trigger('click', { clientX: 160, clientY: 160 });
-        await vi.advanceTimersByTimeAsync(100);
+        await vi.advanceTimersByTimeAsync(0);
         expect(onClick).toHaveBeenCalledTimes(1);
         expect(firstPopup.props('visible')).toBe(false);
         expect(secondPopup.props('visible')).toBe(true);

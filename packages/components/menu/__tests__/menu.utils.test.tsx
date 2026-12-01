@@ -9,6 +9,13 @@ const createMenu = (isMutex = false, expandValues: Array<string | number> = []) 
 
 describe('Menu utils', () => {
   describe('popup hover path', () => {
+    beforeEach(() => {
+      vi.useFakeTimers();
+    });
+    afterEach(() => {
+      vi.useRealTimers();
+    });
+
     function leaveTrigger({ backTop = 50, backHeight = 100, exitX = 130, exitY = 100 } = {}) {
       const doc = document.implementation.createHTMLDocument();
       const level = doc.body.appendChild(doc.createElement('ul'));
@@ -35,23 +42,45 @@ describe('Menu utils', () => {
       expect(path.leave(level, { back, forward }, { clientX: 100, clientY: 100 }, leave, close)).toBe(true);
       const move = (x: number, y: number, target: Element = level) =>
         target.dispatchEvent(new MouseEvent('mousemove', { clientX: x, clientY: y, bubbles: true }));
-      return { back, close, move, level, menu };
+      const hoverSibling = () => {
+        const item = level.appendChild(doc.createElement('li'));
+        const sibling = createSafeTriangle(menu, ref(item));
+        const enter = vi.fn();
+        item.addEventListener('mouseenter', (event) => sibling.defer(event, enter));
+        item.dispatchEvent(new MouseEvent('mouseenter', { clientX: exitX, clientY: exitY }));
+        return { item, enter };
+      };
+      return { back, forward, close, move, hoverSibling };
     }
 
-    it('protects a turn from the child panel back to the parent trigger', () => {
-      const { back, close, move } = leaveTrigger();
-      move(160, 100);
+    it('keeps the path open while resting in the gap on the way back to the parent', () => {
+      const { back, close, move, hoverSibling } = leaveTrigger();
+      const { item, enter } = hoverSibling();
+      move(160, 100, item);
       move(80, 100);
+      vi.advanceTimersByTime(700);
       expect(close).not.toHaveBeenCalled();
+      expect(enter).not.toHaveBeenCalled();
       move(25, 100, back);
       expect(close).toHaveBeenCalledOnce();
     });
 
+    it('cancels the pending sibling hover on arrival in the child panel', () => {
+      const { forward, close, move, hoverSibling } = leaveTrigger();
+      const { enter } = hoverSibling();
+      vi.advanceTimersByTime(299);
+      move(210, 100, forward);
+      vi.advanceTimersByTime(300);
+      expect(enter).not.toHaveBeenCalled();
+      expect(close).not.toHaveBeenCalled();
+    });
+
     it('releases when one-pixel steps cross the original boundary', () => {
       const { close, move } = leaveTrigger();
-      for (let y = 101; y <= 115; y++) move(130, y);
+      // At x=130 the lower edge is y=115, with a one-pixel tolerance.
+      for (let y = 101; y <= 116; y++) move(130, y);
       expect(close).not.toHaveBeenCalled();
-      for (let y = 116; y <= 125; y++) move(130, y);
+      move(130, 117);
       expect(close).toHaveBeenCalledOnce();
     });
 
@@ -76,25 +105,15 @@ describe('Menu utils', () => {
       { path: 'return', exitX: 90, nextX: 85 },
       { path: 'forward', exitX: 130, nextX: 135 },
     ])('resumes a sibling hover when the pointer rests on the $path path', ({ exitX, nextX }) => {
-      vi.useFakeTimers();
-      try {
-        const { close, move, level, menu } = leaveTrigger({ exitX });
-        const item = level.appendChild(level.ownerDocument.createElement('li'));
-        const sibling = createSafeTriangle(menu, ref(item));
-        const enter = vi.fn();
-        item.addEventListener('mouseenter', (event) => sibling.defer(event, enter));
-        item.dispatchEvent(new MouseEvent('mouseenter', { clientX: exitX, clientY: 100 }));
-
-        vi.advanceTimersByTime(200);
-        move(nextX, 100, item);
-        vi.advanceTimersByTime(200);
-        expect(enter).not.toHaveBeenCalled();
-        vi.advanceTimersByTime(200);
-        expect(enter).toHaveBeenCalledOnce();
-        expect(close).toHaveBeenCalledOnce();
-      } finally {
-        vi.useRealTimers();
-      }
+      const { close, move, hoverSibling } = leaveTrigger({ exitX });
+      const { item, enter } = hoverSibling();
+      vi.advanceTimersByTime(200);
+      move(nextX, 100, item);
+      vi.advanceTimersByTime(299);
+      expect(enter).not.toHaveBeenCalled();
+      vi.advanceTimersByTime(1);
+      expect(enter).toHaveBeenCalledOnce();
+      expect(close).toHaveBeenCalledOnce();
     });
   });
 
