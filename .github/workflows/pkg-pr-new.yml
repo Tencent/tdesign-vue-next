@@ -1,4 +1,4 @@
-name: Publish_Any_Commit
+name: pkg-pr-new
 on:
   push:
     branches: [develop]
@@ -27,4 +27,4 @@ jobs:
 
       - run: node ./script/workflows/pkg-pr-new-generate-template.mjs
 
-      - run: pnpm dlx pkg-pr-new publish './packages/tdesign-vue-next' './packages/tdesign-mobile-vue' './packages/tdesign-vue-next-chat' './packages/auto-import-resolver' './packages/tdesign-vue-next-nuxt' --pnpm --template './tdesign-*-demo' --no-compact
+      - run: pnpm dlx pkg-pr-new publish './packages/*' --pnpm --template './tdesign-*-demo' --no-compact
