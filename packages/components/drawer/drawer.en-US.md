@@ -26,6 +26,13 @@ Note that in the following demo, there are multiple instances where DOM elements
 
 {{ plugin }}
 
+## When is the drawer content mounted?
+
+- When initially hidden, `lazy=true` defers rendering the content until the first open.
+- After the first open, `destroyOnClose=false` keeps the content mounted and preserves child component state. With `destroyOnClose=true`, closing unmounts the content and reopening mounts it again.
+
+The parent can still control the same drawer instance with `visible` after its content has been unmounted.
+
 ## API
 
 ### Drawer Props
@@ -40,11 +47,11 @@ closeOnEscKeydown | Boolean | true | trigger drawer close event on `ESC` keydown
 closeOnOverlayClick | Boolean | true | \- | N
 confirmBtn | String / Object / Slot / Function | - | Typescript：`FooterButton` `type FooterButton = string \| ButtonProps \| TNode \| null `，[Button API Documents](./button?tab=api)。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts)。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/drawer/type.ts) | N
 default | String / Slot / Function | - | Typescript：`string \| TNode`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
-destroyOnClose | Boolean | false | \- | N
+destroyOnClose | Boolean | false | Whether to destroy the DOM nodes and child components rendered by the drawer after it closes. When enabled, they are recreated on reopening and child component state is reset. By default, nodes and child component state are retained | N
 drawerClassName | String | - | \- | N
 footer | Boolean / Slot / Function | true | Typescript：`boolean \| TNode`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
 header | String / Boolean / Slot / Function | true | Typescript：`string \| boolean \| TNode`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
-lazy | Boolean | false | Enable Drawer lazy loading, the contents of the Drawer are not rendered when enable | N
+lazy | Boolean | false | Whether to defer rendering the drawer until it is first opened. When enabled and initially closed, its DOM nodes and child components are not created. After the first opening, `destroyOnClose` controls whether they are destroyed on closing | N
 mode | String | overlay | options: overlay/push | N
 placement | String | right | options: left/right/top/bottom | N
 preventScrollThrough | Boolean | true | \- | N

@@ -39,7 +39,7 @@ describe('Split', () => {
       const wrapper = mountSplit({ gap: 12, splitSize: 20 });
       await nextTick();
 
-      expect(wrapper.get('.t-split__bar').attributes('style')).toContain('width: 12px');
+      expect(wrapper.get('.t-split__bar').attributes('style') ?? '').not.toContain('width: 12px');
       expect(wrapper.get('.t-split__bar-inner').attributes('style')).toContain('width: 20px');
       expect(getPanelSizes(wrapper)).toEqual([294, 294]);
     });

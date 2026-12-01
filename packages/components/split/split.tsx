@@ -281,7 +281,6 @@ export default defineComponent({
         props.lazy && isDragging && previewSizes.value.length ? previewSizes.value[index] - dragStartSizes[index] : 0;
       const barStyle: CSSProperties = {
         ...(props.splitStyle as CSSProperties),
-        ...(isVertical.value ? { height: `${Math.max(0, props.gap)}px` } : { width: `${Math.max(0, props.gap)}px` }),
         ...(offset
           ? { transform: isVertical.value ? `translateY(${offset}px)` : `translateX(${offset}px)` }
           : undefined),
