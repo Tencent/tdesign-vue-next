@@ -1,23 +1,29 @@
 # CONTRIBUTING
 
-`tdesign-vue-next` 是一个 Monorepo，承载 TDesign Vue 3 桌面端相关基础组件和高阶组件、插件的源码。
+`tdesign-vue-next` 是一个 Monorepo，承载 TDesign Vue 3 桌面端、移动端相关基础组件和高阶组件、插件的源码。
 
-> `packages/components` 是所有基础组件源码，承载基础组件框架相关的代码逻辑、示例代码和测试用例。
+> `packages/components` 是桌面端基础组件源码，承载基础组件框架相关的代码逻辑、示例代码和测试用例。
+
+> `packages/mobile-components` 是移动端基础组件源码，承载移动端组件框架相关的代码逻辑、示例代码和测试用例。
 
 > `packages/pro-components` 是所有高阶组件源码，承载高阶组件框架相关的代码逻辑、示例代码和测试用例。
 
+> `packages/shared` 是框架无关的共享 hooks 与工具函数源码。
+
 > `packages/common` 是子仓库，承载大部分组件样式、Design Token、框架无关的逻辑、文档内容结构等。
 
-> `packages/tdesign-vue-next` 是 Vue 3 基础组件的站点、打包入口。
+> `packages/tdesign-vue-next` 是 Vue 3 桌面端基础组件的站点、打包入口。
+
+> `packages/tdesign-mobile-vue` 是 Vue 3 移动端基础组件的站点、打包入口。
 
 > `packages/tdesign-vue-next-chat` 是 Vue Chat 高阶组件的站点、打包入口。
 
 > `packages/tdesign-vue-next-nuxt` 是 Vue Nuxt 模块的源码和打包入口。
 
-> `packages/auto-import-resolver` 是  unplugin-vue-components 源码和打包入口。
+> `packages/auto-import-resolver` 是 unplugin-vue-components 源码和打包入口。
 
 
-大部分情况下，您参与贡献的开发过程，都只需要关注 `packages/components`、`packages/pro-components` 和 `packages/common`的相关代码。
+大部分情况下，您参与贡献的开发过程，都只需要关注 `packages/components`、`packages/mobile-components`、`packages/pro-components`、`packages/shared` 和 `packages/common` 的相关代码。
 
 ## 进行开发
 
@@ -37,29 +43,44 @@ pnpm install
 
 ### 3.本地运行项目
 
+按需启动对应站点的开发服务：
+
 ```bash
+# 桌面端基础组件站点
 pnpm run dev:vue
+
+# 移动端基础组件站点
+pnpm run dev:mobile
+
+# Chat 高阶组件站点
+pnpm run dev:chat
+
+# Nuxt 模块
+pnpm run dev:nuxt
 ```
 
-完成以上 3 个步骤，浏览器访问 <http://127.0.0.1:17000> 即可调试该框架的任何内容。
+以桌面端为例，完成以上 3 个步骤后，浏览器访问 <http://127.0.0.1:17000> 即可调试该框架的任何内容。
 
 ## 目录结构
 
 ```text
 .
 ├── internal                  // 仅供仓库内使用的包
+│   ├── builds                // 各包的构建逻辑
 │   ├── tests                 // 测试公共逻辑
 │   └── utils                 // 基础 util
-├── script                    // 构建代码
+├── script                    // 构建与脚本代码
 └── packages                  // 子应用
-    ├── common
+    ├── auto-import-resolver  // unplugin-vue-components 解析器
+    ├── common                // 子仓库（tdesign-common）
     │   ├── docs
     │   ├── js
+    │   ├── scripts
     │   ├── style
     │   │   ├── mobile
     │   │   └── web
     │   └── test
-    ├── components            // 组件
+    ├── components            // 桌面端基础组件
     │   ├── componentA
     │   │   ├── __tests__     // 组件测试用例
     │   │   ├── _example      // 组件示例文档
@@ -68,15 +89,21 @@ pnpm run dev:vue
     │   │   └── style         // 组件样式
     │   ├── style
     │   └── utils
-    └── tdesign-vue-next      // tdesign-vue-next 出口
-        ├── helper            // 供 vscode 等 IDE 使用
-        ├── site              // 站点
-        └── test              // 测试配置
+    ├── mobile-components     // 移动端基础组件
+    ├── pro-components        // 高阶组件
+    ├── shared                // 共享 hooks 与工具函数
+    ├── tdesign-mobile-vue    // 移动端组件站点、打包出口
+    ├── tdesign-vue-next      // 桌面端组件站点、打包出口
+    │   ├── helper            // 供 vscode 等 IDE 使用
+    │   ├── site              // 站点
+    │   └── test              // 测试配置
+    ├── tdesign-vue-next-chat // Chat 高阶组件站点、打包出口
+    └── tdesign-vue-next-nuxt // Nuxt 模块
 ```
 
 ### 组件页路由配置
 
-每一个组件都有自己的路由，页面配置都是一个 `Markdown` 文件，如`button.md`，具体路径可参考 `/packages/tdesign-vue-next/site/site.config.mjs`。如果有新增组件，直接按照模板添加即可
+每一个组件都有自己的路由，页面配置都是一个 `Markdown` 文件，如`button.md`，具体路径可参考 `packages/tdesign-vue-next/site/src/router/site.config.ts`。如果有新增组件，直接按照模板添加即可
 
 ```js
 {
@@ -87,13 +114,15 @@ pnpm run dev:vue
       title: 'Button 按钮',
       name: 'button',
       path: '/vue-next/button',
-      component: () => import(`@/packages/tdesign-vue-next/button/button.md`),
+      component: () => import('@tdesign/components/button/button.md'),
+      componentEn: () => import('@tdesign/components/button/button.en-US.md'),
     },
     {
       title: 'Icon 图标',
       name: 'icon',
       path: '/vue-next/icon',
-      component: () => import(`@/packages/tdesign-vue-next/icon/icon.md`),
+      component: () => import('@tdesign/components/icon/icon.md'),
+      componentEn: () => import('@tdesign/components/icon/icon.en-US.md'),
     },
     ...
   ],
@@ -121,7 +150,21 @@ pnpm run dev:vue
 
 ### 单元测试
 
-[组件测试文档](./packages/tdesign-vue-next/test/README.md)
+桌面端与移动端分别维护测试配置，可在仓库根目录运行：
+
+```bash
+# 桌面端组件测试
+pnpm run test:vue
+# 桌面端快照更新
+pnpm run test:vue:update
+
+# 移动端组件测试
+pnpm run test:mobile
+# 移动端快照更新
+pnpm run test:mobile:update
+```
+
+[桌面端组件测试文档](./packages/tdesign-vue-next/test/README.md)
 
 ## 子仓库相关
 
