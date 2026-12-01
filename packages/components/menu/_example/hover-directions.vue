@@ -39,38 +39,11 @@
         </t-submenu>
       </component>
     </section>
-    <Teleport to="body">
-      <div
-        v-for="direction in directions"
-        :key="direction"
-        ref="layers"
-        class="hover-directions__preview"
-        :data-menu-path-preview="direction"
-        aria-hidden="true"
-        hidden
-      />
-    </Teleport>
   </main>
 </template>
 
 <script setup lang="ts">
-import { provide, shallowRef } from 'vue';
 import { HeadMenu, Menu } from 'tdesign-vue-next';
-import { menuTrianglePreviewKey } from '../utils/safe-triangle';
-
-const directions = ['back', 'forward'] as const;
-const layers = shallowRef<HTMLElement[]>([]);
-let previewOwner: HTMLElement;
-
-provide(menuTrianglePreviewKey, (owner, areas) => {
-  if (!areas && owner !== previewOwner) return;
-  previewOwner = owner;
-  for (const layer of layers.value) {
-    const area = layer.dataset.menuPathPreview === 'back' ? areas?.back : areas?.forward;
-    layer.hidden = !area;
-    if (area) layer.style.clipPath = area.outline();
-  }
-});
 
 const menuItems = (length: number) => Array.from({ length }, (_, index) => String(index + 1).padStart(2, '0'));
 const firstLevel = menuItems(3);
@@ -108,15 +81,6 @@ const scenarios = [
   margin: 6px 0;
   color: var(--td-text-color-secondary);
   line-height: 1.6;
-}
-
-.hover-directions__preview {
-  position: fixed;
-  z-index: 10000;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
 }
 
 .hover-directions__case {

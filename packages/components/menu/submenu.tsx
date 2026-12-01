@@ -29,7 +29,7 @@ import FakeArrow from '../common-components/fake-arrow';
 import { Popup, PopupPlacement } from '../popup';
 
 import { TdSubmenuProps } from './type';
-import { createSafeTriangle, getMenuLevel, menuTrianglePreviewKey } from './utils/safe-triangle';
+import { createSafeTriangle, getMenuLevel } from './utils/safe-triangle';
 
 const openBranches = new WeakMap<Element, { close: () => void; panel: () => HTMLElement }>();
 
@@ -81,10 +81,9 @@ export default defineComponent({
     const { beforeEnter, enter, afterEnter, beforeLeave, leave, afterLeave } = useCollapseAnimation();
     useRipple(submenuRef, rippleColor);
 
-    const preview = inject(menuTrianglePreviewKey, undefined);
-    const safeTriangle = createSafeTriangle(menu, rootRef, preview);
+    const safeTriangle = createSafeTriangle(menu, rootRef);
     let triggerPoint: MouseEvent;
-    let hoverSurface: 'trigger' | 'panel' | undefined;
+    let pointerOverPanel = false;
     let panelPoint: MouseEvent;
     let showTimer: ReturnType<typeof setTimeout>;
     let hideTimer: ReturnType<typeof setTimeout>;
@@ -95,7 +94,7 @@ export default defineComponent({
     };
 
     const closeBranch = () => {
-      hoverSurface = undefined;
+      pointerOverPanel = false;
       clearTimers();
       safeTriangle.cancel();
       const group = getMenuLevel(rootRef.value);
@@ -105,13 +104,6 @@ export default defineComponent({
 
     const triggerNeighbors = () => ({ back: submenu.popupTrigger, forward: panelRef.value });
     const panelNeighbors = () => ({ back: submenuRef.value, forward: openBranches.get(panelRef.value)?.panel() });
-
-    const updateTrianglePreview = () => {
-      if (!preview || !popupVisible.value) return;
-      if (hoverSurface === 'trigger')
-        safeTriangle.preview(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint);
-      if (hoverSurface === 'panel') safeTriangle.preview(panelRef.value, panelNeighbors(), panelPoint);
-    };
 
     const scheduleClose = () => {
       clearTimers();
@@ -219,7 +211,7 @@ export default defineComponent({
       if (props.disabled || submenu.popupVisible === false) return;
       triggerPoint = event;
       if (safeTriangle.defer(event, handleMouseEnter)) return;
-      hoverSurface = 'trigger';
+      pointerOverPanel = false;
 
       clearTimers();
       keepOpen();
@@ -236,11 +228,7 @@ export default defineComponent({
     };
 
     const handleMouseLeave = (event: MouseEvent) => {
-      if (hoverSurface === 'trigger') hoverSurface = undefined;
-      if (hoverSurface === 'panel' || popupWrapperRef.value?.contains(event.relatedTarget as Node)) {
-        preview?.(rootRef.value);
-        return;
-      }
+      if (pointerOverPanel || popupWrapperRef.value?.contains(event.relatedTarget as Node)) return;
       if (
         popupVisible.value &&
         safeTriangle.leave(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, scheduleClose)
@@ -248,7 +236,6 @@ export default defineComponent({
         keepOpen();
         return;
       }
-      preview?.(rootRef.value);
       scheduleClose();
     };
 
@@ -260,7 +247,7 @@ export default defineComponent({
     const handleMouseLeavePopup = (event: MouseEvent) => {
       const next = event.relatedTarget as Node | null;
       if (popupWrapperRef.value?.contains(next)) return;
-      if (hoverSurface === 'panel') hoverSurface = undefined;
+      pointerOverPanel = false;
       if (subPopupRef.value?.contains(next)) return;
       if (rootRef.value?.contains(next)) return;
       if (
@@ -288,7 +275,7 @@ export default defineComponent({
     const handleEnterPopup = (event: MouseEvent) => {
       if (!popupVisible.value) return;
       panelPoint = event;
-      hoverSurface = 'panel';
+      pointerOverPanel = true;
       keepOpen();
     };
 
@@ -317,7 +304,6 @@ export default defineComponent({
           onMouseleave={handleMouseLeavePopup}
           onMousemove={(event: MouseEvent) => {
             panelPoint = event;
-            updateTrianglePreview();
           }}
         >
           <ul
@@ -355,12 +341,6 @@ export default defineComponent({
             },
           },
           ...existingModifiers,
-          {
-            name: 'menuTrianglePreview',
-            enabled: !!preview,
-            phase: 'afterWrite',
-            fn: updateTrianglePreview,
-          },
         ],
       };
 
@@ -498,7 +478,6 @@ export default defineComponent({
           onMouseleave: handleMouseLeave,
           onMousemove: (event: MouseEvent) => {
             triggerPoint = event;
-            updateTrianglePreview();
           },
         };
         // popup模式下且存在多层的特殊封装场景中，需要将子节点挂载进行计算高亮

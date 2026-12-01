@@ -1,4 +1,4 @@
-import type { InjectionKey, Ref } from 'vue';
+import type { Ref } from 'vue';
 
 type Point = Pick<MouseEvent, 'clientX' | 'clientY'>;
 type EnterItem = (event: MouseEvent) => void;
@@ -15,8 +15,6 @@ interface SafeTriangle {
 
 const triangles = new WeakMap<object, SafeTriangle>();
 type Neighbors = { back?: HTMLElement; forward?: HTMLElement };
-type Preview = (owner: HTMLElement, areas?: ReturnType<typeof areasFrom>) => void;
-export const menuTrianglePreviewKey: InjectionKey<Preview> = Symbol('menuTrianglePreview');
 
 // A MenuGroup wraps sibling items without introducing another popup level.
 export function getMenuLevel(item?: HTMLElement) {
@@ -56,15 +54,9 @@ function corridor({ clientX: x, clientY: y }: Point, { left, right, top, bottom 
 
   const apex: Vertex = [x, y];
   const triangles = boundary.slice(1).map((end, i) => triangleToEdge(apex, boundary[i], end));
-  return {
-    contains(point: Point) {
-      const vertex: Vertex = [point.clientX, point.clientY];
-      return triangles.some((contains) => contains(vertex));
-    },
-    outline() {
-      const coordinates = [apex, ...boundary].map(([x, y]) => `${x}px ${y}px`);
-      return `polygon(${coordinates.join(', ')})`;
-    },
+  return (point: Point) => {
+    const vertex: Vertex = [point.clientX, point.clientY];
+    return triangles.some((contains) => contains(vertex));
   };
 }
 
@@ -88,20 +80,11 @@ function returnTarget(item: HTMLElement, level: HTMLElement): Bounds | undefined
   }
 }
 
-function areasFrom(origin: Point, { back, forward }: Neighbors, level: HTMLElement) {
-  const parent = back && returnTarget(back, level);
-  return {
-    back: parent && corridor(origin, parent),
-    forward: forward && corridor(origin, forward.getBoundingClientRect()),
-  };
-}
-
 /** The pointer determines hover intent; the underlying DOM still receives all native events. */
-export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>, preview?: Preview) {
+export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
   const cancel = () => {
     const active = triangles.get(menu);
     if (active && active.owner === trigger.value) active.clear();
-    else preview?.(trigger.value);
   };
 
   const leave = (
@@ -116,8 +99,10 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>, prev
     const current = triangles.get(menu);
     if (current?.level === level && current.contains(event)) return true;
     // Keep both corridors anchored to the last point inside the source.
-    const areas = areasFrom(origin, neighbors, level);
-    const contains = (point: Point) => !!(areas.back?.contains(point) || areas.forward?.contains(point));
+    const parent = neighbors.back && returnTarget(neighbors.back, level);
+    const back = parent && corridor(origin, parent);
+    const forward = neighbors.forward && corridor(origin, neighbors.forward.getBoundingClientRect());
+    const contains = (point: Point) => !!(back?.(point) || forward?.(point));
     if (!contains(event)) return false;
 
     current?.close(event);
@@ -135,7 +120,6 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>, prev
       clear() {
         clearTimeout(restTimer);
         triangles.delete(menu);
-        preview?.(owner);
         doc.removeEventListener('mousemove', handlePointer, true);
         doc.removeEventListener('pointerdown', handlePointer, true);
         doc.removeEventListener('mouseleave', invalidate);
@@ -189,7 +173,6 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>, prev
       triangle.close(lastPoint);
     }
 
-    preview?.(owner, areas);
     triangles.set(menu, triangle);
     doc.addEventListener('mousemove', handlePointer, { capture: true, passive: true });
     doc.addEventListener('pointerdown', handlePointer, true);
@@ -203,9 +186,6 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>, prev
   return {
     leave,
     cancel,
-    preview(level: HTMLElement, neighbors: Neighbors, point: Point) {
-      if (point && !triangles.has(menu)) preview?.(trigger.value, areasFrom(point, neighbors, level));
-    },
     isActive: () => triangles.has(menu),
     protectsChild(panel: HTMLElement, event: MouseEvent) {
       const active = triangles.get(menu);

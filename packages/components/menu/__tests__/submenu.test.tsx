@@ -566,7 +566,7 @@ describe('Submenu', () => {
       wrapper.unmount();
     });
 
-    it('popup (nested side menu)', async () => {
+    it('keeps nested side popups open on entry and closes the old branch on sibling hover', async () => {
       const closeParentPopup = vi.fn();
       const { menu } = createMenu({ mode: ref('popup') });
       // eslint-disable-next-line vue/one-component-per-file -- Local host reproduces nested side-menu behavior.
@@ -576,11 +576,16 @@ describe('Submenu', () => {
           provide('TdMenu', menu);
           provide('TdSubmenu', { closeParentPopup, value: 'outside' });
           return () => (
-            <Submenu title="Parent" value="parent">
-              <Submenu title="Child" value="child">
-                <MenuItem value="leaf">Leaf</MenuItem>
+            <ul>
+              <Submenu title="Parent" value="parent">
+                <Submenu title="Child" value="child">
+                  <MenuItem value="leaf">Leaf</MenuItem>
+                </Submenu>
               </Submenu>
-            </Submenu>
+              <Submenu title="Sibling" value="sibling">
+                <MenuItem value="other">Other</MenuItem>
+              </Submenu>
+            </ul>
           );
         },
       });
@@ -605,6 +610,13 @@ describe('Submenu', () => {
       expect(spacers.length).toBeGreaterThanOrEqual(2);
       spacers[0].dispatchEvent(new MouseEvent('mouseleave', { relatedTarget: spacers.at(-1) }));
       expect(closeParentPopup).not.toHaveBeenCalled();
+
+      const openPanels = () => [...document.body.querySelectorAll('.t-menu__popup.t-is-opened')];
+      expect(openPanels()).toHaveLength(2);
+      const sibling = wrapper.findAll(':scope > li.t-submenu')[1];
+      await sibling.trigger('mouseenter');
+      await vi.advanceTimersByTimeAsync(301);
+      expect(openPanels().map((panel) => panel.textContent.trim())).toEqual(['Other']);
       wrapper.unmount();
     });
   });
