@@ -94,10 +94,22 @@ jobs:
       - run: pnpm run lint
 
   test:
+    # 任务显示名：test (pc) / test (mobile)
+    name: test (${{ matrix.scope }})
     # 如果需要依赖 check 任务，可以取消注释
     # needs: check
     # 在最新版本的 Ubuntu 环境中运行
     runs-on: ubuntu-latest
+    strategy:
+      # 矩阵中某项失败时，其余项继续执行
+      fail-fast: false
+      matrix:
+        # scope：测试范围（pc / mobile），script：对应的测试命令
+        include:
+          - scope: pc
+            script: test:vue
+          - scope: mobile
+            script: test:mobile
     steps:
       # 检出代码仓库，并递归初始化子模块
       - uses: actions/checkout@v4
@@ -118,14 +130,35 @@ jobs:
       - run: pnpm install --frozen-lockfile
 
       # 运行测试
-      - run: pnpm run test:vue
-      - run: pnpm run test:mobile
+      - name: Test
+        run: pnpm run ${{ matrix.script }}
 
-  build-vue-next:
+  build:
+    # 任务显示名：build (pc) / build (mobile) / build (chat) / build (nuxt) / build (auto-resolver)
+    name: build (${{ matrix.scope }})
     # 在最新版本的 Ubuntu 环境中运行
     runs-on: ubuntu-latest
-    # 如果需要依赖自身任务，可以取消注释（通常不需要）
-    # needs: build
+    strategy:
+      # 矩阵中某项失败时，其余项继续执行
+      fail-fast: false
+      matrix:
+        # scope：构建范围，script：构建命令，package：dry-run 发布校验的包名
+        include:
+          - scope: pc
+            script: build:vue
+            package: tdesign-vue-next
+          - scope: mobile
+            script: build:mobile
+            package: tdesign-mobile-vue
+          - scope: chat
+            script: build:chat
+            package: '@tdesign-vue-next/chat'
+          - scope: nuxt
+            script: build:nuxt
+            package: '@tdesign-vue-next/nuxt'
+          - scope: auto-resolver
+            script: build:auto-import-resolver
+            package: '@tdesign-vue-next/auto-import-resolver'
     steps:
       # 检出代码仓库，并递归初始化子模块
       - uses: actions/checkout@v4
@@ -147,94 +180,8 @@ jobs:
 
       # 运行构建任务
       - name: Build
-        run: pnpm run build:vue
+        run: pnpm run ${{ matrix.script }}
 
-      - run: pnpm -F tdesign-vue-next publish --no-git-checks --dry-run
-
-  build-chat:
-    # 在最新版本的 Ubuntu 环境中运行
-    runs-on: ubuntu-latest
-    # 如果需要依赖自身任务，可以取消注释（通常不需要）
-    # needs: build
-    steps:
-      # 检出代码仓库，并递归初始化子模块
-      - uses: actions/checkout@v4
-        with:
-          submodules: recursive
-
-      # 设置 pnpm
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-
-      # 设置 Node.js 环境，版本为 22
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .node-version
-          cache: 'pnpm'
-
-      # 安装依赖
-      - run: pnpm install --frozen-lockfile
-
-      # 运行构建任务
-      - name: Build
-        run: pnpm run build:chat
-
-      - run: pnpm -F @tdesign-vue-next/chat publish --no-git-checks --dry-run
-
-  build-nuxt:
-    # 在最新版本的 Ubuntu 环境中运行
-    runs-on: ubuntu-latest
-    # 如果需要依赖自身任务，可以取消注释（通常不需要）
-    # needs: build
-    steps:
-      # 检出代码仓库，并递归初始化子模块
-      - uses: actions/checkout@v4
-        with:
-          submodules: recursive
-
-      # 设置 pnpm
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-
-      # 设置 Node.js 环境，版本为 22
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .node-version
-          cache: 'pnpm'
-
-      # 安装依赖
-      - run: pnpm install --frozen-lockfile
-
-      # 运行构建任务
-      - name: Build
-        run: pnpm run build:nuxt
-
-      - run: pnpm -F @tdesign-vue-next/chat publish --no-git-checks --dry-run
-
-  build-mobile:
-    # 在最新版本的 Ubuntu 环境中运行
-    runs-on: ubuntu-latest
-    steps:
-      # 检出代码仓库，并递归初始化子模块
-      - uses: actions/checkout@v4
-        with:
-          submodules: recursive
-
-      # 设置 pnpm
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-
-      # 设置 Node.js 环境，版本为 22
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .node-version
-          cache: 'pnpm'
-
-      # 安装依赖
-      - run: pnpm install --frozen-lockfile
-
-      # 运行构建任务
-      - name: Build
-        run: pnpm run build:mobile
-
-      - run: pnpm -F tdesign-mobile-vue publish --no-git-checks --dry-run
+      # 发布预检（dry-run 不会真正发布）
+      - name: Publish (dry-run)
+        run: pnpm -F ${{ matrix.package }} publish --no-git-checks --dry-run
