@@ -2,11 +2,75 @@ import { ref } from 'vue';
 import { describe, expect, it } from 'vitest';
 
 import { VMenu } from '../utils';
+import { createSafeTriangle } from '../utils/safe-triangle';
 
 const createMenu = (isMutex = false, expandValues: Array<string | number> = []) =>
   new VMenu({ isMutex: ref(isMutex), expandValues });
 
 describe('Menu utils', () => {
+  it('allows a pointer heading to the child panel to turn back to the exact parent trigger', () => {
+    const level = document.createElement('ul');
+    const owner = level.appendChild(document.createElement('li'));
+    const sibling = level.appendChild(document.createElement('li'));
+    const back = document.createElement('div');
+    const forward = document.createElement('ul');
+    document.body.append(level, back, forward);
+    const bounds = (left: number) =>
+      ({ left, right: left + 40, top: 50, bottom: 150, width: 40, height: 100 } as DOMRect);
+    vi.spyOn(back, 'getBoundingClientRect').mockReturnValue(bounds(0));
+    vi.spyOn(forward, 'getBoundingClientRect').mockReturnValue(bounds(200));
+    const move = (x: number) => new MouseEvent('mousemove', { clientX: x, clientY: 100, bubbles: true });
+    const leave = new MouseEvent('mouseleave', { clientX: 130, clientY: 100, relatedTarget: sibling });
+    const close = vi.fn();
+    const path = createSafeTriangle({});
+    try {
+      expect(path.leave(owner, level, { back, forward }, move(100), leave, close)).toBe(true);
+      sibling.dispatchEvent(move(160));
+      sibling.dispatchEvent(move(110));
+      expect(path.defer(sibling, move(80), vi.fn())).toBe(true);
+      expect(close).not.toHaveBeenCalled();
+      back.dispatchEvent(move(25));
+      expect(close).toHaveBeenCalledTimes(1);
+      expect(path.defer(sibling, move(80), vi.fn())).toBe(false);
+    } finally {
+      path.cancel(owner);
+      level.remove();
+      back.remove();
+      forward.remove();
+    }
+  });
+
+  it('releases a pointer drifting below the original triangle in one-pixel steps', () => {
+    const level = document.createElement('ul');
+    const owner = level.appendChild(document.createElement('li'));
+    const forward = document.createElement('div');
+    vi.spyOn(forward, 'getBoundingClientRect').mockReturnValue({
+      left: 200,
+      right: 260,
+      top: 50,
+      bottom: 200,
+      width: 60,
+      height: 150,
+    } as DOMRect);
+    const origin = { clientX: 80, clientY: 100 };
+    const leave = new MouseEvent('mouseleave', { clientX: 100, clientY: 102, relatedTarget: document.body });
+    const close = vi.fn();
+    const path = createSafeTriangle({});
+    try {
+      expect(path.leave(owner, level, { forward }, origin, leave, close)).toBe(true);
+      for (let y = 103; y <= 115; y++) {
+        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 100, clientY: y }));
+      }
+      expect(close).not.toHaveBeenCalled();
+      for (let y = 116; y <= 135; y++) {
+        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 100, clientY: y }));
+      }
+      expect(close).toHaveBeenCalledTimes(1);
+    } finally {
+      path.cancel(owner);
+    }
+  });
+
   describe('VMenu', () => {
     it('adds top-level nodes in insertion order', () => {
       const menu = createMenu();

@@ -11,7 +11,6 @@ import {
   Slots,
   toRefs,
   reactive,
-  nextTick,
   Transition,
 } from 'vue';
 import { isFunction } from 'lodash-es';
@@ -31,6 +30,9 @@ import FakeArrow from '../common-components/fake-arrow';
 import { Popup, PopupPlacement } from '../popup';
 
 import { TdSubmenuProps } from './type';
+import { createSafeTriangle } from './utils/safe-triangle';
+
+const openBranches = new WeakMap<Element, { close: () => void; panel: () => HTMLElement }>();
 
 export default defineComponent({
   name: 'TSubmenu',
@@ -71,6 +73,8 @@ export default defineComponent({
     });
     const isNested = ref(false); // 是否嵌套
 
+    const rootRef = ref<HTMLElement>();
+    const panelRef = ref<HTMLElement>();
     const popupWrapperRef = ref<HTMLElement>();
     const subPopupRef = ref<HTMLElement>();
     const submenuRef = ref<HTMLElement>();
@@ -79,22 +83,49 @@ export default defineComponent({
     const { beforeEnter, enter, afterEnter, beforeLeave, leave, afterLeave } = useCollapseAnimation();
     useRipple(submenuRef, rippleColor);
 
-    // 存储 setTimeout 的 timer ID，用于清除定时器
-    const showTimer = ref<ReturnType<typeof setTimeout> | null>(null);
-    const hideTimer = ref<ReturnType<typeof setTimeout> | null>(null);
+    const safeTriangle = createSafeTriangle(menu);
+    let triggerPoint: MouseEvent;
+    let isHoveringTrigger = false;
+    let panelPoint: MouseEvent;
+    let showTimer: ReturnType<typeof setTimeout>;
+    let hideTimer: ReturnType<typeof setTimeout>;
 
     const clearTimers = () => {
-      if (showTimer.value !== null) {
-        clearTimeout(showTimer.value);
-        showTimer.value = null;
-      }
-      if (hideTimer.value !== null) {
-        clearTimeout(hideTimer.value);
-        hideTimer.value = null;
-      }
+      clearTimeout(showTimer);
+      clearTimeout(hideTimer);
+    };
+
+    const closeBranch = () => {
+      isHoveringTrigger = false;
+      clearTimers();
+      safeTriangle.cancel(rootRef.value);
+      const group = rootRef.value?.parentElement;
+      if (openBranches.get(group)?.close === closeBranch) openBranches.delete(group);
+      isCursorInPopup.value = false;
+      popupVisible.value = false;
+    };
+
+    const triggerNeighbors = () => ({ back: submenu.popupTrigger, forward: panelRef.value });
+    const panelNeighbors = () => ({ back: submenuRef.value, forward: openBranches.get(panelRef.value)?.panel() });
+
+    const updateTrianglePreview = () => {
+      if (!popupVisible.value) return;
+      if (isHoveringTrigger) safeTriangle.preview(rootRef.value, triggerNeighbors(), triggerPoint);
+      else if (isCursorInPopup.value) safeTriangle.preview(rootRef.value, panelNeighbors(), panelPoint);
+    };
+
+    const scheduleClose = () => {
+      clearTimers();
+      hideTimer = setTimeout(closeBranch, 100);
+    };
+
+    const keepOpen = () => {
+      clearTimeout(hideTimer);
+      cancelHideTimer?.();
     };
 
     const handlePlacementChange = ({ placement }: { placement: string }) => {
+      if (isHead && !isNested.value) return;
       const spacerEl = popupWrapperRef.value;
       if (!spacerEl) return;
 
@@ -164,6 +195,8 @@ export default defineComponent({
       'TdSubmenu',
       reactive({
         value,
+        popupTrigger: computed(() => (mode.value === 'popup' ? submenuRef.value : submenu.popupTrigger)),
+        popupVisible: computed(() => (mode.value === 'popup' ? popupVisible.value : submenu.popupVisible)),
         addMenuItem: (item: TdMenuItem) => {
           menuItems.value.push(item);
           if (submenu) {
@@ -173,35 +206,13 @@ export default defineComponent({
         setSubPopup: (ref: HTMLElement) => {
           subPopupRef.value = ref;
         },
-        closeParentPopup: (e: MouseEvent) => {
-          // 不再检查 relatedTarget，直接触发父级的延迟隐藏
-          // 如果鼠标真的停留在父级，父级的 handleEnterPopup 会取消定时器
-          // 如果鼠标继续离开，定时器会触发隐藏
-
-          clearTimers();
-
-          // 设置父级的延迟隐藏
-          hideTimer.value = setTimeout(() => {
-            popupVisible.value = false;
-            hideTimer.value = null;
-          }, 100);
-
-          // 继续通知上级父级
-          if (isFunction(closeParentPopup)) {
-            closeParentPopup(e);
-          }
+        closeParentPopup: (event: MouseEvent) => {
+          const node = (event.type === 'mouseleave' ? event.relatedTarget : event.target) as Node | null;
+          if (popupWrapperRef.value?.contains(node) || rootRef.value?.contains(node)) return;
+          scheduleClose();
+          closeParentPopup?.(event);
         },
-        cancelHideTimer: () => {
-          // 取消当前级别的隐藏定时器
-          if (hideTimer.value !== null) {
-            clearTimeout(hideTimer.value);
-            hideTimer.value = null;
-          }
-          // 递归取消所有父级的隐藏定时器
-          if (isFunction(cancelHideTimer)) {
-            cancelHideTimer();
-          }
-        },
+        cancelHideTimer: keepOpen,
       }),
     );
 
@@ -211,84 +222,89 @@ export default defineComponent({
       }
     };
 
-    // methods
-    const handleMouseEnter = () => {
-      if (props.disabled) return;
+    const handleMouseEnter = (event: MouseEvent) => {
+      if (props.disabled || submenu.popupVisible === false) return;
+      triggerPoint = event;
+      if (safeTriangle.defer(rootRef.value, event, handleMouseEnter)) return;
+      isHoveringTrigger = true;
+      safeTriangle.preparePreview(rootRef.value);
 
       clearTimers();
-
-      // 通知父级取消隐藏定时器
-      if (isFunction(cancelHideTimer)) {
-        cancelHideTimer();
-      }
-
-      showTimer.value = setTimeout(() => {
-        if (!popupVisible.value) {
-          open(props.value);
-
-          // popupVisible设置为TRUE之后打开popup，因此需要在nextTick中确保可以拿到ref值
-          nextTick().then(() => {
-            passSubPopupRefToParent(popupWrapperRef.value);
-          });
+      keepOpen();
+      showTimer = setTimeout(() => {
+        if (submenu.popupVisible === false) return;
+        const group = rootRef.value?.parentElement;
+        if (group && openBranches.get(group)?.close !== closeBranch) {
+          openBranches.get(group)?.close();
+          openBranches.set(group, { close: closeBranch, panel: () => panelRef.value });
         }
+        if (!popupVisible.value) open(props.value);
         popupVisible.value = true;
-        showTimer.value = null;
       }, 0);
     };
 
-    const targetInPopup = (el: HTMLElement) => el?.classList.contains(`${classPrefix.value}-menu__popup`);
-
-    const handleMouseLeave = (e: MouseEvent) => {
-      clearTimers();
-
-      hideTimer.value = setTimeout(() => {
-        const inPopup = targetInPopup(e.relatedTarget as HTMLElement);
-
-        if (isCursorInPopup.value || inPopup) return;
-        popupVisible.value = false;
-        hideTimer.value = null;
-      }, 100);
+    const handleMouseLeave = (event: MouseEvent) => {
+      isHoveringTrigger = false;
+      if (isCursorInPopup.value || popupWrapperRef.value?.contains(event.relatedTarget as Node)) {
+        safeTriangle.clearPreview(rootRef.value);
+        return;
+      }
+      if (
+        popupVisible.value &&
+        safeTriangle.leave(
+          rootRef.value,
+          rootRef.value.parentElement,
+          triggerNeighbors(),
+          triggerPoint,
+          event,
+          scheduleClose,
+        )
+      ) {
+        keepOpen();
+        return;
+      }
+      safeTriangle.clearPreview(rootRef.value);
+      scheduleClose();
     };
 
-    const handleMouseLeavePopup = (e: any) => {
-      const { toElement, relatedTarget } = e;
-      let target = toElement || relatedTarget;
+    const closeFromPopup = (event: MouseEvent) => {
+      scheduleClose();
+      closeParentPopup?.(event);
+    };
 
-      if (target === subPopupRef.value) return;
-
-      const isSubmenu = (el: Element) => el === submenuRef.value;
-      while (target !== null && target !== document && !isSubmenu(target)) {
-        target = target.parentNode;
-      }
-
+    const handleMouseLeavePopup = (event: MouseEvent) => {
+      const next = event.relatedTarget as Node | null;
+      if (popupWrapperRef.value?.contains(next)) return;
       isCursorInPopup.value = false;
-
-      if (!isSubmenu(target)) {
-        clearTimers();
-
-        // 使用延迟隐藏，避免在子项之间移动时闪烁
-        hideTimer.value = setTimeout(() => {
-          popupVisible.value = false;
-          hideTimer.value = null;
-        }, 100);
-
-        // 立即通知父级也开始延迟隐藏
-        closeParentPopup?.(e);
+      if (subPopupRef.value?.contains(next)) return;
+      if (rootRef.value?.contains(next)) return;
+      if (
+        popupVisible.value &&
+        (safeTriangle.protectsChild(popupWrapperRef.value, event) ||
+          safeTriangle.leave(rootRef.value, panelRef.value, panelNeighbors(), panelPoint, event, closeFromPopup))
+      ) {
+        keepOpen();
+        return;
       }
+      closeFromPopup(event);
     };
-    const handleEnterPopup = () => {
+
+    const handleLeaveLeaf = (event: MouseEvent) => {
+      const panel = panelRef.value;
+      const leaf = (event.target as Element).closest('li');
+      const next = event.relatedTarget as Node | null;
+      if (!panel?.contains(next) || leaf?.parentElement !== panel || leaf.contains(next)) return;
+      if (!leaf.classList.contains(`${classPrefix.value}-menu__item`) || safeTriangle.isActive()) return;
+      safeTriangle.leave(rootRef.value, panel, { back: submenuRef.value }, panelPoint, event, (e) => {
+        if (!panel.contains(e.target as Node)) closeFromPopup(e);
+      });
+    };
+
+    const handleEnterPopup = (event: MouseEvent) => {
+      if (!popupVisible.value) return;
+      panelPoint = event;
       isCursorInPopup.value = true;
-
-      // 进入 popup 时清除隐藏定时器
-      if (hideTimer.value !== null) {
-        clearTimeout(hideTimer.value);
-        hideTimer.value = null;
-      }
-
-      // 通知父级取消隐藏定时器
-      if (isFunction(cancelHideTimer)) {
-        cancelHideTimer();
-      }
+      keepOpen();
     };
 
     const handleSubmenuItemClick = () => {
@@ -305,6 +321,7 @@ export default defineComponent({
       const popupWrapper = (
         <div
           ref={popupWrapperRef}
+          style={{ pointerEvents: 'none' }}
           class={[
             `${classPrefix.value}-menu__spacer`,
             {
@@ -313,8 +330,16 @@ export default defineComponent({
           ]}
           onMouseenter={handleEnterPopup}
           onMouseleave={handleMouseLeavePopup}
+          onMousemove={(event: MouseEvent) => {
+            panelPoint = event;
+            updateTrianglePreview();
+          }}
         >
           <ul
+            ref={panelRef}
+            onMouseout={handleLeaveLeaf}
+            style={{ pointerEvents: popupVisible.value ? 'auto' : 'none' }}
+            onMouseenter={() => safeTriangle.cancel(rootRef.value)}
             class={[
               `${classPrefix.value}-menu__popup-wrapper`,
               {
@@ -345,6 +370,12 @@ export default defineComponent({
             },
           },
           ...existingModifiers,
+          {
+            name: 'menuTrianglePreview',
+            enabled: true,
+            phase: 'afterWrite',
+            fn: updateTrianglePreview,
+          },
         ],
       };
 
@@ -446,6 +477,15 @@ export default defineComponent({
       passSubPopupRefToParent(popupWrapperRef.value);
     });
 
+    watch(
+      () => submenu.popupVisible,
+      (visible) => {
+        if (visible === false) closeBranch();
+      },
+    );
+
+    watch(mode, () => closeBranch());
+
     onMounted(() => {
       menu?.vMenu?.add({ value: props.value, parent: submenu?.value, vnode: slots.default });
       let node = instance.parent;
@@ -461,7 +501,7 @@ export default defineComponent({
 
     // Cleanup timers on unmount to prevent memory leaks
     onBeforeUnmount(() => {
-      clearTimers();
+      closeBranch();
       menu?.vMenu?.remove(props.value);
     });
 
@@ -474,6 +514,10 @@ export default defineComponent({
         events = {
           onMouseenter: handleMouseEnter,
           onMouseleave: handleMouseLeave,
+          onMousemove: (event: MouseEvent) => {
+            triggerPoint = event;
+            updateTrianglePreview();
+          },
         };
         // popup模式下且存在多层的特殊封装场景中，需要将子节点挂载进行计算高亮
         if (activeValues.value.length < 2)
@@ -484,7 +528,7 @@ export default defineComponent({
       }
 
       return (
-        <li class={classes.value} {...events}>
+        <li ref={rootRef} class={classes.value} {...events}>
           {child}
           {virtualChild}
         </li>

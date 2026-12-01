@@ -23,6 +23,8 @@ export interface TdMenuInterface {
 }
 
 export interface TdSubMenuInterface {
+  popupVisible?: boolean;
+  popupTrigger?: HTMLElement;
   value?: MenuValue;
   hasIcon?: boolean;
   addMenuItem?: (item: TdMenuItem) => void;

@@ -332,6 +332,54 @@ describe('Submenu', () => {
       expect(menu.open).toHaveBeenCalledWith('products', 'remove');
     });
 
+    it('keeps a submenu open along a paused diagonal and lets the sibling receive a click', async () => {
+      const onClick = vi.fn();
+      const wrapper = mount(
+        <Menu expandType="popup">
+          <Submenu title="First" value="first">
+            <MenuItem value="first-leaf">First leaf</MenuItem>
+          </Submenu>
+          <Submenu title="Second" value="second">
+            <MenuItem value="second-leaf">Second leaf</MenuItem>
+          </Submenu>
+        </Menu>,
+        { attachTo: document.body },
+      );
+
+      try {
+        const [first, second] = wrapper.findAll('li.t-submenu');
+        const [firstPopup, secondPopup] = wrapper.findAllComponents(Popup);
+        await first.trigger('mouseenter', { clientX: 100, clientY: 110 });
+        await vi.advanceTimersByTimeAsync(0);
+        const panel = getTeleportedElement('.t-menu__popup-wrapper');
+        vi.spyOn(panel, 'getBoundingClientRect').mockReturnValue({
+          left: 200,
+          right: 300,
+          top: 100,
+          bottom: 200,
+          width: 100,
+          height: 100,
+        } as DOMRect);
+
+        await first.trigger('mouseleave', { clientX: 130, clientY: 135, relatedTarget: second.element });
+        await second.trigger('mouseenter', { clientX: 130, clientY: 135 });
+        await second.trigger('mousemove', { clientX: 160, clientY: 160 });
+        await vi.advanceTimersByTimeAsync(1000);
+        expect(firstPopup.props('visible')).toBe(true);
+        expect(secondPopup.props('visible')).toBe(false);
+
+        second.element.addEventListener('click', onClick, { once: true });
+        await second.trigger('pointerdown', { clientX: 160, clientY: 160 });
+        await second.trigger('click', { clientX: 160, clientY: 160 });
+        await vi.advanceTimersByTimeAsync(100);
+        expect(onClick).toHaveBeenCalledTimes(1);
+        expect(firstPopup.props('visible')).toBe(false);
+        expect(secondPopup.props('visible')).toBe(true);
+      } finally {
+        wrapper.unmount();
+      }
+    });
+
     it('mouseenter (overlay)', async () => {
       const { menu } = createMenu({ mode: ref('popup') });
       const parentSubmenu = { cancelHideTimer: vi.fn() };
