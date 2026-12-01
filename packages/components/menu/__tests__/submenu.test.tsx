@@ -4,6 +4,7 @@ import { defineComponent, inject, nextTick, provide, ref } from 'vue';
 
 import { Popup } from '../../popup';
 import Menu from '../menu';
+import MenuGroup from '../menu-group';
 import MenuItem from '../menu-item';
 import Submenu from '../submenu';
 import type { TdSubMenuInterface } from '../types';
@@ -332,16 +333,20 @@ describe('Submenu', () => {
       expect(menu.open).toHaveBeenCalledWith('products', 'remove');
     });
 
-    it('keeps a submenu open along a paused diagonal and lets the sibling receive a click', async () => {
+    it('protects a diagonal across menu groups and switches to the clicked sibling', async () => {
       const onClick = vi.fn();
       const wrapper = mount(
         <Menu expandType="popup">
-          <Submenu title="First" value="first">
-            <MenuItem value="first-leaf">First leaf</MenuItem>
-          </Submenu>
-          <Submenu title="Second" value="second">
-            <MenuItem value="second-leaf">Second leaf</MenuItem>
-          </Submenu>
+          <MenuGroup title="First group">
+            <Submenu title="First" value="first">
+              <MenuItem value="first-leaf">First leaf</MenuItem>
+            </Submenu>
+          </MenuGroup>
+          <MenuGroup title="Second group">
+            <Submenu title="Second" value="second">
+              <MenuItem value="second-leaf">Second leaf</MenuItem>
+            </Submenu>
+          </MenuGroup>
         </Menu>,
         { attachTo: document.body },
       );
@@ -363,8 +368,9 @@ describe('Submenu', () => {
 
         await first.trigger('mouseleave', { clientX: 130, clientY: 135, relatedTarget: second.element });
         await second.trigger('mouseenter', { clientX: 130, clientY: 135 });
+        await vi.advanceTimersByTimeAsync(200);
         await second.trigger('mousemove', { clientX: 160, clientY: 160 });
-        await vi.advanceTimersByTimeAsync(1000);
+        await vi.advanceTimersByTimeAsync(200);
         expect(firstPopup.props('visible')).toBe(true);
         expect(secondPopup.props('visible')).toBe(false);
 

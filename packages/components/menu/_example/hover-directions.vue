@@ -4,7 +4,6 @@
       <h1>四方向菜单展开</h1>
       <p>悬停「菜单 01」，斜移进入弹层，再移回触发项。直接移到「菜单 02」时，应正常切换。</p>
       <p>每组 3 个一级菜单，每个一级菜单可展开 6 项，每个二级菜单可再展开 9 项。</p>
-      <p>黄色三角区指向上一级触发项和已展开的下一级面板。</p>
     </div>
 
     <section
@@ -42,8 +41,9 @@
     </section>
     <Teleport to="body">
       <div
-        v-for="direction in ['back', 'forward']"
+        v-for="direction in directions"
         :key="direction"
+        ref="layers"
         class="hover-directions__preview"
         :data-menu-path-preview="direction"
         aria-hidden="true"
@@ -54,7 +54,23 @@
 </template>
 
 <script setup lang="ts">
+import { provide, shallowRef } from 'vue';
 import { HeadMenu, Menu } from 'tdesign-vue-next';
+import { menuTrianglePreviewKey } from '../utils/safe-triangle';
+
+const directions = ['back', 'forward'] as const;
+const layers = shallowRef<HTMLElement[]>([]);
+let previewOwner: HTMLElement;
+
+provide(menuTrianglePreviewKey, (owner, areas) => {
+  if (!areas && owner !== previewOwner) return;
+  previewOwner = owner;
+  for (const layer of layers.value) {
+    const area = layer.dataset.menuPathPreview === 'back' ? areas?.back : areas?.forward;
+    layer.hidden = !area;
+    if (area) layer.style.clipPath = area.outline();
+  }
+});
 
 const menuItems = (length: number) => Array.from({ length }, (_, index) => String(index + 1).padStart(2, '0'));
 const firstLevel = menuItems(3);
@@ -101,7 +117,6 @@ const scenarios = [
   width: 100%;
   height: 100%;
   pointer-events: none;
-  background: rgb(255 212 59 / 35%);
 }
 
 .hover-directions__case {

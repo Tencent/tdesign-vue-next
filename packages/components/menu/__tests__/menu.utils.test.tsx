@@ -8,67 +8,94 @@ const createMenu = (isMutex = false, expandValues: Array<string | number> = []) 
   new VMenu({ isMutex: ref(isMutex), expandValues });
 
 describe('Menu utils', () => {
-  it('allows a pointer heading to the child panel to turn back to the exact parent trigger', () => {
-    const level = document.createElement('ul');
-    const owner = level.appendChild(document.createElement('li'));
-    const sibling = level.appendChild(document.createElement('li'));
-    const back = document.createElement('div');
-    const forward = document.createElement('ul');
-    document.body.append(level, back, forward);
-    const bounds = (left: number) =>
-      ({ left, right: left + 40, top: 50, bottom: 150, width: 40, height: 100 } as DOMRect);
-    vi.spyOn(back, 'getBoundingClientRect').mockReturnValue(bounds(0));
-    vi.spyOn(forward, 'getBoundingClientRect').mockReturnValue(bounds(200));
-    const move = (x: number) => new MouseEvent('mousemove', { clientX: x, clientY: 100, bubbles: true });
-    const leave = new MouseEvent('mouseleave', { clientX: 130, clientY: 100, relatedTarget: sibling });
-    const close = vi.fn();
-    const path = createSafeTriangle({});
-    try {
-      expect(path.leave(owner, level, { back, forward }, move(100), leave, close)).toBe(true);
-      sibling.dispatchEvent(move(160));
-      sibling.dispatchEvent(move(110));
-      expect(path.defer(sibling, move(80), vi.fn())).toBe(true);
-      expect(close).not.toHaveBeenCalled();
-      back.dispatchEvent(move(25));
-      expect(close).toHaveBeenCalledTimes(1);
-      expect(path.defer(sibling, move(80), vi.fn())).toBe(false);
-    } finally {
-      path.cancel(owner);
-      level.remove();
-      back.remove();
-      forward.remove();
+  describe('popup hover path', () => {
+    function leaveTrigger({ backTop = 50, backHeight = 100, exitX = 130, exitY = 100 } = {}) {
+      const doc = document.implementation.createHTMLDocument();
+      const level = doc.body.appendChild(doc.createElement('ul'));
+      level.setAttribute('data-popper-placement', 'right-start');
+      const owner = level.appendChild(doc.createElement('li'));
+      const targetAt = (left: number, top: number, width = 40, height = 100) => {
+        const target = doc.body.appendChild(doc.createElement('div'));
+        vi.spyOn(target, 'getBoundingClientRect').mockReturnValue({
+          left,
+          right: left + width,
+          top,
+          bottom: top + height,
+          width,
+          height,
+        } as DOMRect);
+        return target;
+      };
+      const back = targetAt(-200, backTop, 240, backHeight);
+      const forward = targetAt(200, 50);
+      const close = vi.fn();
+      const leave = new MouseEvent('mouseleave', { clientX: exitX, clientY: exitY, relatedTarget: level });
+      const menu = {};
+      const path = createSafeTriangle(menu, ref(owner));
+      expect(path.leave(level, { back, forward }, { clientX: 100, clientY: 100 }, leave, close)).toBe(true);
+      const move = (x: number, y: number, target: Element = level) =>
+        target.dispatchEvent(new MouseEvent('mousemove', { clientX: x, clientY: y, bubbles: true }));
+      return { back, close, move, level, menu };
     }
-  });
 
-  it('releases a pointer drifting below the original triangle in one-pixel steps', () => {
-    const level = document.createElement('ul');
-    const owner = level.appendChild(document.createElement('li'));
-    const forward = document.createElement('div');
-    vi.spyOn(forward, 'getBoundingClientRect').mockReturnValue({
-      left: 200,
-      right: 260,
-      top: 50,
-      bottom: 200,
-      width: 60,
-      height: 150,
-    } as DOMRect);
-    const origin = { clientX: 80, clientY: 100 };
-    const leave = new MouseEvent('mouseleave', { clientX: 100, clientY: 102, relatedTarget: document.body });
-    const close = vi.fn();
-    const path = createSafeTriangle({});
-    try {
-      expect(path.leave(owner, level, { forward }, origin, leave, close)).toBe(true);
-      for (let y = 103; y <= 115; y++) {
-        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 100, clientY: y }));
-      }
+    it('protects a turn from the child panel back to the parent trigger', () => {
+      const { back, close, move } = leaveTrigger();
+      move(160, 100);
+      move(80, 100);
       expect(close).not.toHaveBeenCalled();
-      for (let y = 116; y <= 135; y++) {
-        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 100, clientY: y }));
+      move(25, 100, back);
+      expect(close).toHaveBeenCalledOnce();
+    });
+
+    it('releases when one-pixel steps cross the original boundary', () => {
+      const { close, move } = leaveTrigger();
+      for (let y = 101; y <= 115; y++) move(130, y);
+      expect(close).not.toHaveBeenCalled();
+      for (let y = 116; y <= 125; y++) move(130, y);
+      expect(close).toHaveBeenCalledOnce();
+    });
+
+    it('protects a diagonal return through the side of an offset parent item', () => {
+      const { back, close, move } = leaveTrigger({ backTop: 250, exitX: 99, exitY: 104 });
+      move(69, 220);
+      move(42, 325);
+      expect(close).not.toHaveBeenCalled();
+      move(38, 340, back);
+      expect(close).toHaveBeenCalledOnce();
+    });
+
+    it('allows a return inside the near third of a wide item and releases towards sibling labels', () => {
+      const { close, move } = leaveTrigger({ backTop: 250, backHeight: 28, exitX: 99, exitY: 104 });
+      move(35, 175);
+      expect(close).not.toHaveBeenCalled();
+      move(25, 175);
+      expect(close).toHaveBeenCalledOnce();
+    });
+
+    it.each([
+      { path: 'return', exitX: 90, nextX: 85 },
+      { path: 'forward', exitX: 130, nextX: 135 },
+    ])('resumes a sibling hover when the pointer rests on the $path path', ({ exitX, nextX }) => {
+      vi.useFakeTimers();
+      try {
+        const { close, move, level, menu } = leaveTrigger({ exitX });
+        const item = level.appendChild(level.ownerDocument.createElement('li'));
+        const sibling = createSafeTriangle(menu, ref(item));
+        const enter = vi.fn();
+        item.addEventListener('mouseenter', (event) => sibling.defer(event, enter));
+        item.dispatchEvent(new MouseEvent('mouseenter', { clientX: exitX, clientY: 100 }));
+
+        vi.advanceTimersByTime(200);
+        move(nextX, 100, item);
+        vi.advanceTimersByTime(200);
+        expect(enter).not.toHaveBeenCalled();
+        vi.advanceTimersByTime(200);
+        expect(enter).toHaveBeenCalledOnce();
+        expect(close).toHaveBeenCalledOnce();
+      } finally {
+        vi.useRealTimers();
       }
-      expect(close).toHaveBeenCalledTimes(1);
-    } finally {
-      path.cancel(owner);
-    }
+    });
   });
 
   describe('VMenu', () => {

@@ -1,171 +1,198 @@
+import type { InjectionKey, Ref } from 'vue';
+
 type Point = Pick<MouseEvent, 'clientX' | 'clientY'>;
+type EnterItem = (event: MouseEvent) => void;
+const SIBLING_HOVER_REST_MS = 300;
 
 interface SafeTriangle {
   owner: HTMLElement;
   level: HTMLElement;
-  parentItem?: HTMLElement;
   contains: (point: Point) => boolean;
-  stop: (event?: MouseEvent, resumeHover?: boolean) => void;
-  deferred?: { item: HTMLElement; enter: (event: MouseEvent) => void };
+  clear: () => void;
+  close: (event: MouseEvent) => void;
+  defer: (item: HTMLElement, event: MouseEvent, enter: EnterItem) => boolean;
 }
 
 const triangles = new WeakMap<object, SafeTriangle>();
 type Neighbors = { back?: HTMLElement; forward?: HTMLElement };
-type Direction = keyof Neighbors;
-const sharedPreviewOwners = new WeakMap<HTMLElement, HTMLElement>();
-const directions: Direction[] = ['back', 'forward'];
+type Preview = (owner: HTMLElement, areas?: ReturnType<typeof areasFrom>) => void;
+export const menuTrianglePreviewKey: InjectionKey<Preview> = Symbol('menuTrianglePreview');
 
-function corridor(origin: Point, rect: DOMRect) {
-  if (!rect.width || !rect.height) return;
-  const horizontalGap = Math.max(rect.left - origin.clientX, origin.clientX - rect.right, 0);
-  const verticalGap = Math.max(rect.top - origin.clientY, origin.clientY - rect.bottom, 0);
-  if (!horizontalGap && !verticalGap) return;
+// A MenuGroup wraps sibling items without introducing another popup level.
+export function getMenuLevel(item?: HTMLElement) {
+  return item?.closest('ul') ?? item?.parentElement;
+}
 
-  const horizontal = horizontalGap > verticalGap;
-  const along = (point: Point) => (horizontal ? point.clientX : point.clientY);
-  const across = (point: Point) => (horizontal ? point.clientY : point.clientX);
-  const near = horizontal ? rect.left : rect.top;
-  const far = horizontal ? rect.right : rect.bottom;
-  const edge = along(origin) < near ? near : far;
-  const lower = horizontal ? rect.top : rect.left;
-  const upper = horizontal ? rect.bottom : rect.right;
-  const apex = along(origin);
-  const start = across(origin);
+type Vertex = [x: number, y: number];
 
+function triangleToEdge(apex: Vertex, a: Vertex, b: Vertex) {
+  const axis = a[0] === b[0] ? 0 : 1;
+  const cross = 1 - axis;
+  const distance = a[axis] - apex[axis];
+  const lower = Math.min(a[cross], b[cross]) - apex[cross];
+  const upper = Math.max(a[cross], b[cross]) - apex[cross];
+
+  return (point: Vertex) => {
+    const fraction = (point[axis] - apex[axis]) / distance;
+    const offset = point[cross] - apex[cross];
+    return fraction >= 0 && fraction <= 1 && offset >= lower * fraction - 1 && offset <= upper * fraction + 1;
+  };
+}
+
+type Bounds = Pick<DOMRect, 'left' | 'right' | 'top' | 'bottom'>;
+
+function corridor({ clientX: x, clientY: y }: Point, { left, right, top, bottom }: Bounds) {
+  const outsideX = x < left || x > right;
+  const outsideY = y < top || y > bottom;
+  if (left >= right || top >= bottom || (!outsideX && !outsideY)) return;
+
+  // Trace the facing edge(s) in order. From a diagonal approach either edge can be reached first.
+  const nearX = x < left ? left : right;
+  const nearY = y < top ? top : bottom;
+  const boundary: Vertex[] = [];
+  if (outsideX) boundary.push([nearX, y < top ? bottom : top]);
+  boundary.push([nearX, nearY]);
+  if (outsideY) boundary.push([x < left ? right : left, nearY]);
+
+  const apex: Vertex = [x, y];
+  const triangles = boundary.slice(1).map((end, i) => triangleToEdge(apex, boundary[i], end));
   return {
     contains(point: Point) {
-      const fraction = (along(point) - apex) / (edge - apex);
-      const cross = across(point);
-      return (
-        fraction >= 0 &&
-        fraction <= 1 &&
-        cross >= start + (lower - start) * fraction - 1 &&
-        cross <= start + (upper - start) * fraction + 1
-      );
+      const vertex: Vertex = [point.clientX, point.clientY];
+      return triangles.some((contains) => contains(vertex));
     },
     outline() {
-      const vertices = [
-        [apex, start],
-        [edge, lower],
-        [edge, upper],
-      ];
-      const coordinates = vertices.map(([axis, cross]) =>
-        horizontal ? `${axis}px ${cross}px` : `${cross}px ${axis}px`,
-      );
+      const coordinates = [apex, ...boundary].map(([x, y]) => `${x}px ${y}px`);
       return `polygon(${coordinates.join(', ')})`;
     },
   };
 }
 
-function areasFrom(origin: Point, neighbors: Neighbors) {
-  const area = (target?: HTMLElement) => target && corridor(origin, target.getBoundingClientRect());
-  return { back: area(neighbors.back), forward: area(neighbors.forward) };
+function returnTarget(item: HTMLElement, level: HTMLElement): Bounds | undefined {
+  const { left, right, top, bottom, width, height } = item.getBoundingClientRect();
+  const side = level?.closest('[data-popper-placement]')?.getAttribute('data-popper-placement')?.split('-')[0];
+  // Aim at the near third of a wide item, with at least one item thickness of room to return.
+  const horizontalDepth = Math.min(width, Math.max(height, width / 3));
+  const verticalDepth = Math.min(height, Math.max(width, height / 3));
+  switch (side) {
+    case 'right':
+      return { left: right - horizontalDepth, right, top, bottom };
+    case 'left':
+      return { left, right: left + horizontalDepth, top, bottom };
+    case 'bottom':
+      return { left, right, top: bottom - verticalDepth, bottom };
+    case 'top':
+      return { left, right, top, bottom: top + verticalDepth };
+    default:
+      return undefined;
+  }
+}
+
+function areasFrom(origin: Point, { back, forward }: Neighbors, level: HTMLElement) {
+  const parent = back && returnTarget(back, level);
+  return {
+    back: parent && corridor(origin, parent),
+    forward: forward && corridor(origin, forward.getBoundingClientRect()),
+  };
 }
 
 /** The pointer determines hover intent; the underlying DOM still receives all native events. */
-export function createSafeTriangle(menu: object) {
-  let previews: Partial<Record<Direction, HTMLElement>> = {};
-
-  const paintPreview = (owner: HTMLElement, areas: Partial<Record<Direction, ReturnType<typeof corridor>>>) => {
-    for (const direction of directions) {
-      const preview = previews[direction];
-      if (!preview) continue;
-      const area = areas[direction];
-      sharedPreviewOwners.set(preview, owner);
-      preview.hidden = !area;
-      if (area) preview.style.clipPath = area.outline();
-    }
-  };
-
-  const clearPreview = (owner: HTMLElement) => {
-    for (const preview of Object.values(previews)) {
-      if (preview && sharedPreviewOwners.get(preview) === owner) {
-        preview.hidden = true;
-        sharedPreviewOwners.delete(preview);
-      }
-    }
-  };
-
-  const cancel = (owner: HTMLElement) => {
+export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>, preview?: Preview) {
+  const cancel = () => {
     const active = triangles.get(menu);
-    if (active && active.owner === owner) active.stop();
-    clearPreview(owner);
+    if (active && active.owner === trigger.value) active.clear();
+    else preview?.(trigger.value);
   };
 
   const leave = (
-    owner: HTMLElement,
     level: HTMLElement,
     neighbors: Neighbors,
     origin: Point,
     event: MouseEvent,
-    close: (e: MouseEvent) => void,
+    onClose: (e: MouseEvent) => void,
   ) => {
-    if (!origin || !level || !event.relatedTarget) return false;
+    const owner = trigger.value;
+    if (!owner || !origin || !level || !event.relatedTarget) return false;
     const current = triangles.get(menu);
     if (current?.level === level && current.contains(event)) return true;
     // Keep both corridors anchored to the last point inside the source.
-    const areas = areasFrom(origin, neighbors);
+    const areas = areasFrom(origin, neighbors, level);
     const contains = (point: Point) => !!(areas.back?.contains(point) || areas.forward?.contains(point));
     if (!contains(event)) return false;
 
-    current?.stop(event);
+    current?.close(event);
     const doc = owner.ownerDocument;
     const view = doc.defaultView;
+    const fromTrigger = getMenuLevel(owner) === level;
+    const parentLevel = getMenuLevel(neighbors.back?.closest('li'));
     let lastPoint = event;
+    let deferred: { item: HTMLElement; enter: EnterItem } | undefined;
+    let restTimer: ReturnType<typeof setTimeout>;
     const triangle: SafeTriangle = {
       owner,
       level,
-      parentItem: neighbors.back,
       contains,
-      stop(event, resumeHover) {
+      clear() {
+        clearTimeout(restTimer);
         triangles.delete(menu);
-        clearPreview(owner);
-        doc.removeEventListener('mousemove', move, true);
-        doc.removeEventListener('pointerdown', end, true);
+        preview?.(owner);
+        doc.removeEventListener('mousemove', handlePointer, true);
+        doc.removeEventListener('pointerdown', handlePointer, true);
         doc.removeEventListener('mouseleave', invalidate);
         view?.removeEventListener('scroll', invalidate, true);
         view?.removeEventListener('resize', invalidate);
         view?.removeEventListener('blur', invalidate);
-        if (!event) return;
-        close(event);
-        const deferred = triangle.deferred;
-        if (resumeHover && deferred?.item.contains(event.target as Node)) deferred.enter(event);
+      },
+      close(event) {
+        triangle.clear();
+        onClose(event);
+      },
+      defer(item, event, enter) {
+        if (item === owner || item.contains(neighbors.back) || !contains(event)) return false;
+        const itemLevel = getMenuLevel(item);
+        if (itemLevel !== level && itemLevel !== parentLevel) return false;
+        deferred = { item, enter };
+        trackSiblingHover(event);
+        return true;
       },
     };
 
-    function arrived(event: MouseEvent) {
+    function resumeHover(event: MouseEvent) {
+      triangle.close(event);
+      if (deferred?.item.isConnected && deferred.item.contains(event.target as Node)) deferred.enter(event);
+    }
+
+    function trackSiblingHover(event: MouseEvent) {
+      clearTimeout(restTimer);
+      // A pause over a competing item selects it. A pause in the gap keeps the path open.
+      if (deferred?.item.contains(event.target as Node)) {
+        restTimer = setTimeout(() => resumeHover(event), SIBLING_HOVER_REST_MS);
+      }
+    }
+
+    function handlePointer(event: MouseEvent) {
       const node = event.target as Node;
-      if (neighbors.back?.contains(node)) {
-        triangle.stop(owner.parentElement === level ? event : undefined);
-        return true;
-      }
-      const returnedToOwner = owner.parentElement === level && owner.contains(node);
-      if (!returnedToOwner && !neighbors.forward?.contains(node)) return false;
-      triangle.stop();
-      return true;
-    }
-
-    function move(event: MouseEvent) {
-      if (arrived(event)) return;
-      if (triangle.contains(event)) {
-        lastPoint = event;
+      const reachedParent = neighbors.back?.contains(node);
+      if (reachedParent && fromTrigger) {
+        triangle.close(event);
+      } else if (reachedParent || neighbors.forward?.contains(node) || (fromTrigger && owner.contains(node))) {
+        triangle.clear();
+      } else if (event.type === 'pointerdown' || !contains(event)) {
+        resumeHover(event);
       } else {
-        triangle.stop(event, true);
+        lastPoint = event;
+        trackSiblingHover(event);
       }
-    }
-
-    function end(event: PointerEvent) {
-      if (!arrived(event)) triangle.stop(event, true);
     }
 
     function invalidate() {
-      triangle.stop(lastPoint);
+      triangle.close(lastPoint);
     }
 
-    paintPreview(owner, areas);
+    preview?.(owner, areas);
     triangles.set(menu, triangle);
-    doc.addEventListener('mousemove', move, { capture: true, passive: true });
-    doc.addEventListener('pointerdown', end, true);
+    doc.addEventListener('mousemove', handlePointer, { capture: true, passive: true });
+    doc.addEventListener('pointerdown', handlePointer, true);
     doc.addEventListener('mouseleave', invalidate);
     view?.addEventListener('scroll', invalidate, true);
     view?.addEventListener('resize', invalidate);
@@ -176,38 +203,17 @@ export function createSafeTriangle(menu: object) {
   return {
     leave,
     cancel,
-    clearPreview,
-    preparePreview(owner: HTMLElement) {
-      previews = {};
-      for (const direction of directions) {
-        previews[direction] = owner?.ownerDocument.querySelector<HTMLElement>(
-          `[data-menu-path-preview="${direction}"]`,
-        );
-      }
-    },
-    preview(owner: HTMLElement, neighbors: Neighbors, point: Point) {
-      if (!point || (!previews.back && !previews.forward) || triangles.has(menu)) return;
-      paintPreview(owner, areasFrom(point, neighbors));
+    preview(level: HTMLElement, neighbors: Neighbors, point: Point) {
+      if (point && !triangles.has(menu)) preview?.(trigger.value, areasFrom(point, neighbors, level));
     },
     isActive: () => triangles.has(menu),
     protectsChild(panel: HTMLElement, event: MouseEvent) {
       const active = triangles.get(menu);
       return !!(active && panel?.contains(active.owner) && active.contains(event));
     },
-    defer(item: HTMLElement, event: MouseEvent, enter: (event: MouseEvent) => void) {
-      const active = triangles.get(menu);
-      if (
-        !active ||
-        !item ||
-        item.contains(active.parentItem) ||
-        item === active.owner ||
-        (item.parentElement !== active.level &&
-          item.parentElement !== active.parentItem?.closest('li')?.parentElement) ||
-        !active.contains(event)
-      )
-        return false;
-      active.deferred = { item, enter };
-      return true;
+    defer(event: MouseEvent, enter: EnterItem) {
+      const item = trigger.value;
+      return !!item && (triangles.get(menu)?.defer(item, event, enter) ?? false);
     },
   };
 }

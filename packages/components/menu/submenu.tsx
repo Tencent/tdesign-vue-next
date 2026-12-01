@@ -13,7 +13,6 @@ import {
   reactive,
   Transition,
 } from 'vue';
-import { isFunction } from 'lodash-es';
 import {
   useRipple,
   useContent,
@@ -30,7 +29,7 @@ import FakeArrow from '../common-components/fake-arrow';
 import { Popup, PopupPlacement } from '../popup';
 
 import { TdSubmenuProps } from './type';
-import { createSafeTriangle } from './utils/safe-triangle';
+import { createSafeTriangle, getMenuLevel, menuTrianglePreviewKey } from './utils/safe-triangle';
 
 const openBranches = new WeakMap<Element, { close: () => void; panel: () => HTMLElement }>();
 
@@ -63,7 +62,6 @@ export default defineComponent({
     const menuItems = ref([]); // 因composition-api的缺陷，不用reactive， 详见：https://github.com/vuejs/composition-api/issues/637
     const isActive = computed(() => activeValues.value.indexOf(props.value) > -1);
     const popupVisible = ref(false);
-    const isCursorInPopup = ref(false);
     const rippleColor = computed(() => (theme.value === 'light' ? '#E7E7E7' : '#383838'));
     const isOpen = computed(() => {
       if (mode.value === 'popup') {
@@ -83,9 +81,10 @@ export default defineComponent({
     const { beforeEnter, enter, afterEnter, beforeLeave, leave, afterLeave } = useCollapseAnimation();
     useRipple(submenuRef, rippleColor);
 
-    const safeTriangle = createSafeTriangle(menu);
+    const preview = inject(menuTrianglePreviewKey, undefined);
+    const safeTriangle = createSafeTriangle(menu, rootRef, preview);
     let triggerPoint: MouseEvent;
-    let isHoveringTrigger = false;
+    let hoverSurface: 'trigger' | 'panel' | undefined;
     let panelPoint: MouseEvent;
     let showTimer: ReturnType<typeof setTimeout>;
     let hideTimer: ReturnType<typeof setTimeout>;
@@ -96,12 +95,11 @@ export default defineComponent({
     };
 
     const closeBranch = () => {
-      isHoveringTrigger = false;
+      hoverSurface = undefined;
       clearTimers();
-      safeTriangle.cancel(rootRef.value);
-      const group = rootRef.value?.parentElement;
+      safeTriangle.cancel();
+      const group = getMenuLevel(rootRef.value);
       if (openBranches.get(group)?.close === closeBranch) openBranches.delete(group);
-      isCursorInPopup.value = false;
       popupVisible.value = false;
     };
 
@@ -109,9 +107,10 @@ export default defineComponent({
     const panelNeighbors = () => ({ back: submenuRef.value, forward: openBranches.get(panelRef.value)?.panel() });
 
     const updateTrianglePreview = () => {
-      if (!popupVisible.value) return;
-      if (isHoveringTrigger) safeTriangle.preview(rootRef.value, triggerNeighbors(), triggerPoint);
-      else if (isCursorInPopup.value) safeTriangle.preview(rootRef.value, panelNeighbors(), panelPoint);
+      if (!preview || !popupVisible.value) return;
+      if (hoverSurface === 'trigger')
+        safeTriangle.preview(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint);
+      if (hoverSurface === 'panel') safeTriangle.preview(panelRef.value, panelNeighbors(), panelPoint);
     };
 
     const scheduleClose = () => {
@@ -216,24 +215,17 @@ export default defineComponent({
       }),
     );
 
-    const passSubPopupRefToParent = (val: HTMLElement) => {
-      if (isFunction(setSubPopup)) {
-        setSubPopup(val);
-      }
-    };
-
     const handleMouseEnter = (event: MouseEvent) => {
       if (props.disabled || submenu.popupVisible === false) return;
       triggerPoint = event;
-      if (safeTriangle.defer(rootRef.value, event, handleMouseEnter)) return;
-      isHoveringTrigger = true;
-      safeTriangle.preparePreview(rootRef.value);
+      if (safeTriangle.defer(event, handleMouseEnter)) return;
+      hoverSurface = 'trigger';
 
       clearTimers();
       keepOpen();
       showTimer = setTimeout(() => {
         if (submenu.popupVisible === false) return;
-        const group = rootRef.value?.parentElement;
+        const group = getMenuLevel(rootRef.value);
         if (group && openBranches.get(group)?.close !== closeBranch) {
           openBranches.get(group)?.close();
           openBranches.set(group, { close: closeBranch, panel: () => panelRef.value });
@@ -244,26 +236,19 @@ export default defineComponent({
     };
 
     const handleMouseLeave = (event: MouseEvent) => {
-      isHoveringTrigger = false;
-      if (isCursorInPopup.value || popupWrapperRef.value?.contains(event.relatedTarget as Node)) {
-        safeTriangle.clearPreview(rootRef.value);
+      if (hoverSurface === 'trigger') hoverSurface = undefined;
+      if (hoverSurface === 'panel' || popupWrapperRef.value?.contains(event.relatedTarget as Node)) {
+        preview?.(rootRef.value);
         return;
       }
       if (
         popupVisible.value &&
-        safeTriangle.leave(
-          rootRef.value,
-          rootRef.value.parentElement,
-          triggerNeighbors(),
-          triggerPoint,
-          event,
-          scheduleClose,
-        )
+        safeTriangle.leave(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, scheduleClose)
       ) {
         keepOpen();
         return;
       }
-      safeTriangle.clearPreview(rootRef.value);
+      preview?.(rootRef.value);
       scheduleClose();
     };
 
@@ -275,13 +260,13 @@ export default defineComponent({
     const handleMouseLeavePopup = (event: MouseEvent) => {
       const next = event.relatedTarget as Node | null;
       if (popupWrapperRef.value?.contains(next)) return;
-      isCursorInPopup.value = false;
+      if (hoverSurface === 'panel') hoverSurface = undefined;
       if (subPopupRef.value?.contains(next)) return;
       if (rootRef.value?.contains(next)) return;
       if (
         popupVisible.value &&
         (safeTriangle.protectsChild(popupWrapperRef.value, event) ||
-          safeTriangle.leave(rootRef.value, panelRef.value, panelNeighbors(), panelPoint, event, closeFromPopup))
+          safeTriangle.leave(panelRef.value, panelNeighbors(), panelPoint, event, closeFromPopup))
       ) {
         keepOpen();
         return;
@@ -293,9 +278,9 @@ export default defineComponent({
       const panel = panelRef.value;
       const leaf = (event.target as Element).closest('li');
       const next = event.relatedTarget as Node | null;
-      if (!panel?.contains(next) || leaf?.parentElement !== panel || leaf.contains(next)) return;
+      if (!leaf || !panel?.contains(next) || getMenuLevel(leaf) !== panel || leaf.contains(next)) return;
       if (!leaf.classList.contains(`${classPrefix.value}-menu__item`) || safeTriangle.isActive()) return;
-      safeTriangle.leave(rootRef.value, panel, { back: submenuRef.value }, panelPoint, event, (e) => {
+      safeTriangle.leave(panel, { back: submenuRef.value }, panelPoint, event, (e) => {
         if (!panel.contains(e.target as Node)) closeFromPopup(e);
       });
     };
@@ -303,7 +288,7 @@ export default defineComponent({
     const handleEnterPopup = (event: MouseEvent) => {
       if (!popupVisible.value) return;
       panelPoint = event;
-      isCursorInPopup.value = true;
+      hoverSurface = 'panel';
       keepOpen();
     };
 
@@ -339,7 +324,7 @@ export default defineComponent({
             ref={panelRef}
             onMouseout={handleLeaveLeaf}
             style={{ pointerEvents: popupVisible.value ? 'auto' : 'none' }}
-            onMouseenter={() => safeTriangle.cancel(rootRef.value)}
+            onMouseenter={() => safeTriangle.cancel()}
             class={[
               `${classPrefix.value}-menu__popup-wrapper`,
               {
@@ -372,7 +357,7 @@ export default defineComponent({
           ...existingModifiers,
           {
             name: 'menuTrianglePreview',
-            enabled: true,
+            enabled: !!preview,
             phase: 'afterWrite',
             fn: updateTrianglePreview,
           },
@@ -472,10 +457,7 @@ export default defineComponent({
       menu.open(props.value, visible ? 'add' : 'remove');
     });
 
-    watch(popupWrapperRef, () => {
-      // 第一次触发nextTick会取空值，导致subPopupRef拿不到对应的DOM
-      passSubPopupRefToParent(popupWrapperRef.value);
-    });
+    watch(popupWrapperRef, (panel) => setSubPopup?.(panel));
 
     watch(
       () => submenu.popupVisible,
