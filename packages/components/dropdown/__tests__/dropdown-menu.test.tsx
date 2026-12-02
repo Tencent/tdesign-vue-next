@@ -614,4 +614,166 @@ describe('DropdownMenu', () => {
       wrapper.unmount();
     });
   });
+  describe('scenarios', () => {
+    describe('safe submenu paths', () => {
+      beforeEach(() => vi.useFakeTimers());
+      afterEach(() => vi.useRealTimers());
+
+      function mountHoverMenu(direction: 'left' | 'right' = 'right') {
+        const wrapper = mount(DropdownMenu, {
+          attachTo: document.body,
+          props: {
+            direction,
+            options: [
+              { content: 'First', value: 'first', children: [{ content: 'Child', value: 'child' }] },
+              { content: 'Second', value: 'second', children: [{ content: 'Other child', value: 'other' }] },
+            ],
+          },
+        });
+        const items = wrapper.findAll('.t-dropdown__menu > div > li');
+        const panels = wrapper.findAll<HTMLElement>('.t-dropdown__submenu');
+        const sign = direction === 'right' ? 1 : -1;
+        panels.forEach((panel) => {
+          vi.spyOn(panel.find('ul').element, 'getBoundingClientRect').mockReturnValue({
+            left: sign === 1 ? 200 : -300,
+            right: sign === 1 ? 300 : -200,
+            top: 0,
+            bottom: 200,
+            width: 100,
+            height: 200,
+          } as DOMRect);
+        });
+        const openPath = async () => {
+          await items[0].trigger('mouseenter', { clientX: sign * 90, clientY: 20 });
+          await items[0].trigger('mousemove', { clientX: sign * 90, clientY: 20 });
+          await items[0].trigger('mouseleave', {
+            clientX: sign * 110,
+            clientY: 30,
+            relatedTarget: items[1].element,
+          });
+          await items[1].trigger('mouseenter', { clientX: sign * 110, clientY: 30 });
+        };
+        return { wrapper, items, panels, openPath, sign };
+      }
+
+      it.each(['left', 'right'] as const)(
+        'keeps the %s submenu open while moving diagonally across a sibling',
+        async (direction) => {
+          const { wrapper, items, panels, openPath, sign } = mountHoverMenu(direction);
+          try {
+            await openPath();
+            expect(panels[0].element.style.display).toBe('flex');
+            expect(panels[1].element.style.display).toBe('none');
+            await items[1].trigger('mousemove', { clientX: sign * 150, clientY: 35 });
+            vi.advanceTimersByTime(299);
+            expect(panels[0].element.style.display).toBe('flex');
+            await panels[0].find('li').trigger('mousemove', { clientX: sign * 220, clientY: 35 });
+            vi.advanceTimersByTime(400);
+            expect(panels[0].element.style.display).toBe('flex');
+            expect(panels[1].element.style.display).toBe('none');
+          } finally {
+            wrapper.unmount();
+          }
+        },
+      );
+
+      it('switches to the pending sibling after resting for 300 ms', async () => {
+        const { wrapper, items, panels, openPath } = mountHoverMenu();
+        try {
+          await openPath();
+          await items[1].trigger('mousemove', { clientX: 150, clientY: 35 });
+          vi.advanceTimersByTime(300);
+          await wrapper.vm.$nextTick();
+          expect(panels[0].element.style.display).toBe('none');
+          expect(panels[1].element.style.display).toBe('flex');
+        } finally {
+          wrapper.unmount();
+        }
+      });
+
+      it('closes the protected branch when the pointer leaves the corridor', async () => {
+        const { wrapper, panels, openPath } = mountHoverMenu();
+        try {
+          await openPath();
+          document.body.dispatchEvent(new MouseEvent('mousemove', { clientX: 150, clientY: 300, bubbles: true }));
+          await wrapper.vm.$nextTick();
+          expect(panels[0].element.style.display).toBe('none');
+        } finally {
+          wrapper.unmount();
+        }
+      });
+
+      it.each(['left', 'right'] as const)('protects the return path from a nested %s panel', async (direction) => {
+        const wrapper = mount(DropdownMenu, {
+          attachTo: document.body,
+          props: {
+            direction,
+            options: [
+              {
+                content: 'Parent',
+                children: [{ content: 'Nested', children: [{ content: 'Leaf' }] }, { content: 'Sibling' }],
+              },
+            ],
+          },
+        });
+        try {
+          const sign = direction === 'right' ? 1 : -1;
+          const parent = wrapper.find('.t-dropdown__menu > div > li');
+          const panels = wrapper.findAll<HTMLElement>('.t-dropdown__submenu');
+          const nested = panels[0].find('ul > div > li');
+          const sibling = panels[0].findAll('ul > div > li')[1];
+          vi.spyOn(nested.element, 'getBoundingClientRect').mockReturnValue({
+            left: sign === 1 ? 200 : -400,
+            right: sign === 1 ? 400 : -200,
+            top: 0,
+            bottom: 40,
+            width: 200,
+            height: 40,
+          } as DOMRect);
+          await parent.trigger('mouseenter');
+          await nested.trigger('mouseenter');
+          await panels[1].trigger('mousemove', { clientX: sign * 550, clientY: 20 });
+          await panels[1].trigger('mouseleave', {
+            clientX: sign * 480,
+            clientY: 25,
+            relatedTarget: sibling.element,
+          });
+          await sibling.trigger('mouseenter', { clientX: sign * 480, clientY: 25 });
+          await sibling.trigger('mousemove', { clientX: sign * 460, clientY: 25 });
+          expect(panels[1].element.style.display).toBe('flex');
+          await nested.trigger('mousemove', { clientX: sign * 350, clientY: 20 });
+          vi.advanceTimersByTime(400);
+          expect(panels[0].element.style.display).toBe('flex');
+          expect(panels[1].element.style.display).toBe('flex');
+        } finally {
+          wrapper.unmount();
+        }
+      });
+
+      it('closes open branches when options become disabled and allows reopening after enabling', async () => {
+        const { wrapper, items, panels } = mountHoverMenu();
+        try {
+          await items[0].trigger('mouseenter');
+          expect(panels[0].element.style.display).toBe('flex');
+          await wrapper.setProps({ disabled: true });
+          expect(panels[0].element.style.display).toBe('none');
+          await items[0].trigger('mouseenter');
+          expect(panels[0].element.style.display).toBe('none');
+          await wrapper.setProps({ disabled: false });
+          await items[0].trigger('mouseenter');
+          expect(panels[0].element.style.display).toBe('flex');
+        } finally {
+          wrapper.unmount();
+        }
+      });
+
+      it('discards pending hover work when unmounted', async () => {
+        const { wrapper, items, openPath } = mountHoverMenu();
+        await openPath();
+        await items[1].trigger('mousemove', { clientX: 150, clientY: 35 });
+        wrapper.unmount();
+        expect(vi.getTimerCount()).toBe(0);
+      });
+    });
+  });
 });

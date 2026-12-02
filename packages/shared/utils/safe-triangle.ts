@@ -17,8 +17,8 @@ interface SafeTriangle {
 const triangles = new WeakMap<object, SafeTriangle>();
 type Neighbors = { back?: HTMLElement; forward?: HTMLElement };
 
-// A MenuGroup wraps sibling items without introducing another popup level.
-export function getMenuLevel(item?: HTMLElement) {
+// Groups may wrap sibling items without introducing another popup level.
+export function getHoverLevel(item?: HTMLElement) {
   return item?.closest('ul') ?? item?.parentElement;
 }
 
@@ -61,9 +61,8 @@ function corridor({ clientX: x, clientY: y }: Point, { left, right, top, bottom 
   };
 }
 
-function returnTarget(item: HTMLElement, level: HTMLElement): Bounds | undefined {
+function returnTarget(item: HTMLElement, side: string): Bounds | undefined {
   const { left, right, top, bottom, width, height } = item.getBoundingClientRect();
-  const side = level?.closest('[data-popper-placement]')?.getAttribute('data-popper-placement')?.split('-')[0];
   // Aim at the near half of the parent, allowing at least one item thickness.
   const horizontalDepth = Math.min(width, Math.max(height, width / 2));
   const verticalDepth = Math.min(height, Math.max(width, height / 2));
@@ -82,9 +81,22 @@ function returnTarget(item: HTMLElement, level: HTMLElement): Bounds | undefined
 }
 
 /** The pointer determines hover intent; the underlying DOM still receives all native events. */
-export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
+interface SafeTriangleOptions {
+  getLevel?: (item?: HTMLElement) => HTMLElement;
+  getPlacement?: (level: HTMLElement) => string;
+}
+
+export function createSafeTriangle(
+  scope: object,
+  trigger: Ref<HTMLElement>,
+  {
+    getLevel = getHoverLevel,
+    getPlacement = (level) =>
+      level.closest('[data-popper-placement]')?.getAttribute('data-popper-placement')?.split('-')[0],
+  }: SafeTriangleOptions = {},
+) {
   const cancel = () => {
-    const active = triangles.get(menu);
+    const active = triangles.get(scope);
     if (active && active.owner === trigger.value) active.releaseProtection();
   };
 
@@ -98,10 +110,10 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
   ) => {
     const owner = trigger.value;
     if (!owner || !origin || !level || !event.relatedTarget) return false;
-    const current = triangles.get(menu);
+    const current = triangles.get(scope);
     if (current?.level === level && current.contains(event)) return true;
     // Keep both corridors anchored to the last point inside the source.
-    const parent = neighbors.back && returnTarget(neighbors.back, level);
+    const parent = neighbors.back && returnTarget(neighbors.back, getPlacement(level));
     const back = parent && corridor(origin, parent);
     const forward = neighbors.forward && corridor(origin, neighbors.forward.getBoundingClientRect());
     const contains = (point: Point) => !!(back?.(point) || forward?.(point));
@@ -110,10 +122,10 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
     current?.close(event);
     const doc = owner.ownerDocument;
     const view = doc.defaultView;
-    const fromTrigger = getMenuLevel(owner) === level;
+    const fromTrigger = getLevel(owner) === level;
     // A leaf can start a return path while the pointer is still inside its panel.
     const source = sourceLeaf ?? (fromTrigger ? owner : level);
-    const parentLevel = getMenuLevel(neighbors.back?.closest('li'));
+    const parentLevel = getLevel(neighbors.back?.closest('li'));
     let lastPoint = event;
     let deferred: { item: HTMLElement; enter: EnterItem } | undefined;
     let restTimer: ReturnType<typeof setTimeout>;
@@ -123,7 +135,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
       contains,
       releaseProtection() {
         clearTimeout(restTimer);
-        triangles.delete(menu);
+        triangles.delete(scope);
         doc.removeEventListener('mousemove', handlePointer, true);
         doc.removeEventListener('pointerdown', handlePointer, true);
         doc.removeEventListener('mouseleave', invalidate);
@@ -137,7 +149,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
       },
       defer(item, event, enter) {
         if (item === owner || item.contains(neighbors.back) || !contains(event)) return false;
-        const itemLevel = getMenuLevel(item);
+        const itemLevel = getLevel(item);
         if (itemLevel !== level && itemLevel !== parentLevel) return false;
         deferred = { item, enter };
         trackSiblingHover(event);
@@ -177,7 +189,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
       triangle.close(lastPoint);
     }
 
-    triangles.set(menu, triangle);
+    triangles.set(scope, triangle);
     doc.addEventListener('mousemove', handlePointer, { capture: true, passive: true });
     doc.addEventListener('pointerdown', handlePointer, true);
     doc.addEventListener('mouseleave', invalidate);
@@ -190,14 +202,14 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
   return {
     protectOnLeave,
     cancel,
-    isActive: () => triangles.has(menu),
+    isActive: () => triangles.has(scope),
     protectsChild(panel: HTMLElement, event: MouseEvent) {
-      const active = triangles.get(menu);
+      const active = triangles.get(scope);
       return !!(active && panel?.contains(active.owner) && active.contains(event));
     },
     defer(event: MouseEvent, enter: EnterItem) {
       const item = trigger.value;
-      return !!item && (triangles.get(menu)?.defer(item, event, enter) ?? false);
+      return !!item && (triangles.get(scope)?.defer(item, event, enter) ?? false);
     },
   };
 }

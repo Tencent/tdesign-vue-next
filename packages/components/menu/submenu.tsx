@@ -29,7 +29,7 @@ import FakeArrow from '../common-components/fake-arrow';
 import { Popup, PopupPlacement } from '../popup';
 
 import { TdSubmenuProps } from './type';
-import { createSafeTriangle, getMenuLevel } from './utils/safe-triangle';
+import { createSafeTriangle, getHoverLevel } from '@tdesign/shared-utils';
 
 const openBranches = new WeakMap<Element, { close: () => void; panel: () => HTMLElement }>();
 
@@ -97,7 +97,7 @@ export default defineComponent({
       pointerOverPanel = false;
       clearTimers();
       safeTriangle.cancel();
-      const group = getMenuLevel(rootRef.value);
+      const group = getHoverLevel(rootRef.value);
       if (openBranches.get(group)?.close === closeBranch) openBranches.delete(group);
       popupVisible.value = false;
     };
@@ -224,7 +224,7 @@ export default defineComponent({
       keepOpen();
       showTimer = setTimeout(() => {
         if (submenu.popupVisible === false) return;
-        const group = getMenuLevel(rootRef.value);
+        const group = getHoverLevel(rootRef.value);
         if (group && openBranches.get(group)?.close !== closeBranch) {
           openBranches.get(group)?.close();
           openBranches.set(group, { close: closeBranch, panel: () => panelRef.value });
@@ -238,7 +238,7 @@ export default defineComponent({
       if (pointerOverPanel || popupWrapperRef.value?.contains(event.relatedTarget as Node)) return;
       if (
         popupVisible.value &&
-        safeTriangle.protectOnLeave(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, closeOutside)
+        safeTriangle.protectOnLeave(getHoverLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, closeOutside)
       ) {
         keepOpen();
         return;
@@ -267,7 +267,7 @@ export default defineComponent({
       const panel = panelRef.value;
       const leaf = (event.target as Element).closest('li');
       const next = event.relatedTarget as Node | null;
-      if (!leaf || !panel?.contains(next) || getMenuLevel(leaf) !== panel || leaf.contains(next)) return;
+      if (!leaf || !panel?.contains(next) || getHoverLevel(leaf) !== panel || leaf.contains(next)) return;
       if (!leaf.classList.contains(`${classPrefix.value}-menu__item`) || safeTriangle.isActive()) return;
       safeTriangle.protectOnLeave(panel, { back: submenuRef.value }, panelPoint, event, closeOutside, leaf);
     };

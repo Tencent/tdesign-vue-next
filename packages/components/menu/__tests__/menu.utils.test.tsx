@@ -2,7 +2,7 @@ import { ref } from 'vue';
 import { describe, expect, it } from 'vitest';
 
 import { VMenu } from '../utils';
-import { createSafeTriangle } from '../utils/safe-triangle';
+import { createSafeTriangle } from '@tdesign/shared-utils';
 
 const createMenu = (isMutex = false, expandValues: Array<string | number> = []) =>
   new VMenu({ isMutex: ref(isMutex), expandValues });
