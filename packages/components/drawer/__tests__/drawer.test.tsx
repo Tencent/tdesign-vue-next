@@ -403,7 +403,8 @@ describe('Drawer', () => {
     it(':drawerClassName[string]', async () => {
       await wrapper.setProps({ drawerClassName: 'my-drawer-class' });
       await nextTick();
-      expect(wrapper.find('.t-drawer').classes()).toContain('my-drawer-class');
+      expect(wrapper.find('.t-drawer__content-wrapper').classes()).toContain('my-drawer-class');
+      expect(wrapper.find('.t-drawer').classes()).not.toContain('my-drawer-class');
     });
 
     it(':closeOnOverlayClick[boolean]', async () => {
