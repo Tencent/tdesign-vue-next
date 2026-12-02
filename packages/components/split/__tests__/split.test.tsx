@@ -35,18 +35,26 @@ describe('Split', () => {
       expect(wrapper.get('[role="separator"]').attributes('aria-orientation')).toBe('horizontal');
     });
 
-    it(':gap[number] + :splitSize[number]', async () => {
-      const wrapper = mountSplit({ gap: 12, splitSize: 20 });
+    it(':splitSize[number] only sizes the inner bar and never takes panel space', async () => {
+      const wrapper = mountSplit({ splitSize: 20 });
       await nextTick();
 
-      expect(wrapper.get('.t-split__bar').attributes('style') ?? '').not.toContain('width: 12px');
+      expect(wrapper.get('.t-split__bar').attributes('style') || '').not.toContain('width');
       expect(wrapper.get('.t-split__bar-inner').attributes('style')).toContain('width: 20px');
-      expect(getPanelSizes(wrapper)).toEqual([294, 294]);
+      expect(getPanelSizes(wrapper)).toEqual([300, 300]);
+    });
+
+    it(':splitSize[number] defaults to 6px', async () => {
+      const wrapper = mountSplit();
+      await nextTick();
+
+      expect(wrapper.get('.t-split__bar-inner').attributes('style')).toContain('width: 6px');
+      expect(getPanelSizes(wrapper)).toEqual([300, 300]);
     });
 
     it(':splitClassName[string] + :splitStyle[object]', () => {
       const wrapper = mountSplit({ splitClassName: 'custom-split', splitStyle: { backgroundColor: 'red' } });
-      const bar = wrapper.get('.t-split__bar');
+      const bar = wrapper.get('.t-split__bar-inner');
 
       expect(bar.classes()).toContain('custom-split');
       expect(bar.attributes('style')).toContain('background-color: red');

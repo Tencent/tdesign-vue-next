@@ -1,16 +1,16 @@
 <template>
   <t-space direction="vertical" size="large" style="width: 100%">
     <div class="split-demo split-demo--horizontal">
-      <t-split :gap="8">
+      <t-split>
         <t-split-panel><div class="split-demo__panel">Left</div></t-split-panel>
-        <t-split-panel><div class="split-demo__panel split-demo__panel--secondary">Right</div></t-split-panel>
+        <t-split-panel><div class="split-demo__panel">Right</div></t-split-panel>
       </t-split>
     </div>
 
     <div class="split-demo split-demo--vertical">
-      <t-split direction="vertical" :gap="8">
+      <t-split direction="vertical">
         <t-split-panel default-size="40%"><div class="split-demo__panel">Top</div></t-split-panel>
-        <t-split-panel><div class="split-demo__panel split-demo__panel--secondary">Bottom</div></t-split-panel>
+        <t-split-panel><div class="split-demo__panel">Bottom</div></t-split-panel>
       </t-split>
     </div>
   </t-space>
@@ -38,9 +38,5 @@
   height: 100%;
   color: var(--td-text-color-primary);
   background: var(--td-bg-color-container);
-}
-
-.split-demo__panel--secondary {
-  background: var(--td-bg-color-secondarycontainer);
 }
 </style>

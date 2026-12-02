@@ -2,9 +2,9 @@
   <t-space direction="vertical" style="width: 100%">
     <t-switch v-model="lazy">Lazy</t-switch>
     <div class="split-demo">
-      <t-split :gap="8" :lazy="lazy" @resize-start="onResizeStart" @resize="onResize" @resize-end="onResizeEnd">
+      <t-split :lazy="lazy" @resize-start="onResizeStart" @resize="onResize" @resize-end="onResizeEnd">
         <t-split-panel><div class="split-demo__panel">Panel 1</div></t-split-panel>
-        <t-split-panel><div class="split-demo__panel split-demo__panel--secondary">Panel 2</div></t-split-panel>
+        <t-split-panel><div class="split-demo__panel">Panel 2</div></t-split-panel>
       </t-split>
     </div>
     <div class="split-demo__status">{{ status }}：{{ sizes.join(' / ') || '-' }}</div>
@@ -43,10 +43,6 @@ const onResizeEnd = (value: number[]) => updateStatus(value, '拖拽结束');
   height: 100%;
   color: var(--td-text-color-primary);
   background: var(--td-bg-color-container);
-}
-
-.split-demo__panel--secondary {
-  background: var(--td-bg-color-secondarycontainer);
 }
 
 .split-demo__status {

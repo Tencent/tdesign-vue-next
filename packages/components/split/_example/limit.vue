@@ -1,6 +1,6 @@
 <template>
   <div class="split-demo">
-    <t-split :gap="8" :panel-size="{ min: 100 }">
+    <t-split :panel-size="{ min: 100 }">
       <t-split-panel default-size="30%" :min="160" max="50%">
         <div class="split-demo__panel">
           <strong>Resizable</strong>
@@ -8,7 +8,7 @@
         </div>
       </t-split-panel>
       <t-split-panel>
-        <div class="split-demo__panel split-demo__panel--secondary">Resizable</div>
+        <div class="split-demo__panel">Resizable</div>
       </t-split-panel>
       <t-split-panel :resizable="false" default-size="25%">
         <div class="split-demo__panel">
@@ -43,9 +43,5 @@
 
 .split-demo__panel span {
   color: var(--td-text-color-secondary);
-}
-
-.split-demo__panel--secondary {
-  background: var(--td-bg-color-secondarycontainer);
 }
 </style>

@@ -46,17 +46,27 @@ export default defineComponent({
 
     const getPanels = () => renderedPanels;
 
+    // 分割条外层不占位，面板可以铺满容器，可见宽度由内部节点实现
+    const getSplitSize = () => Math.max(0, props.splitSize);
+
     const getContainerSize = () => {
       const container = splitRef.value;
       if (!container) return 0;
       const clientSize = isVertical.value ? container.clientHeight : container.clientWidth;
       if (clientSize) return clientSize;
       const rect = container.getBoundingClientRect();
-      return isVertical.value ? rect.height : rect.width;
+      const rectSize = isVertical.value ? rect.height : rect.width;
+      // 未渲染出 clientWidth/clientHeight 时按 border-box 估算内容区尺寸
+      const style = window.getComputedStyle?.(container);
+      if (!style) return rectSize;
+      const insets = isVertical.value
+        ? [style.paddingTop, style.paddingBottom, style.borderTopWidth, style.borderBottomWidth]
+        : [style.paddingLeft, style.paddingRight, style.borderLeftWidth, style.borderRightWidth];
+      const insetSize = insets.reduce((sum, value) => sum + (Number.parseFloat(value) || 0), 0);
+      return Math.max(0, rectSize - insetSize);
     };
 
-    const getAvailableSize = (count = getPanels().length) =>
-      Math.max(0, getContainerSize() - Math.max(0, count - 1) * Math.max(0, props.gap));
+    const getAvailableSize = () => Math.max(0, getContainerSize());
 
     const parseSize = (value: PanelSize | undefined, total: number): number | undefined => {
       if (value === undefined || value === 'auto' || value === '') return undefined;
@@ -70,7 +80,17 @@ export default defineComponent({
       return Number.isFinite(result) ? result : undefined;
     };
 
-    const getPanelProps = (panel: VNode) => (panel.props || {}) as Record<string, unknown>;
+    // 模板中以短横线写法（如 default-size）传入时，vnode props 的键名不会被转换成驼峰，需要同时兼容两种写法
+    const getPanelProps = (panel: VNode) => {
+      const normalizedProps: Record<string, unknown> = {};
+      Object.keys(panel.props || {}).forEach((key) => {
+        const value = (panel.props as Record<string, unknown>)[key];
+        normalizedProps[key] = value;
+        if (key.includes('-'))
+          normalizedProps[key.replace(/-([a-z])/g, (_, char: string) => char.toUpperCase())] = value;
+      });
+      return normalizedProps;
+    };
 
     const getPanelBounds = (panel: VNode, total: number) => {
       const panelProps = getPanelProps(panel);
@@ -81,17 +101,26 @@ export default defineComponent({
     };
 
     const fitSizes = (requestedSizes: PanelSize[], panels = getPanels()) => {
-      const total = getAvailableSize(panels.length);
+      const total = getAvailableSize();
       if (!panels.length) return [];
 
       const parsedSizes = requestedSizes.map((size) => parseSize(size, total));
       const specifiedTotal = parsedSizes.reduce((sum, size) => sum + (size ?? 0), 0);
-      const autoCount = parsedSizes.filter((size) => size === undefined).length;
-      const autoSize = autoCount ? Math.max(0, total - specifiedTotal) / autoCount : 0;
-      const nextSizes = parsedSizes.map((size) => size ?? autoSize);
+      const autoIndexes = parsedSizes.reduce<number[]>((indexes, size, index) => {
+        if (size === undefined) indexes.push(index);
+        return indexes;
+      }, []);
 
-      if (!autoCount && specifiedTotal !== total && nextSizes.length) {
-        nextSizes[nextSizes.length - 1] += total - specifiedTotal;
+      // 未指定尺寸的面板平分剩余空间；全部指定时按各自尺寸的比例缩放到容器大小，避免把差值都压到某个面板上
+      const autoCount = autoIndexes.length;
+      const nextSizes = parsedSizes.map((size) => {
+        if (size !== undefined) return size;
+        return autoCount ? Math.max(0, total - specifiedTotal) / autoCount : 0;
+      });
+      if (!autoCount && specifiedTotal !== total) {
+        nextSizes.forEach((size, index) => {
+          nextSizes[index] = (specifiedTotal ? size / specifiedTotal : 1 / nextSizes.length) * total;
+        });
       }
 
       const bounds = panels.map((panel) => getPanelBounds(panel, total));
@@ -124,7 +153,7 @@ export default defineComponent({
       panelCount = panels.length;
       const nextSizes = fitSizes(getDefaultSizes(panels), panels);
       sizes.value = nextSizes;
-      lastAvailableSize.value = getAvailableSize(panels.length);
+      lastAvailableSize.value = getAvailableSize();
       resizeObserverReady = Boolean(lastAvailableSize.value);
     };
 
@@ -132,7 +161,7 @@ export default defineComponent({
       const panels = getPanels();
       const normalizedSizes = panels.map((_, index) => newSizes[index] ?? 'auto');
       sizes.value = fitSizes(normalizedSizes, panels);
-      lastAvailableSize.value = getAvailableSize(panels.length);
+      lastAvailableSize.value = getAvailableSize();
     };
 
     const reset = () => {
@@ -149,7 +178,7 @@ export default defineComponent({
 
     const getResizedSizes = (index: number, offset: number, sourceSizes: number[]) => {
       const panels = getPanels();
-      const total = getAvailableSize(panels.length);
+      const total = getAvailableSize();
       const previousBounds = getPanelBounds(panels[index], total);
       const nextBounds = getPanelBounds(panels[index + 1], total);
       const previousSize = sourceSizes[index];
@@ -233,7 +262,7 @@ export default defineComponent({
 
     const handleContainerResize = () => {
       const panels = getPanels();
-      const availableSize = getAvailableSize(panels.length);
+      const availableSize = getAvailableSize();
       if (!panels.length || !availableSize) return;
       if (!resizeObserverReady || sizes.value.length !== panels.length || !lastAvailableSize.value) {
         resizeObserverReady = true;
@@ -252,7 +281,7 @@ export default defineComponent({
     useResizeObserver(splitRef, handleContainerResize);
 
     watch(
-      () => [props.direction, props.gap],
+      () => [props.direction, props.splitSize],
       () => {
         nextTick(() => initializeSizes());
       },
@@ -279,29 +308,26 @@ export default defineComponent({
       const isDragging = draggingIndex.value === index;
       const offset =
         props.lazy && isDragging && previewSizes.value.length ? previewSizes.value[index] - dragStartSizes[index] : 0;
-      const barStyle: CSSProperties = {
+      const splitSize = getSplitSize();
+      // 外层不占位，只作为定位锚点；lazy 拖拽时的位移也作用在外层，让可见分割条跟随手势
+      const anchorStyle: CSSProperties = offset
+        ? { transform: isVertical.value ? `translateY(${offset}px)` : `translateX(${offset}px)` }
+        : undefined;
+      // 可见分割条与可拖拽区域由内部节点实现，尺寸等于 splitSize
+      const innerStyle: CSSProperties = {
         ...(props.splitStyle as CSSProperties),
-        ...(offset
-          ? { transform: isVertical.value ? `translateY(${offset}px)` : `translateX(${offset}px)` }
-          : undefined),
+        ...(isVertical.value ? { height: `${splitSize}px` } : { width: `${splitSize}px` }),
       };
-      const interactiveStyle: CSSProperties = isVertical.value
-        ? { height: `${Math.max(0, props.splitSize)}px` }
-        : { width: `${Math.max(0, props.splitSize)}px` };
 
       return (
-        <div
-          key={`split-bar-${index}`}
-          class={[
-            `${componentName.value}__bar`,
-            props.splitClassName,
-            { [`${componentName.value}__bar--disabled`]: !resizable },
-          ]}
-          style={barStyle}
-        >
+        <div key={`split-bar-${index}`} class={`${componentName.value}__bar`} style={anchorStyle}>
           <div
-            class={`${componentName.value}__bar-inner`}
-            style={interactiveStyle}
+            class={[
+              `${componentName.value}__bar-inner`,
+              props.splitClassName,
+              { [`${componentName.value}__bar-inner--disabled`]: !resizable },
+            ]}
+            style={innerStyle}
             role="separator"
             aria-orientation={isVertical.value ? 'horizontal' : 'vertical'}
             aria-valuenow={Math.round(sizes.value[index] || 0)}

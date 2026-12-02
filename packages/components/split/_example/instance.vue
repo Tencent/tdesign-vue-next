@@ -8,9 +8,9 @@
     </t-space>
 
     <div class="split-demo">
-      <t-split ref="splitRef" :gap="8">
+      <t-split ref="splitRef">
         <t-split-panel default-size="30%"><div class="split-demo__panel">Panel 1</div></t-split-panel>
-        <t-split-panel><div class="split-demo__panel split-demo__panel--secondary">Panel 2</div></t-split-panel>
+        <t-split-panel><div class="split-demo__panel">Panel 2</div></t-split-panel>
         <t-split-panel default-size="180"><div class="split-demo__panel">Panel 3</div></t-split-panel>
       </t-split>
     </div>
@@ -57,10 +57,6 @@ const reset = () => {
   height: 100%;
   color: var(--td-text-color-primary);
   background: var(--td-bg-color-container);
-}
-
-.split-demo__panel--secondary {
-  background: var(--td-bg-color-secondarycontainer);
 }
 
 .split-demo__status {

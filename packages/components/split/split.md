@@ -8,11 +8,10 @@
 | -------------- | ------------------------ | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---- |
 | direction      | String                   | horizontal | 分割方向。horizontal：左右排列；vertical：上下排列。可选项：horizontal/vertical                                                                   | N    |
 | draggerIcon    | String / Slot / Function | -          | 拖拽图标。TS 类型：`string \| TNode`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts)      | N    |
-| gap            | Number                   | 0          | 面板之间的间距（px），会体现在分割条视觉上                                                                                                        | N    |
 | lazy           | Boolean                  | false      | 延迟渲染模式                                                                                                                                      | N    |
 | panelSize      | Object                   | -          | 定义每个面板的最大最小比例。TS 类型：`{min?: number; max?: number }`                                                                              | N    |
 | splitClassName | String                   | -          | 自定义分割条的样式类名                                                                                                                            | N    |
-| splitSize      | Number                   | 6          | 分割条的可交互区域宽度/高度（px）                                                                                                                 | N    |
+| splitSize      | Number                   | 6          | 分割条的宽度/高度（px），同时也是可拖拽区域的大小                                                                                                  | N    |
 | splitStyle     | Object                   | -          | 自定义分割条的内联样式。TS 类型：`Styles`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N    |
 | onResize       | Function                 |            | TS 类型：`(sizes: number[]) => void`<br/>拖拽过程中尺寸变化的回调（像素值数组）                                                                   | N    |
 | onResizeEnd    | Function                 |            | TS 类型：`(sizes: number[]) => void`<br/>拖拽结束时的回调                                                                                         | N    |

@@ -17,11 +17,6 @@ export interface TdSplitProps {
    */
   draggerIcon?: string | TNode;
   /**
-   * 面板之间的间距（px），会体现在分割条视觉上
-   * @default 0
-   */
-  gap?: number;
-  /**
    * 延迟渲染模式
    * @default false
    */
@@ -36,7 +31,7 @@ export interface TdSplitProps {
    */
   splitClassName?: string;
   /**
-   * 分割条的可交互区域宽度/高度（px）
+   * 分割条的宽度/高度（px），同时也是可拖拽区域的大小
    * @default 6
    */
   splitSize?: number;

@@ -21,11 +21,6 @@ export default {
   draggerIcon: {
     type: [String, Function] as PropType<TdSplitProps['draggerIcon']>,
   },
-  /** 面板之间的间距（px），会体现在分割条视觉上 */
-  gap: {
-    type: Number,
-    default: 0,
-  },
   /** 延迟渲染模式 */
   lazy: Boolean,
   /** 定义每个面板的最大最小比例 */
@@ -37,7 +32,7 @@ export default {
     type: String,
     default: '',
   },
-  /** 分割条的可交互区域宽度/高度（px） */
+  /** 分割条的宽度/高度（px），同时也是可拖拽区域的大小 */
   splitSize: {
     type: Number,
     default: 6,

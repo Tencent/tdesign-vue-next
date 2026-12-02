@@ -1,11 +1,11 @@
 <template>
   <div class="split-demo">
-    <t-split :gap="8">
-      <t-split-panel default-size="35%">
+    <t-split>
+      <t-split-panel default-size="120px">
         <div class="split-demo__panel">Panel 1</div>
       </t-split-panel>
       <t-split-panel>
-        <div class="split-demo__panel split-demo__panel--secondary">Panel 2</div>
+        <div class="split-demo__panel">Panel 2</div>
       </t-split-panel>
     </t-split>
   </div>
@@ -27,9 +27,5 @@
   padding: 24px;
   color: var(--td-text-color-primary);
   background: var(--td-bg-color-container);
-}
-
-.split-demo__panel--secondary {
-  background: var(--td-bg-color-secondarycontainer);
 }
 </style>
