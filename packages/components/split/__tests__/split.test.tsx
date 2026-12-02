@@ -151,6 +151,88 @@ describe('Split', () => {
   });
 
   describe('scenarios', () => {
+    describe('container resize during dragging', () => {
+      let notifyResize: () => void;
+
+      beforeEach(() => {
+        vi.stubGlobal(
+          'ResizeObserver',
+          class {
+            constructor(callback: () => void) {
+              notifyResize = callback;
+            }
+
+            observe() {}
+
+            unobserve() {}
+
+            disconnect() {}
+          },
+        );
+      });
+
+      afterEach(() => {
+        vi.unstubAllGlobals();
+      });
+
+      const scenarios = [false, true].flatMap((lazy) =>
+        (['horizontal', 'vertical'] as const).flatMap((direction) =>
+          [300, 1200].flatMap((total) => [0, 20].map((movement) => ({ lazy, direction, total, movement }))),
+        ),
+      );
+
+      // Regression: https://github.com/Tencent/tdesign-vue-next/pull/7088
+      it.each(scenarios)(
+        'preserves resized panels with lazy=$lazy, direction=$direction, total=$total, movement=$movement',
+        async ({ lazy, direction, total, movement }) => {
+          let containerSize = 600;
+          const dimension = direction === 'vertical' ? 'clientHeight' : 'clientWidth';
+          const coordinate = direction === 'vertical' ? 'clientY' : 'clientX';
+          const transform = direction === 'vertical' ? 'translateY' : 'translateX';
+          vi.spyOn(HTMLElement.prototype, dimension, 'get').mockImplementation(() => containerSize);
+          const onResizeEnd = vi.fn();
+          const wrapper = mountSplit({ lazy, direction, onResizeEnd });
+          try {
+            await nextTick();
+            await wrapper.get('.t-split__bar-inner').trigger('mousedown', { [coordinate]: 300 });
+            document.dispatchEvent(new MouseEvent('mousemove', { [coordinate]: 350 }));
+            await nextTick();
+
+            containerSize = total;
+            notifyResize();
+            await nextTick();
+            const ratio = total / 600;
+            expect(getPanelSizes(wrapper)).toEqual(lazy ? [total / 2, total / 2] : [350 * ratio, 250 * ratio]);
+            if (lazy) {
+              expect(wrapper.get('.t-split__bar').attributes('style')).toContain(`${transform}(${50 * ratio}px)`);
+            }
+
+            if (movement) {
+              // An unchanged pointer must preserve the scaled preview before further movement.
+              document.dispatchEvent(new MouseEvent('mousemove', { [coordinate]: 350 }));
+              await nextTick();
+              if (lazy) {
+                expect(wrapper.get('.t-split__bar').attributes('style')).toContain(`${transform}(${50 * ratio}px)`);
+              } else {
+                expect(getPanelSizes(wrapper)).toEqual([350 * ratio, 250 * ratio]);
+              }
+              document.dispatchEvent(new MouseEvent('mousemove', { [coordinate]: 350 + movement }));
+              await nextTick();
+              if (lazy) expect(getPanelSizes(wrapper)).toEqual([total / 2, total / 2]);
+            }
+            document.dispatchEvent(new MouseEvent('mouseup'));
+            await nextTick();
+
+            const expected = [350 * ratio + movement, 250 * ratio - movement];
+            expect(getPanelSizes(wrapper)).toEqual(expected);
+            expect(onResizeEnd).toHaveBeenCalledExactlyOnceWith(expected);
+          } finally {
+            wrapper.unmount();
+          }
+        },
+      );
+    });
+
     describe('keyboard interaction', () => {
       it('resizes horizontal panels with arrow keys', async () => {
         const onResize = vi.fn();

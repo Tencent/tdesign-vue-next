@@ -35,6 +35,7 @@ export default defineComponent({
     const lastAvailableSize = ref(0);
     let panelCount = 0;
     let dragStartPoint = 0;
+    let dragLastPoint = 0;
     let dragStartSizes: number[] = [];
     let resizeObserverReady = false;
     let renderedPanels: VNode[] = [];
@@ -207,7 +208,8 @@ export default defineComponent({
     const handleDragMove = (event: MouseEvent | TouchEvent) => {
       if (draggingIndex.value < 0) return;
       if ('cancelable' in event && event.cancelable) event.preventDefault();
-      const offset = getEventPoint(event, isVertical.value) - dragStartPoint;
+      dragLastPoint = getEventPoint(event, isVertical.value);
+      const offset = dragLastPoint - dragStartPoint;
       const nextSizes = getResizedSizes(draggingIndex.value, offset, dragStartSizes);
       if (props.lazy) {
         previewSizes.value = nextSizes;
@@ -232,6 +234,7 @@ export default defineComponent({
       event.preventDefault();
       draggingIndex.value = index;
       dragStartPoint = getEventPoint(event, isVertical.value);
+      dragLastPoint = dragStartPoint;
       dragStartSizes = [...sizes.value];
       previewSizes.value = [...sizes.value];
       props.onResizeStart?.([...sizes.value]);
@@ -275,6 +278,17 @@ export default defineComponent({
         sizes.value.map((size) => size * ratio),
         panels,
       );
+      if (draggingIndex.value >= 0) {
+        if (props.lazy) {
+          previewSizes.value = fitSizes(
+            previewSizes.value.map((size) => size * ratio),
+            panels,
+          );
+        }
+        // 缩放后从当前预览和指针位置继续拖拽，避免旧尺寸覆盖缩放结果。
+        dragStartSizes = [...(props.lazy ? previewSizes.value : sizes.value)];
+        dragStartPoint = dragLastPoint;
+      }
       lastAvailableSize.value = availableSize;
     };
 
@@ -307,7 +321,7 @@ export default defineComponent({
       const resizable = isDividerResizable(index, panels);
       const isDragging = draggingIndex.value === index;
       const offset =
-        props.lazy && isDragging && previewSizes.value.length ? previewSizes.value[index] - dragStartSizes[index] : 0;
+        props.lazy && isDragging && previewSizes.value.length ? previewSizes.value[index] - sizes.value[index] : 0;
       const splitSize = getSplitSize();
       // 外层不占位，只作为定位锚点；lazy 拖拽时的位移也作用在外层，让可见分割条跟随手势
       const anchorStyle: CSSProperties = offset
