@@ -231,7 +231,7 @@ export default defineComponent({
       if (pointerOverPanel || popupWrapperRef.value?.contains(event.relatedTarget as Node)) return;
       if (
         popupVisible.value &&
-        safeTriangle.leave(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, scheduleClose)
+        safeTriangle.protectOnLeave(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, scheduleClose)
       ) {
         keepOpen();
         return;
@@ -253,7 +253,7 @@ export default defineComponent({
       if (
         popupVisible.value &&
         (safeTriangle.protectsChild(popupWrapperRef.value, event) ||
-          safeTriangle.leave(panelRef.value, panelNeighbors(), panelPoint, event, closeFromPopup))
+          safeTriangle.protectOnLeave(panelRef.value, panelNeighbors(), panelPoint, event, closeFromPopup))
       ) {
         keepOpen();
         return;
@@ -267,7 +267,7 @@ export default defineComponent({
       const next = event.relatedTarget as Node | null;
       if (!leaf || !panel?.contains(next) || getMenuLevel(leaf) !== panel || leaf.contains(next)) return;
       if (!leaf.classList.contains(`${classPrefix.value}-menu__item`) || safeTriangle.isActive()) return;
-      safeTriangle.leave(panel, { back: submenuRef.value }, panelPoint, event, (e) => {
+      safeTriangle.protectOnLeave(panel, { back: submenuRef.value }, panelPoint, event, (e) => {
         if (!panel.contains(e.target as Node)) closeFromPopup(e);
       });
     };

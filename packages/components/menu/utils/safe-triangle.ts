@@ -8,7 +8,8 @@ interface SafeTriangle {
   owner: HTMLElement;
   level: HTMLElement;
   contains: (point: Point) => boolean;
-  clear: () => void;
+  releaseProtection: () => void;
+  // Release protection and let the submenu decide whether and when to close.
   close: (event: MouseEvent) => void;
   defer: (item: HTMLElement, event: MouseEvent, enter: EnterItem) => boolean;
 }
@@ -84,10 +85,10 @@ function returnTarget(item: HTMLElement, level: HTMLElement): Bounds | undefined
 export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
   const cancel = () => {
     const active = triangles.get(menu);
-    if (active && active.owner === trigger.value) active.clear();
+    if (active && active.owner === trigger.value) active.releaseProtection();
   };
 
-  const leave = (
+  const protectOnLeave = (
     level: HTMLElement,
     neighbors: Neighbors,
     origin: Point,
@@ -117,7 +118,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
       owner,
       level,
       contains,
-      clear() {
+      releaseProtection() {
         clearTimeout(restTimer);
         triangles.delete(menu);
         doc.removeEventListener('mousemove', handlePointer, true);
@@ -128,7 +129,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
         view?.removeEventListener('blur', invalidate);
       },
       close(event) {
-        triangle.clear();
+        triangle.releaseProtection();
         onClose(event);
       },
       defer(item, event, enter) {
@@ -148,7 +149,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
 
     function trackSiblingHover(event: MouseEvent) {
       clearTimeout(restTimer);
-      // A pause over a competing item selects it. A pause in the gap keeps the path open.
+      // Each move over the pending sibling restarts its 300 ms wait. In the gap, the path stays open.
       if (deferred?.item.contains(event.target as Node)) {
         restTimer = setTimeout(() => resumeHover(event), SIBLING_HOVER_REST_MS);
       }
@@ -160,7 +161,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
       if (reachedParent && fromTrigger) {
         triangle.close(event);
       } else if (reachedParent || neighbors.forward?.contains(node) || (fromTrigger && owner.contains(node))) {
-        triangle.clear();
+        triangle.releaseProtection();
       } else if (event.type === 'pointerdown' || !contains(event)) {
         resumeHover(event);
       } else {
@@ -184,7 +185,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
   };
 
   return {
-    leave,
+    protectOnLeave,
     cancel,
     isActive: () => triangles.has(menu),
     protectsChild(panel: HTMLElement, event: MouseEvent) {

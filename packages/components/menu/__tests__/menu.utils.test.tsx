@@ -39,7 +39,7 @@ describe('Menu utils', () => {
       const leave = new MouseEvent('mouseleave', { clientX: exitX, clientY: exitY, relatedTarget: level });
       const menu = {};
       const path = createSafeTriangle(menu, ref(owner));
-      expect(path.leave(level, { back, forward }, { clientX: 100, clientY: 100 }, leave, close)).toBe(true);
+      expect(path.protectOnLeave(level, { back, forward }, { clientX: 100, clientY: 100 }, leave, close)).toBe(true);
       const move = (x: number, y: number, target: Element = level) =>
         target.dispatchEvent(new MouseEvent('mousemove', { clientX: x, clientY: y, bubbles: true }));
       const hoverSibling = () => {
