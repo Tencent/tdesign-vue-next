@@ -206,6 +206,10 @@ export default defineComponent({
           subPopupRef.value = ref;
         },
         closeParentPopup: closeOutside,
+        closeOnSelect: () => {
+          if (mode.value === 'popup') scheduleClose();
+          submenu.closeOnSelect?.();
+        },
         cancelHideTimer: keepOpen,
       }),
     );

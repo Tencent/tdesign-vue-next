@@ -64,9 +64,9 @@ function corridor({ clientX: x, clientY: y }: Point, { left, right, top, bottom 
 function returnTarget(item: HTMLElement, level: HTMLElement): Bounds | undefined {
   const { left, right, top, bottom, width, height } = item.getBoundingClientRect();
   const side = level?.closest('[data-popper-placement]')?.getAttribute('data-popper-placement')?.split('-')[0];
-  // Include the center of the parent item when returning diagonally from a long submenu.
-  const horizontalDepth = Math.min(width, Math.max(height, (width * 2) / 3));
-  const verticalDepth = Math.min(height, Math.max(width, (height * 2) / 3));
+  // Aim at the near half of the parent, allowing at least one item thickness.
+  const horizontalDepth = Math.min(width, Math.max(height, width / 2));
+  const verticalDepth = Math.min(height, Math.max(width, height / 2));
   switch (side) {
     case 'right':
       return { left: right - horizontalDepth, right, top, bottom };

@@ -522,8 +522,12 @@ describe('Submenu', () => {
         expect(other.classes()).not.toContain('t-is-opened');
 
         await spacer.trigger('mouseenter');
+        const openPanels = () => document.querySelectorAll('.t-menu__popup.t-is-opened');
+        expect(openPanels()).toHaveLength(2);
         await last.trigger('click');
         expect(onChange).toHaveBeenCalledExactlyOnceWith(40);
+        await vi.advanceTimersByTimeAsync(100);
+        expect(openPanels()).toHaveLength(0);
       } finally {
         wrapper.unmount();
       }

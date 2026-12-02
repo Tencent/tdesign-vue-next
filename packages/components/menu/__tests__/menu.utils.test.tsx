@@ -118,12 +118,12 @@ describe('Menu utils', () => {
       expect(close).toHaveBeenCalledOnce();
     });
 
-    it('protects the near two thirds of a wide parent item on a diagonal return', () => {
+    it('protects the near half of a wide parent item on a diagonal return', () => {
       const { close, move } = leaveTrigger({ backTop: 250, backHeight: 28, exitX: 99, exitY: 104 });
-      // Halfway to the top edge, the left limit is x=-10 (plus the one-pixel tolerance).
-      move(-10, 175);
+      // Halfway to the top edge, the left limit is x=10 with one pixel of tolerance.
+      move(9, 175);
       expect(close).not.toHaveBeenCalled();
-      move(-12, 175);
+      move(8, 175);
       expect(close).toHaveBeenCalledOnce();
     });
 
