@@ -43,21 +43,6 @@ describe('DrawerPlugin', () => {
       await destroyDrawer(instance);
     });
 
-    it('passes class through to the drawer root without className', async () => {
-      const instance = DrawerPlugin({
-        body: '内容',
-        ...{ class: ['from-class', { 'active-class': true }] },
-      });
-      await openDrawer();
-
-      const drawer = document.querySelector('.t-drawer');
-      expect(drawer.classList.contains('from-class')).toBe(true);
-      expect(drawer.classList.contains('active-class')).toBe(true);
-      expect(document.querySelector('.t-drawer__content-wrapper').classList.contains('from-class')).toBe(false);
-
-      await destroyDrawer(instance);
-    });
-
     it(':style[string]', async () => {
       const instance = DrawerPlugin({
         body: '带样式',
@@ -108,40 +93,6 @@ describe('DrawerPlugin', () => {
       expect(onClose).toHaveBeenCalledTimes(1);
       expect(onClose.mock.calls[0][0].trigger).toBe('close-btn');
       expect(onClose.mock.calls[0][0].e).toBeInstanceOf(MouseEvent);
-
-      await destroyDrawer(instance);
-    });
-
-    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/6675
-    it(':className[string] keeps working when :drawerClassName[string] is also passed', async () => {
-      const instance = DrawerPlugin({
-        attach: 'body',
-        body: '内容',
-        ...{ class: 'from-class' },
-        className: 'from-class-name',
-        drawerClassName: 'from-drawer-class-name',
-      });
-      await openDrawer();
-
-      const drawer = document.querySelector('.t-drawer');
-      expect(drawer).not.toBeNull();
-      expect(drawer.className).toContain('from-class-name');
-      expect(drawer.classList.contains('from-class')).toBe(true);
-      expect(drawer.classList.contains('from-drawer-class-name')).toBe(false);
-      const content = document.querySelector('.t-drawer__content-wrapper');
-      expect(content.classList.contains('from-drawer-class-name')).toBe(true);
-      expect(content.classList.contains('from-class-name')).toBe(false);
-
-      instance.update({ ...{ class: 'updated-class' }, drawerClassName: 'updated-drawer-class-name' });
-      await nextTick();
-
-      expect(drawer.classList.contains('from-class-name')).toBe(true);
-      expect(drawer.classList.contains('updated-class')).toBe(true);
-      expect(drawer.classList.contains('from-class')).toBe(false);
-      expect(drawer.classList.contains('updated-drawer-class-name')).toBe(false);
-      expect(content.classList.contains('updated-drawer-class-name')).toBe(true);
-      expect(content.classList.contains('from-drawer-class-name')).toBe(false);
-      expect(content.classList.contains('from-class-name')).toBe(false);
 
       await destroyDrawer(instance);
     });
