@@ -732,8 +732,12 @@ describe('Select', () => {
             children: Array.from({ length: 15 }, (_, i) => ({ label: `G2-${i}`, value: `g2-${i}` })),
           },
         ];
-        const wrapper = mount({
-          render: () => <Select options={groupedOptions} defaultValue="g2-14" popupProps={{ visible: false }} />,
+        const wrapper = mount(Select, {
+          props: {
+            options: groupedOptions,
+            defaultValue: 'g2-14',
+            popupProps: { visible: false },
+          },
         });
         await openPopup(wrapper);
 
