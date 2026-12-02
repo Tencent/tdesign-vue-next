@@ -1,4 +1,5 @@
-import { defineComponent, computed, ref } from 'vue';
+import { defineComponent, computed, ref, h } from 'vue';
+import { isFunction } from 'lodash-es';
 import { usePrefixClass, useConfig } from '@tdesign/shared-hooks';
 
 import props from '../paragraph-props';
@@ -12,13 +13,25 @@ export default defineComponent({
   props: {
     ...props,
     renderCopy: Function,
+    /** 省略容器标签，Title 省略模式下为 h1~h6 */
+    tag: {
+      type: String,
+      default: 'div',
+    },
+    /** 文本容器标签，Title 省略模式下为 span */
+    contentTag: {
+      type: String,
+      default: 'p',
+    },
   },
   setup(props, { slots }) {
     const COMPONENT_NAME = usePrefixClass('typography');
     const { globalConfig } = useConfig('typography');
 
     const content = computed(() => {
-      return props.content || slots?.default();
+      const node = props.content || slots?.default();
+      // content 支持传入 TNode 函数，需调用后再渲染
+      return isFunction(node) ? node(h) : node;
     });
 
     const ellipsisState = computed((): TypographyEllipsis => {
@@ -39,12 +52,16 @@ export default defineComponent({
         display: '-webkit-box',
         WebkitLineClamp: ellipsis.row,
         WebkitBoxOrient: 'vertical',
+        // 作为 flex 子项：清除 p/span 标签浏览器默认外边距，避免 align-items: flex-end 把复制/展开按钮顶到文字下一行
+        margin: 0,
+        // 允许收缩到 0，保证窄容器下 -webkit-line-clamp 生效
+        minWidth: 0,
       };
 
       if (isExpand.value) {
         def.overflow = 'visible';
         def.whiteSpace = 'normal';
-        def.display = 'initial';
+        def.display = 'block';
       }
       return def;
     });
@@ -95,18 +112,17 @@ export default defineComponent({
 
     return () => {
       const { tooltipProps } = ellipsisState.value;
-      return (
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'flex-end',
-          }}
-        >
-          {tooltipProps && <TTooltip {...tooltipProps}></TTooltip>}
-          <p style={props.ellipsis ? ellipsisStyles.value : {}}>{content.value}</p>
-          {renderEllipsisExpand()}
-          {props.renderCopy?.()}
-        </div>
+      return h(
+        props.tag,
+        { style: { display: 'flex', alignItems: 'flex-end' } },
+        {
+          default: () => [
+            tooltipProps && <TTooltip {...tooltipProps}></TTooltip>,
+            h(props.contentTag, { style: props.ellipsis ? ellipsisStyles.value : {} }, content.value),
+            renderEllipsisExpand(),
+            props.renderCopy?.(),
+          ],
+        },
       );
     };
   },

@@ -129,7 +129,11 @@ export default defineComponent({
     return () => {
       const content = renderContent('default', 'content');
       return props.ellipsis ? (
-        <Ellipsis {...props} class={classList.value} renderCopy={props.copyable ? () => renderCopy(true) : null}>
+        <Ellipsis
+          ellipsis={props.ellipsis}
+          class={classList.value}
+          renderCopy={props.copyable ? () => renderCopy(true) : null}
+        >
           {wrapperDecorations(props, content)}
         </Ellipsis>
       ) : (
