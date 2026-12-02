@@ -35,8 +35,6 @@ const createDrawer: DrawerMethod = (props, context) => {
         drawerOptions.value = {
           ...options,
           ...omit(newOptions, ['className', 'style']),
-          // className 和 drawerClassName 都落到 t-drawer 上，合并而不是互相覆盖
-          drawerClassName: [drawerOptions.value?.className, newOptions?.drawerClassName].filter(Boolean).join(' '),
         };
       };
 
@@ -60,10 +58,7 @@ const createDrawer: DrawerMethod = (props, context) => {
           onClose,
           visible: visible.value,
           ...omit(drawerOptions.value, 'className', 'style'),
-          // className 和 drawerClassName 都落到 t-drawer 上，合并而不是互相覆盖
-          drawerClassName: [drawerOptions.value?.className, drawerOptions.value?.drawerClassName]
-            .filter(Boolean)
-            .join(' '),
+          class: [drawerOptions.value?.class, drawerOptions.value?.className],
           // 样式绑定到组件根节点，避免 Teleport 后落在空的插件容器上。
           style: customStyle.value,
         });
