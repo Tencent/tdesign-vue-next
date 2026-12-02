@@ -1,6 +1,5 @@
 import { defineComponent, computed, ref, h } from 'vue';
-import { isFunction } from 'lodash-es';
-import { usePrefixClass, useConfig } from '@tdesign/shared-hooks';
+import { usePrefixClass, useConfig, useContent } from '@tdesign/shared-hooks';
 
 import props from '../paragraph-props';
 import TTooltip from '../../tooltip/index';
@@ -24,15 +23,12 @@ export default defineComponent({
       default: 'p',
     },
   },
-  setup(props, { slots }) {
+  setup(props) {
     const COMPONENT_NAME = usePrefixClass('typography');
     const { globalConfig } = useConfig('typography');
+    const renderContent = useContent();
 
-    const content = computed(() => {
-      const node = props.content || slots?.default();
-      // content 支持传入 TNode 函数，需调用后再渲染
-      return isFunction(node) ? node(h) : node;
-    });
+    const content = computed(() => renderContent('default', 'content'));
 
     const ellipsisState = computed((): TypographyEllipsis => {
       const ellipsis = typeof props.ellipsis === 'object' ? { ...props.ellipsis } : {};
@@ -54,7 +50,7 @@ export default defineComponent({
         WebkitBoxOrient: 'vertical',
         // 作为 flex 子项：清除 p/span 标签浏览器默认外边距，避免 align-items: flex-end 把复制/展开按钮顶到文字下一行
         margin: 0,
-        // 允许收缩到 0，保证窄容器下 -webkit-line-clamp 生效
+        // 展开后 overflow 变为 visible，防止长单词撑破容器（折叠态下 overflow: hidden 已使 flex 子项最小宽度为 0）
         minWidth: 0,
       };
 
@@ -112,18 +108,12 @@ export default defineComponent({
 
     return () => {
       const { tooltipProps } = ellipsisState.value;
-      return h(
-        props.tag,
-        { style: { display: 'flex', alignItems: 'flex-end' } },
-        {
-          default: () => [
-            tooltipProps && <TTooltip {...tooltipProps}></TTooltip>,
-            h(props.contentTag, { style: props.ellipsis ? ellipsisStyles.value : {} }, content.value),
-            renderEllipsisExpand(),
-            props.renderCopy?.(),
-          ],
-        },
-      );
+      return h(props.tag, { style: { display: 'flex', alignItems: 'flex-end' } }, [
+        tooltipProps && <TTooltip {...tooltipProps}></TTooltip>,
+        h(props.contentTag, { style: props.ellipsis ? ellipsisStyles.value : {} }, content.value),
+        renderEllipsisExpand(),
+        props.renderCopy?.(),
+      ]);
     };
   },
 });
