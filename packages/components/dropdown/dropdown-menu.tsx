@@ -1,10 +1,11 @@
-import { defineComponent, ref, onMounted, h, reactive, withDirectives, watch } from 'vue';
+import { defineComponent, ref, onMounted, h, reactive, withDirectives, watch, inject } from 'vue';
 import { ChevronRightIcon as TdChevronRightIcon } from 'tdesign-icons-vue-next';
 import DropdownItem from './dropdown-item';
 
 import { DropdownOption } from './type';
 import props from './props';
 import useDropdownHover from './hooks/useDropdownHover';
+import { dropdownHoverKey } from './constants';
 import TDivider from '../divider';
 import { useGlobalIcon, usePrefixClass, useTNodeJSX } from '@tdesign/shared-hooks';
 
@@ -21,7 +22,7 @@ export default defineComponent({
     const scrollTopMap = reactive<Record<string, number>>({});
     const itemHeight = ref(null);
     const menuRef = ref<HTMLElement>();
-    const hover = useDropdownHover(menuRef, () => props.direction);
+    const hover = useDropdownHover(menuRef, () => props.direction, inject(dropdownHoverKey, undefined));
     watch(() => [props.options, props.disabled, props.direction], hover.reset, { deep: true });
     const panelTopContentRef = ref<HTMLElement>();
     const topContentHeight = ref(0);
@@ -94,7 +95,12 @@ export default defineComponent({
                 onMouseleave: hoverItem.leave,
               }}
             >
-              <div class={`${dropdownClass.value}__item-content`}>
+              <div
+                ref={(element: HTMLElement) => {
+                  hoverItem.content.value = element;
+                }}
+                class={`${dropdownClass.value}__item-content`}
+              >
                 <span class={`${dropdownClass.value}__item-text`}>{getContent(optionItem.content)}</span>
                 <ChevronRightIcon class={`${dropdownClass.value}__item-direction`} size="16" />
               </div>

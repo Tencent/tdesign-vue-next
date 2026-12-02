@@ -1,4 +1,4 @@
-import { nextTick, Directive } from 'vue';
+import { nextTick, Directive, defineComponent } from 'vue';
 import { mount } from '@vue/test-utils';
 import type { VueWrapper } from '@vue/test-utils';
 import { expect, vi } from 'vitest';
@@ -790,6 +790,95 @@ describe('Dropdown', () => {
       expect(dropdownItems[1]?.getAttribute('data-test')).toBeNull();
 
       wrapper.unmount();
+    });
+  });
+  describe('scenarios', () => {
+    describe('protected hover outside the bottom of the popup', () => {
+      beforeEach(() => vi.useFakeTimers());
+      afterEach(() => vi.useRealTimers());
+
+      const PopupStub = defineComponent({
+        name: 'TPopup',
+        props: { visible: Boolean },
+        emits: ['visible-change'],
+        setup(props, { slots }) {
+          return () => (
+            <div>
+              {slots.default?.()}
+              {props.visible ? slots.content?.() : null}
+            </div>
+          );
+        },
+      });
+
+      it.each(['arrive', 'leave', 'document', 'keydown-esc'] as const)(
+        'defers only hover closure in the empty gap and handles %s',
+        async (action) => {
+          const onVisibleChange = vi.fn();
+          const wrapper = mount(Dropdown, {
+            attachTo: document.body,
+            global: { stubs: { TPopup: PopupStub } },
+            props: {
+              popupProps: { onVisibleChange },
+              options: [{ content: 'Parent', children: [{ content: 'Last item', children: [{ content: 'Leaf' }] }] }],
+            },
+            slots: { default: () => <button>Open</button> },
+          });
+          try {
+            const popup = wrapper.findComponent(PopupStub);
+            popup.vm.$emit('visible-change', true, { trigger: 'trigger-element-hover' });
+            await nextTick();
+            const parent = wrapper.find('.t-dropdown__menu > div > li');
+            const panels = wrapper.findAll<HTMLElement>('.t-dropdown__submenu');
+            const nested = panels[0].find(':scope > ul > div > li');
+            panels.forEach((panel, index) => {
+              vi.spyOn(panel.element, 'getBoundingClientRect').mockReturnValue({
+                left: index ? 500 : 200,
+                right: index ? 700 : 400,
+                top: index ? 220 : 0,
+                bottom: index ? 460 : 240,
+                width: 200,
+                height: 240,
+              } as DOMRect);
+            });
+            await parent.trigger('mouseenter', { clientX: 190, clientY: 20 });
+            await nested.trigger('mouseenter', { clientX: 390, clientY: 230 });
+            await nested.trigger('mousemove', { clientX: 390, clientY: 230 });
+            const leave = { clientX: 410, clientY: 250, relatedTarget: document.body };
+            await nested.trigger('mouseleave', leave);
+            await panels[0].trigger('mouseleave', leave);
+            await parent.trigger('mouseleave', leave);
+            document.body.dispatchEvent(new MouseEvent('mousemove', { clientX: 450, clientY: 300, bubbles: true }));
+            setTimeout(
+              () =>
+                popup.vm.$emit('visible-change', false, {
+                  trigger: 'trigger-element-hover',
+                  e: new MouseEvent('mouseleave', leave),
+                }),
+              150,
+            );
+            vi.advanceTimersByTime(500);
+            await nextTick();
+            expect(popup.props('visible')).toBe(true);
+            expect(panels[1].element.style.display).toBe('flex');
+            expect(onVisibleChange).not.toHaveBeenCalledWith(false, expect.anything());
+
+            if (action === 'arrive') {
+              await panels[1].trigger('mouseenter', { clientX: 520, clientY: 320 });
+              await panels[1].find('li').trigger('mousemove', { clientX: 550, clientY: 320 });
+            } else if (action === 'leave') {
+              document.body.dispatchEvent(new MouseEvent('mousemove', { clientX: 800, clientY: 600, bubbles: true }));
+            } else {
+              popup.vm.$emit('visible-change', false, { trigger: action });
+            }
+            await nextTick();
+            expect(popup.props('visible')).toBe(action === 'arrive');
+            if (action !== 'arrive') expect(onVisibleChange).toHaveBeenCalledWith(false, expect.anything());
+          } finally {
+            wrapper.unmount();
+          }
+        },
+      );
     });
   });
 });

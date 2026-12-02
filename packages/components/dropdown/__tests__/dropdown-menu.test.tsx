@@ -634,7 +634,7 @@ describe('DropdownMenu', () => {
         const panels = wrapper.findAll<HTMLElement>('.t-dropdown__submenu');
         const sign = direction === 'right' ? 1 : -1;
         panels.forEach((panel) => {
-          vi.spyOn(panel.find('ul').element, 'getBoundingClientRect').mockReturnValue({
+          vi.spyOn(panel.element, 'getBoundingClientRect').mockReturnValue({
             left: sign === 1 ? 200 : -300,
             right: sign === 1 ? 300 : -200,
             top: 0,
@@ -703,6 +703,62 @@ describe('DropdownMenu', () => {
         }
       });
 
+      it.each(['left', 'right'] as const)(
+        'keeps a third-level %s submenu open while crossing its trigger sibling',
+        async (direction) => {
+          const wrapper = mount(DropdownMenu, {
+            attachTo: document.body,
+            props: {
+              direction,
+              options: [
+                {
+                  content: 'Parent',
+                  children: [{ content: 'Nested', children: [{ content: 'Leaf' }] }, { content: 'Sibling' }],
+                },
+              ],
+            },
+          });
+          try {
+            const sign = direction === 'right' ? 1 : -1;
+            const parent = wrapper.find('.t-dropdown__menu > div > li');
+            const panels = wrapper.findAll<HTMLElement>('.t-dropdown__submenu');
+            const nested = panels[0].find(':scope > ul > div > li');
+            const sibling = panels[0].findAll(':scope > ul > div > li')[1];
+            vi.spyOn(panels[1].element, 'getBoundingClientRect').mockReturnValue({
+              left: sign === 1 ? 500 : -700,
+              right: sign === 1 ? 700 : -500,
+              top: 0,
+              bottom: 240,
+              width: 200,
+              height: 240,
+            } as DOMRect);
+            await parent.trigger('mouseenter');
+            await nested.trigger('mouseenter', { clientX: sign * 390, clientY: 20 });
+            await nested.trigger('mousemove', { clientX: sign * 390, clientY: 20 });
+            await nested.trigger('mouseout', {
+              clientX: sign * 410,
+              clientY: 30,
+              relatedTarget: sibling.element,
+            });
+            await nested.trigger('mouseleave', {
+              clientX: sign * 410,
+              clientY: 30,
+              relatedTarget: sibling.element,
+            });
+            await sibling.trigger('mouseenter', { clientX: sign * 410, clientY: 30 });
+            await sibling.trigger('mousemove', { clientX: sign * 450, clientY: 40 });
+            expect(panels[1].element.style.display).toBe('flex');
+            await panels[1].find('li').trigger('mousemove', { clientX: sign * 550, clientY: 60 });
+            vi.advanceTimersByTime(400);
+            await wrapper.vm.$nextTick();
+            expect(panels[0].element.style.display).toBe('flex');
+            expect(panels[1].element.style.display).toBe('flex');
+          } finally {
+            wrapper.unmount();
+          }
+        },
+      );
+
       it.each(['left', 'right'] as const)('protects the return path from a nested %s panel', async (direction) => {
         const wrapper = mount(DropdownMenu, {
           attachTo: document.body,
@@ -720,9 +776,9 @@ describe('DropdownMenu', () => {
           const sign = direction === 'right' ? 1 : -1;
           const parent = wrapper.find('.t-dropdown__menu > div > li');
           const panels = wrapper.findAll<HTMLElement>('.t-dropdown__submenu');
-          const nested = panels[0].find('ul > div > li');
-          const sibling = panels[0].findAll('ul > div > li')[1];
-          vi.spyOn(nested.element, 'getBoundingClientRect').mockReturnValue({
+          const nested = panels[0].find(':scope > ul > div > li');
+          const sibling = panels[0].findAll(':scope > ul > div > li')[1];
+          vi.spyOn(nested.find('.t-dropdown__item-content').element, 'getBoundingClientRect').mockReturnValue({
             left: sign === 1 ? 200 : -400,
             right: sign === 1 ? 400 : -200,
             top: 0,
@@ -745,6 +801,84 @@ describe('DropdownMenu', () => {
           vi.advanceTimersByTime(400);
           expect(panels[0].element.style.display).toBe('flex');
           expect(panels[1].element.style.display).toBe('flex');
+        } finally {
+          wrapper.unmount();
+        }
+      });
+
+      it.each(['left', 'right'] as const)(
+        'keeps ancestors open when leaving the last %s item through empty space',
+        async (direction) => {
+          const wrapper = mount(DropdownMenu, {
+            attachTo: document.body,
+            props: {
+              direction,
+              options: [
+                {
+                  content: 'Parent',
+                  children: [{ content: 'Last item', children: [{ content: 'Third-level leaf' }] }],
+                },
+              ],
+            },
+          });
+          try {
+            const sign = direction === 'right' ? 1 : -1;
+            const parent = wrapper.find('.t-dropdown__menu > div > li');
+            const panels = wrapper.findAll<HTMLElement>('.t-dropdown__submenu');
+            const nested = panels[0].find(':scope > ul > div > li');
+            panels.forEach((panel, index) => {
+              const start = index ? 500 : 200;
+              vi.spyOn(panel.element, 'getBoundingClientRect').mockReturnValue({
+                left: sign === 1 ? start : -start - 200,
+                right: sign === 1 ? start + 200 : -start,
+                top: index ? 220 : 0,
+                bottom: index ? 460 : 240,
+                width: 200,
+                height: 240,
+              } as DOMRect);
+            });
+            await parent.trigger('mouseenter', { clientX: sign * 190, clientY: 20 });
+            await nested.trigger('mouseenter', { clientX: sign * 390, clientY: 230 });
+            await nested.trigger('mousemove', { clientX: sign * 390, clientY: 230 });
+            const leave = { clientX: sign * 410, clientY: 250, relatedTarget: document.body };
+            await nested.trigger('mouseleave', leave);
+            await panels[0].trigger('mouseleave', leave);
+            await parent.trigger('mouseleave', leave);
+            document.body.dispatchEvent(
+              new MouseEvent('mousemove', {
+                clientX: sign * 450,
+                clientY: 300,
+                bubbles: true,
+              }),
+            );
+            vi.advanceTimersByTime(500);
+            await wrapper.vm.$nextTick();
+            expect(panels[0].element.style.display).toBe('flex');
+            expect(panels[1].element.style.display).toBe('flex');
+            await panels[1].trigger('mouseenter', { clientX: sign * 520, clientY: 320 });
+            await panels[1].find('li').trigger('mousemove', { clientX: sign * 550, clientY: 320 });
+            expect(panels[1].element.style.display).toBe('flex');
+          } finally {
+            wrapper.unmount();
+          }
+        },
+      );
+
+      it('limits protection to the visible viewport of a scrolled long submenu', async () => {
+        const { wrapper, panels, openPath } = mountHoverMenu();
+        try {
+          vi.spyOn(panels[0].find('ul').element, 'getBoundingClientRect').mockReturnValue({
+            left: 200,
+            right: 300,
+            top: -800,
+            bottom: 1200,
+            width: 100,
+            height: 2000,
+          } as DOMRect);
+          await openPath();
+          document.body.dispatchEvent(new MouseEvent('mousemove', { clientX: 150, clientY: 300, bubbles: true }));
+          await wrapper.vm.$nextTick();
+          expect(panels[0].element.style.display).toBe('none');
         } finally {
           wrapper.unmount();
         }

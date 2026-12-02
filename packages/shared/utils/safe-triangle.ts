@@ -8,7 +8,7 @@ interface SafeTriangle {
   owner: HTMLElement;
   level: HTMLElement;
   contains: (point: Point) => boolean;
-  releaseProtection: () => void;
+  releaseProtection: (event?: MouseEvent) => void;
   // Release protection and let the submenu decide whether and when to close.
   close: (event: MouseEvent) => void;
   defer: (item: HTMLElement, event: MouseEvent, enter: EnterItem) => boolean;
@@ -84,6 +84,8 @@ function returnTarget(item: HTMLElement, side: string): Bounds | undefined {
 interface SafeTriangleOptions {
   getLevel?: (item?: HTMLElement) => HTMLElement;
   getPlacement?: (level: HTMLElement) => string;
+  getBounds?: (element: HTMLElement) => Bounds;
+  onProtectionChange?: (active: boolean, event?: MouseEvent) => void;
 }
 
 export function createSafeTriangle(
@@ -91,13 +93,15 @@ export function createSafeTriangle(
   trigger: Ref<HTMLElement>,
   {
     getLevel = getHoverLevel,
+    onProtectionChange,
+    getBounds = (element) => element.getBoundingClientRect(),
     getPlacement = (level) =>
       level.closest('[data-popper-placement]')?.getAttribute('data-popper-placement')?.split('-')[0],
   }: SafeTriangleOptions = {},
 ) {
-  const cancel = () => {
+  const cancel = (event?: MouseEvent) => {
     const active = triangles.get(scope);
-    if (active && active.owner === trigger.value) active.releaseProtection();
+    if (active && active.owner === trigger.value) active.releaseProtection(event);
   };
 
   const protectOnLeave = (
@@ -115,7 +119,7 @@ export function createSafeTriangle(
     // Keep both corridors anchored to the last point inside the source.
     const parent = neighbors.back && returnTarget(neighbors.back, getPlacement(level));
     const back = parent && corridor(origin, parent);
-    const forward = neighbors.forward && corridor(origin, neighbors.forward.getBoundingClientRect());
+    const forward = neighbors.forward && corridor(origin, getBounds(neighbors.forward));
     const contains = (point: Point) => !!(back?.(point) || forward?.(point));
     if (!contains(event)) return false;
 
@@ -133,7 +137,7 @@ export function createSafeTriangle(
       owner,
       level,
       contains,
-      releaseProtection() {
+      releaseProtection(event) {
         clearTimeout(restTimer);
         triangles.delete(scope);
         doc.removeEventListener('mousemove', handlePointer, true);
@@ -142,9 +146,10 @@ export function createSafeTriangle(
         view?.removeEventListener('scroll', invalidate, true);
         view?.removeEventListener('resize', invalidate);
         view?.removeEventListener('blur', invalidate);
+        onProtectionChange?.(false, event);
       },
       close(event) {
-        triangle.releaseProtection();
+        triangle.releaseProtection(event);
         onClose(event);
       },
       defer(item, event, enter) {
@@ -176,7 +181,7 @@ export function createSafeTriangle(
       if (reachedParent && fromTrigger) {
         triangle.close(event);
       } else if (reachedParent || neighbors.forward?.contains(node) || source.contains(node)) {
-        triangle.releaseProtection();
+        triangle.releaseProtection(event);
       } else if (event.type === 'pointerdown' || !contains(event)) {
         resumeHover(event);
       } else {
@@ -190,6 +195,7 @@ export function createSafeTriangle(
     }
 
     triangles.set(scope, triangle);
+    onProtectionChange?.(true, event);
     doc.addEventListener('mousemove', handlePointer, { capture: true, passive: true });
     doc.addEventListener('pointerdown', handlePointer, true);
     doc.addEventListener('mouseleave', invalidate);

@@ -3,6 +3,7 @@ import { createSafeTriangle } from '@tdesign/shared-utils';
 
 interface HoverItem {
   trigger: Ref<HTMLElement>;
+  content: Ref<HTMLElement>;
   panel: Ref<HTMLElement>;
   opened: Ref<boolean>;
   parent?: HoverItem;
@@ -10,14 +11,18 @@ interface HoverItem {
   enter: (event: MouseEvent) => void;
   move: (event: MouseEvent) => void;
   leave: (event: MouseEvent) => void;
-  enterPanel: () => void;
+  enterPanel: (event: MouseEvent) => void;
   movePanel: (event: MouseEvent) => void;
   leavePanel: (event: MouseEvent) => void;
   leaveLeaf: (event: MouseEvent) => void;
 }
 
 /** Keep native pointer events while protecting diagonal paths between dropdown columns. */
-export default function useDropdownHover(root: Ref<HTMLElement>, direction: () => string) {
+export default function useDropdownHover(
+  root: Ref<HTMLElement>,
+  direction: () => string,
+  onProtectionChange?: (active: boolean, event?: MouseEvent) => void,
+) {
   const scope = {};
   const items = new Map<string, HoverItem>();
   const branches = new Map<HTMLElement, HoverItem>();
@@ -34,10 +39,17 @@ export default function useDropdownHover(root: Ref<HTMLElement>, direction: () =
     const existing = items.get(key);
     if (existing) return existing;
     const trigger = ref<HTMLElement>();
+    const content = ref<HTMLElement>();
     const panel = ref<HTMLElement>();
     const opened = ref(false);
     const parent = items.get(parentKey);
-    const path = createSafeTriangle(scope, trigger, { getLevel, getPlacement: direction });
+    const path = createSafeTriangle(scope, trigger, {
+      getLevel,
+      onProtectionChange,
+      getPlacement: direction,
+      // A long list extends beyond its scroll viewport; aim only at the visible panel.
+      getBounds: (element) => element.parentElement.getBoundingClientRect(),
+    });
     let triggerPoint: MouseEvent;
     let panelPoint: MouseEvent;
 
@@ -73,6 +85,7 @@ export default function useDropdownHover(root: Ref<HTMLElement>, direction: () =
     };
     const item: HoverItem = {
       trigger,
+      content,
       panel,
       opened,
       parent,
@@ -82,11 +95,16 @@ export default function useDropdownHover(root: Ref<HTMLElement>, direction: () =
         if ((event.target as Element).closest('li') === trigger.value) triggerPoint = event;
       },
       leave(event) {
-        if (!opened.value || panel.value?.contains(event.relatedTarget as Node)) return;
+        if (
+          !opened.value ||
+          panel.value?.contains(event.relatedTarget as Node) ||
+          path.protectsChild(panel.value, event)
+        )
+          return;
         if (
           !path.protectOnLeave(
             getLevel(trigger.value),
-            { back: parent?.trigger.value, forward: panel.value },
+            { back: parent?.content.value, forward: panel.value },
             triggerPoint,
             event,
             closeOutside,
@@ -95,12 +113,13 @@ export default function useDropdownHover(root: Ref<HTMLElement>, direction: () =
           closeOutside(event);
         }
       },
-      enterPanel() {
-        path.cancel();
+      enterPanel(event) {
+        panelPoint = event;
+        path.cancel(event);
       },
       movePanel(event) {
         const leaf = (event.target as Element).closest('li');
-        if (!leaf || getLevel(leaf) === panel.value) panelPoint = event;
+        if (!leaf || !panel.value?.contains(leaf) || getLevel(leaf) === panel.value) panelPoint = event;
       },
       leavePanel(event) {
         if (!opened.value || panel.value?.contains(event.relatedTarget as Node)) return;
@@ -109,7 +128,7 @@ export default function useDropdownHover(root: Ref<HTMLElement>, direction: () =
         if (
           !path.protectOnLeave(
             panel.value,
-            { back: trigger.value, forward: child?.panel.value },
+            { back: content.value, forward: child?.panel.value },
             panelPoint,
             event,
             closeOutside,
@@ -126,10 +145,11 @@ export default function useDropdownHover(root: Ref<HTMLElement>, direction: () =
           !panel.value?.contains(next) ||
           getLevel(leaf) !== panel.value ||
           leaf.contains(next) ||
+          branches.get(panel.value)?.trigger.value === leaf ||
           path.isActive()
         )
           return;
-        path.protectOnLeave(panel.value, { back: trigger.value }, panelPoint, event, closeOutside, leaf);
+        path.protectOnLeave(panel.value, { back: content.value }, panelPoint, event, closeOutside, leaf);
       },
     };
     items.set(key, item);
