@@ -16,8 +16,13 @@ describe('Menu utils', () => {
       vi.useRealTimers();
     });
 
-    function leaveTrigger({ backTop = 50, backHeight = 100, exitX = 130, exitY = 100 } = {}) {
-      const doc = document.implementation.createHTMLDocument();
+    function leaveTrigger({
+      backTop = 50,
+      backHeight = 100,
+      exitX = 130,
+      exitY = 100,
+      doc = document.implementation.createHTMLDocument(),
+    } = {}) {
       const level = doc.body.appendChild(doc.createElement('ul'));
       level.setAttribute('data-popper-placement', 'right-start');
       const owner = level.appendChild(doc.createElement('li'));
@@ -75,6 +80,26 @@ describe('Menu utils', () => {
       expect(close).not.toHaveBeenCalled();
     });
 
+    it.each(['scroll', 'resize', 'blur'])('discards the pending sibling hover after %s', (eventType) => {
+      const frame = document.body.appendChild(document.createElement('iframe'));
+      try {
+        const doc = frame.contentDocument;
+        const { close, hoverSibling } = leaveTrigger({ doc });
+        const { item, enter } = hoverSibling();
+        vi.advanceTimersByTime(299);
+        // Scrolling a nested element does not bubble. The path must still see it.
+        const target = eventType === 'scroll' ? item : frame.contentWindow;
+        target.dispatchEvent(new Event(eventType));
+        expect(close).toHaveBeenCalledOnce();
+        vi.advanceTimersByTime(300);
+        target.dispatchEvent(new Event(eventType));
+        expect(enter).not.toHaveBeenCalled();
+        expect(close).toHaveBeenCalledOnce();
+      } finally {
+        frame.remove();
+      }
+    });
+
     it('releases when one-pixel steps cross the original boundary', () => {
       const { close, move } = leaveTrigger();
       // At x=130 the lower edge is y=115, with a one-pixel tolerance.
@@ -93,12 +118,42 @@ describe('Menu utils', () => {
       expect(close).toHaveBeenCalledOnce();
     });
 
-    it('allows a return inside the near third of a wide item and releases towards sibling labels', () => {
+    it('protects the near two thirds of a wide parent item on a diagonal return', () => {
       const { close, move } = leaveTrigger({ backTop: 250, backHeight: 28, exitX: 99, exitY: 104 });
-      move(35, 175);
+      // Halfway to the top edge, the left limit is x=-10 (plus the one-pixel tolerance).
+      move(-10, 175);
       expect(close).not.toHaveBeenCalled();
-      move(25, 175);
+      move(-12, 175);
       expect(close).toHaveBeenCalledOnce();
+    });
+
+    it('keeps the return path across other leaves and releases it on re-entry into the source leaf', () => {
+      const doc = document.implementation.createHTMLDocument();
+      const trigger = doc.body.appendChild(doc.createElement('li'));
+      const panel = doc.body.appendChild(doc.createElement('ul'));
+      panel.setAttribute('data-popper-placement', 'right-start');
+      const source = panel.appendChild(doc.createElement('li'));
+      const sibling = panel.appendChild(doc.createElement('li'));
+      vi.spyOn(trigger, 'getBoundingClientRect').mockReturnValue({
+        left: 0,
+        right: 90,
+        top: 80,
+        bottom: 120,
+        width: 90,
+        height: 40,
+      } as DOMRect);
+      const path = createSafeTriangle({}, ref(trigger));
+      const close = vi.fn();
+      const leave = new MouseEvent('mouseout', { clientX: 140, clientY: 100, relatedTarget: sibling });
+      expect(path.protectOnLeave(panel, { back: trigger }, { clientX: 150, clientY: 100 }, leave, close, source)).toBe(
+        true,
+      );
+      const move = (clientX: number) => new MouseEvent('mousemove', { clientX, clientY: 100, bubbles: true });
+      sibling.dispatchEvent(move(138));
+      expect(path.isActive()).toBe(true);
+      source.dispatchEvent(move(145));
+      expect(path.isActive()).toBe(false);
+      expect(close).not.toHaveBeenCalled();
     });
 
     it.each([

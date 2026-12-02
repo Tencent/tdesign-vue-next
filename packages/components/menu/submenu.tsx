@@ -110,6 +110,14 @@ export default defineComponent({
       hideTimer = setTimeout(closeBranch, 100);
     };
 
+    const closeOutside = (event: MouseEvent) => {
+      const leaving = event.type === 'mouseleave' || event.type === 'mouseout';
+      const target = (leaving ? event.relatedTarget : event.target) as Node | null;
+      if (popupWrapperRef.value?.contains(target) || rootRef.value?.contains(target)) return;
+      scheduleClose();
+      closeParentPopup?.(event);
+    };
+
     const keepOpen = () => {
       clearTimeout(hideTimer);
       cancelHideTimer?.();
@@ -197,12 +205,7 @@ export default defineComponent({
         setSubPopup: (ref: HTMLElement) => {
           subPopupRef.value = ref;
         },
-        closeParentPopup: (event: MouseEvent) => {
-          const node = (event.type === 'mouseleave' ? event.relatedTarget : event.target) as Node | null;
-          if (popupWrapperRef.value?.contains(node) || rootRef.value?.contains(node)) return;
-          scheduleClose();
-          closeParentPopup?.(event);
-        },
+        closeParentPopup: closeOutside,
         cancelHideTimer: keepOpen,
       }),
     );
@@ -231,17 +234,12 @@ export default defineComponent({
       if (pointerOverPanel || popupWrapperRef.value?.contains(event.relatedTarget as Node)) return;
       if (
         popupVisible.value &&
-        safeTriangle.protectOnLeave(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, scheduleClose)
+        safeTriangle.protectOnLeave(getMenuLevel(rootRef.value), triggerNeighbors(), triggerPoint, event, closeOutside)
       ) {
         keepOpen();
         return;
       }
       scheduleClose();
-    };
-
-    const closeFromPopup = (event: MouseEvent) => {
-      scheduleClose();
-      closeParentPopup?.(event);
     };
 
     const handleMouseLeavePopup = (event: MouseEvent) => {
@@ -253,12 +251,12 @@ export default defineComponent({
       if (
         popupVisible.value &&
         (safeTriangle.protectsChild(popupWrapperRef.value, event) ||
-          safeTriangle.protectOnLeave(panelRef.value, panelNeighbors(), panelPoint, event, closeFromPopup))
+          safeTriangle.protectOnLeave(panelRef.value, panelNeighbors(), panelPoint, event, closeOutside))
       ) {
         keepOpen();
         return;
       }
-      closeFromPopup(event);
+      closeOutside(event);
     };
 
     const handleLeaveLeaf = (event: MouseEvent) => {
@@ -267,9 +265,7 @@ export default defineComponent({
       const next = event.relatedTarget as Node | null;
       if (!leaf || !panel?.contains(next) || getMenuLevel(leaf) !== panel || leaf.contains(next)) return;
       if (!leaf.classList.contains(`${classPrefix.value}-menu__item`) || safeTriangle.isActive()) return;
-      safeTriangle.protectOnLeave(panel, { back: submenuRef.value }, panelPoint, event, (e) => {
-        if (!panel.contains(e.target as Node)) closeFromPopup(e);
-      });
+      safeTriangle.protectOnLeave(panel, { back: submenuRef.value }, panelPoint, event, closeOutside, leaf);
     };
 
     const handleEnterPopup = (event: MouseEvent) => {
@@ -434,7 +430,8 @@ export default defineComponent({
     };
 
     watch(popupVisible, (visible) => {
-      menu.open(props.value, visible ? 'add' : 'remove');
+      // Closing a hover popup on return to normal mode must preserve the restored expansion.
+      if (mode.value === 'popup') menu.open(props.value, visible ? 'add' : 'remove');
     });
 
     watch(popupWrapperRef, (panel) => setSubPopup?.(panel));

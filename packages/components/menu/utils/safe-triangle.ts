@@ -64,9 +64,9 @@ function corridor({ clientX: x, clientY: y }: Point, { left, right, top, bottom 
 function returnTarget(item: HTMLElement, level: HTMLElement): Bounds | undefined {
   const { left, right, top, bottom, width, height } = item.getBoundingClientRect();
   const side = level?.closest('[data-popper-placement]')?.getAttribute('data-popper-placement')?.split('-')[0];
-  // Aim at the near third of a wide item, with at least one item thickness of room to return.
-  const horizontalDepth = Math.min(width, Math.max(height, width / 3));
-  const verticalDepth = Math.min(height, Math.max(width, height / 3));
+  // Include the center of the parent item when returning diagonally from a long submenu.
+  const horizontalDepth = Math.min(width, Math.max(height, (width * 2) / 3));
+  const verticalDepth = Math.min(height, Math.max(width, (height * 2) / 3));
   switch (side) {
     case 'right':
       return { left: right - horizontalDepth, right, top, bottom };
@@ -94,6 +94,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
     origin: Point,
     event: MouseEvent,
     onClose: (e: MouseEvent) => void,
+    sourceLeaf?: HTMLElement,
   ) => {
     const owner = trigger.value;
     if (!owner || !origin || !level || !event.relatedTarget) return false;
@@ -110,6 +111,8 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
     const doc = owner.ownerDocument;
     const view = doc.defaultView;
     const fromTrigger = getMenuLevel(owner) === level;
+    // A leaf can start a return path while the pointer is still inside its panel.
+    const source = sourceLeaf ?? (fromTrigger ? owner : level);
     const parentLevel = getMenuLevel(neighbors.back?.closest('li'));
     let lastPoint = event;
     let deferred: { item: HTMLElement; enter: EnterItem } | undefined;
@@ -160,7 +163,7 @@ export function createSafeTriangle(menu: object, trigger: Ref<HTMLElement>) {
       const reachedParent = neighbors.back?.contains(node);
       if (reachedParent && fromTrigger) {
         triangle.close(event);
-      } else if (reachedParent || neighbors.forward?.contains(node) || (fromTrigger && owner.contains(node))) {
+      } else if (reachedParent || neighbors.forward?.contains(node) || source.contains(node)) {
         triangle.releaseProtection();
       } else if (event.type === 'pointerdown' || !contains(event)) {
         resumeHover(event);

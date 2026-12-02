@@ -1,4 +1,4 @@
-import { mount } from '@vue/test-utils';
+import { DOMWrapper, mount } from '@vue/test-utils';
 import type { VueWrapper } from '@vue/test-utils';
 import { defineComponent, inject, nextTick, provide, ref } from 'vue';
 
@@ -225,6 +225,33 @@ describe('Submenu', () => {
   });
 
   describe('scenarios', () => {
+    it.each([false, true])('restores the previous expanded state (%s) after a collapsed hover', async (expanded) => {
+      const onExpand = vi.fn();
+      const defaultExpanded = expanded ? ['parent'] : [];
+      const wrapper = mount(Menu, {
+        props: { defaultExpanded, onExpand },
+        slots: {
+          default: () => (
+            <Submenu title="Parent" value="parent">
+              <MenuItem value="leaf">Leaf</MenuItem>
+            </Submenu>
+          ),
+        },
+      });
+      try {
+        await wrapper.setProps({ collapsed: true });
+        await openSubmenu(wrapper);
+        expect(wrapper.getComponent(Popup).props('visible')).toBe(true);
+
+        onExpand.mockClear();
+        await wrapper.setProps({ collapsed: false });
+        expect(wrapper.get('li.t-submenu').classes().includes('t-is-opened')).toBe(expanded);
+        expect(onExpand.mock.calls).toEqual([[defaultExpanded]]);
+      } finally {
+        wrapper.unmount();
+      }
+    });
+
     it('renders and updates the arrow through a functional wrapper in a side menu', async () => {
       const FunctionalSubmenu = () => (
         <Submenu title="Parent" value="parent">
@@ -354,7 +381,7 @@ describe('Submenu', () => {
       try {
         const [first, second] = wrapper.findAll('li.t-submenu');
         const [firstPopup, secondPopup] = wrapper.findAllComponents(Popup);
-        await first.trigger('mouseenter', { clientX: 100, clientY: 110 });
+        await first.trigger('mouseenter', { clientX: 100, clientY: 165 });
         await vi.advanceTimersByTimeAsync(0);
         const panel = getTeleportedElement('.t-menu__popup-wrapper');
         vi.spyOn(panel, 'getBoundingClientRect').mockReturnValue({
@@ -366,6 +393,7 @@ describe('Submenu', () => {
           height: 100,
         } as DOMRect);
 
+        await first.trigger('mousemove', { clientX: 100, clientY: 110 });
         await first.trigger('mouseleave', { clientX: 130, clientY: 135, relatedTarget: second.element });
         await second.trigger('mouseenter', { clientX: 130, clientY: 135 });
         await vi.advanceTimersByTimeAsync(200);
@@ -381,6 +409,121 @@ describe('Submenu', () => {
         expect(onClick).toHaveBeenCalledTimes(1);
         expect(firstPopup.props('visible')).toBe(false);
         expect(secondPopup.props('visible')).toBe(true);
+      } finally {
+        wrapper.unmount();
+      }
+    });
+
+    it.each(['page', 'parent panel'])(
+      'releases the nested hover path when the pointer turns onto the %s',
+      async (destination) => {
+        const wrapper = mount(
+          <Menu expandType="popup">
+            <Submenu title="Parent" value="parent">
+              <Submenu title="Child" value="child" popupProps={{ overlayInnerClassName: 'child-panel' }}>
+                <MenuItem value="leaf">Leaf</MenuItem>
+              </Submenu>
+            </Submenu>
+          </Menu>,
+          { attachTo: document.body },
+        );
+
+        try {
+          await openSubmenu(wrapper);
+          const parentPanel = new DOMWrapper(getTeleportedElement('.t-menu__spacer'));
+          const child = parentPanel.get('li.t-submenu');
+          await parentPanel.trigger('mouseenter');
+          await child.trigger('mouseenter', { clientX: 100, clientY: 100 });
+          await vi.advanceTimersByTimeAsync(0);
+          const panel = getTeleportedElement('.child-panel .t-menu__popup-wrapper');
+          vi.spyOn(panel, 'getBoundingClientRect').mockReturnValue({
+            left: 200,
+            right: 300,
+            top: 50,
+            bottom: 150,
+            width: 100,
+            height: 100,
+          } as DOMRect);
+
+          const leave = { clientX: 130, clientY: 100, relatedTarget: document.body };
+          await child.trigger('mouseleave', leave);
+          await parentPanel.trigger('mouseleave', leave);
+          const openPanels = () => document.querySelectorAll('.t-menu__popup.t-is-opened');
+          await vi.advanceTimersByTimeAsync(150);
+          expect(openPanels()).toHaveLength(2);
+
+          const target = destination === 'page' ? new DOMWrapper(document.body) : parentPanel;
+          await target.trigger('mousemove', { clientX: 132, clientY: 300 });
+          await vi.advanceTimersByTimeAsync(100);
+          expect(panel.closest('.child-panel').classList).not.toContain('t-is-opened');
+          expect(openPanels()).toHaveLength(destination === 'page' ? 0 : 1);
+        } finally {
+          wrapper.unmount();
+        }
+      },
+    );
+
+    it('keeps a long submenu open across a sibling on return to the parent label', async () => {
+      const onChange = vi.fn();
+      const wrapper = mount(
+        <Menu expandType="popup" onChange={onChange}>
+          <Submenu title="Products" value="products">
+            <Submenu title="Tools" value="tools" popupProps={{ overlayClassName: 'tools-popup' }}>
+              {Array.from({ length: 40 }, (_, i) => (
+                <MenuItem key={i} value={i + 1}>
+                  Tool {i + 1}
+                </MenuItem>
+              ))}
+            </Submenu>
+            <Submenu title="Other" value="other">
+              <MenuItem value="other-leaf">Other tool</MenuItem>
+            </Submenu>
+          </Submenu>
+        </Menu>,
+        { attachTo: document.body },
+      );
+      try {
+        await openSubmenu(wrapper);
+        const parentPanel = new DOMWrapper(getTeleportedElement('.t-menu__popup-wrapper'));
+        const [tools, other] = parentPanel.findAll('li.t-submenu');
+        await tools.trigger('mouseenter');
+        await vi.advanceTimersByTimeAsync(0);
+        const trigger = tools.get('.t-menu__item');
+        vi.spyOn(trigger.element, 'getBoundingClientRect').mockReturnValue({
+          left: 20,
+          right: 170,
+          top: 80,
+          bottom: 110,
+          width: 150,
+          height: 30,
+        } as DOMRect);
+        const popup = new DOMWrapper(getTeleportedElement('.tools-popup'));
+        popup.element.setAttribute('data-popper-placement', 'right-start');
+        const spacer = popup.get('.t-menu__spacer');
+        const leaves = spacer.findAll('li');
+        const last = leaves[39];
+        // From the last row (260, 400), cross the gap and the sibling toward the trigger center (95, 95).
+        await spacer.trigger('mouseenter');
+        await last.trigger('mousemove', { clientX: 260, clientY: 400 });
+        await last.trigger('mouseout', { clientX: 251, clientY: 384, relatedTarget: leaves[38].element });
+        await leaves[38].trigger('mousemove', { clientX: 245, clientY: 372 });
+        await spacer.trigger('mouseleave', { clientX: 175, clientY: 244, relatedTarget: document.body });
+        await new DOMWrapper(document.body).trigger('mousemove', { clientX: 165, clientY: 225 });
+        await vi.advanceTimersByTimeAsync(150);
+        expect(tools.classes()).toContain('t-is-opened');
+
+        await other.trigger('mouseenter', { clientX: 115, clientY: 132 });
+        await vi.advanceTimersByTimeAsync(200);
+        expect(other.classes()).not.toContain('t-is-opened');
+        await tools.trigger('mouseenter', { clientX: 95, clientY: 95 });
+        await trigger.trigger('mousemove', { clientX: 95, clientY: 95 });
+        await vi.advanceTimersByTimeAsync(350);
+        expect(tools.classes()).toContain('t-is-opened');
+        expect(other.classes()).not.toContain('t-is-opened');
+
+        await spacer.trigger('mouseenter');
+        await last.trigger('click');
+        expect(onChange).toHaveBeenCalledExactlyOnceWith(40);
       } finally {
         wrapper.unmount();
       }
