@@ -1,4 +1,5 @@
 import { mount } from '@vue/test-utils';
+import { nextTick } from 'vue';
 import { describe, expect, it, vi } from 'vitest';
 import { Scrollbar } from '@tdesign/components/scrollbar';
 import type { PositionEdge, ScrollbarInstanceFunctions, TdScrollbarProps } from '@tdesign/components/scrollbar';
@@ -298,6 +299,7 @@ describe('Scrollbar', () => {
       expect(wrap.scrollTop).toBe(40);
 
       document.dispatchEvent(new MouseEvent('mouseup'));
+      await nextTick();
       expect(wrapper.classes()).not.toContain('t-scrollbar--dragging');
 
       document.dispatchEvent(new MouseEvent('mousemove', { clientY: 30 }));
