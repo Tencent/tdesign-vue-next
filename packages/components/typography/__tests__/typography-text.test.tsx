@@ -139,34 +139,6 @@ describe('Typography Text', () => {
       expect(expandSymbol.text()).toBe("() => '...更多'");
     });
 
-    it(':ellipsis[Boolean] & :copyable[object]', async () => {
-      const handleCopy = vi.fn();
-      const wrapper = mount(() => (
-        <Text copyable={{ onCopy: handleCopy }} ellipsis style="width: 80px">
-          {longTextString}
-        </Text>
-      ));
-
-      const root = wrapper.find('.t-typography');
-      const content = root.find('p');
-      expect(content.exists()).toBe(true);
-      // 文本容器清除浏览器默认外边距，复制按钮与文本同行展示（jsdom 不将 min-width: 0 归一化为 0px，浏览器中为 0px）
-      expect(content.element.style.margin).toBe('0px');
-      expect(content.element.style.minWidth).toBe('0');
-
-      // 复制按钮渲染在文本之后
-      const copyIcon = root.find('.t-icon-copy');
-      expect(copyIcon.exists()).toBe(true);
-      expect(content.element.compareDocumentPosition(copyIcon.element) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-
-      await copyIcon.trigger('click');
-      expect(handleCopy).toHaveBeenCalled();
-
-      // 组件 props 不应透传为 DOM 属性
-      expect(root.attributes('copyable')).toBeUndefined();
-      expect(root.attributes('code')).toBeUndefined();
-    });
-
     it(':italic[Boolean]', () => {
       const wrapper = mount(() => <Text italic>{longTextString}</Text>);
 
@@ -207,6 +179,41 @@ describe('Typography Text', () => {
       const wrapper = mount(() => <Text underline>{longTextString}</Text>);
 
       expect(wrapper.find('u').exists()).eq(true);
+    });
+  });
+
+  describe('scenarios', () => {
+    describe('ellipsis with copyable text', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7124
+      it('keeps the copy button after the text and supports copying in ellipsis mode', async () => {
+        const handleCopy = vi.fn();
+        const wrapper = mount(() => (
+          <Text copyable={{ onCopy: handleCopy }} ellipsis style="width: 80px">
+            {longTextString}
+          </Text>
+        ));
+
+        const root = wrapper.find('.t-typography');
+        const content = root.find('p');
+        expect(content.exists()).toBe(true);
+        // 文本容器清除浏览器默认外边距，复制按钮与文本同行展示（jsdom 不将 min-width: 0 归一化为 0px，浏览器中为 0px）
+        expect(content.element.style.margin).toBe('0px');
+        expect(content.element.style.minWidth).toBe('0');
+
+        // 复制按钮渲染在文本之后
+        const copyIcon = root.find('.t-icon-copy');
+        expect(copyIcon.exists()).toBe(true);
+        expect(
+          content.element.compareDocumentPosition(copyIcon.element) & Node.DOCUMENT_POSITION_FOLLOWING,
+        ).toBeTruthy();
+
+        await copyIcon.trigger('click');
+        expect(handleCopy).toHaveBeenCalled();
+
+        // 组件 props 不应透传为 DOM 属性
+        expect(root.attributes('copyable')).toBeUndefined();
+        expect(root.attributes('code')).toBeUndefined();
+      });
     });
   });
 });
