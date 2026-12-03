@@ -62,7 +62,6 @@ export default defineComponent({
         [`${COMPONENT_NAME.value}--attach`]: props.showInAttachedElement,
         [`${COMPONENT_NAME.value}--without-mask`]: !props.showOverlay,
       },
-      props.drawerClassName,
     ]);
 
     const sizeValue = computed(() => {
@@ -86,6 +85,7 @@ export default defineComponent({
     const wrapperClasses = computed(() => [
       `${COMPONENT_NAME.value}__content-wrapper`,
       `${COMPONENT_NAME.value}__content-wrapper--${props.placement}`,
+      props.drawerClassName,
     ]);
 
     const parentNode = computed<HTMLElement>(() => drawerEle.value?.parentNode as HTMLElement);

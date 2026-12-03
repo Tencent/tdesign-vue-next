@@ -124,6 +124,14 @@ export const docs = [
         componentEn: () => import('@tdesign/components/link/link.en-US.md'),
       },
       {
+        title: 'Scrollbar 滚动条',
+        titleEn: 'Scrollbar',
+        name: 'scrollbar',
+        path: '/vue-next/components/scrollbar',
+        component: () => import('@tdesign/components/scrollbar/scrollbar.md'),
+        componentEn: () => import('@tdesign/components/scrollbar/scrollbar.en-US.md'),
+      },
+      {
         title: 'Typography 排版',
         titleEn: 'Typography',
         name: 'typography',
@@ -161,6 +169,14 @@ export const docs = [
         path: '/vue-next/components/layout',
         component: () => import('@tdesign/components/layout/layout.md'),
         componentEn: () => import('@tdesign/components/layout/layout.en-US.md'),
+      },
+      {
+        title: 'Split 分割面板',
+        titleEn: 'Split',
+        name: 'split',
+        path: '/vue-next/components/split',
+        component: () => import('@tdesign/components/split/split.md'),
+        componentEn: () => import('@tdesign/components/split/split.en-US.md'),
       },
       {
         title: 'Space 间距',
