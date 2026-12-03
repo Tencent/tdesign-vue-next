@@ -98,6 +98,7 @@ export const catalogs = {
   },
   test: {
     '@testing-library/dom': '^9.3.1',
+    '@vitest/coverage-v8': '^3.2.4',
     '@vue/test-utils': '^2.4.1',
     canvas: '^3.1.2',
     'dom-parser': '^1.1.5',

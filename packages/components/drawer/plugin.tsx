@@ -34,7 +34,6 @@ const createDrawer: DrawerMethod = (props, context) => {
       const update = (newOptions: DrawerOptions) => {
         drawerOptions.value = {
           ...options,
-          drawerClassName: drawerOptions.value?.className,
           ...omit(newOptions, ['className', 'style']),
         };
       };
@@ -58,8 +57,8 @@ const createDrawer: DrawerMethod = (props, context) => {
         return h(DrawerComponent, {
           onClose,
           visible: visible.value,
-          drawerClassName: drawerOptions.value?.className,
           ...omit(drawerOptions.value, 'className', 'style'),
+          class: [drawerOptions.value?.class, drawerOptions.value?.className],
           // 样式绑定到组件根节点，避免 Teleport 后落在空的插件容器上。
           style: customStyle.value,
         });
