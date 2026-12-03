@@ -12,6 +12,7 @@ import { BaseTableProps, RowAndColFixedPosition } from '../types';
 import { TdBaseTableProps } from '../type';
 import type { VirtualScrollConfig } from '@tdesign/shared-hooks';
 import type { CamelCase } from '@tdesign/common-js/utils/types';
+import type { VirtualXRenderItem } from '../hooks/useVirtualScrollX';
 
 export const ROW_AND_TD_LISTENERS = [...ROW_LISTENERS, 'cell-click'];
 export interface TableBodyProps extends BaseTableProps {
@@ -24,6 +25,8 @@ export interface TableBodyProps extends BaseTableProps {
   tableWidth: number;
   isWidthOverflow: boolean;
   virtualConfig: VirtualScrollConfig;
+  // 横向虚拟滚动时需要渲染的列
+  virtualXColumns?: VirtualXRenderItem[];
   // HTMLDivElement
   tableContentElm: any;
   cellEmptyContent: TdBaseTableProps['cellEmptyContent'];
@@ -74,6 +77,7 @@ export default defineComponent({
     tableWidth: Number,
     isWidthOverflow: Boolean,
     virtualConfig: Object as PropType<VirtualScrollConfig>,
+    virtualXColumns: Array as PropType<TableBodyProps['virtualXColumns']>,
     // eslint-disable-next-line
     tableContentElm: {},
     handleRowMounted: Function as PropType<TableBodyProps['handleRowMounted']>,
@@ -98,7 +102,7 @@ export default defineComponent({
         const tableWidth = props.bordered ? props.tableWidth - 2 : props.tableWidth;
         return (
           <tr class={[tableBaseClass.emptyRow, { [tableFullRowClasses.base]: props.isWidthOverflow }]}>
-            <td colspan={columns.length}>
+            <td colspan={props.virtualXColumns?.length || columns.length}>
               <div
                 class={[tableBaseClass.empty, { [tableFullRowClasses.innerFullRow]: props.isWidthOverflow }]}
                 style={props.isWidthOverflow ? { width: `${tableWidth}px` } : {}}
@@ -132,7 +136,8 @@ export default defineComponent({
         );
       };
 
-      const columnLength = columns.value.length;
+      // 横向虚拟滚动时，实际渲染的单元格数量少于列数，通栏行需要跨越实际渲染的单元格
+      const columnLength = props.virtualXColumns?.length || columns.value.length;
       const dataLength = data.value?.length;
       const trNodeList: TNodeReturnValue[] = [];
 
@@ -200,6 +205,7 @@ export default defineComponent({
           skipSpansMap: skipSpansMap.value,
           reviveCells: firstRowReviveInfo?.renderIndex === rowIndex ? firstRowReviveInfo.reviveCells : null,
           virtualConfig: props.virtualConfig,
+          virtualXColumns: props.virtualXColumns,
           active: props.activeRow?.includes(rowValue),
           isHover: props.hoverRow === rowValue,
           ...pick(props, properties),
@@ -227,6 +233,7 @@ export default defineComponent({
             columns: columns.value,
             tableWidth: props.tableWidth,
             isWidthOverflow: props.isWidthOverflow,
+            colspan: columnLength,
           };
           const expandedContent = props.renderExpandedRow(p);
           expandedContent && trNodeList.push(expandedContent);

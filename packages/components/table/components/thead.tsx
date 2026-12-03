@@ -9,6 +9,7 @@ import { formatClassNames } from '../utils';
 import { RowAndColFixedPosition, BaseTableColumns, ThRowspanAndColspan } from '../types';
 import { AttachNode } from '../../common';
 import type { TooltipProps } from '../../tooltip';
+import { VIRTUAL_X_PLACEHOLDER_STYLE, type VirtualXRenderItem } from '../hooks/useVirtualScrollX';
 
 export interface TheadProps {
   classPrefix: string;
@@ -38,6 +39,8 @@ export interface TheadProps {
   resizable?: boolean;
   attach?: AttachNode;
   showColumnShadow?: { left: boolean; right: boolean };
+  // 横向虚拟滚动时需要渲染的列
+  virtualXColumns?: VirtualXRenderItem[];
 }
 
 export default defineComponent({
@@ -59,11 +62,13 @@ export default defineComponent({
     thList: Array as PropType<TheadProps['thList']>,
     columnResizeParams: Object as PropType<TheadProps['columnResizeParams']>,
     showColumnShadow: Object as PropType<TheadProps['showColumnShadow']>,
+    virtualXColumns: Array as PropType<TheadProps['virtualXColumns']>,
   },
   setup(props, { slots }) {
     const theadRef = ref<HTMLHeadElement>();
     const classnames = useClassName();
     const { tableHeaderClasses, tableBaseClass } = classnames;
+    const virtualXPlaceholderClass = classnames.virtualScrollClasses.xPlaceholder;
     const theadClasses = computed(() => [
       tableHeaderClasses.header,
       {
@@ -120,7 +125,7 @@ export default defineComponent({
         const thBorderMap = new Map<any, boolean>();
         const thRowspanAndColspan = props.spansAndLeafNodes.rowspanAndColspanMap;
         return props.thList.map((row, rowIndex) => {
-          const thRow = row.map((col: BaseTableColumns[0], index: number) => {
+          const renderTh = (col: BaseTableColumns[0], index: number) => {
             // 因合并单行表头，跳过
             if (colspanSkipMap.value[col.colKey]) return null;
             const rowspanAndColspan = thRowspanAndColspan.get(col);
@@ -231,7 +236,23 @@ export default defineComponent({
                 </div>
               </th>
             );
-          });
+          };
+          // 横向虚拟滚动（仅支持单行表头），只渲染可视区域内的列，其余列使用占位单元格
+          const thRow =
+            props.virtualXColumns && rowIndex === 0
+              ? props.virtualXColumns.map((item) =>
+                  item.type === 'placeholder' ? (
+                    <th
+                      key={item.key}
+                      class={virtualXPlaceholderClass}
+                      data-virtual-x-placeholder="true"
+                      style={VIRTUAL_X_PLACEHOLDER_STYLE}
+                    ></th>
+                  ) : (
+                    renderTh(item.col, item.colIndex)
+                  ),
+                )
+              : row.map((col: BaseTableColumns[0], index: number) => renderTh(col, index));
           return <tr key={rowIndex}>{thRow}</tr>;
         });
       };

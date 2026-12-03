@@ -9,6 +9,7 @@ import useRowspanAndColspan, { getCellKey } from '../hooks/useRowspanAndColspan'
 import { RowAndColFixedPosition } from '../types';
 import useClassName from '../hooks/useClassName';
 import { Styles } from '../../common';
+import { VIRTUAL_X_PLACEHOLDER_STYLE, type VirtualXRenderItem } from '../hooks/useVirtualScrollX';
 
 export interface TFootProps {
   rowKey: string;
@@ -27,6 +28,8 @@ export interface TFootProps {
 
   // 是否虚拟滚动
   virtualScroll?: boolean;
+  // 横向虚拟滚动时需要渲染的列
+  virtualXColumns?: VirtualXRenderItem[];
 }
 
 export default defineComponent({
@@ -44,6 +47,7 @@ export default defineComponent({
     footerSummary: [String, Function] as PropType<TFootProps['footerSummary']>,
     rowspanAndColspanInFooter: Function as PropType<TFootProps['rowspanAndColspanInFooter']>,
     virtualScroll: Boolean,
+    virtualXColumns: Array as PropType<TFootProps['virtualXColumns']>,
   },
 
   // eslint-disable-next-line
@@ -78,40 +82,54 @@ export default defineComponent({
           { row, rowIndex, type: 'foot' },
           rowKey.value || 'id',
         );
-        return (
-          <tr {...trAttributes} key={rowIndex} class={customClasses}>
-            {columns.value.map((col, colIndex) => {
-              // 合并单元格过滤
-              const cellSpans: RowspanColspan = {};
-              let spanState = null;
-              if (skipSpansMap.value.size) {
-                const cellKey = getCellKey(row, rowKey.value, col.colKey, colIndex, rowIndex);
-                spanState = skipSpansMap.value.get(cellKey) || {};
-                spanState?.rowspan > 1 && (cellSpans.rowspan = spanState.rowspan);
-                spanState?.colspan > 1 && (cellSpans.colspan = spanState.colspan);
-                if (spanState.skipped) return null;
-              }
-              const tdStyles = getColumnFixedStyles(
+        const renderFootCell = (col: TFootProps['columns'][number], colIndex: number) => {
+          // 合并单元格过滤
+          const cellSpans: RowspanColspan = {};
+          let spanState = null;
+          if (skipSpansMap.value.size) {
+            const cellKey = getCellKey(row, rowKey.value, col.colKey, colIndex, rowIndex);
+            spanState = skipSpansMap.value.get(cellKey) || {};
+            spanState?.rowspan > 1 && (cellSpans.rowspan = spanState.rowspan);
+            spanState?.colspan > 1 && (cellSpans.colspan = spanState.colspan);
+            if (spanState.skipped) return null;
+          }
+          const tdStyles = getColumnFixedStyles(
+            col,
+            colIndex,
+            props.rowAndColFixedPosition,
+            classnames.tableColFixedClasses,
+          );
+          const style: Styles = { ...tdStyles.style };
+          if (props.thWidthList?.[col.colKey]) {
+            style.width = `${props.thWidthList[col.colKey]}px`;
+          }
+          return (
+            <td {...{ key: col.colKey, ...cellSpans }} class={tdStyles.classes} style={style}>
+              {renderTFootCell({
+                row,
+                rowIndex,
                 col,
                 colIndex,
-                props.rowAndColFixedPosition,
-                classnames.tableColFixedClasses,
-              );
-              const style: Styles = { ...tdStyles.style };
-              if (props.thWidthList?.[col.colKey]) {
-                style.width = `${props.thWidthList[col.colKey]}px`;
-              }
-              return (
-                <td {...{ key: col.colKey, ...cellSpans }} class={tdStyles.classes} style={style}>
-                  {renderTFootCell({
-                    row,
-                    rowIndex,
-                    col,
-                    colIndex,
-                  })}
-                </td>
-              );
-            })}
+              })}
+            </td>
+          );
+        };
+        return (
+          <tr {...trAttributes} key={rowIndex} class={customClasses}>
+            {props.virtualXColumns
+              ? props.virtualXColumns.map((item) =>
+                  item.type === 'placeholder' ? (
+                    <td
+                      key={item.key}
+                      class={classnames.virtualScrollClasses.xPlaceholder}
+                      data-virtual-x-placeholder="true"
+                      style={VIRTUAL_X_PLACEHOLDER_STYLE}
+                    ></td>
+                  ) : (
+                    renderFootCell(item.col, item.colIndex)
+                  ),
+                )
+              : columns.value.map((col, colIndex) => renderFootCell(col, colIndex))}
           </tr>
         );
       });
@@ -123,7 +141,7 @@ export default defineComponent({
         <tfoot class={theadClasses} style={{ visibility: props.virtualScroll ? 'hidden' : 'visible' }}>
           {footerSummary && (
             <tr class={classnames.tableFullRowClasses.base}>
-              <td colspan={columns.value.length}>
+              <td colspan={props.virtualXColumns?.length || columns.value.length}>
                 <div class={classnames.tableFullRowClasses.innerFullElement}>{footerSummary}</div>
               </td>
             </tr>

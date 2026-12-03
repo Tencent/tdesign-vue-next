@@ -31,6 +31,7 @@ import { BaseTableInstanceFunctions } from './type';
 import log from '@tdesign/common-js/log/index';
 import { useRowHighlight } from './hooks/useRowHighlight';
 import useHoverKeyboardEvent from './hooks/useHoverKeyboardEvent';
+import useVirtualScrollX, { VirtualXRenderItem } from './hooks/useVirtualScrollX';
 
 export const BASE_TABLE_EVENTS = ['page-change', 'cell-click', 'scroll', 'scrollX', 'scrollY'];
 export const BASE_TABLE_ALL_EVENTS = ROW_LISTENERS.map((t) => `row-${t}`).concat(BASE_TABLE_EVENTS);
@@ -220,6 +221,18 @@ export default defineComponent({
     }));
     const virtualConfig = useVirtualScrollNew(tableContentRef, virtualScrollParams);
 
+    // 横向虚拟滚动（列虚拟滚动）相关数据
+    const virtualScrollXParams = computed(() => ({
+      scroll: props.scroll,
+      columns: finalColumns.value,
+      tableLayout: props.tableLayout,
+      isMultipleHeader: isMultipleHeader.value,
+      hasRowspanAndColspan: Boolean(props.rowspanAndColspan || props.rowspanAndColspanInFooter),
+      columnResizable: Boolean(props.allowResizeColumnWidth ?? props.resizable),
+      thDraggable: props.thDraggable,
+    }));
+    const virtualXConfig = useVirtualScrollX(tableContentRef, virtualScrollXParams);
+
     let lastScrollY = -1;
     const onInnerVirtualScroll = (e: WheelEvent) => {
       const target = (e.target || e.srcElement) as HTMLElement;
@@ -232,6 +245,10 @@ export default defineComponent({
         updateColumnFixedShadow(target);
       }
       lastScrollY = top;
+      virtualXConfig.isVirtualScrollX.value && virtualXConfig.handleScroll();
+      // 吸顶表头/吸底表尾的横向位置原本仅在鼠标进入表格内容区后才会同步，
+      // 通过 scrollColumnIntoView 等方式程序化滚动时也需要同步，否则表头位置错乱（横向虚拟滚动时表头会只剩占位列）
+      onHorizontalScroll(target);
       emitScrollEvent(e);
       if (props.tableLayout === 'auto') {
         syncThWidthList();
@@ -247,7 +264,23 @@ export default defineComponent({
     // 对外暴露方法，修改时需谨慎（expose）
     const scrollColumnIntoView: BaseTableInstanceFunctions['scrollColumnIntoView'] = (colKey: string) => {
       if (!tableContentRef.value) return;
+      // 横向虚拟滚动场景，目标列可能尚未渲染，直接根据列宽计算位置
+      if (virtualXConfig.isVirtualScrollX.value) {
+        const columns = finalColumns.value;
+        const index = columns.findIndex((col) => col.colKey === colKey);
+        if (index < 0) return;
+        const widthList = virtualXConfig.columnWidthList.value;
+        let fixedLeftWidth = 0;
+        let left = 0;
+        for (let i = 0; i < index; i++) {
+          left += widthList[i];
+          if (columns[i].fixed === 'left') fixedLeftWidth += widthList[i];
+        }
+        virtualXConfig.scrollToLeft(left - fixedLeftWidth);
+        return;
+      }
       const thDom = tableContentRef.value.querySelector(`th[data-colkey="${colKey}"]`);
+      if (!thDom) return;
       const fixedThDom = tableContentRef.value.querySelectorAll('th.t-table__cell--fixed-left');
       let totalWidth = 0;
       for (let i = 0, len = fixedThDom.length; i < len; i++) {
@@ -375,25 +408,34 @@ export default defineComponent({
       }
 
       const defaultColWidth = props.tableLayout === 'fixed' && isWidthOverflow.value ? '100px' : undefined;
+      // 横向虚拟滚动时，仅渲染可视区域内的列（及固定列），其余列合并为占位列
+      const virtualXColumns: VirtualXRenderItem[] = virtualXConfig.renderColumns.value;
 
       const renderColGroup = (isAffixHeader = true) => (
         <colgroup>
-          {columns.map((col) => {
-            const style: Styles = {
-              width:
-                formatCSSUnit(
-                  (isAffixHeader || columnResizable ? thWidthList.value[col.colKey] : undefined) || col.width,
-                ) || defaultColWidth,
-            };
-            if (col.minWidth) {
-              style.minWidth = formatCSSUnit(col.minWidth);
-            }
-            // 没有设置任何宽度的场景下，需要保留表格正常显示的最小宽度，否则会出现因宽度过小的抖动问题
-            if (!style.width && !col.minWidth && props.tableLayout === 'fixed') {
-              style.minWidth = '80px';
-            }
-            return <col key={col.colKey} style={style}></col>;
-          })}
+          {virtualXColumns
+            ? virtualXColumns.map((item) => (
+                <col
+                  key={item.type === 'placeholder' ? item.key : item.col.colKey}
+                  style={{ width: `${item.width}px` }}
+                ></col>
+              ))
+            : columns.map((col) => {
+                const style: Styles = {
+                  width:
+                    formatCSSUnit(
+                      (isAffixHeader || columnResizable ? thWidthList.value[col.colKey] : undefined) || col.width,
+                    ) || defaultColWidth,
+                };
+                if (col.minWidth) {
+                  style.minWidth = formatCSSUnit(col.minWidth);
+                }
+                // 没有设置任何宽度的场景下，需要保留表格正常显示的最小宽度，否则会出现因宽度过小的抖动问题
+                if (!style.width && !col.minWidth && props.tableLayout === 'fixed') {
+                  style.minWidth = '80px';
+                }
+                return <col key={col.colKey} style={style}></col>;
+              })}
         </colgroup>
       );
 
@@ -454,6 +496,7 @@ export default defineComponent({
         attach: props.attach,
         showColumnShadow: showColumnShadow,
         thDraggable: props.thDraggable,
+        virtualXColumns,
       };
 
       /**
@@ -563,6 +606,7 @@ export default defineComponent({
                 thWidthList={thWidthList.value}
                 footerSummary={props.footerSummary}
                 rowspanAndColspanInFooter={props.rowspanAndColspanInFooter}
+                virtualXColumns={virtualXColumns}
               ></TFoot>
             </table>
           </div>
@@ -590,6 +634,7 @@ export default defineComponent({
         showColumnShadow,
         data: data,
         virtualConfig,
+        virtualXColumns,
         columns: spansAndLeafNodes.value.leafColumns,
         tableElm: tableRef.value,
         tableWidth: tableWidth.value,
@@ -647,6 +692,7 @@ export default defineComponent({
               footerSummary={props.footerSummary}
               rowspanAndColspanInFooter={props.rowspanAndColspanInFooter}
               virtualScroll={virtualConfig.isVirtualScroll.value}
+              virtualXColumns={virtualXColumns}
             ></TFoot>
           </table>
         </div>

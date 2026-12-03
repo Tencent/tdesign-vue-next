@@ -26,6 +26,7 @@ import { TooltipProps } from '../../tooltip';
 import { PaginationProps } from '../../pagination';
 import type { VirtualScrollConfig } from '@tdesign/shared-hooks';
 import { AttachNode, SlotReturnValue } from '../../common';
+import { VIRTUAL_X_PLACEHOLDER_STYLE, type VirtualXRenderItem } from '../hooks/useVirtualScrollX';
 
 export interface RenderTdExtra {
   rowAndColFixedPosition: RowAndColFixedPosition;
@@ -79,6 +80,8 @@ export interface TrProps extends TrCommonProps {
   tableContentElm?: any;
   cellEmptyContent: TdBaseTableProps['cellEmptyContent'];
   virtualConfig: VirtualScrollConfig;
+  // 横向虚拟滚动时需要渲染的列
+  virtualXColumns?: VirtualXRenderItem[];
   attach?: AttachNode;
   active?: boolean;
   isHover?: boolean;
@@ -153,6 +156,7 @@ export default defineComponent({
     // 虚拟滚动场景下，需要在窗口首行复活的合并单元格
     reviveCells: Map as PropType<TrProps['reviveCells']>,
     virtualConfig: Object as PropType<TrProps['virtualConfig']>,
+    virtualXColumns: Array as PropType<TrProps['virtualXColumns']>,
     active: Boolean,
     isHover: Boolean,
     ...pick(baseTableProps, TABLE_PROPS),
@@ -173,6 +177,7 @@ export default defineComponent({
       tableRowFixedClasses,
       tdAlignClasses,
       tableDraggableClasses,
+      virtualScrollClasses: tableVirtualScrollClasses,
     } = useClassName();
     const trStyles = computed(() =>
       getRowFixedStyles(
@@ -324,7 +329,7 @@ export default defineComponent({
 
     return () => {
       const { columns, skipSpansMap, row, dataLength, rowAndColFixedPosition } = props;
-      const columnVNodeList = columns?.map((col, colIndex) => {
+      const renderColumnCell = (col: TrProps['columns'][number], colIndex: number) => {
         const cellSpans: RowspanColspan = {};
         const params = {
           row,
@@ -364,7 +369,22 @@ export default defineComponent({
           cellSpans,
           cellEmptyContent: props.cellEmptyContent,
         });
-      });
+      };
+      // 横向虚拟滚动：仅渲染可视区域内的列，其余连续列使用一个占位单元格撑开宽度
+      const columnVNodeList = props.virtualXColumns
+        ? props.virtualXColumns.map((item) =>
+            item.type === 'placeholder' ? (
+              <td
+                key={item.key}
+                class={tableVirtualScrollClasses.xPlaceholder}
+                data-virtual-x-placeholder="true"
+                style={VIRTUAL_X_PLACEHOLDER_STYLE}
+              ></td>
+            ) : (
+              renderColumnCell(item.col, item.colIndex)
+            ),
+          )
+        : columns?.map((col, colIndex) => renderColumnCell(col, colIndex));
 
       return (
         <tr
