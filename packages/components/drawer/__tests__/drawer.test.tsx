@@ -543,7 +543,10 @@ describe('Drawer', () => {
       expect(lockStyle.innerHTML).toContain('overflow-y: hidden');
 
       await w.setProps({ visible: false });
-      vi.advanceTimersByTime(200);
+      vi.runAllTimers();
+      await nextTick();
+      // isVisible 变为 false 后 watch 回调在微任务中执行，清理定时器在此之后才创建，需再推进一次
+      vi.runAllTimers();
       await nextTick();
       expect(w.find('.t-drawer--open').exists()).toBe(false);
       // 关闭后移除锁滚动样式，背景页面恢复滚动
@@ -985,7 +988,9 @@ describe('Drawer', () => {
       expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(1);
 
       await w.setProps({ visible: false });
-      vi.advanceTimersByTime(200);
+      vi.runAllTimers();
+      await nextTick();
+      vi.runAllTimers();
       await nextTick();
       expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(0);
 
@@ -1021,7 +1026,9 @@ describe('Drawer', () => {
       await nextTick();
 
       await w.setProps({ visible: false });
-      vi.advanceTimersByTime(200);
+      vi.runAllTimers();
+      await nextTick();
+      vi.runAllTimers();
       await nextTick();
       expect(w.find('.t-drawer--open').exists()).toBe(false);
       expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(0);
