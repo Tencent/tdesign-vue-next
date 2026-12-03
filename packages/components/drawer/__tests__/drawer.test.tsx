@@ -515,21 +515,39 @@ describe('Drawer', () => {
     });
 
     it(':preventScrollThrough[boolean]', async () => {
+      // 其他用例可能残留样式节点，这里只关注本次打开抽屉新注入的节点
+      const lockStyleIds = () =>
+        Array.from(document.head.querySelectorAll('style[data-id^="td_drawer_"]')).map(
+          (el) => (el as HTMLElement).dataset.id,
+        );
+      const beforeIds = new Set(lockStyleIds());
+
       const w = mount(Drawer, {
         attachTo: document.body,
         props: { visible: false, body: '内容', preventScrollThrough: true },
       });
       await nextTick();
+      // 未打开时不注入锁滚动样式，避免锁死页面
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(0);
 
       await w.setProps({ visible: true });
       vi.runAllTimers();
       await nextTick();
       expect(w.find('.t-drawer').exists()).toBe(true);
+      expect(w.find('.t-drawer--open').exists()).toBe(true);
+
+      // isVisible 异步置真后才注入锁滚动样式
+      const addedIds = lockStyleIds().filter((id) => !beforeIds.has(id));
+      expect(addedIds).toHaveLength(1);
+      const lockStyle = document.head.querySelector(`[data-id="${addedIds[0]}"]`) as HTMLStyleElement;
+      expect(lockStyle.innerHTML).toContain('overflow-y: hidden');
 
       await w.setProps({ visible: false });
       vi.advanceTimersByTime(200);
       await nextTick();
       expect(w.find('.t-drawer--open').exists()).toBe(false);
+      // 关闭后移除锁滚动样式，背景页面恢复滚动
+      expect(lockStyleIds()).not.toContain(addedIds[0]);
       w.unmount();
     });
 
@@ -946,35 +964,54 @@ describe('Drawer', () => {
     });
 
     it('preventScrollThrough with lazy and visible toggling', async () => {
+      const lockStyleIds = () =>
+        Array.from(document.head.querySelectorAll('style[data-id^="td_drawer_"]')).map(
+          (el) => (el as HTMLElement).dataset.id,
+        );
+      const beforeIds = new Set(lockStyleIds());
+
       const w = mount(Drawer, {
         attachTo: document.body,
         props: { visible: false, body: '内容', preventScrollThrough: true, lazy: true },
       });
       await nextTick();
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(0);
 
       await w.setProps({ visible: true });
       vi.runAllTimers();
       await nextTick();
       expect(w.find('.t-drawer').exists()).toBe(true);
+      // lazy 场景下 isMounted 与 isVisible 均由 updateVisibleState 异步置位，仍需注入锁滚动样式
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(1);
 
       await w.setProps({ visible: false });
       vi.advanceTimersByTime(200);
       await nextTick();
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(0);
 
       await w.setProps({ visible: true });
       vi.runAllTimers();
       await nextTick();
       expect(w.find('.t-drawer').exists()).toBe(true);
+      // 重新打开后再次注入，且不重复
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(1);
       w.unmount();
     });
 
     it('preventScrollThrough multiple open/close cycles', async () => {
+      const lockStyleIds = () =>
+        Array.from(document.head.querySelectorAll('style[data-id^="td_drawer_"]')).map(
+          (el) => (el as HTMLElement).dataset.id,
+        );
+      const beforeIds = new Set(lockStyleIds());
+
       const w = mount(Drawer, {
         attachTo: document.body,
         props: { visible: true, body: '内容', preventScrollThrough: true },
       });
       vi.runAllTimers();
       await nextTick();
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(1);
 
       await w.setProps({ visible: false });
       await nextTick();
@@ -987,16 +1024,25 @@ describe('Drawer', () => {
       vi.advanceTimersByTime(200);
       await nextTick();
       expect(w.find('.t-drawer--open').exists()).toBe(false);
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(0);
       w.unmount();
     });
 
     it('showInAttachedElement prevents scroll through style', async () => {
+      const lockStyleIds = () =>
+        Array.from(document.head.querySelectorAll('style[data-id^="td_drawer_"]')).map(
+          (el) => (el as HTMLElement).dataset.id,
+        );
+      const beforeIds = new Set(lockStyleIds());
+
       const w = mount(Drawer, {
         props: { visible: true, body: '内容', showInAttachedElement: true, preventScrollThrough: true },
       });
       vi.runAllTimers();
       await nextTick();
       expect(w.find('.t-drawer--attach').exists()).toBe(true);
+      // 挂载在父元素内时不应注入全局锁滚动样式
+      expect(lockStyleIds().filter((id) => !beforeIds.has(id))).toHaveLength(0);
       w.unmount();
     });
 
