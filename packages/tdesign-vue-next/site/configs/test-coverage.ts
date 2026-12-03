@@ -1,7 +1,7 @@
 export default {
   affix: {
     statements: '100%',
-    branches: '82.14%',
+    branches: '86.2%',
     functions: '100%',
     lines: '100%',
   },
@@ -120,10 +120,10 @@ export default {
     lines: '100%',
   },
   dialog: {
-    statements: '99.04%',
-    branches: '92.42%',
+    statements: '99.05%',
+    branches: '92.75%',
     functions: '98%',
-    lines: '99.04%',
+    lines: '99.05%',
   },
   divider: {
     statements: '100%',
@@ -293,9 +293,15 @@ export default {
     functions: '100%',
     lines: '100%',
   },
+  scrollbar: {
+    statements: '99.38%',
+    branches: '71.2%',
+    functions: '100%',
+    lines: '99.38%',
+  },
   select: {
     statements: '93.15%',
-    branches: '89.84%',
+    branches: '89.88%',
     functions: '92.85%',
     lines: '93.15%',
   },
