@@ -122,6 +122,22 @@ export default defineComponent({
         : {};
     });
 
+    const showDragTip = computed(
+      () =>
+        (props.draggable === undefined ? true : props.draggable) &&
+        !disabled.value &&
+        !!displayFiles.value.length &&
+        !props.fileListDisplay &&
+        !slots.fileListDisplay &&
+        !slots['file-list-display'],
+    );
+
+    const renderDragTip = () => (
+      <small class={props.tipsClasses}>
+        {drag.dragActive.value ? locale.value.dragger.dragDropText : locale.value.dragger.draggingText}
+      </small>
+    );
+
     const getStatusMap = () => {
       const iconMap = {
         success: <CheckCircleFilledIcon />,
@@ -417,12 +433,16 @@ export default defineComponent({
           {props.theme === 'image-flow' && (
             <div class={cardClassName} {...innerDragEvents.value}>
               {displayFiles.value.length ? renderImageList() : renderEmpty()}
+              {showDragTip.value && renderDragTip()}
             </div>
           )}
 
           {props.theme === 'file-flow' &&
             (displayFiles.value.length ? (
-              renderFileList()
+              <>
+                {renderFileList()}
+                {showDragTip.value && renderDragTip()}
+              </>
             ) : (
               <div class={cardClassName} {...innerDragEvents.value}>
                 {renderEmpty()}
