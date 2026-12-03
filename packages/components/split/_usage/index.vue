@@ -4,7 +4,7 @@
     <template #split="{ configProps }">
       <div class="split-usage">
         <t-split v-bind="configProps">
-          <t-split-panel default-size="35%"><div class="split-usage__panel">Panel 1</div></t-split-panel>
+          <t-split-panel><div class="split-usage__panel">Panel 1</div></t-split-panel>
           <t-split-panel><div class="split-usage__panel">Panel 2</div></t-split-panel>
         </t-split>
       </div>
@@ -22,7 +22,7 @@ const panelList = [{ label: 'Split', value: 'split' }];
 
 const usageCodeMap = {
   split: `
-    <div style="width: 600px; height: 280px">
+    <div style="width: 600px; height: 200px">
       <t-split v-bind="configProps">
         <t-split-panel default-size="35%">Panel 1</t-split-panel>
         <t-split-panel>Panel 2</t-split-panel>
@@ -41,7 +41,7 @@ function onPanelChange(panel) {
 .split-usage {
   width: 600px;
   max-width: 100%;
-  height: 280px;
+  height: 200px;
   border: 1px solid var(--td-component-border);
 }
 

@@ -1,7 +1,7 @@
 <template>
   <div class="split-demo">
     <t-split>
-      <t-split-panel default-size="120px">
+      <t-split-panel>
         <div class="split-demo__panel">Panel 1</div>
       </t-split-panel>
       <t-split-panel>
