@@ -147,34 +147,41 @@ export default defineComponent({
 
     const handleWheel = (e: WheelEvent) => {
       const wrap = wrapRef.value;
-      if (props.disabled || !wrap || !props.step) return;
+      if (props.disabled || !wrap || !props.step || e.ctrlKey) return;
 
-      const left = isNumber(props.step.x) && e.deltaX ? Math.sign(e.deltaX) * props.step.x : 0;
-      const top = isNumber(props.step.y) && e.deltaY ? Math.sign(e.deltaY) * props.step.y : 0;
+      const { x, y } = props.step;
+      if (!(isNumber(x) && e.deltaX) && !(isNumber(y) && e.deltaY)) return;
 
-      if (!left && !top) return;
+      // preventDefault 会同时取消两个方向，因此未配置的方向也需要补回原始距离。
+      const getDistance = (delta: number, step: number | undefined, clientSize: number) => {
+        const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? clientSize : 1;
+        const distance = delta * unit;
+        return isNumber(step) ? Math.sign(distance) * Math.max(0, step) : distance;
+      };
+      const left = getDistance(e.deltaX, x, wrap.clientWidth);
+      const top = getDistance(e.deltaY, y, wrap.clientHeight);
 
       e.preventDefault();
-      wrap.scrollBy({ left, top });
+      if (left || top) wrap.scrollBy({ left, top });
     };
 
     const handleKeydown = (e: KeyboardEvent) => {
       const wrap = wrapRef.value;
       if (props.disabled || !wrap || !props.step) return;
 
-      const { x = 0, y = 0 } = props.step;
+      const { x, y } = props.step;
       const deltas: Record<string, { left?: number; top?: number }> = {
-        ArrowLeft: { left: -x },
-        ArrowRight: { left: x },
-        ArrowUp: { top: -y },
-        ArrowDown: { top: y },
+        ArrowLeft: { left: isNumber(x) ? -Math.max(0, x) : undefined },
+        ArrowRight: { left: isNumber(x) ? Math.max(0, x) : undefined },
+        ArrowUp: { top: isNumber(y) ? -Math.max(0, y) : undefined },
+        ArrowDown: { top: isNumber(y) ? Math.max(0, y) : undefined },
       };
       const delta = deltas[e.key];
 
-      if (!delta || (!delta.left && !delta.top)) return;
+      if (!delta || (delta.left === undefined && delta.top === undefined)) return;
 
       e.preventDefault();
-      wrap.scrollBy(delta);
+      if (delta.left || delta.top) wrap.scrollBy(delta);
     };
 
     const toSize = (value?: string | number) => (isNumber(value) ? `${value}px` : value);
@@ -344,13 +351,7 @@ export default defineComponent({
           onWheel={handleWheel}
           onKeydown={handleKeydown}
         >
-          <div
-            ref={viewRef}
-            id={props.id || undefined}
-            role={props.role}
-            aria-label={props.ariaLabel || undefined}
-            class={viewClasses.value}
-          >
+          <div ref={viewRef} class={viewClasses.value}>
             {slots.default?.()}
           </div>
         </div>

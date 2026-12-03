@@ -1,7 +1,6 @@
 <template>
   <t-space size="large" align="start">
     <div>
-      <div class="scrollbar-demo__label">height: 200</div>
       <div class="scrollbar-demo__box">
         <t-scrollbar :container="{ height: 300 }">
           <div v-for="item in 10" :key="item" class="scrollbar-demo__item">内容项 {{ item }}</div>
@@ -9,7 +8,6 @@
       </div>
     </div>
     <div>
-      <div class="scrollbar-demo__label">maxHeight: 200</div>
       <div class="scrollbar-demo__box">
         <t-scrollbar :container="{ maxHeight: 200 }">
           <div v-for="item in 10" :key="item" class="scrollbar-demo__item">内容项 {{ item }}</div>
@@ -20,12 +18,6 @@
 </template>
 
 <style scoped>
-.scrollbar-demo__label {
-  margin-bottom: 8px;
-  color: var(--td-text-color-primary);
-  font-size: 12px;
-}
-
 .scrollbar-demo__box {
   width: 240px;
   border: 1px solid var(--td-component-stroke);

@@ -6,14 +6,11 @@
 
 名称 | 类型 | 默认值 | 描述 | 必传
 -- | -- | -- | -- | --
-ariaLabel | String | - | 视图层的 aria-label 文本 | N
 autoExpand | Boolean | true | 滚动条 hover 时是否向外扩展（增加交互热区） | N
 autoresize | Boolean | true | 容器尺寸是否响应变化 | N
 container | Object | - | 设置滚动容器的最大高度/宽度。TS 类型：`{ height?:string \| number; maxHeight?: string \| number; width?: string \| number; maxWidth?: string \| number }` | N
 disabled | Boolean | false | 禁止滚动 | N
-id | String | - | 视图层的 ID | N
-role | String | scrollbar | 视图层的 WAI-ARIA 角色 | N
-step | Object | - | 滚动步长。TS 类型：`{ x?: number; y?: number}` | N
+step | Object | - | 滚动步长（px）。每个滚轮事件或方向键操作按设定步长滚动，到达边界时以剩余距离为准。触控板一次手势可能触发多个滚轮事件。设为 0 时禁止对应方向的滚轮和方向键滚动，未设置的方向保留默认行为；拖拽滑块不受步长限制。TS 类型：`{ x?: number; y?: number}` | N
 tabindex | String / Number | - | 包裹容器的 tabindex | N
 thumbMinSize | Number | 20 | 滚动条滑块的最小尺寸（px） | N
 viewClassName | String | - | 视图（内容区）的自定义类名 | N

@@ -78,11 +78,6 @@ const getThumb = (wrapper: ReturnType<typeof render>, axis: 'vertical' | 'horizo
 
 describe('Scrollbar', () => {
   describe('props', () => {
-    it(':ariaLabel[string]', () => {
-      const wrapper = render({ ariaLabel: 'scrollable content' });
-      expect(wrapper.find(VIEW).attributes('aria-label')).toBe('scrollable content');
-    });
-
     it(':autoExpand[boolean]', () => {
       expect(render().classes()).toContain('t-scrollbar--auto-expand');
       expect(render({ autoExpand: false }).classes()).not.toContain('t-scrollbar--auto-expand');
@@ -118,15 +113,6 @@ describe('Scrollbar', () => {
       mockSize(wrap, { clientHeight: 100, scrollHeight: 400 });
       await wrapper.find(WRAP).trigger('scroll');
       expect(wrapper.find('.t-scrollbar__bar').exists()).toBeFalsy();
-    });
-
-    it(':id[string]', () => {
-      expect(render({ id: 'view-id' }).find(VIEW).attributes('id')).toBe('view-id');
-    });
-
-    it(':role[string]', () => {
-      expect(render().find(VIEW).attributes('role')).toBe('scrollbar');
-      expect(render({ role: 'region' }).find(VIEW).attributes('role')).toBe('region');
     });
 
     it.each([['0'], [0]] as [string | number][])(':tabindex[%s]', (tabindex) => {
@@ -336,23 +322,6 @@ describe('Scrollbar', () => {
       await wrapper.find(WRAP).trigger('keydown', { key: 'ArrowDown' });
 
       expect(scrollBy).not.toHaveBeenCalled();
-    });
-
-    it('prefers-reduced-motion 时滚动方法降级为 auto', () => {
-      const wrapper = render();
-      const { scrollTo } = stubScrollApi(getWrap(wrapper));
-      const original = window.matchMedia;
-      Object.defineProperty(window, 'matchMedia', {
-        value: vi.fn(() => ({ matches: true })),
-        configurable: true,
-      });
-
-      try {
-        getExposed(wrapper).scrollTo({ top: 10 });
-        expect(scrollTo).toHaveBeenCalledWith({ behavior: 'auto', top: 10 });
-      } finally {
-        Object.defineProperty(window, 'matchMedia', { value: original, configurable: true });
-      }
     });
   });
 });

@@ -7,11 +7,6 @@
 import type { PropType } from 'vue';
 import type { TdScrollbarProps } from './type';
 export default {
-  /** 视图层的 aria-label 文本 */
-  ariaLabel: {
-    type: String,
-    default: '',
-  },
   /** 滚动条 hover 时是否向外扩展（增加交互热区） */
   autoExpand: {
     type: Boolean,
@@ -28,16 +23,6 @@ export default {
   },
   /** 禁止滚动 */
   disabled: Boolean,
-  /** 视图层的 ID */
-  id: {
-    type: String,
-    default: '',
-  },
-  /** 视图层的 WAI-ARIA 角色 */
-  role: {
-    type: String,
-    default: 'scrollbar',
-  },
   /** 滚动步长 */
   step: {
     type: Object as PropType<TdScrollbarProps['step']>,

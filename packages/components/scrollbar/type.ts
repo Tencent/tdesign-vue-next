@@ -6,11 +6,6 @@
 
 export interface TdScrollbarProps {
   /**
-   * 视图层的 aria-label 文本
-   * @default ''
-   */
-  ariaLabel?: string;
-  /**
    * 滚动条 hover 时是否向外扩展（增加交互热区）
    * @default true
    */
@@ -34,16 +29,6 @@ export interface TdScrollbarProps {
    * @default false
    */
   disabled?: boolean;
-  /**
-   * 视图层的 ID
-   * @default ''
-   */
-  id?: string;
-  /**
-   * 视图层的 WAI-ARIA 角色
-   * @default scrollbar
-   */
-  role?: string;
   /**
    * 滚动步长
    */
