@@ -242,6 +242,13 @@ export default defineComponent({
       }
     };
 
+    // isVisible 由 updateVisibleState 通过 setTimeout 异步置真，
+    // watch(props.visible) 里调用 addStyleElToHead 时它仍是 false，
+    // 导致锁滚动样式永远插不进 head（#7047）。这里在它真正变 true 时再插一次。
+    watch(isVisible, (value) => {
+      if (value) addStyleElToHead();
+    });
+
     watch(
       () => props.visible,
       (value) => {

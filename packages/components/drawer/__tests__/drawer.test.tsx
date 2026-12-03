@@ -968,6 +968,49 @@ describe('Drawer', () => {
       w.unmount();
     });
 
+    it('preventScrollThrough injects the scroll-lock style when opened', async () => {
+      const countLockEls = () => document.head.querySelectorAll('style[data-id^="td_drawer"]').length;
+      const before = countLockEls();
+      const w = mount(Drawer, {
+        attachTo: document.body,
+        props: { visible: false, body: '内容', preventScrollThrough: true },
+      });
+      await nextTick();
+      expect(countLockEls()).toBe(before);
+
+      await w.setProps({ visible: true });
+      vi.runAllTimers();
+      await nextTick();
+      vi.runAllTimers();
+      await nextTick();
+
+      expect(countLockEls()).toBe(before + 1);
+      const styleEl = document.head.querySelector('style[data-id^="td_drawer"]') as HTMLStyleElement;
+      expect(styleEl.innerHTML).toContain('overflow-y: hidden');
+
+      await w.setProps({ visible: false });
+      vi.advanceTimersByTime(200);
+      await nextTick();
+      expect(countLockEls()).toBe(before);
+      w.unmount();
+    });
+
+    it('preventScrollThrough injects the scroll-lock style when mounted open', async () => {
+      const countLockEls = () => document.head.querySelectorAll('style[data-id^="td_drawer"]').length;
+      const before = countLockEls();
+      const w = mount(Drawer, {
+        attachTo: document.body,
+        props: { visible: true, body: '内容', preventScrollThrough: true },
+      });
+      vi.runAllTimers();
+      await nextTick();
+      vi.runAllTimers();
+      await nextTick();
+
+      expect(countLockEls()).toBe(before + 1);
+      w.unmount();
+      vi.runAllTimers();
+    });
     it('preventScrollThrough multiple open/close cycles', async () => {
       const w = mount(Drawer, {
         attachTo: document.body,
