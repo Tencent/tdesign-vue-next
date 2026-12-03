@@ -1,4 +1,4 @@
-import { App, ref, Plugin, defineComponent, h, onMounted, AppContext, createVNode, render } from 'vue';
+import { App, ref, Plugin, defineComponent, h, onMounted, AppContext, createVNode, render, VNode } from 'vue';
 import DialogComponent from './dialog';
 import { getAttach } from '@tdesign/shared-utils';
 import { DialogOptions, DialogMethod, DialogConfirmMethod, DialogAlertMethod, DialogInstance } from './type';
@@ -6,7 +6,7 @@ import { omit } from 'lodash-es';
 
 const createDialog: DialogMethod = (props, context) => {
   const options = { ...props };
-  const wrapper = document.createElement('div');
+  let wrapper: HTMLDivElement | null = document.createElement('div');
   const visible = ref(false);
   const { className, style } = options;
 
@@ -19,8 +19,12 @@ const createDialog: DialogMethod = (props, context) => {
   };
 
   function destroySelf() {
-    render(null, wrapper);
-    wrapper.remove();
+    if (!wrapper) return;
+    const mountedWrapper = wrapper;
+    wrapper = null;
+    dialog = null;
+    render(null, mountedWrapper);
+    mountedWrapper.remove();
   }
 
   const component = defineComponent({
@@ -67,7 +71,7 @@ const createDialog: DialogMethod = (props, context) => {
       };
     },
   });
-  const dialog = createVNode(component);
+  let dialog: VNode | null = createVNode(component);
   // eslint-disable-next-line no-underscore-dangle
   if (context ?? DialogPlugin._context) {
     // eslint-disable-next-line no-underscore-dangle
@@ -85,24 +89,26 @@ const createDialog: DialogMethod = (props, context) => {
 
   const dialogNode: DialogInstance = {
     show: () => {
-      visible.value = true;
+      if (dialog) visible.value = true;
     },
     hide: () => {
-      visible.value = false;
+      if (dialog) visible.value = false;
     },
     update: (newOptions: DialogOptions) => {
+      if (!dialog) return;
       // className & style由updateClassNameStyle来处理
       dialog.component.exposed.update(omit(newOptions, ['className', 'style']));
       updateClassNameStyle(newOptions.className, newOptions.style);
     },
     destroy: () => {
+      if (!dialog) return;
       visible.value = false;
       setTimeout(() => {
         destroySelf();
       }, 300);
     },
     setConfirmLoading: (val: boolean) => {
-      dialog.component.exposed.update({ confirmLoading: val });
+      dialog?.component.exposed.update({ confirmLoading: val });
     },
   };
   return dialogNode;
