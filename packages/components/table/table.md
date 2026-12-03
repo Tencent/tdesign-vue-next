@@ -45,7 +45,7 @@ rowClassName | String / Object / Array / Function | - | 行类名，泛型 T 指
 rowKey | String | 'id' | 必需。唯一标识一行数据的字段名，来源于 `data` 中的字段。如果是字段嵌套多层，可以设置形如 `item.a.id` 的方法 | Y
 rowspanAndColspan | Function | - | 用于自定义合并单元格，泛型 T 指表格数据类型。示例：`({ row, col, rowIndex, colIndex }) => { rowspan: 2, colspan: 3 }`。TS 类型：`TableRowspanAndColspanFunc<T>` `type TableRowspanAndColspanFunc<T> = (params: BaseTableCellParams<T>) => RowspanColspan` `interface RowspanColspan { colspan?: number; rowspan?: number }`。[详细类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/table/type.ts) | N
 rowspanAndColspanInFooter | Function | - | 用于自定义表尾的合并单元格，泛型 T 指表格数据类型。示例：`({ row, col, rowIndex, colIndex }) => { rowspan: 2, colspan: 3 }`。TS 类型：`TableRowspanAndColspanFunc<T>` | N
-scroll | Object | - | 懒加载和虚拟滚动。为保证组件收益最大化，当数据量小于阈值 `scroll.threshold` 时，无论虚拟滚动的配置是否存在，组件内部都不会开启虚拟滚动，`scroll.threshold` 默认为 `100`。TS 类型：`TScroll`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
+scroll | Object | - | 懒加载和虚拟滚动。为保证组件收益最大化，当数据量小于阈值 `scroll.threshold` 时，无论虚拟滚动的配置是否存在，组件内部都不会开启虚拟滚动，`scroll.threshold` 默认为 `100`。设置 `scroll.horizontal` 为 `true` 可同时开启横向虚拟滚动（列虚拟滚动）。TS 类型：`TableScroll` `interface TableScroll extends TScroll { horizontal?: boolean; columnBufferSize?: number; columnThreshold?: number }`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts)。[详细类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/table/type.ts) | N
 showHeader | Boolean | true | 是否显示表头 | N
 size | String | - | 表格尺寸，支持全局配置 `GlobalConfigProvider`，默认全局配置值为 `medium`。可选项：small/medium/large。TS 类型：`SizeEnum`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
 stripe | Boolean | false | 是否显示斑马纹 | N
@@ -346,3 +346,13 @@ isFixedRowHeight | Boolean | false | 表示每行内容是否同一个固定高�
 rowHeight | Number | - | 行高，不会给`<tr>`元素添加样式高度，仅作为滚动时的行高参考。一般情况不需要设置该属性。如果设置，可尽量将该属性设置为每行平均高度，从而使得滚动过程更加平滑 | N
 threshold | Number | 100 | 启动虚拟滚动的阈值。为保证组件收益最大化，当数据量小于阈值 `scroll.threshold` 时，无论虚拟滚动的配置是否存在，组件内部都不会开启虚拟滚动 | N
 type | String | - | 必需。滚动加载类型，有两种：懒加载和虚拟滚动。<br />值为 `lazy` ，表示滚动时会进行懒加载，非可视区域内的内容将不会默认渲染，直到该内容可见时，才会进行渲染，并且已渲染的内容滚动到不可见时，不会被销毁；<br />值为`virtual`时，表示会进行虚拟滚动，无论滚动条滚动到哪个位置，同一时刻，仅渲染该可视区域内的内容，当需要展示的数据量较大时，建议开启该特性。可选项：lazy/virtual | Y
+
+### TableScroll
+
+继承 `TScroll` 中的全部属性，额外支持以下横向虚拟滚动（列虚拟滚动）属性。
+
+名称 | 类型 | 默认值 | 描述 | 必传
+-- | -- | -- | -- | --
+columnBufferSize | Number | 5 | 横向虚拟滚动时，可视区域左右两侧额外渲染的列数，避免快速横向滚动时出现空白 | N
+columnThreshold | Number | 30 | 启动横向虚拟滚动的列数阈值。当叶子列数量小于或等于该值时，不会开启横向虚拟滚动 | N
+horizontal | Boolean | false | 是否开启横向虚拟滚动（列虚拟滚动），仅在 `scroll.type` 为 `virtual` 时有效，且不受行数阈值 `scroll.threshold` 影响。开启后仅渲染可视区域及缓冲区内的列，固定列始终渲染，适用于列数量非常多的场景。横向虚拟滚动依赖列宽计算列位置，请尽量为每一列设置数字或像素宽度 `width`，未设置宽度的列默认按 `100px` 计算。`tableLayout='auto'`、多级表头、合并单元格、列宽调整、列拖拽排序等场景暂不支持，会自动回退为渲染全部列 | N

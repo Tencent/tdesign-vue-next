@@ -209,9 +209,9 @@ export interface TdBaseTableProps<T extends TableRowData = TableRowData> {
    */
   rowspanAndColspanInFooter?: TableRowspanAndColspanFunc<T>;
   /**
-   * 懒加载和虚拟滚动。为保证组件收益最大化，当数据量小于阈值 `scroll.threshold` 时，无论虚拟滚动的配置是否存在，组件内部都不会开启虚拟滚动，`scroll.threshold` 默认为 `100`
+   * 懒加载和虚拟滚动。为保证组件收益最大化，当数据量小于阈值 `scroll.threshold` 时，无论虚拟滚动的配置是否存在，组件内部都不会开启虚拟滚动，`scroll.threshold` 默认为 `100`。设置 `scroll.horizontal` 为 `true` 可同时开启横向虚拟滚动（列虚拟滚动）
    */
-  scroll?: TScroll;
+  scroll?: TableScroll;
   /**
    * 是否显示表头
    * @default true
@@ -1106,6 +1106,26 @@ export type RenderType = 'cell' | 'title';
 export interface TableColumnResizeConfig {
   minWidth: number;
   maxWidth: number;
+}
+
+export interface TableScroll extends TScroll {
+  /**
+   * 是否开启横向虚拟滚动（列虚拟滚动），仅在 `scroll.type` 为 `virtual` 时有效，且不受行数阈值 `scroll.threshold` 影响。开启后仅渲染可视区域及缓冲区内的列，固定列始终渲染，适用于列数量非常多的场景。
+   * 横向虚拟滚动依赖列宽计算列位置，请尽量为每一列设置数字或像素宽度 `width`，未设置宽度的列默认按 `100px` 计算。
+   * `tableLayout='auto'`、多级表头、合并单元格、列宽调整、列拖拽排序等场景暂不支持，会自动回退为渲染全部列
+   * @default false
+   */
+  horizontal?: boolean;
+  /**
+   * 横向虚拟滚动时，可视区域左右两侧额外渲染的列数，避免快速横向滚动时出现空白
+   * @default 5
+   */
+  columnBufferSize?: number;
+  /**
+   * 启动横向虚拟滚动的列数阈值。当叶子列数量小于或等于该值时，不会开启横向虚拟滚动
+   * @default 30
+   */
+  columnThreshold?: number;
 }
 
 export type DataType = TableRowData;

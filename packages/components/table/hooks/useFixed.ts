@@ -236,6 +236,8 @@ export default function useFixed(
       const thList = trList[i].children;
       for (let j = 0, thLen = thList.length; j < thLen; j++) {
         const th = thList[j] as HTMLElement;
+        // 横向虚拟滚动的占位单元格，不参与固定列计算
+        if (th.dataset.virtualXPlaceholder) continue;
         const colKey = th.dataset.colkey;
         if (!colKey) {
           log.warn('TDesign Table', `${th.innerText} missing colKey. colKey is required for fixed column feature.`);
@@ -397,6 +399,8 @@ export default function useFixed(
       for (let j = 0, thLen = thList.length; j < thLen; j++) {
         const th = thList[j] as HTMLElement;
         const colKey = th.dataset.colkey;
+        // 横向虚拟滚动的占位单元格没有 colKey，无需记录宽度
+        if (!colKey && th.dataset.virtualXPlaceholder) continue;
         widthMap[colKey] = th.getBoundingClientRect().width;
       }
     }

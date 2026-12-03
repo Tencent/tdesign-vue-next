@@ -45,7 +45,7 @@ rowClassName | String / Object / Array / Function | - | table `th` classname。T
 rowKey | String | 'id' | required。unique key for each row data | Y
 rowspanAndColspan | Function | - | rowspan and colspan。Typescript: `TableRowspanAndColspanFunc<T>` `type TableRowspanAndColspanFunc<T> = (params: BaseTableCellParams<T>) => RowspanColspan` `interface RowspanColspan { colspan?: number; rowspan?: number }`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/table/type.ts) | N
 rowspanAndColspanInFooter | Function | - | rowspan and colspan for footer。Typescript: `TableRowspanAndColspanFunc<T>` | N
-scroll | Object | - | lazy load and virtual scroll。Typescript: `TScroll`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
+scroll | Object | - | lazy load and virtual scroll. Set `scroll.horizontal` to `true` to enable horizontal virtual scroll (column virtualization) at the same time。Typescript: `TableScroll` `interface TableScroll extends TScroll { horizontal?: boolean; columnBufferSize?: number; columnThreshold?: number }`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts)。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/table/type.ts) | N
 showHeader | Boolean | true | show table header | N
 size | String | - | table size, support `GlobalConfigProvider`, default value is `medium`。options: small/medium/large。Typescript: `SizeEnum`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
 stripe | Boolean | false | show stripe style | N
@@ -346,3 +346,13 @@ isFixedRowHeight | Boolean | false | \- | N
 rowHeight | Number | - | \- | N
 threshold | Number | 100 | \- | N
 type | String | - | required。options: lazy/virtual | Y
+
+### TableScroll
+
+Extends all properties of `TScroll`, with the following extra properties for horizontal virtual scroll (column virtualization).
+
+name | type | default | description | required
+-- | -- | -- | -- | --
+columnBufferSize | Number | 5 | the number of extra columns rendered on both sides of the visible area when horizontal virtual scroll is enabled, to avoid blank areas during fast horizontal scrolling | N
+columnThreshold | Number | 30 | the column count threshold to enable horizontal virtual scroll. Horizontal virtual scroll is not enabled when the number of leaf columns is less than or equal to this value | N
+horizontal | Boolean | false | whether to enable horizontal virtual scroll (column virtualization). Only works when `scroll.type` is `virtual`, and is not affected by the row threshold `scroll.threshold`. Only columns in the visible area and buffer are rendered, fixed columns are always rendered. Column positions are calculated by column width, so please set a numeric or pixel `width` for each column; columns without width are calculated as `100px`. `tableLayout='auto'`, multiple header, merged cells, resizable columns and column drag sort are not supported yet, all columns will be rendered in these cases | N

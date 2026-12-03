@@ -90,14 +90,14 @@ export default function useRowExpand(props: TdPrimaryTableProps, context: SetupC
   };
 
   const renderExpandedRow = (
-    p: TableExpandedRowParams<TableRowData> & { tableWidth: number; isWidthOverflow: boolean },
+    p: TableExpandedRowParams<TableRowData> & { tableWidth: number; isWidthOverflow: boolean; colspan?: number },
   ) => {
     const rowId = get(p.row, props.rowKey || 'id');
     if (!tExpandedRowKeys.value || !tExpandedRowKeys.value.includes(rowId)) return null;
     const isFixedLeft = p.isWidthOverflow && props.columns.find((item) => item.fixed === 'left');
     return (
       <tr key={`expand_${rowId}`} class={[tableExpandClasses.row, { [tableFullRowClasses.base]: isFixedLeft }]}>
-        <td colspan={p.columns.length}>
+        <td colspan={p.colspan || p.columns.length}>
           <div
             class={[tableExpandClasses.rowInner, { [tableFullRowClasses.innerFullRow]: isFixedLeft }]}
             style={isFixedLeft ? { width: `${p.tableWidth}px` } : {}}

@@ -179,6 +179,8 @@ export default function useClassName() {
     virtualScrollClasses: {
       cursor: `${classPrefix.value}-table__virtual-scroll-cursor`,
       header: `${classPrefix.value}-table__virtual-scroll-header`,
+      // 横向虚拟滚动中，未渲染列的占位单元格
+      xPlaceholder: `${classPrefix.value}-table__virtual-x-placeholder`,
     },
 
     positiveRotate90: `${classPrefix.value}-positive-rotate-90`,
