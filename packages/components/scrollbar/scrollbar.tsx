@@ -5,8 +5,7 @@ import { usePrefixClass, useResizeObserver } from '@tdesign/shared-hooks';
 import props from './props';
 
 import type { PositionEdge, PositionValues } from './type';
-
-type Axis = 'vertical' | 'horizontal';
+import type { LayoutEnum } from '../common';
 
 interface BarState {
   visible: boolean;
@@ -24,7 +23,7 @@ export default defineComponent({
     const viewRef = ref<HTMLElement>(null);
 
     const hovered = ref(false);
-    const dragging = ref<Axis | null>(null);
+    const dragging = ref<LayoutEnum | null>(null);
 
     const state = reactive({
       verticalVisible: false,
@@ -76,7 +75,7 @@ export default defineComponent({
     useResizeObserver(wrapRef, update);
     useResizeObserver(viewRef, update);
 
-    const getAxes = (wrap: HTMLElement, axis: Axis) => {
+    const getAxes = (wrap: HTMLElement, axis: LayoutEnum) => {
       const isVertical = axis === 'vertical';
 
       return {
@@ -112,7 +111,7 @@ export default defineComponent({
       document.removeEventListener('mouseup', unbindDrag);
     };
 
-    const handleThumbMousedown = (e: MouseEvent, axis: Axis) => {
+    const handleThumbMousedown = (e: MouseEvent, axis: LayoutEnum) => {
       const wrap = wrapRef.value;
       if (props.disabled || !wrap) return;
 
@@ -132,7 +131,7 @@ export default defineComponent({
       document.addEventListener('mouseup', unbindDrag);
     };
 
-    const handleBarMousedown = (e: MouseEvent, axis: Axis) => {
+    const handleBarMousedown = (e: MouseEvent, axis: LayoutEnum) => {
       const wrap = wrapRef.value;
       if (props.disabled || !wrap || e.target !== e.currentTarget) return;
 
@@ -298,7 +297,7 @@ export default defineComponent({
 
     expose({ getValues, scrollTo, scrollToEdge });
 
-    const renderBar = (axis: Axis) => {
+    const renderBar = (axis: LayoutEnum) => {
       const vertical = axis === 'vertical';
       const visible = vertical ? state.verticalVisible : state.horizontalVisible;
 
