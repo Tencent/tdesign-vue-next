@@ -21,6 +21,35 @@ describe('Dialog Plugin', () => {
     dialogs.forEach((dialog) => dialog.parentElement?.remove());
   });
 
+  describe('instanceFunctions', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7118
+    it('ignores calls through a destroyed dialog handle', async () => {
+      const dialog = DialogPlugin({ attach: '#dialog-test-container', header: 'Original' });
+      const wrapper = container.firstElementChild;
+      const remove = vi.spyOn(wrapper, 'remove');
+
+      dialog.destroy();
+      await sleep(350);
+      expect(container.children).toHaveLength(0);
+
+      const readHeader = vi.fn(() => 'Updated');
+      dialog.show();
+      dialog.hide();
+      dialog.update({
+        get header() {
+          return readHeader();
+        },
+      });
+      dialog.setConfirmLoading(true);
+      dialog.destroy();
+      await sleep(350);
+
+      expect(readHeader).not.toHaveBeenCalled();
+      expect(remove).toHaveBeenCalledTimes(1);
+      expect(container.children).toHaveLength(0);
+    });
+  });
+
   describe('DialogPlugin', () => {
     it('creates a dialog instance', async () => {
       const dialog = DialogPlugin({
