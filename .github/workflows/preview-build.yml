@@ -60,3 +60,27 @@ jobs:
           name: tdesign-vue-next-chat-site
           path: packages/tdesign-vue-next-chat/site/dist
           retention-days: 5
+
+  tdesign-mobile-vue-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: 'pnpm'
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm -C packages/tdesign-mobile-vue/site run preview
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tdesign-mobile-vue-site
+          path: packages/tdesign-mobile-vue/site/dist
+          retention-days: 5

@@ -1,0 +1,99 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Overlay > Overlay baseVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      基础用法
+      
+    </span>
+    <!---->
+  </button>
+  <div
+    class="t-overlay"
+    style="transition-duration: 300ms; display: none;"
+  >
+    <!---->
+  </div>
+  
+</div>
+`;
+
+exports[`Overlay > Overlay mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Overlay 遮罩层
+  </h1>
+  <p
+    class="summary"
+  >
+    通过遮罩层，可以强调部分内容。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        基础遮罩层
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="demo-block"
+      >
+        
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            基础用法
+            
+          </span>
+          <!---->
+        </button>
+        <div
+          class="t-overlay"
+          style="transition-duration: 300ms; display: none;"
+        >
+          <!---->
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,111 @@
+import { catalogs } from '@tdesign/internal-utils/catalogs';
+import { tdesignMobileVuePackageJson } from '@tdesign/internal-utils/package-json';
+
+export const htmlContent = `
+  <!DOCTYPE html>
+  <html>
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta http-equiv="X-UA-Compatible" content="ie=edge">
+      <link rel="icon" href="/favicon.ico">
+      <title>TDesign</title>
+      <!--[if lte IE 9]>
+      <style>
+        #app {
+          display: none;
+        }
+      </style>
+      <![endif]-->
+    </head>
+
+    <body>
+      <!--[if lte IE 9]>
+        <h1 style="position: absolute; width: 100%; text-align:center; top: 45%">请使用 IE 10 以及更新版本的浏览器访问，建议使用 <a href="https://www.google.cn/chrome/">Chrome</a></h1>
+      <![endif]-->
+
+      <div id="app"></div>
+    </body>
+
+  </html>
+`;
+
+export const mainJsContent = `
+  import { createApp } from 'vue';
+  import TDesign from 'tdesign-mobile-vue';
+  import Demo from './demo.vue';
+
+  // 引入组件库全局样式资源
+  import 'tdesign-mobile-vue/es/style/index.css';
+  import './index.css';
+
+  const app = createApp(Demo);
+
+  app.use(TDesign).mount('#app');
+`;
+
+export const styleContent = `
+  /* 竖排展示 demo 行间距 16px */
+  .tdesign-demo-block-column {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+  }
+
+  /* 竖排展示 demo 行间距 32px */
+  .tdesign-demo-block-column-large {
+    display: flex;
+    flex-direction: column;
+    row-gap: 32px;
+  }
+
+  /* 横排排展示 demo 列间距 16px */
+  .tdesign-demo-block-row {
+    display: flex;
+    column-gap: 16px;
+    align-items: center;
+  }
+
+  /* swiper 组件示例展示 */
+  .tdesign-demo-block--swiper .demo-item {
+    display: flex;
+    height: 280px;
+    background-color: #4b5b76;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 20px;
+  }
+
+  /* grid 组件示例展示 */
+  .tdesign-demo-item--grid .t-col > div {
+    min-height: 40px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    background: #366ef4;
+    color: #fff;
+    text-align: center;
+    line-height: 40px;
+  }
+
+  .tdesign-demo-item--grid .t-col:nth-of-type(2n) > div {
+    background: #8eabff;
+  }
+
+`;
+
+export const packageJSONContent = (name: string) => {
+  return {
+    name: name,
+    dependencies: {
+      less: catalogs.bundle.less,
+      vue: catalogs.deps.vue,
+      'tdesign-mobile-vue': tdesignMobileVuePackageJson.version,
+      'tdesign-icons-vue-next': catalogs.tdesign['tdesign-icons-vue-next'],
+    },
+    devDependencies: {
+      '@vue/cli-plugin-babel': '~4.5.0',
+    },
+  };
+};

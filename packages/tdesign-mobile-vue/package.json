@@ -1,0 +1,67 @@
+{
+  "name": "tdesign-mobile-vue",
+  "version": "1.17.3",
+  "title": "tdesign-mobile-vue",
+  "description": "TDesign Component for mobile-vue",
+  "keywords": [
+    "vue",
+    "vue3",
+    "mobile",
+    "tdesign"
+  ],
+  "main": "cjs/index-lib.js",
+  "module": "es/index.mjs",
+  "typings": "es/index.d.ts",
+  "unpkg": "dist/tdesign.min.js",
+  "jsdelivr": "dist/tdesign.min.js",
+  "files": [
+    "es",
+    "esm",
+    "cjs",
+    "lib",
+    "dist",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md",
+    "global.d.ts",
+    "helper"
+  ],
+  "sideEffects": [
+    "dist/*",
+    "site/*",
+    "es/**/style/**",
+    "esm/**/style/**"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tencent/tdesign-vue-next.git",
+    "directory": "packages/tdesign-mobile-vue"
+  },
+  "homepage": "https://tdesign.tencent.com/mobile-vue/",
+  "bugs": {
+    "url": "https://github.com/Tencent/tdesign-vue-next/issues"
+  },
+  "engines": {
+    "node": ">= 18"
+  },
+  "author": "tdesign",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/runtime": "catalog:deps",
+    "@use-gesture/vanilla": "catalog:deps",
+    "@vueuse/core": "catalog:deps",
+    "dayjs": "catalog:deps",
+    "lodash-es": "catalog:deps",
+    "sortablejs": "catalog:deps",
+    "tdesign-icons-vue-next": "catalog:tdesign",
+    "tinycolor2": "catalog:deps",
+    "validator": "catalog:deps"
+  },
+  "peerDependencies": {
+    "vue": ">=3.2.6"
+  },
+  "web-types": "helper/web-types.json"
+}
