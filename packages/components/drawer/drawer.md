@@ -28,6 +28,13 @@
 
 ## FAQ
 
+### `lazy` 和 `destroyOnClose` 分别控制什么？
+
+- 初始隐藏时，`lazy=true` 会等到第一次打开才渲染抽屉内容。
+- 打开后，`destroyOnClose=false` 会在关闭后保留内容和其中组件的状态。启用 `destroyOnClose` 时，关闭后会卸载内容，下次打开重新挂载。
+
+父组件仍可通过 `visible` 控制同一个抽屉实例，即使内部内容已经卸载。
+
 ### 为什么在 Drawer 中无法使用样式穿透？
 
 `Drawer` 组件在 `1.0.8` 之后使用 `Vue3` 的 [Teleport](https://cn.vuejs.org/guide/built-ins/teleport.html) 重构了 `attach` 属性的实现，因此 `:deep()` 深度选择器无法作用于 [Teleport](https://cn.vuejs.org/guide/built-ins/teleport.html) 包裹的元素。
@@ -76,11 +83,11 @@ closeOnEscKeydown | Boolean | true | 按下 ESC 时是否触发抽屉关闭事�
 closeOnOverlayClick | Boolean | true | 点击蒙层时是否触发抽屉关闭事件 | N
 confirmBtn | String / Object / Slot / Function | - | 确认按钮，可自定义。值为 null 则不显示确认按钮。类型为字符串，则表示自定义按钮文本，值类型为 Object 则表示透传 Button 组件属性。使用 TNode 自定义按钮时，需自行控制确认事件。TS 类型：`FooterButton` `type FooterButton = string \| ButtonProps \| TNode \| null `，[Button API Documents](./button?tab=api)。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts)。[详细类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/drawer/type.ts) | N
 default | String / Slot / Function | - | 抽屉内容，同 body。TS 类型：`string \| TNode`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
-destroyOnClose | Boolean | false | 抽屉关闭时是否销毁节点 | N
+destroyOnClose | Boolean | false | 是否在关闭抽屉后销毁抽屉渲染的 DOM 节点及内部子组件。启用后，再次打开时会重新创建，内部子组件的状态会重置；关闭时默认保留节点及内部子组件状态 | N
 drawerClassName | String | - | 抽屉元素类名。 | N
 footer | Boolean / Slot / Function | true | 底部操作栏，默认会有“确认”和“取消”两个按钮。值为 true 显示默认操作按钮，值为 false 或 null 不显示任何内容，值类型为 TNode 表示自定义底部内容。TS 类型：`boolean \| TNode`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
 header | String / Boolean / Slot / Function | true | 头部内容。值为 true 显示空白头部，值为 false 不显示头部，值类型为 string 则直接显示值，值类型为 TNode 表示自定义头部内容。TS 类型：`string \| boolean \| TNode`。[通用类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts) | N
-lazy | Boolean | false | 是否启用抽屉懒加载，启用时抽屉的内容不渲染 | N
+lazy | Boolean | false | 是否延迟到首次打开时再渲染抽屉。启用且初始为关闭状态时，不创建抽屉的 DOM 节点及内部子组件；首次打开后的关闭行为由 `destroyOnClose` 控制 | N
 mode | String | overlay | 展开方式，有两种：直接展示在内容上方 和 推开内容区域。可选项：overlay/push | N
 placement | String | right | 抽屉方向。可选项：left/right/top/bottom | N
 preventScrollThrough | Boolean | true | 防止滚动穿透 | N
