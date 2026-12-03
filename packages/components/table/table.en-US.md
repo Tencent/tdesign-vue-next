@@ -324,7 +324,7 @@ onEdited | Function | - | trigger on finishing editing。Typescript: `(context: 
 props | Object / Function | - | props of `edit.component`, you can update any cell value of current row with param `updateEditedCellValue`。Typescript: `TableEditableCellProps<T>` `type TableEditableCellProps<T> = TablePlainObject \| ((params: TableEditableCellPropsParams<T>) => TablePlainObject)` `interface TableEditableCellPropsParams<T> extends PrimaryTableCellParams<T> { editedRow: T; updateEditedCellValue: (val: any \| { rowValue?: string \| number; isUpdateCurrentRow?: boolean; [key: string]: any }) => void }` `interface TablePlainObject{ [key: string]: any }`。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/common.ts)。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/table/type.ts) | N
 rules | Array | - | form rules。Typescript: `TableEditableCellRules<T>` `type TableEditableCellRules<T> = FormRule[] \| ((params: PrimaryTableCellParams<T>) => FormRule[])`，[Form API Documents](./form?tab=api)。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/table/type.ts) | N
 showEditIcon | Boolean | true | show edit icon | N
-validateTrigger | String | 'exit' | when to trigger validate。Typescript: `'exit' \| 'change'` | N
+validateTrigger | String | 'exit' | When to validate: on exiting edit mode, value change, or blur.Typescript: `'exit' \| 'change' \| 'blur'` | N
 
 ### TableTreeConfig
 
