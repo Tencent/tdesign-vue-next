@@ -1,0 +1,45 @@
+auto-import-resolver:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/auto-import-resolver/**
+
+pc:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/components/**
+          - packages/tdesign-vue-next/**
+          - internal/builds/vue-next/*
+
+chat:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/pro-components/chat/**
+          - packages/tdesign-vue-next-chat/**
+          - internal/builds/vue-next-chat/*
+
+nuxt:
+  - changed-files:
+      - any-glob-to-any-file: packages/tdesign-vue-next-nuxt/**
+
+site:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/tdesign-vue-next/site/**
+          - packages/tdesign-vue-next-chat/site/**
+
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/components/**/*.md
+          - packages/pro-components/**/*.md
+
+test:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/**/__tests__/**
+          - packages/tdesign-vue-next/test/**
+          - vitest.config.ts
+
+build:
+  - changed-files:
+      - any-glob-to-any-file: internal/builds/**
