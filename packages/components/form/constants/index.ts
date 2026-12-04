@@ -1,4 +1,4 @@
-import { computed, InjectionKey } from 'vue';
+import { computed, InjectionKey, ComputedRef } from 'vue';
 import { FormItemValidateResult } from '../form-item';
 import {
   AllValidateResult,
@@ -123,4 +123,6 @@ export const FormInjectionKey: InjectionKey<{
 
 export const FormItemInjectionKey: InjectionKey<{
   handleBlur: () => Promise<void>;
+  labelId?: ComputedRef<string>;
+  registerLabel?: () => void;
 }> = Symbol('FormItemProvide');
