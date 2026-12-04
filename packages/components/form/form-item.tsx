@@ -26,6 +26,7 @@ import {
   isString,
   isBoolean,
   cloneDeep,
+  uniqueId,
   get as lodashGet,
   set as lodashSet,
 } from 'lodash-es';
@@ -94,6 +95,14 @@ export default defineComponent({
     });
 
     const hasLabel = computed(() => slots.label || props.label);
+    const generatedLabelId = ref<string>();
+    const labelId = computed(() =>
+      hasLabel.value && Number(labelWidth.value) !== 0 ? generatedLabelId.value : undefined,
+    );
+    // Controls register after mounting so generated IDs do not affect SSR hydration.
+    const registerLabel = () => {
+      generatedLabelId.value ||= uniqueId(`${classPrefix.value}-form-label-`);
+    };
     const hasColon = computed(() => !!(form?.colon && hasLabel.value));
     const FROM_LABEL = usePrefixClass('form__label');
     const labelAlign = computed(() => (isNil(props.labelAlign) ? form?.labelAlign : props.labelAlign));
@@ -131,7 +140,9 @@ export default defineComponent({
 
       return (
         <div class={labelClasses.value} style={labelStyle}>
-          <label for={props.for || null}>{renderContent('label')}</label>
+          <label id={labelId.value} for={props.for || null}>
+            {renderContent('label')}
+          </label>
           {hasColon.value && globalConfig.value.colonText}
         </div>
       );
@@ -451,6 +462,8 @@ export default defineComponent({
     };
     provide(FormItemInjectionKey, {
       handleBlur,
+      labelId,
+      registerLabel,
     });
 
     return () => (

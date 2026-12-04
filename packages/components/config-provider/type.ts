@@ -108,6 +108,10 @@ export interface GlobalConfigProvider {
    */
   input?: InputConfig;
   /**
+   * 数字输入框全局配置，decreaseLabel 和 increaseLabel 分别设置步进按钮的可访问名称
+   */
+  inputNumber?: InputNumberConfig;
+  /**
    * 列表组件全局配置
    */
   list?: ListConfig;
@@ -1135,4 +1139,9 @@ export interface UploadTriggerUploadText {
   reupload?: string;
   continueUpload?: string;
   delete?: string;
+}
+
+export interface InputNumberConfig {
+  decreaseLabel?: string;
+  increaseLabel?: string;
 }
