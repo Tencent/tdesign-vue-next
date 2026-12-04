@@ -10,10 +10,10 @@ export default defineComponent({
     const renderTNodeJSX = useTNodeJSX();
 
     return () => (
-      <div class={`${classPrefix.value}-menu-group`}>
+      <li class={`${classPrefix.value}-menu-group`}>
         <div class={`${classPrefix.value}-menu-group__title`}>{renderTNodeJSX('title', { silent: false })}</div>
-        {renderTNodeJSX('default')}
-      </div>
+        <ul class={`${classPrefix.value}-menu-group__content`}>{renderTNodeJSX('default')}</ul>
+      </li>
     );
   },
 });
