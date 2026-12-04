@@ -118,3 +118,31 @@ TABLES.forEach((TTable) => {
     });
   });
 });
+
+// edit 列是 PrimaryTable 的能力，BaseTable 不渲染编辑态容器，故单独成一例
+describe('PrimaryTable editable cell', () => {
+  it('Events.onRowClick: editable cell does not block the row click', async () => {
+    const fn = vi.fn();
+    const EditComponent = {
+      name: 'EditComponent',
+      props: { value: { type: String } },
+      setup: () => () => <input class="edit-input" />,
+    };
+    const columns = [
+      { title: 'Index', colKey: 'index' },
+      {
+        title: 'Instance',
+        colKey: 'instance',
+        edit: { component: EditComponent, keepEditMode: true, showEditIcon: false },
+      },
+    ];
+    const wrapper = mount({
+      render() {
+        return <PrimaryTable rowKey="index" bordered data={data} onRowClick={fn} columns={columns}></PrimaryTable>;
+      },
+    });
+    wrapper.find('tbody').find('.t-table__cell-wrap').trigger('click');
+    await wrapper.vm.$nextTick();
+    expect(fn).toHaveBeenCalled();
+  });
+});

@@ -464,13 +464,20 @@ export default defineComponent({
         return null;
       }
       const errorMessage = errorList.value?.[0]?.message;
+      const tmpEditOnListeners = { ...editOnListeners.value };
+      delete tmpEditOnListeners.onChange;
+      // remove conflict events
+      if (col.value.edit?.abortEditOnEvent?.length) {
+        col.value.edit.abortEditOnEvent.forEach((onEventName) => {
+          if (tmpEditOnListeners[onEventName]) {
+            delete tmpEditOnListeners[onEventName];
+          }
+        });
+      }
+      // 编辑态容器不再拦截冒泡：编辑器已经打开，点击应继续向上传递，
+      // 否则 activeRowType 所在行无法被选中
       return (
-        <div
-          class={props.tableBaseClass.cellEditWrap}
-          onClick={(e: MouseEvent) => {
-            e.stopPropagation();
-          }}
-        >
+        <div class={props.tableBaseClass.cellEditWrap}>
           <Component
             status={errorMessage ? errorList.value?.[0]?.type || 'error' : undefined}
             tips={errorMessage}
