@@ -169,4 +169,36 @@ describe.each([
       expect(targetOffset).toBe(47);
     });
   });
+
+  describe('scenarios', () => {
+    describe('dragging with an affixed header', () => {
+      it('keeps the header in sync until the mouse is released outside the table', async () => {
+        vi.useFakeTimers();
+        const getRect = HTMLElement.prototype.getBoundingClientRect;
+        vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+          return { ...getRect.call(this), width: 600, height: 200 };
+        });
+        const { wrapper, container, instance } = await renderTable({ headerAffixedTop: true });
+        instance.refreshTable();
+        await vi.advanceTimersByTimeAsync(30);
+        const header = wrapper.get('.t-table__affixed-header-elm').element as HTMLElement;
+
+        container.dispatchEvent(new MouseEvent('mouseenter'));
+        container.scrollLeft = 50;
+        container.dispatchEvent(new Event('scroll'));
+        expect(header.scrollLeft).toBe(50);
+
+        window.dispatchEvent(new MouseEvent('mousedown'));
+        container.dispatchEvent(new MouseEvent('mouseleave'));
+        container.scrollLeft = 200;
+        container.dispatchEvent(new Event('scroll'));
+        expect(header.scrollLeft).toBe(200);
+
+        window.dispatchEvent(new MouseEvent('mouseup'));
+        container.scrollLeft = 300;
+        container.dispatchEvent(new Event('scroll'));
+        expect(header.scrollLeft).toBe(200);
+      });
+    });
+  });
 });
