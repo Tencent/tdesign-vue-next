@@ -22,6 +22,7 @@ export default defineComponent({
   name: 'TInput',
   props: {
     ...props,
+    ariaLabel: String,
     /**
      * 非公开 API，随时可能变动，请勿使用。控制透传readonly同时是否展示input 默认保留 因为正常Input需要撑开宽度
      */
@@ -75,6 +76,7 @@ export default defineComponent({
     const tPlaceholder = computed(() => props.placeholder ?? globalConfig.value.placeholder);
     const inputAttrs = computed(() => {
       const value = {
+        'aria-label': props.ariaLabel,
         autofocus: props.autofocus,
         disabled: isDisabled.value,
         readonly: readonly.value,

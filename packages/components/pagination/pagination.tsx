@@ -262,6 +262,7 @@ export default defineComponent({
               size={size}
               disabled={disabled}
               theme="normal"
+              inputProps={{ ariaLabel: t(globalConfig.value.jumpTo) }}
               placeholder=""
             />
           </TInputAdornment>

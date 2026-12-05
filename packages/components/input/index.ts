@@ -6,7 +6,7 @@ import { InputValue, TdInputProps } from './type';
 import './style';
 
 export * from './type';
-export type InputProps<T = InputValue> = TdInputProps<T>;
+export type InputProps<T = InputValue> = TdInputProps<T> & { ariaLabel?: string };
 export type InputBlurEventParams = Parameters<InputProps['onBlur']>;
 export type InputFocusEventParams = Parameters<InputProps['onFocus']>;
 export type StrInputProps = TdInputProps<string>;
