@@ -61,6 +61,13 @@ function mountSelectTableByProps(props: Record<string, unknown>) {
   return { wrapper, selectedRowKeys };
 }
 
+it('names the row selection inputs independently of the visible layout', () => {
+  const { wrapper } = mountSelectTableByProps({ data: createTableData(2) });
+  const inputs = wrapper.findAll('.t-table__cell-check input[type="checkbox"]');
+  expect(inputs.map((input) => input.attributes('aria-label'))).toEqual(['全选', '选择第 1 行', '选择第 2 行']);
+  wrapper.unmount();
+});
+
 async function setHeaderSelectAll(wrapper: ReturnType<typeof mount>, checked: boolean) {
   const headerCheckboxInput = wrapper.find('.t-table__cell-check input[type="checkbox"]');
   await headerCheckboxInput.setValue(checked);

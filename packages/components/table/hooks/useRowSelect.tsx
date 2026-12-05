@@ -4,7 +4,7 @@
 import { computed, toRefs, h, ref, watch } from 'vue';
 import { get, isFunction, intersection } from 'lodash-es';
 
-import { useDefaultValue } from '@tdesign/shared-hooks';
+import { useConfig, useDefaultValue } from '@tdesign/shared-hooks';
 import {
   ActiveRowActionContext,
   PrimaryTableCellParams,
@@ -34,6 +34,8 @@ export default function useRowSelect(
     disableDataPage,
     onSelectChange,
   } = toRefs(props);
+
+  const { t, globalConfig } = useConfig('table', props.locale);
 
   const currentPaginateData = ref<TableRowData[]>(
     getLocalPaginationPageData(data.value, pagination.value, disableDataPage.value),
@@ -106,6 +108,7 @@ export default function useRowSelect(
         canSelectedRows.value.length !== 0 && intersectionKeys.value.length === canSelectedRows.value.length;
       return (
         <Checkbox
+          ariaLabel={t(globalConfig.value.selectAllText)}
           checked={isChecked}
           indeterminate={isIndeterminate}
           disabled={!canSelectedRows.value.length}
@@ -149,7 +152,8 @@ export default function useRowSelect(
       const isIndeterminate = props.indeterminateSelectedRowKeys?.length
         ? props.indeterminateSelectedRowKeys.includes(get(row, props.rowKey))
         : false;
-      return <Checkbox indeterminate={isIndeterminate} {...selectBoxProps} />;
+      const ariaLabel = t(globalConfig.value.selectRowText, { row: p.rowIndex + 1 });
+      return <Checkbox ariaLabel={ariaLabel} indeterminate={isIndeterminate} {...selectBoxProps} />;
     }
     return null;
   }

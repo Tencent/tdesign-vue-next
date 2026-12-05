@@ -1,7 +1,7 @@
 import { InjectionKey, ComputedRef } from 'vue';
 import { mergeWith as _mergeWith, merge, isArray } from 'lodash-es';
 import defaultConfig from '@tdesign/common-js/global-config/default-config';
-import defaultZhLocale from '@tdesign/common-js/global-config/locale/zh_CN';
+import defaultZhLocale from '../../locale/zh_CN';
 import { GlobalConfigProvider } from '../type';
 
 export enum EAnimationType {

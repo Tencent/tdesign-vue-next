@@ -6,7 +6,7 @@ import { TdCheckboxProps, TdCheckboxGroupProps } from './type';
 import './style';
 
 export * from './type';
-export type CheckboxProps = TdCheckboxProps;
+export type CheckboxProps = TdCheckboxProps & { ariaLabel?: string };
 export type CheckboxGroupProps = TdCheckboxGroupProps;
 
 export const Checkbox = withInstall(_Checkbox);

@@ -21,6 +21,7 @@ export default defineComponent({
   name: 'TCheckbox',
   props: {
     ...props,
+    ariaLabel: String,
     needRipple: Boolean,
     stopLabelTrigger: Boolean,
     index: Number,
@@ -165,6 +166,7 @@ export default defineComponent({
             : [
                 <input
                   type="checkbox"
+                  aria-label={props.ariaLabel}
                   tabindex="-1"
                   class={`${COMPONENT_NAME.value}__former`}
                   disabled={isDisabled.value}
