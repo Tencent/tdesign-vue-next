@@ -99355,6 +99355,7 @@ exports[`csr snapshot test > csr test ./packages/components/pagination/_example/
             <!---->
             <!---->
             <input
+              aria-label="跳至"
               autocomplete="off"
               class="t-input__inner"
               placeholder=""
@@ -100489,6 +100490,7 @@ exports[`csr snapshot test > csr test ./packages/components/pagination/_example/
             <!---->
             <!---->
             <input
+              aria-label="跳至"
               autocomplete="off"
               class="t-input__inner"
               placeholder=""
@@ -100643,6 +100645,7 @@ exports[`csr snapshot test > csr test ./packages/components/pagination/_example/
             <!---->
             <!---->
             <input
+              aria-label="跳至"
               autocomplete="off"
               class="t-input__inner"
               placeholder=""
@@ -154832,6 +154835,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
                   >
                     
                     <input
+                      aria-label="全选"
                       class="t-checkbox__former"
                       tabindex="-1"
                       type="checkbox"
@@ -154917,6 +154921,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
                 >
                   
                   <input
+                    aria-label="选择第 1 行"
                     class="t-checkbox__former"
                     tabindex="-1"
                     type="checkbox"
@@ -154994,6 +154999,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
                 >
                   
                   <input
+                    aria-label="选择第 2 行"
                     class="t-checkbox__former"
                     tabindex="-1"
                     type="checkbox"
@@ -155071,6 +155077,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
                 >
                   
                   <input
+                    aria-label="选择第 3 行"
                     class="t-checkbox__former"
                     tabindex="-1"
                     type="checkbox"
@@ -155148,6 +155155,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
                 >
                   
                   <input
+                    aria-label="选择第 4 行"
                     class="t-checkbox__former"
                     tabindex="-1"
                     type="checkbox"
@@ -155225,6 +155233,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
                 >
                   
                   <input
+                    aria-label="选择第 5 行"
                     class="t-checkbox__former"
                     tabindex="-1"
                     type="checkbox"
@@ -155435,6 +155444,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
                       <!---->
                       <!---->
                       <input
+                        aria-label="跳至"
                         autocomplete="off"
                         class="t-input__inner"
                         placeholder=""
@@ -155541,6 +155551,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/pagin
               >
                 
                 <input
+                  aria-label="全选"
                   class="t-checkbox__former"
                   disabled=""
                   tabindex="-1"
@@ -155917,6 +155928,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/selec
                 >
                   
                   <input
+                    aria-label="全选"
                     class="t-checkbox__former"
                     tabindex="-1"
                     type="checkbox"
@@ -156012,6 +156024,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/selec
               >
                 
                 <input
+                  aria-label="选择第 1 行"
                   class="t-checkbox__former"
                   tabindex="-1"
                   type="checkbox"
@@ -156096,6 +156109,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/selec
               >
                 
                 <input
+                  aria-label="选择第 2 行"
                   class="t-checkbox__former"
                   disabled=""
                   tabindex="-1"
@@ -156181,6 +156195,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/selec
               >
                 
                 <input
+                  aria-label="选择第 3 行"
                   class="t-checkbox__former"
                   tabindex="-1"
                   type="checkbox"
@@ -156265,6 +156280,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/selec
               >
                 
                 <input
+                  aria-label="选择第 4 行"
                   class="t-checkbox__former"
                   disabled=""
                   tabindex="-1"
@@ -156350,6 +156366,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/selec
               >
                 
                 <input
+                  aria-label="选择第 5 行"
                   class="t-checkbox__former"
                   tabindex="-1"
                   type="checkbox"
@@ -160476,6 +160493,7 @@ exports[`csr snapshot test > csr test ./packages/components/table/_example/tree-
                   >
                     
                     <input
+                      aria-label="全选"
                       class="t-checkbox__former"
                       tabindex="-1"
                       type="checkbox"

@@ -4,7 +4,7 @@
 import { computed, toRefs, h, ref, watch } from 'vue';
 import { get, isFunction, intersection } from 'lodash-es';
 
-import { useDefaultValue } from '@tdesign/shared-hooks';
+import { useConfig, useDefaultValue } from '@tdesign/shared-hooks';
 import {
   ActiveRowActionContext,
   PrimaryTableCellParams,
@@ -24,6 +24,7 @@ export default function useRowSelect(
   props: TdPrimaryTableProps,
   tableSelectedClasses: TableClassName['tableSelectedClasses'],
 ) {
+  const { t, globalConfig } = useConfig('table', props.locale);
   const {
     selectedRowKeys,
     columns,
@@ -106,6 +107,7 @@ export default function useRowSelect(
         canSelectedRows.value.length !== 0 && intersectionKeys.value.length === canSelectedRows.value.length;
       return (
         <Checkbox
+          aria-label={t(globalConfig.value.selectAllText)}
           checked={isChecked}
           indeterminate={isIndeterminate}
           disabled={!canSelectedRows.value.length}
@@ -126,10 +128,16 @@ export default function useRowSelect(
   }
 
   function renderSelectCell(p: PrimaryTableCellParams<TableRowData>) {
-    const { col: column, row = {} } = p;
+    const { col: column, row = {}, rowIndex } = p;
     const checked = tSelectedRowKeys.value.includes(get(row, props.rowKey || 'id'));
     const { disabled, checkProps } = getRowSelectDisabledData(p);
     const selectBoxProps: object = {
+      'aria-label':
+        column.type === 'multiple' &&
+        !checkProps?.label &&
+        !(checkProps && 'aria-labelledby' in checkProps && checkProps['aria-labelledby'])
+          ? t(globalConfig.value.selectRowText, { rowIndex: rowIndex + 1 })
+          : undefined,
       checked,
       disabled,
       ...checkProps,
