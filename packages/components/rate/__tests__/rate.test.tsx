@@ -4,7 +4,6 @@ import type { VueWrapper } from '@vue/test-utils';
 import { expect, vi } from 'vitest';
 import { Rate } from '@tdesign/components';
 import { StarFilledIcon } from 'tdesign-icons-vue-next';
-import { sleep } from '@tdesign/internal-utils';
 
 describe('Rate', () => {
   describe('props', () => {
@@ -25,33 +24,35 @@ describe('Rate', () => {
       await wrapper.setProps({ allowHalf: true });
       expect(wrapper.vm.$props.allowHalf).toBe(true);
 
-      // 测试半选功能
-      const wrapper2 = mount(Rate, {
-        props: {
-          allowHalf: true,
-          value: 0.5,
-        },
-      });
-      // spy
-      vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockReturnValue({
-        width: 100,
-        height: 100,
-        x: 100,
-        y: 100,
-        top: 100,
-        right: 100,
-        bottom: 100,
-        left: 100,
-        toJSON: () => ({}),
-      });
-      const items = wrapper2.findAll('.t-rate__item');
-      items[0].trigger('mousemove', { clientX: 100 });
-      expect(items[0].classes()).toContain('t-rate__item--half');
+      const onChange = vi.fn();
+      const halfRate = mount(Rate, { props: { allowHalf: true, onChange } });
+      const items = halfRate.findAll('.t-rate__item');
 
-      await sleep(100);
-      items[1].trigger('mousemove', { clientX: 300 });
-      expect(items[1].classes()).toContain('t-rate__item');
-      expect(items[1].classes().length).toBe(1);
+      try {
+        const rect = (left: number, width: number): DOMRect => ({
+          x: left,
+          y: 0,
+          left,
+          right: left + width,
+          top: 0,
+          bottom: 20,
+          width,
+          height: 20,
+          toJSON: () => ({}),
+        });
+        vi.spyOn(items[0].element, 'getBoundingClientRect').mockReturnValue(rect(0, 16));
+        vi.spyOn(items[1].element, 'getBoundingClientRect').mockReturnValue(rect(80, 32));
+
+        await items[1].trigger('mousemove', { clientX: 82 });
+        expect(items[1].classes()).toContain('t-rate__item--half');
+        await items[1].trigger('click', { clientX: 82 });
+        expect(onChange).toHaveBeenLastCalledWith(1.5);
+
+        await items[1].trigger('click', { clientX: 100 });
+        expect(onChange).toHaveBeenLastCalledWith(2);
+      } finally {
+        halfRate.unmount();
+      }
     });
 
     it(':clearable[boolean]', async () => {
