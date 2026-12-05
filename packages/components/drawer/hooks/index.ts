@@ -1,4 +1,4 @@
-import { computed, getCurrentScope, onScopeDispose, ref } from 'vue';
+import { computed, getCurrentScope, onScopeDispose, ref, watch } from 'vue';
 import { Styles } from '../../common';
 import { getSizeDraggable, calcMoveSize } from '@tdesign/common-js/drawer/utils';
 import type { TdDrawerProps } from '../type';
@@ -109,6 +109,13 @@ export const useDrag = (props: TdDrawerProps) => {
       cursor: isHorizontal ? 'col-resize' : 'row-resize',
     } as Styles;
   });
+
+  watch(
+    () => props.visible,
+    (visible) => {
+      if (!visible && isSizeDragging.value) handleMouseup();
+    },
+  );
 
   const draggingStyles = computed<Styles>(() => (isSizeDragging.value ? { userSelect: 'none' } : {}));
 
