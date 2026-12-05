@@ -2,6 +2,7 @@
 import { defineComponent, ref, nextTick } from 'vue';
 import { mount } from '@vue/test-utils';
 import { PrimaryTable } from '@tdesign/components/table';
+import { ConfigProvider } from '@tdesign/components/config-provider';
 import { getLocalPaginationPageData } from '../utils';
 
 function createTableData(total: number) {
@@ -221,5 +222,68 @@ describe('reserveSelectedRowOnPaginate', () => {
 
     await setHeaderSelectAll(wrapper, true);
     expect(selectedRowKeys.value).toEqual([1, 2, 3, 4, 5]);
+  });
+});
+
+describe('PrimaryTable', () => {
+  describe('scenarios', () => {
+    describe('accessible row selection', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('supports localized row names and the table locale override', async () => {
+        const config = ref({ table: { selectAllText: 'Select All', selectRowText: 'Select row {rowIndex}' } });
+        const wrapper = mount(() => (
+          <ConfigProvider globalConfig={config.value}>
+            <PrimaryTable
+              rowKey="id"
+              data={createTableData(3)}
+              columns={SELECT_COLUMNS}
+              locale={{ selectRowText: '记录 {rowIndex}' }}
+            />
+          </ConfigProvider>
+        ));
+        expect(wrapper.get('thead input').attributes('aria-label')).toBe('Select All');
+        expect(wrapper.get('tbody input').attributes('aria-label')).toBe('记录 1');
+        config.value = { table: { selectAllText: '全选', selectRowText: '选择第 {rowIndex} 行' } };
+        await nextTick();
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('retains aria-labelledby instead of adding a default name', () => {
+        const columns = [...SELECT_COLUMNS];
+        columns[0] = { ...columns[0], checkProps: { 'aria-labelledby': 'row-name' } };
+        const wrapper = mount(<PrimaryTable rowKey="id" data={createTableData(1)} columns={columns} />);
+        expect(wrapper.get('tbody input').attributes('aria-labelledby')).toBe('row-name');
+        expect(wrapper.get('tbody input').attributes('aria-label')).toBeUndefined();
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('names the select-all checkbox and each row selection checkbox', () => {
+        const wrapper = mount(<PrimaryTable rowKey="id" data={createTableData(3)} columns={SELECT_COLUMNS} />);
+        expect(wrapper.get('thead input[type="checkbox"]').attributes('aria-label')).toBe('全选');
+        expect(wrapper.findAll('tbody input[type="checkbox"]').map((input) => input.attributes('aria-label'))).toEqual([
+          '选择第 1 行',
+          '选择第 2 行',
+          '选择第 3 行',
+        ]);
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('keeps custom checkbox labels and explicit accessible names', () => {
+        const columns = [...SELECT_COLUMNS];
+        columns[0] = {
+          ...columns[0],
+          checkProps: ({ rowIndex }) => (rowIndex === 0 ? { label: 'Alice' } : { 'aria-label': 'Select Bob' }),
+        };
+        const wrapper = mount(<PrimaryTable rowKey="id" data={createTableData(2)} columns={columns} />);
+        const inputs = wrapper.findAll('tbody input');
+        expect(inputs[0].attributes('aria-label')).toBeUndefined();
+        expect(inputs[0].element.closest('label').textContent).toBe('Alice');
+        expect(inputs[1].attributes('aria-label')).toBe('Select Bob');
+        wrapper.unmount();
+      });
+    });
   });
 });

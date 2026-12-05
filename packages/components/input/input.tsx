@@ -1,4 +1,5 @@
 import { defineComponent, computed, ComputedRef } from 'vue';
+import { omit } from 'lodash-es';
 import {
   BrowseIcon as TdBrowseIcon,
   BrowseOffIcon as TdBrowseOffIcon,
@@ -20,6 +21,7 @@ import { getValidAttrs } from '@tdesign/common-js/utils/helper';
 
 export default defineComponent({
   name: 'TInput',
+  inheritAttrs: false,
   props: {
     ...props,
     /**
@@ -37,7 +39,7 @@ export default defineComponent({
       default: false,
     },
   },
-  setup(props, { expose }) {
+  setup(props, { attrs, expose }) {
     const { globalConfig } = useConfig('input');
     const { BrowseIcon, BrowseOffIcon, CloseCircleFilledIcon } = useGlobalIcon({
       BrowseIcon: TdBrowseIcon,
@@ -196,7 +198,11 @@ export default defineComponent({
       ];
 
       return (
-        <div class={wrapClasses.value} v-show={props.type !== 'hidden'}>
+        <div
+          class={wrapClasses.value}
+          v-show={props.type !== 'hidden'}
+          {...omit(attrs, ['aria-label', 'aria-labelledby'])}
+        >
           <div
             class={classes}
             onClick={inputHandle.onRootClick}
@@ -212,6 +218,8 @@ export default defineComponent({
             {labelContent}
             {/* input element must exist, or other select components can not focus by keyboard operation */}
             <input
+              aria-label={attrs['aria-label'] as string}
+              aria-labelledby={attrs['aria-labelledby'] as string}
               class={[`${COMPONENT_NAME.value}__inner`, { [`${COMPONENT_NAME.value}--soft-hidden`]: !props.showInput }]}
               {...inputAttrs.value}
               {...inputEvents}

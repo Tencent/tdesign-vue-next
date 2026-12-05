@@ -1,5 +1,5 @@
 import { defineComponent, ref, toRefs, inject, watch, computed, ComputedRef } from 'vue';
-import { isString } from 'lodash-es';
+import { isString, omit } from 'lodash-es';
 import { Check1Icon as TdCheck1Icon, Remove1Icon as TdRemove1Icon } from 'tdesign-icons-vue-next';
 import props from './props';
 import {
@@ -19,6 +19,7 @@ import useKeyboardEvent from './hooks/useKeyboardEvent';
 
 export default defineComponent({
   name: 'TCheckbox',
+  inheritAttrs: false,
   props: {
     ...props,
     needRipple: Boolean,
@@ -27,7 +28,7 @@ export default defineComponent({
     // 传递给 Checkbox 组件额外的数据
     data: Object,
   },
-  setup(props) {
+  setup(props, { attrs }) {
     const { Check1Icon, Remove1Icon } = useGlobalIcon({
       Check1Icon: TdCheck1Icon,
       Remove1Icon: TdRemove1Icon,
@@ -159,11 +160,14 @@ export default defineComponent({
           onBlur={onCheckboxBlur}
           onClick={handleLabelClick}
           title={titleAttr}
+          {...omit(attrs, ['aria-label', 'aria-labelledby'])}
         >
           {!showCheckbox.value
             ? null
             : [
                 <input
+                  aria-label={attrs['aria-label'] as string}
+                  aria-labelledby={attrs['aria-labelledby'] as string}
                   type="checkbox"
                   tabindex="-1"
                   class={`${COMPONENT_NAME.value}__former`}

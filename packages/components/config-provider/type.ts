@@ -890,6 +890,11 @@ export interface TableConfig {
    */
   selectAllText?: string;
   /**
+   * 语言配置，表格行选择控件的可访问名称，示例：选择第 {rowIndex} 行。rowIndex 从 1 开始
+   * @default ''
+   */
+  selectRowText?: string;
+  /**
    * 全局表格尺寸配置
    * @default medium
    */

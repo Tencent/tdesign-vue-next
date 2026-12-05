@@ -1,4 +1,4 @@
-import { defineComponent, computed, ref, watch, toRefs, nextTick } from 'vue';
+import { defineComponent, computed, ref, watch, toRefs, nextTick, reactive } from 'vue';
 import { isNaN, isObject } from 'lodash-es';
 import {
   PageFirstIcon as TdPageFirstIcon,
@@ -19,6 +19,7 @@ import {
 } from '@tdesign/shared-hooks';
 
 import TInputNumber from '../input-number';
+import type { InputProps } from '../input';
 import { Select, type TdSelectProps } from '../select';
 import TInputAdornment from '../input-adornment';
 import props from './props';
@@ -53,6 +54,9 @@ export default defineComponent({
     );
 
     const { t, globalConfig } = useConfig('pagination');
+    const jumperInputProps: InputProps & { 'aria-label': string } = reactive({
+      'aria-label': computed(() => t(globalConfig.value.jumpTo)),
+    });
     const COMPONENT_NAME = usePrefixClass('pagination');
     const {
       PageFirstIcon,
@@ -263,6 +267,7 @@ export default defineComponent({
               disabled={disabled}
               theme="normal"
               placeholder=""
+              inputProps={jumperInputProps}
             />
           </TInputAdornment>
         </div>
