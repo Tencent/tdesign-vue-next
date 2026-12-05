@@ -48,6 +48,47 @@ describe.each([
     vi.restoreAllMocks();
   });
 
+  describe('scenarios', () => {
+    describe('footer positioning', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7122
+      it.each(['height', 'maxHeight'] as const)(
+        'does not fix the footer when %s overflows and footerAffixedBottom is false',
+        async (heightProp) => {
+          vi.spyOn(HTMLElement.prototype, 'scrollHeight', 'get').mockReturnValue(1000);
+          vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(200);
+          const { wrapper } = await renderTable({
+            [heightProp]: 200,
+            footData: [{ id: 'Total' }],
+            footerAffixedBottom: false,
+          });
+          await new Promise((resolve) => setTimeout(resolve, 20));
+          expect(wrapper.get('.t-table__content thead').classes()).toContain('t-table__header--fixed');
+          expect(wrapper.get('.t-table__content tfoot').classes()).not.toContain('t-table__footer--fixed');
+          await wrapper.setProps({ footerAffixedBottom: true });
+          await nextTick();
+          expect(wrapper.get('.t-table__content tfoot').classes()).toContain('t-table__footer--fixed');
+          await wrapper.setProps({ footerAffixedBottom: { offsetBottom: 20 } });
+          expect(wrapper.get('.t-table__content tfoot').classes()).toContain('t-table__footer--fixed');
+          await wrapper.setProps({ footerAffixedBottom: false });
+          expect(wrapper.get('.t-table__content tfoot').classes()).not.toContain('t-table__footer--fixed');
+        },
+      );
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7122
+      it('keeps the unfixed virtual footer visible in the scroll content', async () => {
+        const { wrapper } = await renderTable({
+          height: 200,
+          scroll: { type: 'virtual', rowHeight: 48, isFixedRowHeight: true },
+          footData: [{ id: 'Total' }],
+          footerAffixedBottom: false,
+        });
+        expect(wrapper.get('.t-table__content tfoot').attributes('style')).not.toContain('visibility: hidden');
+        expect(wrapper.get('.t-table__content tfoot').classes()).not.toContain('t-table__footer--fixed');
+        expect(wrapper.find('.t-table__affixed-footer-wrap').exists()).toBe(false);
+      });
+    });
+  });
+
   describe('instanceFunctions', () => {
     it.each([{ key: 0 }, { index: 0 }])(
       'scrollToElement(%j) reaches the first row in a normal table',
