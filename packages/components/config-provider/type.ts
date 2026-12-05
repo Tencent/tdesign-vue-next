@@ -889,6 +889,8 @@ export interface TableConfig {
    * @default ''
    */
   selectAllText?: string;
+  /** 文本中的 {row} 会替换成从 1 开始的行号。 */
+  selectRowText?: string;
   /**
    * 全局表格尺寸配置
    * @default medium
