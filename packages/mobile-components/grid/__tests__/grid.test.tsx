@@ -120,13 +120,13 @@ describe('Grid', () => {
         ));
         wrappers.push(wrapper);
         await resize(780);
-        expect(wrapper.get('.t-grid').element.style.gridTemplateColumns).toBe('repeat(7, 100px)');
+        expect(wrapper.get<HTMLElement>('.t-grid').element.style.gridTemplateColumns).toBe('repeat(7, 100px)');
         explicit.value = true;
         await nextTick();
-        expect(wrapper.get('.t-grid').element.style.gridTemplateColumns).toBe('repeat(4, 100px)');
+        expect(wrapper.get<HTMLElement>('.t-grid').element.style.gridTemplateColumns).toBe('repeat(4, 100px)');
         explicit.value = false;
         await nextTick();
-        expect(wrapper.get('.t-grid').element.style.gridTemplateColumns).toBe('repeat(7, 100px)');
+        expect(wrapper.get<HTMLElement>('.t-grid').element.style.gridTemplateColumns).toBe('repeat(7, 100px)');
       });
 
       // Issue: https://github.com/Tencent/tdesign-mobile-vue/issues/2328
