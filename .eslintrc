@@ -97,7 +97,7 @@
       }
     },
     {
-      "files": ["**/_example/*", "**/_example-js/*", "**/_example-ts/*", "script/**/*", "script/*", "*.js", "site/**/*", "site/*"],
+      "files": ["**/_example/*", "**/_example-js/*", "**/_example-ts/*", "**/demos/*", "**/demos/**", "script/**/*", "script/*", "*.js", "site/**/*", "site/*"],
       "rules": {
         "no-var-requires": 0,
         "no-console": 0,
@@ -116,6 +116,13 @@
       "rules": {
         "import/no-dynamic-require": "off",
         "global-require": "off"
+      }
+    },
+    {
+      "files": ["packages/mobile-components/**/*", "packages/tdesign-mobile-vue/**/*"],
+      "rules": {
+        "no-underscore-dangle": 0,
+        "@typescript-eslint/no-unused-vars": 0
       }
     },
     {

@@ -1,0 +1,1603 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Stepper > Stepper baseVue demo works fine 1`] = `
+<div
+  class="stepper-example"
+>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="3"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+      inputmode="decimal"
+      style=""
+      type="text"
+      value="3.5"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Stepper > Stepper minMaxVue demo works fine 1`] = `
+<div
+  class="stepper-example"
+>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="0"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="0"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="999"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Stepper > Stepper mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Stepper 步进器
+  </h1>
+  <p
+    class="summary"
+  >
+    用于数量的增减。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        基础步进器
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="stepper-example"
+      >
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="3"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+            inputmode="decimal"
+            style=""
+            type="text"
+            value="3.5"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件状态
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        最大最小状态
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="stepper-example"
+      >
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="0"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="0"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="999"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        禁用状态
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="stepper-example"
+      >
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium t-stepper--filled-disabled"
+            disabled=""
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="0"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        03 组件样式
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        步进器样式
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="stepper-example"
+      >
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="3"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--outline t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--outline t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="3"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--outline t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--normal t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--normal t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="3"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--normal t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        步进器尺寸
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="stepper-example"
+      >
+        <div
+          class="t-stepper t-stepper--large"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--large"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--large"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="3"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--large"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-stepper t-stepper--medium"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="3"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-stepper t-stepper--small"
+        >
+          <div
+            class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--small"
+          >
+            <svg
+              class="t-icon t-icon-remove t-stepper__minus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="remove"
+              >
+                <path
+                  d="M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+          <input
+            class="t-stepper__input t-stepper__input--filled t-stepper__input--small"
+            inputmode="numeric"
+            style=""
+            type="tel"
+            value="3"
+          />
+          <div
+            class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--small"
+          >
+            <svg
+              class="t-icon t-icon-add t-stepper__plus-icon"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="add"
+              >
+                <path
+                  d="M12 5L12 19M19 12L5 12"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Stepper > Stepper sizeVue demo works fine 1`] = `
+<div
+  class="stepper-example"
+>
+  <div
+    class="t-stepper t-stepper--large"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--large"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--large"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="3"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--large"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="3"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div
+    class="t-stepper t-stepper--small"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--small"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--small"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="3"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--small"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Stepper > Stepper statusVue demo works fine 1`] = `
+<div
+  class="stepper-example"
+>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium t-stepper--filled-disabled"
+      disabled=""
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="0"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium t-stepper--filled-disabled"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Stepper > Stepper themeVue demo works fine 1`] = `
+<div
+  class="stepper-example"
+>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--filled t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="3"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--filled t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--outline t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--outline t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="3"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--outline t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div
+    class="t-stepper t-stepper--medium"
+  >
+    <div
+      class="t-stepper__minus t-stepper__minus--normal t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-remove t-stepper__minus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="remove"
+        >
+          <path
+            d="M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+    <input
+      class="t-stepper__input t-stepper__input--normal t-stepper__input--medium"
+      inputmode="numeric"
+      style=""
+      type="tel"
+      value="3"
+    />
+    <div
+      class="t-stepper__plus t-stepper__plus--normal t-stepper__icon--medium"
+    >
+      <svg
+        class="t-icon t-icon-add t-stepper__plus-icon"
+        fill="none"
+        height="1em"
+        style="fill: none;"
+        viewBox="0 0 24 24"
+        width="1em"
+      >
+        <g
+          id="add"
+        >
+          <path
+            d="M12 5L12 19M19 12L5 12"
+            id="stroke1"
+            stroke="currentColor"
+            stroke-linecap="square"
+            stroke-width="2"
+          />
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+`;

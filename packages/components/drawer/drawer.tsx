@@ -118,9 +118,6 @@ export default defineComponent({
         styleEl.value?.parentNode?.removeChild?.(styleEl.value);
         styleEl.value = null;
       }, 150);
-      nextTick(() => {
-        drawerEle.value?.focus?.();
-      });
     };
 
     const TRANSITION_CSS_MARGIN = 'transition: margin 300ms cubic-bezier(0.7, 0.3, 0.1, 1) 0s;';
@@ -226,6 +223,7 @@ export default defineComponent({
       setTimeout(() => (isVisible.value = value));
     };
 
+    // 防滚动穿透：注入 html body { overflow-y: hidden } 锁滚动样式
     const addStyleElToHead = () => {
       if (
         !props.showInAttachedElement &&
@@ -242,16 +240,25 @@ export default defineComponent({
       }
     };
 
+    watch(isVisible, (value) => {
+      if (value) {
+        addStyleElToHead();
+      } else {
+        clearStyleEl();
+      }
+    });
+
     watch(
       () => props.visible,
       (value) => {
         if (isServer) return;
         if (value) {
-          addStyleElToHead();
           props.onBeforeOpen?.();
         } else {
-          clearStyleEl();
           props.onBeforeClose?.();
+          nextTick(() => {
+            drawerEle.value?.focus?.();
+          });
         }
 
         updateVisibleState(value);

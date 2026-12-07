@@ -1,0 +1,778 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Popup > Popup baseVue demo works fine 1`] = `
+<div
+  class="popup-demo"
+  data-v-ba44b3fb=""
+>
+  
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    data-v-ba44b3fb=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      顶部弹出
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    data-v-ba44b3fb=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      左侧弹出
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    data-v-ba44b3fb=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      中间弹出
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    data-v-ba44b3fb=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      底部弹出
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    data-v-ba44b3fb=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      右侧弹出
+      
+    </span>
+    <!---->
+  </button>
+  
+  <!--teleport start-->
+  
+  <div
+    class="t-overlay t-popup-zIndex"
+    style="transition-duration: 300ms; display: none;"
+  >
+    <!---->
+  </div>
+  <div
+    class="t-popup t-popup--top"
+    style="padding: 100px; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+  >
+    <!---->
+    <!---->
+  </div>
+  
+  <!--teleport end-->
+</div>
+`;
+
+exports[`Popup > Popup customCloseVue demo works fine 1`] = `
+<div
+  class="popup-demo"
+>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      居中弹出层-带自定义关闭按钮
+      
+    </span>
+    <!---->
+  </button>
+  <!--teleport start-->
+  
+  <div
+    class="t-overlay t-popup-zIndex"
+    style="transition-duration: 300ms; display: none;"
+  >
+    <!---->
+  </div>
+  <div
+    class="t-popup t-popup--center"
+    style="width: 240px; height: 240px; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+  >
+    <!---->
+    
+    <svg
+      class="t-icon t-icon-close-circle close-btn"
+      color="#fff"
+    >
+      <use
+        href="#t-icon-close-circle"
+      />
+    </svg>
+    
+  </div>
+  
+  <!--teleport end-->
+</div>
+`;
+
+exports[`Popup > Popup mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Popup 弹窗层
+  </h1>
+  <p
+    class="summary"
+  >
+    由其他控件触发，屏幕滑出或弹出一块自定义内容区域。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        基础弹出层
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="popup-demo"
+        data-v-ba44b3fb=""
+      >
+        
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-ba44b3fb=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            顶部弹出
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-ba44b3fb=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            左侧弹出
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-ba44b3fb=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            中间弹出
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-ba44b3fb=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            底部弹出
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-ba44b3fb=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            右侧弹出
+            
+          </span>
+          <!---->
+        </button>
+        
+        <!--teleport start-->
+        
+        <div
+          class="t-overlay t-popup-zIndex"
+          style="transition-duration: 300ms; display: none;"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-popup t-popup--top"
+          style="padding: 100px; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+        >
+          <!---->
+          <!---->
+        </div>
+        
+        <!--teleport end-->
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件示例
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        应用示例
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="popup-demo"
+        data-v-8e56e6fa=""
+      >
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-8e56e6fa=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            底部弹出层-带标题及操作 
+            
+          </span>
+          <!---->
+        </button>
+        <!--teleport start-->
+        
+        <div
+          class="t-overlay t-popup-zIndex"
+          style="transition-duration: 300ms; display: none;"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-popup t-popup--bottom"
+          style="height: 258px; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+        >
+          <!---->
+          
+          <div
+            class="header"
+            data-v-8e56e6fa=""
+          >
+            <div
+              aria-role="button"
+              class="btn btn--cancel"
+              data-v-8e56e6fa=""
+            >
+              取消
+            </div>
+            <div
+              class="title"
+              data-v-8e56e6fa=""
+            >
+              标题文字
+            </div>
+            <div
+              aria-role="button"
+              class="btn btn--confirm"
+              data-v-8e56e6fa=""
+            >
+              确定
+            </div>
+          </div>
+          
+        </div>
+        
+        <!--teleport end-->
+      </div>
+      <div
+        class="popup-demo"
+      >
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            居中弹出层-带自定义关闭按钮
+            
+          </span>
+          <!---->
+        </button>
+        <!--teleport start-->
+        
+        <div
+          class="t-overlay t-popup-zIndex"
+          style="transition-duration: 300ms; display: none;"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-popup t-popup--center"
+          style="width: 240px; height: 240px; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+        >
+          <!---->
+          
+          <svg
+            class="t-icon t-icon-close-circle close-btn"
+            color="#fff"
+          >
+            <use
+              href="#t-icon-close-circle"
+            />
+          </svg>
+          
+        </div>
+        
+        <!--teleport end-->
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        03 嵌套弹窗
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        多层 Popup 嵌套使用
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="popup-nested-demo"
+        data-v-4f920799=""
+      >
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-4f920799=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+             打开嵌套弹窗 
+            
+          </span>
+          <!---->
+        </button>
+        <!-- 父 Popup：attach 到 body -->
+        <!--teleport start-->
+        
+        <div
+          class="t-overlay t-popup-zIndex"
+          style="z-index: 1500; transition-duration: 300ms; display: none;"
+        >
+          <!---->
+        </div>
+        <div
+          class="t-popup t-popup--bottom"
+          style="z-index: 1500; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+        >
+          <!---->
+          
+          <div
+            class="parent-popup-content"
+            data-v-4f920799=""
+          >
+            <h3
+              class="popup-title"
+              data-v-4f920799=""
+            >
+              筛选面板（父弹窗）
+            </h3>
+            <p
+              class="popup-desc"
+              data-v-4f920799=""
+            >
+              这是第一层 Popup，点击下方按钮可打开子弹窗。
+            </p>
+            <button
+              class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
+              data-v-4f920799=""
+              tabindex="0"
+              type="button"
+            >
+              <!---->
+              <span
+                class="t-button__content"
+              >
+                
+                 打开子弹窗（Picker） 
+                
+              </span>
+              <!---->
+            </button>
+            <!-- 子 Popup：attach 到父 Popup 内部的 DOM 容器 -->
+            <!--teleport start-->
+            
+            <div
+              class="t-overlay t-popup-zIndex"
+              style="z-index: 1600; transition-duration: 300ms; display: none;"
+            >
+              <!---->
+            </div>
+            <div
+              class="t-popup t-popup--bottom"
+              style="z-index: 1600; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+            >
+              <!---->
+              
+              <div
+                class="child-popup-content"
+                data-v-4f920799=""
+              >
+                <h3
+                  class="popup-title"
+                  data-v-4f920799=""
+                >
+                  选择器（子弹窗）
+                </h3>
+                <p
+                  class="popup-desc"
+                  data-v-4f920799=""
+                >
+                  这是第二层 Popup，通过将 attach 指向父 Popup 内部的 DOM 容器，实现正确的嵌套层级。
+                </p>
+                <button
+                  class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
+                  data-v-4f920799=""
+                  tabindex="0"
+                  type="button"
+                >
+                  <!---->
+                  <span
+                    class="t-button__content"
+                  >
+                    
+                     确认选择 
+                    
+                  </span>
+                  <!---->
+                </button>
+              </div>
+              
+            </div>
+            
+            <!--teleport end-->
+          </div>
+          
+        </div>
+        
+        <!--teleport end-->
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Popup > Popup nestedVue demo works fine 1`] = `
+<div
+  class="popup-nested-demo"
+  data-v-4f920799=""
+>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    data-v-4f920799=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+       打开嵌套弹窗 
+      
+    </span>
+    <!---->
+  </button>
+  <!-- 父 Popup：attach 到 body -->
+  <!--teleport start-->
+  
+  <div
+    class="t-overlay t-popup-zIndex"
+    style="z-index: 1500; transition-duration: 300ms; display: none;"
+  >
+    <!---->
+  </div>
+  <div
+    class="t-popup t-popup--bottom"
+    style="z-index: 1500; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+  >
+    <!---->
+    
+    <div
+      class="parent-popup-content"
+      data-v-4f920799=""
+    >
+      <h3
+        class="popup-title"
+        data-v-4f920799=""
+      >
+        筛选面板（父弹窗）
+      </h3>
+      <p
+        class="popup-desc"
+        data-v-4f920799=""
+      >
+        这是第一层 Popup，点击下方按钮可打开子弹窗。
+      </p>
+      <button
+        class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
+        data-v-4f920799=""
+        tabindex="0"
+        type="button"
+      >
+        <!---->
+        <span
+          class="t-button__content"
+        >
+          
+           打开子弹窗（Picker） 
+          
+        </span>
+        <!---->
+      </button>
+      <!-- 子 Popup：attach 到父 Popup 内部的 DOM 容器 -->
+      <!--teleport start-->
+      
+      <div
+        class="t-overlay t-popup-zIndex"
+        style="z-index: 1600; transition-duration: 300ms; display: none;"
+      >
+        <!---->
+      </div>
+      <div
+        class="t-popup t-popup--bottom"
+        style="z-index: 1600; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+      >
+        <!---->
+        
+        <div
+          class="child-popup-content"
+          data-v-4f920799=""
+        >
+          <h3
+            class="popup-title"
+            data-v-4f920799=""
+          >
+            选择器（子弹窗）
+          </h3>
+          <p
+            class="popup-desc"
+            data-v-4f920799=""
+          >
+            这是第二层 Popup，通过将 attach 指向父 Popup 内部的 DOM 容器，实现正确的嵌套层级。
+          </p>
+          <button
+            class="t-button t-button--size-large t-button--base t-button--primary t-button--rectangle t-button--block"
+            data-v-4f920799=""
+            tabindex="0"
+            type="button"
+          >
+            <!---->
+            <span
+              class="t-button__content"
+            >
+              
+               确认选择 
+              
+            </span>
+            <!---->
+          </button>
+        </div>
+        
+      </div>
+      
+      <!--teleport end-->
+    </div>
+    
+  </div>
+  
+  <!--teleport end-->
+</div>
+`;
+
+exports[`Popup > Popup withTitleVue demo works fine 1`] = `
+<div
+  class="popup-demo"
+  data-v-8e56e6fa=""
+>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    data-v-8e56e6fa=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      底部弹出层-带标题及操作 
+      
+    </span>
+    <!---->
+  </button>
+  <!--teleport start-->
+  
+  <div
+    class="t-overlay t-popup-zIndex"
+    style="transition-duration: 300ms; display: none;"
+  >
+    <!---->
+  </div>
+  <div
+    class="t-popup t-popup--bottom"
+    style="height: 258px; animation-duration: 240ms; transition-duration: 240ms; display: none;"
+  >
+    <!---->
+    
+    <div
+      class="header"
+      data-v-8e56e6fa=""
+    >
+      <div
+        aria-role="button"
+        class="btn btn--cancel"
+        data-v-8e56e6fa=""
+      >
+        取消
+      </div>
+      <div
+        class="title"
+        data-v-8e56e6fa=""
+      >
+        标题文字
+      </div>
+      <div
+        aria-role="button"
+        class="btn btn--confirm"
+        data-v-8e56e6fa=""
+      >
+        确定
+      </div>
+    </div>
+    
+  </div>
+  
+  <!--teleport end-->
+</div>
+`;

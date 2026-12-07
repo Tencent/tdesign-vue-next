@@ -5,6 +5,35 @@ toc: false
 docClass: timeline
 ---
 
+## 🌈 1.21.0 `2026-12-03`
+
+### 🚀 Features
+
+- `Checkbox`: The icons inside this component have been optimized to use SVG resources, improving consistency in appearance @uyarn @RylanBot ([#7039](https://github.com/Tencent/tdesign-vue-next/pull/7039))
+- `Scrollbar`: A new `Scrollbar` component has been added @Wesley-0808 ([#7084](https://github.com/Tencent/tdesign-vue-next/pull/7084))
+- `Split`: A new Split panel component has been added @uyarn ([#7088](https://github.com/Tencent/tdesign-vue-next/pull/7088))
+- `Table`: 
+    - For editable tables, a new `blur` type has been added to the validateTrigger option @uyarn ([#7128](https://github.com/Tencent/tdesign-vue-next/pull/7128))
+    - Enhance shadow effects for tables with fixed columns @uyarn ([common#2804](https://github.com/Tencent/tdesign-common/pull/2804))
+
+### 🐞 Bug Fixes
+
+- `i18n`: Fixed incorrect Korean translations @wonjangcloud9 ([common#2804](https://github.com/Tencent/tdesign-common/pull/2804))
+- `Button`: Fixed style issues with small circular buttons @Hstealth ([#7092](https://github.com/Tencent/tdesign-vue-next/pull/7092))
+- `Dialog`: Fixed an issue where nodes were not properly cleaned up after the dialog was closed, leading to memory leaks @lanqing431 ([#7119](https://github.com/Tencent/tdesign-vue-next/pull/7119))
+- `Drawer`:
+  - Fixed the issue where scrolling was still possible on the background page when `preventScrollThrough` was enabled @lnuxe ([#7050](https://github.com/Tencent/tdesign-vue-next/pull/7050))
+  - Fixed an error in how `drawerClassName` was applied to nodes; it now affects only the internal nodes, resulting in the same behavior as other similar components like Dialog. Those who previously applied `drawerClassName` using incorrect logic should be aware of this change ⚠️ @lnuxe ([#7086](https://github.com/Tencent/tdesign-vue-next/pull/7086))
+- `Input`: Fixed an issue where the right input field was obscured when hovering over the left input field in a combined input box @RSS1102 ([#7121](https://github.com/Tencent/tdesign-vue-next/pull/7121))
+- `InputNumber`: Fixed an issue where inputs below the minimum value value were not corrected after losing focus in large-number mode @yunfeizhu ([#7098](https://github.com/Tencent/tdesign-vue-next/pull/7098))
+- `RangeInput`: Fixed an issue where clearing one side accidentally deleted values from the other side and triggered change callbacks repeatedly @yunfeizhu ([#7102](https://github.com/Tencent/tdesign-vue-next/pull/7102))
+- `Select`: Fixed an issue where the selected item was not automatically scrolled to when reopening a dropdown with grouping options @Hstealth ([#7095](https://github.com/Tencent/tdesign-vue-next/pull/7095))
+- `Table`: Fixed an issue where scrollable content was visible through fixed columns when a transparent theme color was used for the selection background @Huuyii-sleeping ([common#2807](https://github.com/Tencent/tdesign-common/pull/2807))
+- `Transfer`:
+  - Fixed an issue where no results were displayed despite matches found after paging @yunfeizhu ([#7055](https://github.com/Tencent/tdesign-vue-next/pull/7055))
+  - Fixed an issue where searching and paging were still possible even after the component was disabled @yunfeizhu ([#7091](https://github.com/Tencent/tdesign-vue-next/pull/7091))
+- `Typography`: Fixed issues where, when `ellipsis` and `copyable` were both enabled for `Text`, the copy button ended up on the next line below the text and the container height became abnormal; also fixed an issue where the title style was lost when `ellipsis` was enabled for `Title` @liweijie0812 ([#7125](https://github.com/Tencent/tdesign-vue-next/pull/7125))
+
 ## 🌈 1.20.11 `2026-11-05`
 
 ### 🚀 Features

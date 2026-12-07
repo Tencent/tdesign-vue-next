@@ -1,0 +1,21 @@
+{
+  "name": "@tdesign/mobile-components",
+  "private": true,
+  "main": "index.ts",
+  "author": "tdesign",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/runtime": "catalog:deps",
+    "@use-gesture/vanilla": "catalog:deps",
+    "@vueuse/core": "catalog:deps",
+    "dayjs": "catalog:deps",
+    "lodash-es": "catalog:deps",
+    "sortablejs": "catalog:deps",
+    "tdesign-icons-vue-next": "catalog:tdesign",
+    "tinycolor2": "catalog:deps",
+    "validator": "catalog:deps"
+  },
+  "peerDependencies": {
+    "vue": ">=3.2.6"
+  }
+}

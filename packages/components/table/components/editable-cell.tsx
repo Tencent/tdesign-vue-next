@@ -313,6 +313,24 @@ export default defineComponent({
       }
     };
 
+    const editableComponentProps = computed(() => {
+      const customListeners = { ...editOnListeners.value };
+      delete customListeners.onChange;
+      col.value.edit?.abortEditOnEvent?.forEach((eventName) => {
+        delete customListeners[eventName];
+      });
+      const mergedProps = { ...componentProps.value, ...listeners.value, ...customListeners };
+      // 退出编辑事件已包含校验，只有独立的 blur 触发需要补充校验。
+      if (col.value.edit?.validateTrigger === 'blur' && !listeners.value?.onBlur) {
+        const onBlur = mergedProps.onBlur;
+        mergedProps.onBlur = (...args: any[]) => {
+          onBlur?.(...args);
+          validateEdit('self');
+        };
+      }
+      return mergedProps;
+    });
+
     const documentClickHandler = (e: MouseEvent) => {
       // 标志位为 true 时跳过执行，避免 clearValidateCellData 时触发
       if (isClearingValidate.value) {
@@ -446,16 +464,6 @@ export default defineComponent({
         return null;
       }
       const errorMessage = errorList.value?.[0]?.message;
-      const tmpEditOnListeners = { ...editOnListeners.value };
-      delete tmpEditOnListeners.onChange;
-      // remove conflict events
-      if (col.value.edit?.abortEditOnEvent?.length) {
-        col.value.edit.abortEditOnEvent.forEach((onEventName) => {
-          if (tmpEditOnListeners[onEventName]) {
-            delete tmpEditOnListeners[onEventName];
-          }
-        });
-      }
       return (
         <div
           class={props.tableBaseClass.cellEditWrap}
@@ -466,9 +474,7 @@ export default defineComponent({
           <Component
             status={errorMessage ? errorList.value?.[0]?.type || 'error' : undefined}
             tips={errorMessage}
-            {...componentProps.value}
-            {...listeners.value}
-            {...tmpEditOnListeners}
+            {...editableComponentProps.value}
             value={editValue.value}
             onChange={onEditChange}
           />

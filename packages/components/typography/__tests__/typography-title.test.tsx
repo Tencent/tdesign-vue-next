@@ -21,6 +21,11 @@ describe('Typography Title', () => {
       const wrapper = mount(() => <Title ellipsis>{longTextString}</Title>);
 
       expect(wrapper.find('.t-typography').element.innerHTML).toMatch(ellipsisText);
+      // 标题标签作为省略容器根节点，保证 h1.t-typography 标题样式生效；内容容器为 span
+      expect(wrapper.find('h1.t-typography').exists()).toBe(true);
+      expect(wrapper.find('h1.t-typography > span').exists()).toBe(true);
+      expect(wrapper.find('h1.t-typography > p').exists()).toBe(false);
+      expect(wrapper.find('h1.t-typography').attributes('level')).toBeUndefined();
 
       const onExpand = vi.fn();
       const objectWrapper = mount(() => (

@@ -1,0 +1,2372 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Checkbox > Checkbox allVue demo works fine 1`] = `
+<div>
+  <div
+    class="t-checkbox-group t-checkbox-group--vertical"
+  >
+    <span>
+      
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <div
+          class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+        >
+          <div
+            class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+          >
+            <svg
+              class="t-icon t-icon-check-1"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            全选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            <!---->
+          </div>
+        </div>
+        <div
+          class="t-checkbox__border t-checkbox__border--left"
+        />
+      </div>
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <div
+          class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+        >
+          <div
+            class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+          >
+            <svg
+              class="t-icon t-icon-check-1"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            <!---->
+          </div>
+        </div>
+        <div
+          class="t-checkbox__border t-checkbox__border--left"
+        />
+      </div>
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <div
+          class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+        >
+          <div
+            class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+          >
+            <svg
+              class="t-icon t-icon-check-1"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            <!---->
+          </div>
+        </div>
+        <div
+          class="t-checkbox__border t-checkbox__border--left"
+        />
+      </div>
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <div
+          class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+        >
+          <div
+            class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+          >
+            <svg
+              class="t-icon t-icon-check-1"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            单选描述信息单选描述信息单选描述信息单选描述信息单选描述信息单选描述信息单选描述信息
+          </div>
+        </div>
+        <div
+          class="t-checkbox__border t-checkbox__border--left"
+        />
+      </div>
+      
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Checkbox > Checkbox baseVue demo works fine 1`] = `
+<div
+  class="t-checkbox-group t-checkbox-group--vertical"
+>
+  <span>
+    
+    <div
+      class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+    >
+      <div
+        class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+      >
+        <div
+          class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+        >
+          <svg
+            class="t-icon t-icon-check-1"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        class="t-checkbox__content"
+      >
+        <div
+          class="t-checkbox__title t-checkbox__title--checked"
+        >
+          多选
+        </div>
+        <div
+          class="t-checkbox__description"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-checkbox__border t-checkbox__border--left"
+      />
+    </div>
+    <div
+      class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+    >
+      <div
+        class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+      >
+        <div
+          class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+        >
+          <svg
+            class="t-icon t-icon-check-1"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        class="t-checkbox__content"
+      >
+        <div
+          class="t-checkbox__title t-checkbox__title--checked"
+        >
+          多选
+        </div>
+        <div
+          class="t-checkbox__description"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-checkbox__border t-checkbox__border--left"
+      />
+    </div>
+    <div
+      class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+    >
+      <div
+        class="t-checkbox__icon t-checkbox__icon--left"
+      >
+        <div
+          class="t-checkbox__icon-circle"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-checkbox__content"
+      >
+        <div
+          class="t-checkbox__title"
+        >
+          多选标题多行多选标题多行多选标题多行多选标题多行多选标题多行多选标题多行
+        </div>
+        <div
+          class="t-checkbox__description"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-checkbox__border t-checkbox__border--left"
+      />
+    </div>
+    <div
+      class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+    >
+      <div
+        class="t-checkbox__icon t-checkbox__icon--left"
+      >
+        <div
+          class="t-checkbox__icon-circle"
+        >
+          <!---->
+        </div>
+      </div>
+      <div
+        class="t-checkbox__content"
+      >
+        <div
+          class="t-checkbox__title"
+        >
+          多选
+        </div>
+        <div
+          class="t-checkbox__description"
+        >
+          描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息
+        </div>
+      </div>
+      <div
+        class="t-checkbox__border t-checkbox__border--left"
+      />
+    </div>
+    
+  </span>
+</div>
+`;
+
+exports[`Checkbox > Checkbox cardVue demo works fine 1`] = `
+<div
+  class="t-checkbox-group t-checkbox-group--vertical theme-card"
+  data-v-3f77eb4f=""
+>
+  
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+    data-v-3f77eb4f=""
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+    data-v-3f77eb4f=""
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+    data-v-3f77eb4f=""
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left"
+    >
+      <div
+        class="t-checkbox__icon-circle"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title"
+      >
+        多选标题多行多选标题多行多选标题多行多选标题多行多选标题多行多选标题
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  
+</div>
+`;
+
+exports[`Checkbox > Checkbox horizontalVue demo works fine 1`] = `
+<div
+  class="t-checkbox-group t-checkbox-group--horizontal box"
+  data-v-b085e54b=""
+>
+  
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
+    data-v-b085e54b=""
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选标题
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <!---->
+  </div>
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
+    data-v-b085e54b=""
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选标题
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <!---->
+  </div>
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--horizontal"
+    data-v-b085e54b=""
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left"
+    >
+      <div
+        class="t-checkbox__icon-circle"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title"
+      >
+        上限四字
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <!---->
+  </div>
+  
+</div>
+`;
+
+exports[`Checkbox > Checkbox mobileVue demo works fine 1`] = `
+<div>
+  <div
+    class="tdesign-mobile-demo"
+  >
+    <h1
+      class="title"
+    >
+      Checkbox 多选框
+    </h1>
+    <p
+      class="summary"
+    >
+      用于预设的一组选项中执行多项选择，并呈现选择结果。
+    </p>
+    <div
+      class="tdesign-mobile-demo-block"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <h2
+          class="tdesign-mobile-demo-block__title"
+        >
+          01 组件类型
+        </h2>
+        <p
+          class="tdesign-mobile-demo-block__summary"
+        >
+          纵向多选框
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        <div
+          class="t-checkbox-group t-checkbox-group--vertical"
+        >
+          <span>
+            
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            >
+              <div
+                class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+              >
+                <div
+                  class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+                >
+                  <svg
+                    class="t-icon t-icon-check-1"
+                    fill="none"
+                    height="1em"
+                    style="fill: none;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <path
+                      d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title t-checkbox__title--checked"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  <!---->
+                </div>
+              </div>
+              <div
+                class="t-checkbox__border t-checkbox__border--left"
+              />
+            </div>
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            >
+              <div
+                class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+              >
+                <div
+                  class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+                >
+                  <svg
+                    class="t-icon t-icon-check-1"
+                    fill="none"
+                    height="1em"
+                    style="fill: none;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <path
+                      d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title t-checkbox__title--checked"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  <!---->
+                </div>
+              </div>
+              <div
+                class="t-checkbox__border t-checkbox__border--left"
+              />
+            </div>
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+            >
+              <div
+                class="t-checkbox__icon t-checkbox__icon--left"
+              >
+                <div
+                  class="t-checkbox__icon-circle"
+                >
+                  <!---->
+                </div>
+              </div>
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title"
+                >
+                  多选标题多行多选标题多行多选标题多行多选标题多行多选标题多行多选标题多行
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  <!---->
+                </div>
+              </div>
+              <div
+                class="t-checkbox__border t-checkbox__border--left"
+              />
+            </div>
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+            >
+              <div
+                class="t-checkbox__icon t-checkbox__icon--left"
+              >
+                <div
+                  class="t-checkbox__icon-circle"
+                >
+                  <!---->
+                </div>
+              </div>
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息描述信息
+                </div>
+              </div>
+              <div
+                class="t-checkbox__border t-checkbox__border--left"
+              />
+            </div>
+            
+          </span>
+        </div>
+        
+      </div>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <!--v-if-->
+        <p
+          class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+        >
+          横向多选框
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        <div
+          class="t-checkbox-group t-checkbox-group--horizontal box"
+          data-v-b085e54b=""
+        >
+          
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
+            data-v-b085e54b=""
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+            >
+              <div
+                class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+              >
+                <svg
+                  class="t-icon t-icon-check-1"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title t-checkbox__title--checked"
+              >
+                多选标题
+              </div>
+              <div
+                class="t-checkbox__description"
+              >
+                <!---->
+              </div>
+            </div>
+            <!---->
+          </div>
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--horizontal"
+            data-v-b085e54b=""
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+            >
+              <div
+                class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+              >
+                <svg
+                  class="t-icon t-icon-check-1"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title t-checkbox__title--checked"
+              >
+                多选标题
+              </div>
+              <div
+                class="t-checkbox__description"
+              >
+                <!---->
+              </div>
+            </div>
+            <!---->
+          </div>
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--horizontal"
+            data-v-b085e54b=""
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left"
+            >
+              <div
+                class="t-checkbox__icon-circle"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title"
+              >
+                上限四字
+              </div>
+              <div
+                class="t-checkbox__description"
+              >
+                <!---->
+              </div>
+            </div>
+            <!---->
+          </div>
+          
+        </div>
+        
+      </div>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <!--v-if-->
+        <p
+          class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+        >
+          带全选多选框
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        <div>
+          <div
+            class="t-checkbox-group t-checkbox-group--vertical"
+          >
+            <span>
+              
+              <div
+                class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+              >
+                <div
+                  class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+                >
+                  <div
+                    class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+                  >
+                    <svg
+                      class="t-icon t-icon-check-1"
+                      fill="none"
+                      height="1em"
+                      style="fill: none;"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                    >
+                      <path
+                        d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__content"
+                >
+                  <div
+                    class="t-checkbox__title t-checkbox__title--checked"
+                  >
+                    全选
+                  </div>
+                  <div
+                    class="t-checkbox__description"
+                  >
+                    <!---->
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__border t-checkbox__border--left"
+                />
+              </div>
+              <div
+                class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+              >
+                <div
+                  class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+                >
+                  <div
+                    class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+                  >
+                    <svg
+                      class="t-icon t-icon-check-1"
+                      fill="none"
+                      height="1em"
+                      style="fill: none;"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                    >
+                      <path
+                        d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__content"
+                >
+                  <div
+                    class="t-checkbox__title t-checkbox__title--checked"
+                  >
+                    多选
+                  </div>
+                  <div
+                    class="t-checkbox__description"
+                  >
+                    <!---->
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__border t-checkbox__border--left"
+                />
+              </div>
+              <div
+                class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+              >
+                <div
+                  class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+                >
+                  <div
+                    class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+                  >
+                    <svg
+                      class="t-icon t-icon-check-1"
+                      fill="none"
+                      height="1em"
+                      style="fill: none;"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                    >
+                      <path
+                        d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__content"
+                >
+                  <div
+                    class="t-checkbox__title t-checkbox__title--checked"
+                  >
+                    多选
+                  </div>
+                  <div
+                    class="t-checkbox__description"
+                  >
+                    <!---->
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__border t-checkbox__border--left"
+                />
+              </div>
+              <div
+                class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+              >
+                <div
+                  class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+                >
+                  <div
+                    class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+                  >
+                    <svg
+                      class="t-icon t-icon-check-1"
+                      fill="none"
+                      height="1em"
+                      style="fill: none;"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                    >
+                      <path
+                        d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__content"
+                >
+                  <div
+                    class="t-checkbox__title t-checkbox__title--checked"
+                  >
+                    多选
+                  </div>
+                  <div
+                    class="t-checkbox__description"
+                  >
+                    单选描述信息单选描述信息单选描述信息单选描述信息单选描述信息单选描述信息单选描述信息
+                  </div>
+                </div>
+                <div
+                  class="t-checkbox__border t-checkbox__border--left"
+                />
+              </div>
+              
+            </span>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <h2
+          class="tdesign-mobile-demo-block__title"
+        >
+          02 组件状态
+        </h2>
+        <p
+          class="tdesign-mobile-demo-block__summary"
+        >
+          多选框状态
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        <div
+          class="t-checkbox-group t-checkbox-group--vertical"
+        >
+          
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked t-checkbox__icon--disabled"
+            >
+              <div
+                class="t-checkbox__icon-circle t-checkbox__icon-circle--checked t-checkbox__icon-circle--disabled"
+              >
+                <svg
+                  class="t-icon t-icon-check-1"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title t-checkbox__title--checked t-checkbox__title--disabled"
+              >
+                选项禁用-已选
+              </div>
+              <div
+                class="t-checkbox__description t-checkbox__description--disabled"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__border t-checkbox__border--left"
+            />
+          </div>
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--disabled"
+            >
+              <div
+                class="t-checkbox__icon-circle t-checkbox__icon-circle--disabled"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title t-checkbox__title--disabled"
+              >
+                选项禁用-默认
+              </div>
+              <div
+                class="t-checkbox__description t-checkbox__description--disabled"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__border t-checkbox__border--left"
+            />
+          </div>
+          
+        </div>
+        
+      </div>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <h2
+          class="tdesign-mobile-demo-block__title"
+        >
+          03 组件样式
+        </h2>
+        <p
+          class="tdesign-mobile-demo-block__summary"
+        >
+          勾选样式
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        
+        <div
+          class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block"
+        >
+          <div
+            class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+          >
+            <div
+              class="t-checkbox__icon-line"
+            >
+              <svg
+                class="t-icon t-icon-check"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <g
+                  id="check"
+                >
+                  <path
+                    d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                    id="stroke1"
+                    stroke="currentColor"
+                    stroke-linecap="square"
+                    stroke-width="2"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div
+            class="t-checkbox__content"
+          >
+            <div
+              class="t-checkbox__title t-checkbox__title--checked"
+            >
+              多选
+            </div>
+            <div
+              class="t-checkbox__description"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-checkbox__border t-checkbox__border--left"
+          />
+        </div>
+        <div
+          style="height: 16px;"
+        />
+        <div
+          class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block"
+        >
+          <div
+            class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+          >
+            <div
+              class="t-checkbox__icon-rectangle t-checkbox__icon-rectangle--checked"
+            >
+              <svg
+                class="t-icon t-icon-check-1"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+          <div
+            class="t-checkbox__content"
+          >
+            <div
+              class="t-checkbox__title t-checkbox__title--checked"
+            >
+              多选
+            </div>
+            <div
+              class="t-checkbox__description"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-checkbox__border t-checkbox__border--left"
+          />
+        </div>
+        <div
+          style="height: 16px;"
+        />
+        <div
+          class="t-checkbox t-checkbox--left t-checkbox--block"
+        >
+          <div
+            class="t-checkbox__icon t-checkbox__icon--left"
+          >
+            <img
+              class="t-checkbox__icon-image t-checkbox__icon-wrapper"
+              src="https://tdesign.gtimg.com/mobile/demos/checkbox.png"
+            />
+          </div>
+          <div
+            class="t-checkbox__content"
+          >
+            <div
+              class="t-checkbox__title"
+            >
+              图片图标
+            </div>
+            <div
+              class="t-checkbox__description"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-checkbox__border t-checkbox__border--left"
+          />
+        </div>
+        
+        
+      </div>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <!--v-if-->
+        <p
+          class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+        >
+          勾选显示位置
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        
+        <div
+          class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block"
+        >
+          <div
+            class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+          >
+            <div
+              class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+            >
+              <svg
+                class="t-icon t-icon-check-1"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+          <div
+            class="t-checkbox__content"
+          >
+            <div
+              class="t-checkbox__title t-checkbox__title--checked"
+            >
+              多选
+            </div>
+            <div
+              class="t-checkbox__description"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-checkbox__border t-checkbox__border--left"
+          />
+        </div>
+        <div
+          class="box"
+          style="height: 16px;"
+        />
+        <div
+          class="t-checkbox t-checkbox--right t-checkbox--checked t-checkbox--block"
+        >
+          <div
+            class="t-checkbox__icon t-checkbox__icon--right t-checkbox__icon--checked"
+          >
+            <div
+              class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+            >
+              <svg
+                class="t-icon t-icon-check-1"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+          <div
+            class="t-checkbox__content"
+          >
+            <div
+              class="t-checkbox__title t-checkbox__title--checked"
+            >
+              多选
+            </div>
+            <div
+              class="t-checkbox__description"
+            >
+              <!---->
+            </div>
+          </div>
+          <div
+            class="t-checkbox__border t-checkbox__border--right"
+          />
+        </div>
+        
+        
+      </div>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <!--v-if-->
+        <p
+          class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+        >
+          非通栏多选样式
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        <div
+          class="t-checkbox-group t-checkbox-group--vertical theme-card"
+          data-v-3f77eb4f=""
+        >
+          
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            data-v-3f77eb4f=""
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+            >
+              <div
+                class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+              >
+                <svg
+                  class="t-icon t-icon-check-1"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title t-checkbox__title--checked"
+              >
+                多选
+              </div>
+              <div
+                class="t-checkbox__description"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__border t-checkbox__border--left"
+            />
+          </div>
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            data-v-3f77eb4f=""
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+            >
+              <div
+                class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+              >
+                <svg
+                  class="t-icon t-icon-check-1"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title t-checkbox__title--checked"
+              >
+                多选
+              </div>
+              <div
+                class="t-checkbox__description"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__border t-checkbox__border--left"
+            />
+          </div>
+          <div
+            class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+            data-v-3f77eb4f=""
+          >
+            <div
+              class="t-checkbox__icon t-checkbox__icon--left"
+            >
+              <div
+                class="t-checkbox__icon-circle"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__content"
+            >
+              <div
+                class="t-checkbox__title"
+              >
+                多选标题多行多选标题多行多选标题多行多选标题多行多选标题多行多选标题
+              </div>
+              <div
+                class="t-checkbox__description"
+              >
+                <!---->
+              </div>
+            </div>
+            <div
+              class="t-checkbox__border t-checkbox__border--left"
+            />
+          </div>
+          
+        </div>
+        
+      </div>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block"
+    >
+      <div
+        class="tdesign-mobile-demo-block__header"
+      >
+        <h2
+          class="tdesign-mobile-demo-block__title"
+        >
+          04 特殊样式
+        </h2>
+        <p
+          class="tdesign-mobile-demo-block__summary"
+        >
+          纵向卡片多选框
+        </p>
+      </div>
+      <div
+        class="tdesign-mobile-demo-block__slot"
+      >
+        
+        
+        <div
+          class="t-checkbox-group t-checkbox-group--vertical"
+        >
+          
+          
+          <div
+            class="card card--active"
+          >
+            <svg
+              aria-hidden="true"
+              class="t-icon t-icon-check card__icon"
+            >
+              <use
+                href="#t-icon-check"
+              />
+            </svg>
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            >
+              <!---->
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title t-checkbox__title--checked"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  描述信息描述信息描述信息描述信息描述信息
+                </div>
+              </div>
+              <!---->
+            </div>
+          </div>
+          <div
+            class="card card--active"
+          >
+            <svg
+              aria-hidden="true"
+              class="t-icon t-icon-check card__icon"
+            >
+              <use
+                href="#t-icon-check"
+              />
+            </svg>
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            >
+              <!---->
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title t-checkbox__title--checked"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  描述信息描述信息描述信息描述信息描述信息
+                </div>
+              </div>
+              <!---->
+            </div>
+          </div>
+          <div
+            class="card -1"
+          >
+            <!--v-if-->
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+            >
+              <!---->
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  描述信息描述信息描述信息描述信息描述信息
+                </div>
+              </div>
+              <!---->
+            </div>
+          </div>
+          
+          
+        </div>
+        <div
+          class="tdesign-mobile-demo-block__summary"
+          style="margin-left: 16px; margin-top: 24px;"
+        >
+          横向卡片多选框
+        </div>
+        <div
+          class="t-checkbox-group t-checkbox-group--vertical horizontal-box"
+        >
+          
+          
+          <div
+            class="card card--active"
+          >
+            <svg
+              aria-hidden="true"
+              class="t-icon t-icon-check card__icon"
+            >
+              <use
+                href="#t-icon-check"
+              />
+            </svg>
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            >
+              <!---->
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title t-checkbox__title--checked"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+          </div>
+          <div
+            class="card card--active"
+          >
+            <svg
+              aria-hidden="true"
+              class="t-icon t-icon-check card__icon"
+            >
+              <use
+                href="#t-icon-check"
+              />
+            </svg>
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+            >
+              <!---->
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title t-checkbox__title--checked"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+          </div>
+          <div
+            class="card -1"
+          >
+            <!--v-if-->
+            <div
+              class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+            >
+              <!---->
+              <div
+                class="t-checkbox__content"
+              >
+                <div
+                  class="t-checkbox__title"
+                >
+                  多选
+                </div>
+                <div
+                  class="t-checkbox__description"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+          </div>
+          
+          
+        </div>
+        
+        
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Checkbox > Checkbox rightVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block"
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  <div
+    class="box"
+    style="height: 16px;"
+  />
+  <div
+    class="t-checkbox t-checkbox--right t-checkbox--checked t-checkbox--block"
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--right t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--right"
+    />
+  </div>
+  
+</div>
+`;
+
+exports[`Checkbox > Checkbox specialVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-checkbox-group t-checkbox-group--vertical"
+  >
+    
+    
+    <div
+      class="card card--active"
+    >
+      <svg
+        aria-hidden="true"
+        class="t-icon t-icon-check card__icon"
+      >
+        <use
+          href="#t-icon-check"
+        />
+      </svg>
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <!---->
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            描述信息描述信息描述信息描述信息描述信息
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card card--active"
+    >
+      <svg
+        aria-hidden="true"
+        class="t-icon t-icon-check card__icon"
+      >
+        <use
+          href="#t-icon-check"
+        />
+      </svg>
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <!---->
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            描述信息描述信息描述信息描述信息描述信息
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card -1"
+    >
+      <!--v-if-->
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+      >
+        <!---->
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            描述信息描述信息描述信息描述信息描述信息
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    
+    
+  </div>
+  <div
+    class="tdesign-mobile-demo-block__summary"
+    style="margin-left: 16px; margin-top: 24px;"
+  >
+    横向卡片多选框
+  </div>
+  <div
+    class="t-checkbox-group t-checkbox-group--vertical horizontal-box"
+  >
+    
+    
+    <div
+      class="card card--active"
+    >
+      <svg
+        aria-hidden="true"
+        class="t-icon t-icon-check card__icon"
+      >
+        <use
+          href="#t-icon-check"
+        />
+      </svg>
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <!---->
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card card--active"
+    >
+      <svg
+        aria-hidden="true"
+        class="t-icon t-icon-check card__icon"
+      >
+        <use
+          href="#t-icon-check"
+        />
+      </svg>
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+      >
+        <!---->
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title t-checkbox__title--checked"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    <div
+      class="card -1"
+    >
+      <!--v-if-->
+      <div
+        class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+      >
+        <!---->
+        <div
+          class="t-checkbox__content"
+        >
+          <div
+            class="t-checkbox__title"
+          >
+            多选
+          </div>
+          <div
+            class="t-checkbox__description"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+    </div>
+    
+    
+  </div>
+  
+</div>
+`;
+
+exports[`Checkbox > Checkbox statusVue demo works fine 1`] = `
+<div
+  class="t-checkbox-group t-checkbox-group--vertical"
+>
+  
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block t-checkbox--vertical"
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked t-checkbox__icon--disabled"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--checked t-checkbox__icon-circle--disabled"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked t-checkbox__title--disabled"
+      >
+        选项禁用-已选
+      </div>
+      <div
+        class="t-checkbox__description t-checkbox__description--disabled"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--block t-checkbox--vertical"
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--disabled"
+    >
+      <div
+        class="t-checkbox__icon-circle t-checkbox__icon-circle--disabled"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--disabled"
+      >
+        选项禁用-默认
+      </div>
+      <div
+        class="t-checkbox__description t-checkbox__description--disabled"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  
+</div>
+`;
+
+exports[`Checkbox > Checkbox typeVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block"
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-line"
+      >
+        <svg
+          class="t-icon t-icon-check"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <g
+            id="check"
+          >
+            <path
+              d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+              id="stroke1"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  <div
+    style="height: 16px;"
+  />
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--checked t-checkbox--block"
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left t-checkbox__icon--checked"
+    >
+      <div
+        class="t-checkbox__icon-rectangle t-checkbox__icon-rectangle--checked"
+      >
+        <svg
+          class="t-icon t-icon-check-1"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M21.6157 7.91232L11.3862 18.1418C11.0581 18.4699 10.6129 18.6544 10.1489 18.6545C9.6848 18.6545 9.23883 18.47 8.91064 18.1418L2.67529 11.9065L5.1499 9.43185L10.1479 14.4289L19.1411 5.43771L21.6157 7.91232Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title t-checkbox__title--checked"
+      >
+        多选
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  <div
+    style="height: 16px;"
+  />
+  <div
+    class="t-checkbox t-checkbox--left t-checkbox--block"
+  >
+    <div
+      class="t-checkbox__icon t-checkbox__icon--left"
+    >
+      <img
+        class="t-checkbox__icon-image t-checkbox__icon-wrapper"
+        src="https://tdesign.gtimg.com/mobile/demos/checkbox.png"
+      />
+    </div>
+    <div
+      class="t-checkbox__content"
+    >
+      <div
+        class="t-checkbox__title"
+      >
+        图片图标
+      </div>
+      <div
+        class="t-checkbox__description"
+      >
+        <!---->
+      </div>
+    </div>
+    <div
+      class="t-checkbox__border t-checkbox__border--left"
+    />
+  </div>
+  
+</div>
+`;

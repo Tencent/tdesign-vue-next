@@ -18,7 +18,7 @@
     "allowJs": true,
 
     /* Emit */
-    "declaration": true,  
+    "declaration": true,
     "outDir": "lib",
     "removeComments": true,
 
@@ -42,6 +42,8 @@
       "tdesign-vue-next": [ "packages/components" ],
       "tdesign-vue-next/es/locale/*": [ "packages/components/locale/*" ],
       "tdesign-vue-next/es/config-provider/hooks": [ "packages/components/config-provider/hooks" ],
+      "tdesign-mobile-vue": [ "packages/mobile-components" ],
+      "tdesign-mobile-vue/es/locale/*": [ "packages/mobile-components/locale/*" ],
       "@tdesign-vue-next/chat":["packages/pro-components/chat"],
       "@common/*": ["packages/common/*"],
       "@test/utils": ["test/utils"]
@@ -52,14 +54,15 @@
     "./**/*.tsx",
     "packages/components/**/*.vue",
     "packages/pro-components/**/*.vue",
+    "packages/mobile-components/**/*.vue",
   ],
   "exclude": [
     "node_modules",
-    "dist",
-    "lib",
-    "cjs",
-    "esm",
-    "es",
-    "global.d.ts"
+    "**/dist",
+    "**/lib",
+    "**/cjs",
+    "**/esm",
+    "**/es",
+    "packages/mobile-components/global.d.ts"
   ]
 }
