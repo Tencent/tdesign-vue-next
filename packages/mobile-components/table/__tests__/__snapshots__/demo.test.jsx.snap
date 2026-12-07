@@ -7466,7 +7466,6 @@ exports[`Table > Table customRowStyleVue demo works fine 1`] = `
           
           <tr
             class=""
-            style="background-color: rgb(241, 235, 236);"
           >
             
             <td
@@ -23513,7 +23512,6 @@ exports[`Table > Table mobileVue demo works fine 1`] = `
                 
                 <tr
                   class=""
-                  style="background-color: rgb(241, 235, 236);"
                 >
                   
                   <td

@@ -96,7 +96,7 @@ const getRowClassName = ({ rowIndex }) => {
 const rowAttributes = ({ rowIndex }) => {
   if (rowIndex === 3)
     return {
-      style: 'background-color: #f1ebec',
+      style: 'background-color: var(--td-warning-color-light)',
     };
   return '';
 };
