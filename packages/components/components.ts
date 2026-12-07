@@ -33,6 +33,7 @@ export * from './form';
 export * from './input-adornment';
 export * from './input';
 export * from './input-number';
+export * from './input-otp';
 export * from './radio';
 export * from './select';
 export * from './slider';
