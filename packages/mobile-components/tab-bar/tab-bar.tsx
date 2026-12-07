@@ -1,5 +1,6 @@
 import { defineComponent, ref, provide, Ref, computed, toRefs, VNode, CSSProperties } from 'vue';
 import TabBarProps from './props';
+import type { TdTabBarProps } from './type';
 import useChildSlots from '../hooks/useChildSlots';
 import useVModel from '../hooks/useVModel';
 import { useTNodeJSX } from '../hooks/tnode';
@@ -10,14 +11,16 @@ export default defineComponent({
   name: 'TTabBar',
   props: TabBarProps,
   emits: ['update:value', 'update:modelValue', 'change'],
-  setup(props, context) {
+  setup(props: TdTabBarProps, context) {
     const root = ref<HTMLElement>();
     const tabBarClass = usePrefixClass('tab-bar');
 
     const renderTNodeJSX = useTNodeJSX();
 
     const { value, modelValue } = toRefs(props);
-    const [activeValue, setActiveValue] = useVModel(value, modelValue, props.defaultValue, props.onChange);
+    const [activeValue, setActiveValue] = useVModel(value, modelValue, props.defaultValue, (value: string | number) =>
+      props.onChange?.(value),
+    );
 
     const defaultIndex: Ref<number> = ref(-1);
     const itemCount = ref(0);
