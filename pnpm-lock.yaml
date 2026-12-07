@@ -148,6 +148,12 @@ catalogs:
     '@popperjs/core':
       specifier: ^2.11.8
       version: 2.11.8
+    '@use-gesture/vanilla':
+      specifier: ^10.3.0
+      version: 10.3.1
+    '@vueuse/core':
+      specifier: 10.7.0
+      version: 10.7.0
     clipboard:
       specifier: ^2.0.11
       version: 2.0.11
@@ -347,6 +353,9 @@ importers:
       '@tdesign/shared-utils':
         specifier: workspace:^
         version: link:packages/shared/utils
+      tdesign-mobile-vue:
+        specifier: workspace:^
+        version: link:packages/tdesign-mobile-vue
       tdesign-vue-next:
         specifier: workspace:^
         version: link:packages/tdesign-vue-next
@@ -660,6 +669,39 @@ importers:
         specifier: catalog:test
         version: 1.3.5(typescript@5.8.3)
 
+  packages/mobile-components:
+    dependencies:
+      '@babel/runtime':
+        specifier: catalog:deps
+        version: 7.27.6
+      '@use-gesture/vanilla':
+        specifier: catalog:deps
+        version: 10.3.1
+      '@vueuse/core':
+        specifier: catalog:deps
+        version: 10.7.0(vue@3.5.34(typescript@5.8.3))
+      dayjs:
+        specifier: catalog:deps
+        version: 1.11.10
+      lodash-es:
+        specifier: catalog:deps
+        version: 4.18.1
+      sortablejs:
+        specifier: catalog:deps
+        version: 1.15.6
+      tdesign-icons-vue-next:
+        specifier: catalog:tdesign
+        version: 0.4.12(vue@3.5.34(typescript@5.8.3))
+      tinycolor2:
+        specifier: catalog:deps
+        version: 1.6.0
+      validator:
+        specifier: catalog:deps
+        version: 13.15.23
+      vue:
+        specifier: '>=3.2.6'
+        version: 3.5.34(typescript@5.8.3)
+
   packages/pro-components/chat:
     dependencies:
       '@json-render/core':
@@ -722,6 +764,142 @@ importers:
       '@types/raf':
         specifier: catalog:types
         version: 3.4.3
+
+  packages/tdesign-mobile-vue:
+    dependencies:
+      '@babel/runtime':
+        specifier: catalog:deps
+        version: 7.27.6
+      '@use-gesture/vanilla':
+        specifier: catalog:deps
+        version: 10.3.1
+      '@vueuse/core':
+        specifier: catalog:deps
+        version: 10.7.0(vue@3.5.34(typescript@5.8.3))
+      dayjs:
+        specifier: catalog:deps
+        version: 1.11.10
+      lodash-es:
+        specifier: catalog:deps
+        version: 4.18.1
+      sortablejs:
+        specifier: catalog:deps
+        version: 1.15.6
+      tdesign-icons-vue-next:
+        specifier: catalog:tdesign
+        version: 0.4.12(vue@3.5.34(typescript@5.8.3))
+      tinycolor2:
+        specifier: catalog:deps
+        version: 1.6.0
+      validator:
+        specifier: catalog:deps
+        version: 13.15.23
+      vue:
+        specifier: '>=3.2.6'
+        version: 3.5.34(typescript@5.8.3)
+
+  packages/tdesign-mobile-vue/site:
+    dependencies:
+      '@tdesign/common-docs':
+        specifier: workspace:^
+        version: link:../../common/docs
+      '@tdesign/site-components':
+        specifier: catalog:tdesign
+        version: 0.20.5
+      '@tdesign/theme-generator':
+        specifier: catalog:tdesign
+        version: 1.2.7
+      vue:
+        specifier: catalog:deps
+        version: 3.5.34(typescript@5.7.3)
+      vue-router:
+        specifier: catalog:deps
+        version: 4.5.1(vue@3.5.34(typescript@5.7.3))
+    devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: catalog:bundle
+        version: 5.2.4(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))(vue@3.5.34(typescript@5.7.3))
+      '@vitejs/plugin-vue-jsx':
+        specifier: catalog:bundle
+        version: 4.2.0(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))(vue@3.5.34(typescript@5.7.3))
+      gray-matter:
+        specifier: catalog:docs
+        version: 4.0.3
+      less:
+        specifier: catalog:bundle
+        version: 4.3.0
+      typescript:
+        specifier: catalog:types
+        version: 5.7.3
+      vite:
+        specifier: catalog:bundle
+        version: 6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0)
+      vite-plugin-tdoc:
+        specifier: catalog:bundle
+        version: 2.0.4(@types/markdown-it@14.1.2)
+      vue-tsc:
+        specifier: catalog:types
+        version: 2.2.10(typescript@5.7.3)
+
+  packages/tdesign-mobile-vue/test:
+    devDependencies:
+      '@tdesign/internal-utils':
+        specifier: workspace:^
+        version: link:../../../internal/utils
+      '@use-gesture/vanilla':
+        specifier: catalog:deps
+        version: 10.3.1
+      '@vitejs/plugin-vue':
+        specifier: catalog:bundle
+        version: 5.2.4(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))(vue@3.5.34(typescript@5.8.3))
+      '@vitejs/plugin-vue-jsx':
+        specifier: catalog:bundle
+        version: 4.2.0(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))(vue@3.5.34(typescript@5.8.3))
+      '@vue/test-utils':
+        specifier: catalog:test
+        version: 2.4.6
+      '@vueuse/core':
+        specifier: catalog:deps
+        version: 10.7.0(vue@3.5.34(typescript@5.8.3))
+      canvas:
+        specifier: catalog:test
+        version: 3.1.2
+      cross-env:
+        specifier: catalog:bundle
+        version: 7.0.3
+      dom-parser:
+        specifier: catalog:test
+        version: 1.1.5
+      glob:
+        specifier: catalog:bundle
+        version: 11.0.3
+      lodash-es:
+        specifier: catalog:deps
+        version: 4.18.1
+      lodash.camelcase:
+        specifier: ^4.3.0
+        version: 4.3.0
+      lodash.upperfirst:
+        specifier: ^4.3.1
+        version: 4.3.1
+      mockdate:
+        specifier: catalog:test
+        version: 3.0.5
+      vite:
+        specifier: catalog:bundle
+        version: 6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0)
+      vitest:
+        specifier: catalog:test
+        version: 3.2.4(@types/debug@4.1.12)(@types/node@22.15.32)(@vitest/ui@3.2.4)(jiti@2.7.0)(jsdom@19.0.0(canvas@3.1.2))(less@4.3.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0)
+      vitest-fetch-mock:
+        specifier: catalog:test
+        version: 0.4.5(vitest@3.2.4)
+      vue:
+        specifier: catalog:deps
+        version: 3.5.34(typescript@5.8.3)
+      vue-router:
+        specifier: catalog:deps
+        version: 4.5.1(vue@3.5.34(typescript@5.8.3))
 
   packages/tdesign-vue-next:
     dependencies:
@@ -4467,6 +4645,9 @@ packages:
   '@types/validator@13.15.2':
     resolution: {integrity: sha512-y7pa/oEJJ4iGYBxOpfAKn5b9+xuihvzDVnC/OSvlVnGxVg0pOqmjiMafiJ1KVNQEaPZf9HsEp5icEwGg8uIe5Q==}
 
+  '@types/web-bluetooth@0.0.20':
+    resolution: {integrity: sha512-g9gZnnXVq7gM7v3tJCWV/qw7w+KeOlSHAhgF9RytFyifW6AF61hdT2ucrYhPq9hLs5JIryeupHV3qGk95dH9ow==}
+
   '@typescript-eslint/eslint-plugin@4.33.0':
     resolution: {integrity: sha512-aINiAxGVdOl1eJyVjaWn/YcVAq4Gi/Yo35qHGCnqbWVz61g39D0h23veY/MA0rFFGfxK7TySg2uwDeNv+JgVpg==}
     engines: {node: ^10.12.0 || >=12.0.0}
@@ -4580,6 +4761,12 @@ packages:
 
   '@upsetjs/venn.js@2.0.0':
     resolution: {integrity: sha512-WbBhLrooyePuQ1VZxrJjtLvTc4NVfpOyKx0sKqioq9bX1C1m7Jgykkn8gLrtwumBioXIqam8DLxp88Adbue6Hw==}
+
+  '@use-gesture/core@10.3.1':
+    resolution: {integrity: sha512-WcINiDt8WjqBdUXye25anHiNxPc0VOrlT8F6LLkU6cycrOGUDyY/yyFmsg3k8i5OLvv25llc0QC45GhR/C8llw==}
+
+  '@use-gesture/vanilla@10.3.1':
+    resolution: {integrity: sha512-lT4scGLu59ovA3zmtUonukAGcA0AdOOh+iwNDS05Bsu7Lq9aZToDHhI6D8Q2qvsVraovtsLLYwPrWdG/noMAKw==}
 
   '@valibot/to-json-schema@1.7.0':
     resolution: {integrity: sha512-Y3pPVibbIOHzohrlxSINvO7w/bvXkoYS3BQHoImV9ynE+bXKf171bdMucPurV2zp7gdmt0L1HCcNAsbo7cFRQw==}
@@ -4810,6 +4997,15 @@ packages:
         optional: true
       vue:
         optional: true
+
+  '@vueuse/core@10.7.0':
+    resolution: {integrity: sha512-4EUDESCHtwu44ZWK3Gc/hZUVhVo/ysvdtwocB5vcauSV4B7NiGY5972WnsojB3vRNdxvAt7kzJWE2h9h7C9d5w==}
+
+  '@vueuse/metadata@10.7.0':
+    resolution: {integrity: sha512-GlaH7tKP2iBCZ3bHNZ6b0cl9g0CJK8lttkBNUX156gWvNYhTKEtbweWLm9rxCPIiwzYcr/5xML6T8ZUEt+DkvA==}
+
+  '@vueuse/shared@10.7.0':
+    resolution: {integrity: sha512-kc00uV6CiaTdc3i1CDC4a3lBxzaBE9AgYNtFN87B5OOscqeWElj/uza8qVDmk7/U8JbqoONLbtqiLJ5LGRuqlw==}
 
   '@xmldom/xmldom@0.8.10':
     resolution: {integrity: sha512-2WALfTl4xo2SkGCYRt6rDTFfk9R1czmBvUQy12gK2KuRKIpWEhcbbzy8EZXtz/jkRqHX8bFEc6FC1HjX4TUWYw==}
@@ -7857,6 +8053,9 @@ packages:
 
   lodash.uniq@4.5.0:
     resolution: {integrity: sha512-xfBaXQd9ryd9dlSDvnvI0lvxfLJlYAZzXomUYzLKtUeOQvOP5piqAWuGtrhWeqaXK9hhoM/iyJc5AV+XfsX3HQ==}
+
+  lodash.upperfirst@4.3.1:
+    resolution: {integrity: sha512-sReKOYJIJf74dhJONhU4e0/shzi1trVbSWDOhKYE5XV2O+H7Sb2Dihwuc7xWxVl+DgFPyTqIN3zMfT9cq5iWDg==}
 
   lodash@4.17.21:
     resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
@@ -10986,6 +11185,17 @@ packages:
 
   vue-component-type-helpers@2.2.10:
     resolution: {integrity: sha512-iDUO7uQK+Sab2tYuiP9D1oLujCWlhHELHMgV/cB13cuGbG4qwkLHvtfWb6FzvxrIOPDnU0oHsz2MlQjhYDeaHA==}
+
+  vue-demi@0.14.10:
+    resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
+    engines: {node: '>=12'}
+    hasBin: true
+    peerDependencies:
+      '@vue/composition-api': ^1.0.0-rc.1
+      vue: ^3.0.0-0 || ^2.6.0
+    peerDependenciesMeta:
+      '@vue/composition-api':
+        optional: true
 
   vue-devtools-stub@0.1.0:
     resolution: {integrity: sha512-RutnB7X8c5hjq39NceArgXg28WZtZpGc3+J16ljMiYnFhKvd8hITxSWQSQ5bvldxMDU6gG5mkxl1MTQLXckVSQ==}
@@ -15348,6 +15558,8 @@ snapshots:
 
   '@types/validator@13.15.2': {}
 
+  '@types/web-bluetooth@0.0.20': {}
+
   '@typescript-eslint/eslint-plugin@4.33.0(@typescript-eslint/parser@4.33.0(eslint@7.32.0)(typescript@5.7.3))(eslint@7.32.0)(typescript@5.7.3)':
     dependencies:
       '@typescript-eslint/experimental-utils': 4.33.0(eslint@7.32.0)(typescript@5.7.3)
@@ -15454,7 +15666,7 @@ snapshots:
       debug: 4.4.3
       globby: 11.1.0
       is-glob: 4.0.3
-      semver: 7.7.2
+      semver: 7.8.0
       tsutils: 3.21.0(typescript@5.7.3)
     optionalDependencies:
       typescript: 5.7.3
@@ -15511,6 +15723,12 @@ snapshots:
       d3-selection: 3.0.0
       d3-transition: 3.0.1(d3-selection@3.0.0)
     optional: true
+
+  '@use-gesture/core@10.3.1': {}
+
+  '@use-gesture/vanilla@10.3.1':
+    dependencies:
+      '@use-gesture/core': 10.3.1
 
   '@valibot/to-json-schema@1.7.0(valibot@1.4.0(typescript@5.8.3))':
     dependencies:
@@ -16024,6 +16242,25 @@ snapshots:
     optionalDependencies:
       typescript: 5.7.3
       vue: 3.5.34(typescript@5.7.3)
+
+  '@vueuse/core@10.7.0(vue@3.5.34(typescript@5.8.3))':
+    dependencies:
+      '@types/web-bluetooth': 0.0.20
+      '@vueuse/metadata': 10.7.0
+      '@vueuse/shared': 10.7.0(vue@3.5.34(typescript@5.8.3))
+      vue-demi: 0.14.10(vue@3.5.34(typescript@5.8.3))
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+      - vue
+
+  '@vueuse/metadata@10.7.0': {}
+
+  '@vueuse/shared@10.7.0(vue@3.5.34(typescript@5.8.3))':
+    dependencies:
+      vue-demi: 0.14.10(vue@3.5.34(typescript@5.8.3))
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+      - vue
 
   '@xmldom/xmldom@0.8.10': {}
 
@@ -19562,6 +19799,8 @@ snapshots:
   lodash.truncate@4.4.2: {}
 
   lodash.uniq@4.5.0: {}
+
+  lodash.upperfirst@4.3.1: {}
 
   lodash@4.17.21: {}
 
@@ -23322,7 +23561,7 @@ snapshots:
       esbuild: 0.27.7
       fdir: 6.5.0(picomatch@4.0.4)
       picomatch: 4.0.4
-      postcss: 8.5.6
+      postcss: 8.5.14
       rollup: 4.44.0
       tinyglobby: 0.2.16
     optionalDependencies:
@@ -23452,6 +23691,10 @@ snapshots:
       ufo: 1.6.4
 
   vue-component-type-helpers@2.2.10: {}
+
+  vue-demi@0.14.10(vue@3.5.34(typescript@5.8.3)):
+    dependencies:
+      vue: 3.5.34(typescript@5.8.3)
 
   vue-devtools-stub@0.1.0: {}
 

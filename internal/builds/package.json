@@ -5,6 +5,7 @@
   "license": "MIT",
   "scripts": {
     "build:vue-next": "cross-env NODE_ENV=production tsx ./vue-next/index.ts",
+    "build:mobile-vue": "cross-env NODE_ENV=production tsx ./mobile-vue/index.ts",
     "build:chat": "cross-env NODE_ENV=production tsx ./vue-next-chat/index.ts"
   },
   "devDependencies": {
