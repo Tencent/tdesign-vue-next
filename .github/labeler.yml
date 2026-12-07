@@ -10,6 +10,13 @@ web:
           - packages/tdesign-vue-next/**
           - internal/builds/vue-next/*
 
+mobile:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/mobile-components/**
+          - packages/tdesign-mobile-vue/**
+          - internal/builds/mobile-vue/*          
+
 chat:
   - changed-files:
       - any-glob-to-any-file:
