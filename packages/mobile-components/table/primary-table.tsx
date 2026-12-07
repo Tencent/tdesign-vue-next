@@ -253,6 +253,7 @@ export default defineComponent({
       return (
         <BaseTable
           ref={primaryTableRef}
+          v-slots={context.slots}
           {...p}
           class={[primaryTableClasses.value, p.class]}
           columns={tColumns.value}
