@@ -1,0 +1,29 @@
+auto-import-resolver:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/auto-import-resolver/**
+
+web:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/components/**
+          - packages/tdesign-vue-next/**
+          - internal/builds/vue-next/*
+
+mobile:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/mobile-components/**
+          - packages/tdesign-mobile-vue/**
+          - internal/builds/mobile-vue/*          
+
+chat:
+  - changed-files:
+      - any-glob-to-any-file:
+          - packages/pro-components/chat/**
+          - packages/tdesign-vue-next-chat/**
+          - internal/builds/vue-next-chat/*
+
+nuxt:
+  - changed-files:
+      - any-glob-to-any-file: packages/tdesign-vue-next-nuxt/**
