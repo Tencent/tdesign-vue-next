@@ -11,6 +11,7 @@ border | Boolean | false | \- | N
 column | Number | 4 | \- | N
 gutter | Number | - | \- | N
 hover | Boolean | false | \- | N
+itemWidth | Number | - | Fixed item width in pixels; must be a finite positive number. Omitted or invalid values retain the existing layout. With itemWidth alone, calculate at least one column from the available container width and gutter. An explicitly supplied positive integer column preserves both width and column count, with horizontal scrolling on overflow; column=0 uses automatic columns. Items remain left aligned without stretching. Icon and text sizes do not change with the column count in this mode | N
 theme | String | default | options: default/card | N
 
 
