@@ -3,9 +3,31 @@ name: pr-compressed-size
 on:
   pull_request:
     branches: [develop]
+
 jobs:
-  tdesign-vue-next:
+  compressed-size:
+    name: ${{ matrix.scope }}
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # scope：包名（同时作为 comment-key），build-script：构建命令，pattern：统计的产物文件
+        include:
+          - scope: tdesign-vue-next
+            build-script: build:vue
+            pattern: './packages/tdesign-vue-next/dist/**/*.{js,css}'
+          - scope: tdesign-vue-next-chat
+            build-script: build:chat
+            pattern: './packages/tdesign-vue-next-chat/es/**/*.{mjs,css}'
+          - scope: auto-import-resolver
+            build-script: build:auto-import-resolver
+            pattern: './packages/auto-import-resolver/dist/*.{js,cjs,mjs}'
+          - scope: tdesign-vue-next-nuxt
+            build-script: build:nuxt
+            pattern: './packages/tdesign-vue-next-nuxt/dist/*.{d.ts,d.mts,mjs}'
+          - scope: tdesign-mobile-vue
+            build-script: build:mobile
+            pattern: './packages/tdesign-mobile-vue/dist/**/*.{js,css}'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -22,107 +44,7 @@ jobs:
 
       - uses: preactjs/compressed-size-action@f322c295dde06a1cb7ccaef105732dd8a726d1d9 # 2.10.0
         with:
-          install-script: 'pnpm install --no-frozen-lockfile'
-          build-script: 'build:vue'
+          build-script: ${{ matrix.build-script }}
           repo-token: '${{ secrets.GITHUB_TOKEN }}'
-          pattern: './packages/tdesign-vue-next/dist/**/*.{js,css}'
-          comment-key: tdesign-vue-next
-
-  tdesign-vue-next-chat:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          submodules: recursive
-
-      - name: Keep submodules in sync when switching revisions
-        run: git config --local submodule.recurse true
-
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version-file: .node-version
-
-      - uses: preactjs/compressed-size-action@f322c295dde06a1cb7ccaef105732dd8a726d1d9 # 2.10.0
-        with:
-          install-script: 'pnpm install --no-frozen-lockfile'
-          build-script: 'build:chat'
-          repo-token: '${{ secrets.GITHUB_TOKEN }}'
-          pattern: './packages/tdesign-vue-next-chat/es/**/*.{mjs,css}'
-          comment-key: tdesign-vue-next-chat
-
-  auto-import-resolver:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          submodules: recursive
-
-      - name: Keep submodules in sync when switching revisions
-        run: git config --local submodule.recurse true
-
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version-file: .node-version
-
-      - uses: preactjs/compressed-size-action@f322c295dde06a1cb7ccaef105732dd8a726d1d9 # 2.10.0
-        with:
-          install-script: 'pnpm install --no-frozen-lockfile'
-          build-script: 'build:auto-import-resolver'
-          repo-token: '${{ secrets.GITHUB_TOKEN }}'
-          pattern: './packages/auto-import-resolver/dist/*.{js,cjs,mjs}'
-          comment-key: auto-import-resolver
-
-  tdesign-vue-next-nuxt:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          submodules: recursive
-
-      - name: Keep submodules in sync when switching revisions
-        run: git config --local submodule.recurse true
-
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version-file: .node-version
-
-      - uses: preactjs/compressed-size-action@f322c295dde06a1cb7ccaef105732dd8a726d1d9 # 2.10.0
-        with:
-          install-script: 'pnpm install --no-frozen-lockfile'
-          build-script: 'build:nuxt'
-          repo-token: '${{ secrets.GITHUB_TOKEN }}'
-          pattern: './packages/tdesign-vue-next-nuxt/dist/*.{d.ts,d.mts,mjs}'
-          comment-key: tdesign-vue-next-nuxt
-
-# TODO: 待 tdesign-mobile-vue 迁移合并到 develop 分支后，再取消注释启用该 job。
-# compressed-size-action 会比较 base（develop）与 head，并在 base 上执行 build-script；
-# 当前 develop 上还没有 build:mobile 脚本，会导致构建失败，因此先注释禁用。
-#  tdesign-mobile-vue:
-#    runs-on: ubuntu-latest
-#    steps:
-#      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-#        with:
-#          submodules: recursive
-#
-#      - name: Keep submodules in sync when switching revisions
-#        run: git config --local submodule.recurse true
-#
-#      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-#
-#      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-#        with:
-#          node-version-file: .node-version
-#
-#      - uses: preactjs/compressed-size-action@f322c295dde06a1cb7ccaef105732dd8a726d1d9 # 2.10.0
-#        with:
-#          install-script: 'pnpm install --no-frozen-lockfile'
-#          build-script: 'build:mobile'
-#          repo-token: '${{ secrets.GITHUB_TOKEN }}'
-#          pattern: './packages/tdesign-mobile-vue/dist/**/*.{js,css}'
-#          comment-key: tdesign-mobile-vue
+          pattern: ${{ matrix.pattern }}
+          comment-key: ${{ matrix.scope }}
