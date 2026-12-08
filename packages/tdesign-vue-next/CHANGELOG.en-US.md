@@ -5,6 +5,13 @@ toc: false
 docClass: timeline
 ---
 
+## 🌈 1.21.1 `2026-12-08`
+
+### 🐞 Bug Fixes
+
+- `Dropdown`: Improved the mouse interaction experience when moving diagonally into and out of multi-level pop-up menus, preventing accidental switching or closing of the menu panel when passing by items or gaps in the same level of menu @uyarn ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+- `Menu`: Improved the mouse interaction experience when moving diagonally into and out of multi-level pop-up menus, preventing accidental switching or closing of the menu panel when passing by items or gaps in the same level of menu @RSS1102 ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+
 ## 🌈 1.21.0 `2026-12-03`
 
 ### 🚀 Features

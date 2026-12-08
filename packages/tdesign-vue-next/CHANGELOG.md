@@ -5,6 +5,13 @@ toc: false
 docClass: timeline
 ---
 
+## 🌈 1.21.1 `2026-12-08`
+
+### 🐞 Bug Fixes
+
+- `Dropdown`: 优化多级弹出菜单的鼠标斜向进入与返回体验，避免途经同级菜单项或面板间隙时意外切换、关闭弹层 @uyarn ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+- `Menu`: 优化多级弹出菜单的鼠标斜向进入与返回体验，避免途经同级菜单项或面板间隙时意外切换、关闭弹层 @RSS1102 ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+
 ## 🌈 1.21.0 `2026-12-03`
 
 ### 🚀 Features

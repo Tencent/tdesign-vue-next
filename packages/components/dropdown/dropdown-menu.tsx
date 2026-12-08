@@ -1,9 +1,11 @@
-import { defineComponent, ref, onMounted, h, reactive, withDirectives } from 'vue';
+import { defineComponent, ref, onMounted, h, reactive, withDirectives, watch, inject } from 'vue';
 import { ChevronRightIcon as TdChevronRightIcon } from 'tdesign-icons-vue-next';
 import DropdownItem from './dropdown-item';
 
 import { DropdownOption } from './type';
 import props from './props';
+import useDropdownHover from './hooks/useDropdownHover';
+import { dropdownHoverKey } from './constants';
 import TDivider from '../divider';
 import { useGlobalIcon, usePrefixClass, useTNodeJSX } from '@tdesign/shared-hooks';
 
@@ -20,6 +22,8 @@ export default defineComponent({
     const scrollTopMap = reactive<Record<string, number>>({});
     const itemHeight = ref(null);
     const menuRef = ref<HTMLElement>();
+    const hover = useDropdownHover(menuRef, () => props.direction, inject(dropdownHoverKey, undefined));
+    watch(() => [props.options, props.disabled, props.direction], hover.reset, { deep: true });
     const panelTopContentRef = ref<HTMLElement>();
     const topContentHeight = ref(0);
     const isOverMaxHeight = ref(false);
@@ -60,17 +64,19 @@ export default defineComponent({
     };
 
     // 处理options渲染的场景
-    const renderOptions = (data: Array<DropdownOption>, deep: number) => {
+    const renderOptions = (data: Array<DropdownOption>, deep: number, parentKey?: string) => {
       const arr: Array<unknown> = [];
       let renderContent;
       data.forEach?.((menu, idx) => {
         const optionItem = { ...(menu as DropdownOption) };
+        const key = `${parentKey ?? 'root'}-${idx}`;
+        const hoverItem = hover.getItem(key, parentKey, props.disabled || optionItem.disabled);
         // 子菜单 top = 菜单项偏移(itemHeight * idx) + panelTopContent高度补偿(仅第一级) - 容器滚动距离(currentScrollTop)
         const currentScrollTop = scrollTopMap[deep] || 0;
         const submenuTop = idx * itemHeight.value + (deep === 0 ? topContentHeight.value : 0) - currentScrollTop;
 
         if (optionItem.children) {
-          optionItem.children = renderOptions(optionItem.children, deep + 1);
+          optionItem.children = renderOptions(optionItem.children, deep + 1, key);
           const item = (
             <DropdownItem
               style={optionItem.style}
@@ -83,8 +89,18 @@ export default defineComponent({
               minColumnWidth={props.minColumnWidth}
               maxColumnWidth={props.maxColumnWidth}
               isSubmenu={true}
+              {...{
+                onMouseenter: hoverItem.enter,
+                onMousemove: hoverItem.move,
+                onMouseleave: hoverItem.leave,
+              }}
             >
-              <div class={`${dropdownClass.value}__item-content`}>
+              <div
+                ref={(element: HTMLElement) => {
+                  hoverItem.content.value = element;
+                }}
+                class={`${dropdownClass.value}__item-content`}
+              >
                 <span class={`${dropdownClass.value}__item-text`}>{getContent(optionItem.content)}</span>
                 <ChevronRightIcon class={`${dropdownClass.value}__item-direction`} size="16" />
               </div>
@@ -109,8 +125,16 @@ export default defineComponent({
                   ]}
                   style={{
                     position: 'static',
+                    display: hoverItem.opened.value ? 'flex' : 'none',
                     maxHeight: `${props.maxHeight}px`,
                   }}
+                  ref={(element: HTMLElement) => {
+                    hoverItem.panel.value = element?.querySelector('ul');
+                  }}
+                  onMouseenter={hoverItem.enterPanel}
+                  onMousemove={hoverItem.movePanel}
+                  onMouseleave={hoverItem.leavePanel}
+                  onMouseout={hoverItem.leaveLeaf}
                   onScroll={(e: MouseEvent) => handleScroll(e, deep + 1)}
                 >
                   <ul>{optionItem.children}</ul>
@@ -139,6 +163,7 @@ export default defineComponent({
               disabled={optionItem.disabled}
               minColumnWidth={props.minColumnWidth}
               maxColumnWidth={props.maxColumnWidth}
+              {...{ onMouseenter: hoverItem.enter }}
               onClick={
                 optionItem.disabled || optionItem.children
                   ? () => null

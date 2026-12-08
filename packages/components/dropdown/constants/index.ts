@@ -7,3 +7,5 @@ export const injectKey: InjectionKey<{
   maxColumnWidth: number | string;
   minColumnWidth: number | string;
 }> = Symbol('dropdownProvider');
+
+export const dropdownHoverKey: InjectionKey<(active: boolean, event?: MouseEvent) => void> = Symbol('dropdownHover');
