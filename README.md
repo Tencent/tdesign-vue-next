@@ -153,7 +153,7 @@ Run `pnpm run lint` for type and lint checks. See the [desktop testing guide](./
 
 ## TDesign ecosystem
 
-Explore other TDesign implementations: [Vue 2](https://github.com/Tencent/tdesign-vue), [React](https://github.com/Tencent/tdesign-react), and [WeChat Mini Program](https://github.com/Tencent/tdesign-miniprogram).
+Explore other TDesign implementations: [Vue 2](https://github.com/Tencent/tdesign-vue), [React](https://github.com/Tencent/tdesign-react), [WeChat Mini Program](https://github.com/Tencent/tdesign-miniprogram), and [Flutter](https://github.com/Tencent/tdesign-flutter).
 
 ## Contributing
 

@@ -45,7 +45,7 @@
 
 - **桌面端与移动端支持**：分别提供适用于桌面端和移动端的组件库，遵循统一的 TDesign 设计规范。
 - **TypeScript API**：提供组件 API 的类型声明，支持 TypeScript 类型检查和编辑器提示。
-- **主题与暗黑模式**：基于统一的设计变量和基础样式，支持[主题定制](https://tdesign.tencent.com/vue-next/custom-theme)与[暗黑模式](https://tdesign.tencent.com/vue-next/dark-mode)。
+- **主题与深色模式**：基于统一的设计变量和基础样式，支持[主题定制](https://tdesign.tencent.com/vue-next/custom-theme)与[深色模式](https://tdesign.tencent.com/vue-next/dark-mode)。
 - **国际化与全局配置**：内置多语言资源，支持通过 ConfigProvider 设置组件语言、默认选项、动画效果和浮层挂载节点。
 - **按需引入与框架集成**：支持 Tree Shaking，提供组件自动导入解析器和 Nuxt 模块。
 
@@ -153,7 +153,7 @@ pnpm run dev:web
 
 ## TDesign 生态
 
-TDesign 还提供其他技术栈实现：[Vue 2](https://github.com/Tencent/tdesign-vue)、[React](https://github.com/Tencent/tdesign-react) 与[微信小程序](https://github.com/Tencent/tdesign-miniprogram)。
+TDesign 还提供其他技术栈实现：[Vue 2](https://github.com/Tencent/tdesign-vue)、[React](https://github.com/Tencent/tdesign-react)、[微信小程序](https://github.com/Tencent/tdesign-miniprogram) 与 [Flutter](https://github.com/Tencent/tdesign-flutter)。
 
 ## 参与贡献
 
