@@ -1,6 +1,8 @@
 import { onBeforeUnmount, ref, type Ref } from 'vue';
 import { createSafeTriangle } from '@tdesign/shared-utils';
 
+const SUBMENU_VERTICAL_TOLERANCE = 8;
+
 interface HoverItem {
   trigger: Ref<HTMLElement>;
   content: Ref<HTMLElement>;
@@ -47,8 +49,16 @@ export default function useDropdownHover(
       getLevel,
       onProtectionChange,
       getPlacement: direction,
-      // A long list extends beyond its scroll viewport; aim only at the visible panel.
-      getBounds: (element) => element.parentElement.getBoundingClientRect(),
+      getBounds: (element) => {
+        // Use the visible viewport, allowing a small detour when the last item's panel shifts upward.
+        const { left, right, top, bottom } = element.parentElement.getBoundingClientRect();
+        return {
+          left,
+          right,
+          top: top - SUBMENU_VERTICAL_TOLERANCE,
+          bottom: bottom + SUBMENU_VERTICAL_TOLERANCE,
+        };
+      },
     });
     let triggerPoint: MouseEvent;
     let panelPoint: MouseEvent;
