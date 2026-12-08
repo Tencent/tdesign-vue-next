@@ -11,21 +11,20 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # scope：包名（同时作为 comment-key），build-script：构建命令，pattern：统计的产物文件
         include:
-          - scope: tdesign-vue-next
-            build-script: build:vue
+          - scope: web
+            build-script: build:web
             pattern: './packages/tdesign-vue-next/dist/**/*.{js,css}'
-          - scope: tdesign-vue-next-chat
+          - scope: chat
             build-script: build:chat
             pattern: './packages/tdesign-vue-next-chat/es/**/*.{mjs,css}'
           - scope: auto-import-resolver
             build-script: build:auto-import-resolver
             pattern: './packages/auto-import-resolver/dist/*.{js,cjs,mjs}'
-          - scope: tdesign-vue-next-nuxt
+          - scope: nuxt
             build-script: build:nuxt
             pattern: './packages/tdesign-vue-next-nuxt/dist/*.{d.ts,d.mts,mjs}'
-          - scope: tdesign-mobile-vue
+          - scope: mobile
             build-script: build:mobile
             pattern: './packages/tdesign-mobile-vue/dist/**/*.{js,css}'
     steps:

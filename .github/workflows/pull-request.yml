@@ -63,7 +63,7 @@ jobs:
         # scope：测试范围（web / mobile），script：对应的测试命令
         include:
           - scope: web
-            script: test:vue
+            script: test:web
           - scope: mobile
             script: test:mobile
     steps:
@@ -101,7 +101,7 @@ jobs:
         # scope：构建范围，script：构建命令，package：dry-run 发布校验的包名
         include:
           - scope: web
-            script: build:vue
+            script: build:web
             package: tdesign-vue-next
           - scope: mobile
             script: build:mobile

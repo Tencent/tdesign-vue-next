@@ -2,14 +2,6 @@
   "name": "@tencent/tdesign-vue-mono",
   "private": true,
   "packageManager": "pnpm@10.33.0",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Tencent/tdesign-vue-next.git"
-  },
-  "homepage": "https://github.com/Tencent/tdesign-vue-next/blob/develop/README.md",
-  "bugs": {
-    "url": "https://github.com/Tencent/tdesign-vue-next/issues"
-  },
   "engines": {
     "node": ">= 18"
   },
@@ -20,13 +12,13 @@
     "lint:tsc": "tsc --noEmit",
     "lint": "pnpm lint:tsc && eslint --ext .vue,.js,.ts,.tsx ./packages --max-warnings 0 --cache",
     "lint:fix": "eslint --ext .vue,.js,.ts,.tsx ./packages --max-warnings 0 --fix --cache",
-    "dev:vue": "pnpm -C packages/tdesign-vue-next/site dev",
+    "dev:web": "pnpm -C packages/tdesign-vue-next/site dev",
     "dev:mobile": "pnpm -C packages/tdesign-mobile-vue/site dev",
-    "test:vue": "pnpm -C packages/tdesign-vue-next/test test",
-    "test:vue:update": "pnpm -C packages/tdesign-vue-next/test test:update",
+    "test:web": "pnpm -C packages/tdesign-vue-next/test test",
+    "test:web:update": "pnpm -C packages/tdesign-vue-next/test test:update",
     "test:mobile": "pnpm -C packages/tdesign-mobile-vue/test test",
     "test:mobile:update": "pnpm -C packages/tdesign-mobile-vue/test test:update",
-    "build:vue": "pnpm -C internal/builds build:vue-next",
+    "build:web": "pnpm -C internal/builds build:vue-next",
     "build:mobile": "pnpm -C internal/builds build:mobile-vue",
     "dev:chat": "pnpm -C packages/tdesign-vue-next-chat/site dev",
     "build:chat": "pnpm -C internal/builds build:chat",
