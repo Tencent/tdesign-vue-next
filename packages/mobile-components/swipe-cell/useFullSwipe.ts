@@ -108,9 +108,8 @@ export function useFullSwipe<Action = SwipeActionItem>(options: UseFullSwipeOpti
     el.classList.remove(sliding, pinStart, pinEnd);
   };
 
-  /**
-   * 目标项用 flex:1 占满面板剩余空间，其余项保持自然宽度。
-   * @returns 是否命中 full-swipe（命中后无需再走常规位移逻辑）
+  /**目标项用 flex:1 占满面板剩余空间，其余项保持自然宽度
+   * 标记 full-swipe 状态并清除常规侧滑遗留的位移补偿。
    */
   const applyStyle = (target: SwipeSource, pos: number): boolean => {
     const panel = panels[target].value;
@@ -126,6 +125,7 @@ export function useFullSwipe<Action = SwipeActionItem>(options: UseFullSwipeOpti
       const el = children[i] as HTMLElement;
       if (!el) continue;
       el.classList.add(sliding);
+      el.style.transform = '';
       if (i === count - 1) {
         el.classList.add(pin);
       } else {
