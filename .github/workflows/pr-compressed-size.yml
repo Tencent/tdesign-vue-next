@@ -13,7 +13,7 @@ jobs:
       matrix:
         include:
           - scope: web
-            build-script: build:vue
+            build-script: build:web
             pattern: './packages/tdesign-vue-next/dist/**/*.{js,css}'
           - scope: chat
             build-script: build:chat

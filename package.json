@@ -18,14 +18,13 @@
     "test:web:update": "pnpm -C packages/tdesign-vue-next/test test:update",
     "test:mobile": "pnpm -C packages/tdesign-mobile-vue/test test",
     "test:mobile:update": "pnpm -C packages/tdesign-mobile-vue/test test:update",
-    "build:vue": "pnpm -C internal/builds build:vue-next",
+    "build:web": "pnpm -C internal/builds build:vue-next",
     "build:mobile": "pnpm -C internal/builds build:mobile-vue",
     "dev:chat": "pnpm -C packages/tdesign-vue-next-chat/site dev",
     "build:chat": "pnpm -C internal/builds build:chat",
     "build:auto-import-resolver": "pnpm -C packages/auto-import-resolver build",
     "dev:nuxt": "pnpm -C packages/tdesign-vue-next-nuxt dev",
-    "build:nuxt": "pnpm -C packages/tdesign-vue-next-nuxt build",
-    "robot": "publish-cli robot-msg"
+    "build:nuxt": "pnpm -C packages/tdesign-vue-next-nuxt build"
   },
   "author": "tdesign",
   "license": "MIT",
