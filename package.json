@@ -26,7 +26,7 @@
     "test:web:update": "pnpm -C packages/tdesign-vue-next/test test:update",
     "test:mobile": "pnpm -C packages/tdesign-mobile-vue/test test",
     "test:mobile:update": "pnpm -C packages/tdesign-mobile-vue/test test:update",
-    "build:web": "pnpm -C internal/builds build:web",
+    "build:web": "pnpm -C internal/builds build:vue-next",
     "build:mobile": "pnpm -C internal/builds build:mobile-vue",
     "dev:chat": "pnpm -C packages/tdesign-vue-next-chat/site dev",
     "build:chat": "pnpm -C internal/builds build:chat",
