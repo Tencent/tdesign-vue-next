@@ -23,7 +23,7 @@ jobs:
       - uses: preactjs/compressed-size-action@v2
         with:
           install-script: 'pnpm install --no-frozen-lockfile'
-          build-script: 'build:vue'
+          build-script: 'build:web'
           repo-token: '${{ secrets.GITHUB_TOKEN }}'
           pattern: './packages/tdesign-vue-next/dist/**/*.{js,css}'
           comment-key: tdesign-vue-next

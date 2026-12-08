@@ -47,7 +47,7 @@ pnpm install
 
 ```bash
 # 桌面端基础组件站点
-pnpm run dev:vue
+pnpm run dev:web
 
 # 移动端基础组件站点
 pnpm run dev:mobile
@@ -154,9 +154,9 @@ pnpm run dev:nuxt
 
 ```bash
 # 桌面端组件测试
-pnpm run test:vue
+pnpm run test:web
 # 桌面端快照更新
-pnpm run test:vue:update
+pnpm run test:web:update
 
 # 移动端组件测试
 pnpm run test:mobile
