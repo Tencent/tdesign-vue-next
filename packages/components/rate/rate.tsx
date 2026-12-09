@@ -24,7 +24,6 @@ export default defineComponent({
     const [starValue, setStarValue] = useVModel(inputValue, modelValue, props.defaultValue, onChangeRef);
 
     const hoverValue = ref(undefined);
-    const root = ref<HTMLTableElement>();
 
     const displayValue = computed(() => Number(hoverValue.value || starValue.value));
     const displayTexts = computed(() => (props.texts.length === 0 ? globalConfig.value.rateText : props.texts));
@@ -43,14 +42,8 @@ export default defineComponent({
 
     const getStarValue = (event: MouseEvent, index: number) => {
       if (props.allowHalf) {
-        const { left } = root.value.getBoundingClientRect();
-        const firstStar = root.value.firstChild.nextSibling as HTMLElement;
-        const { width } = firstStar.getBoundingClientRect();
-        const { clientX } = event;
-        const starMiddle = width * (index - 0.5) + props.gap * (index - 1);
-
-        if (clientX - left >= starMiddle) return index;
-        if (clientX - left < starMiddle) return index - 0.5;
+        const { left, width } = (event.currentTarget as HTMLElement).getBoundingClientRect();
+        return event.clientX < left + width / 2 ? index - 0.5 : index;
       }
 
       return index;
@@ -88,7 +81,7 @@ export default defineComponent({
     return () => {
       return (
         <div class={`${classPrefix.value}-rate`} onMouseleave={mouseLeaveHandler}>
-          <ul class={`${classPrefix.value}-rate__list`} style={{ gap: `${props.gap}px` }} ref={root}>
+          <ul class={`${classPrefix.value}-rate__list`} style={{ gap: `${props.gap}px` }}>
             {[...Array(Number(props.count))].map((_, index) => (
               <li
                 key={index}
