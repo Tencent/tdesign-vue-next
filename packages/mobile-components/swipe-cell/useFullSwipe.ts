@@ -144,7 +144,7 @@ export function useFullSwipe<Action = SwipeActionItem>(options: UseFullSwipeOpti
     else if (state.pos > 0) target = 'left';
     if (!target || !canFullSwipe(target)) return false;
     const displacement = getDisplacement(target, state.pos);
-    if (displacement <= Math.max(getMenuWidth(target), cellWidth * threshold)) return false;
+    if (displacement < Math.max(getMenuWidth(target), cellWidth * threshold)) return false;
     state.status = 'open';
     state.pos = target === 'right' ? -state.rightWidth : state.leftWidth;
     onTrigger({ action: getAction(target), actionEl: getActionEl(target), side: target });
