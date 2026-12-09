@@ -18,6 +18,7 @@ class FakeMouseEvent extends MouseEvent {
 const DragTestComponent = defineComponent({
   props: {
     placement: { type: String, default: 'right' },
+    visible: { type: Boolean, default: true },
     sizeDraggable: { type: [Boolean, Object], default: true },
     onSizeDragEnd: { type: Function, default: undefined },
   },
@@ -275,6 +276,27 @@ describe('Drawer Hooks', () => {
         expect(onSizeDragEnd).not.toHaveBeenCalled();
 
         removeSpy.mockRestore();
+      });
+
+      it('stops resizing when the drawer is hidden during a drag', async () => {
+        const onSizeDragEnd = vi.fn();
+        wrapper = mount(DragTestComponent, {
+          attachTo: document.body,
+          props: { placement: 'right', onSizeDragEnd },
+        });
+        const handle = wrapper.find('.drag-handle').element;
+        handle.dispatchEvent(new FakeMouseEvent('mousedown', { bubbles: true }));
+        document.dispatchEvent(new FakeMouseEvent('mousemove', { x: 260, y: 100, buttons: 1 }));
+        expect(onSizeDragEnd).toHaveBeenCalledTimes(1);
+
+        await wrapper.setProps({ visible: false });
+        document.dispatchEvent(new FakeMouseEvent('mousemove', { x: 300, y: 100, buttons: 1 }));
+        expect(onSizeDragEnd).toHaveBeenCalledTimes(1);
+        expect((wrapper.find('.drag-wrapper').element as HTMLElement).style.userSelect).not.toBe('none');
+
+        await wrapper.setProps({ visible: true });
+        await performDrag(handle, 350, 100);
+        expect(onSizeDragEnd).toHaveBeenCalledTimes(2);
       });
 
       it(':sizeDraggable[false] prevents drag', async () => {
