@@ -522,7 +522,7 @@ export default defineComponent({
         marginScrollbarWidth += 1;
       }
       // Hack: Affix 组件，marginTop 临时使用 负 margin 定位位置
-      const showFooter = Boolean(virtualConfig.isVirtualScroll.value || props.footerAffixedBottom);
+      const showFooter = Boolean(props.footerAffixedBottom);
       const hasFooter = props.footData?.length || props.footerSummary || context.slots['footerSummary'];
       const affixFooterEvents = useEventForward(getAffixProps(props.footerAffixedBottom), {
         onFixedChange: onFixedChange,
@@ -541,7 +541,7 @@ export default defineComponent({
             class={[
               'scrollbar',
               {
-                [tableBaseClass.affixedFooterElm]: props.footerAffixedBottom || virtualConfig.isVirtualScroll.value,
+                [tableBaseClass.affixedFooterElm]: props.footerAffixedBottom,
               },
             ]}
           >
@@ -554,7 +554,7 @@ export default defineComponent({
               <TFoot
                 rowKey={props.rowKey}
                 v-slots={context.slots}
-                isFixedHeader={isFixedHeader.value}
+                isFixedFooter={isFixedHeader.value && Boolean(props.footerAffixedBottom)}
                 rowAndColFixedPosition={rowAndColFixedPosition.value}
                 footData={props.footData}
                 columns={spansAndLeafNodes.value.leafColumns}
@@ -638,7 +638,7 @@ export default defineComponent({
             <TFoot
               v-slots={context.slots}
               rowKey={props.rowKey}
-              isFixedHeader={isFixedHeader.value}
+              isFixedFooter={isFixedHeader.value && Boolean(props.footerAffixedBottom)}
               rowAndColFixedPosition={rowAndColFixedPosition.value}
               footData={props.footData}
               columns={spansAndLeafNodes.value.leafColumns}
@@ -646,7 +646,12 @@ export default defineComponent({
               rowClassName={props.rowClassName}
               footerSummary={props.footerSummary}
               rowspanAndColspanInFooter={props.rowspanAndColspanInFooter}
-              virtualScroll={virtualConfig.isVirtualScroll.value}
+              virtualScroll={virtualConfig.isVirtualScroll.value && Boolean(props.footerAffixedBottom)}
+              virtualScrollHeight={
+                virtualConfig.isVirtualScroll.value && !props.footerAffixedBottom
+                  ? virtualConfig.scrollHeight.value
+                  : undefined
+              }
             ></TFoot>
           </table>
         </div>
