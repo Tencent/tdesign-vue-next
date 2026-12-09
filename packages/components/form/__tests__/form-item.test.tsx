@@ -1,8 +1,8 @@
 import { flushPromises, mount, VueWrapper } from '@vue/test-utils';
-import { defineComponent } from 'vue';
+import { defineComponent, ref, h } from 'vue';
 import { expect } from 'vitest';
 import { CheckCircleFilledIcon, CloseCircleFilledIcon } from 'tdesign-icons-vue-next';
-import { FormItem, Form, Input } from '@tdesign/components';
+import { FormItem, Form, Input, Textarea } from '@tdesign/components';
 import formItemProps from '@tdesign/components/form/form-item-props';
 
 describe('FormItem', () => {
@@ -326,6 +326,88 @@ describe('FormItem', () => {
   });
 
   describe('scenarios', () => {
+    describe('textarea label association', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7137
+      it('keeps label associations distinct and supports label slots', async () => {
+        const wrapper = mount(() => (
+          <Form>
+            <FormItem label="First">
+              <Textarea />
+            </FormItem>
+            <FormItem v-slots={{ label: () => <span>Second</span>, default: () => <Textarea /> }} />
+          </Form>
+        ));
+        await flushPromises();
+        const labels = wrapper.findAll('label');
+        const textareas = wrapper.findAll('textarea');
+        expect(labels[0].attributes('id')).not.toBe(labels[1].attributes('id'));
+        labels.forEach((label, index) =>
+          expect(textareas[index].attributes('aria-labelledby')).toBe(label.attributes('id')),
+        );
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7137
+      it('preserves explicit accessible names and does not reference hidden labels', async () => {
+        const width = ref<number | string>(0);
+        const wrapper = mount(() => (
+          <Form>
+            <FormItem label="Notes" labelWidth={width.value}>
+              <Textarea />
+            </FormItem>
+            <FormItem label="Other">
+              <Textarea aria-label="Custom notes" />
+            </FormItem>
+            <FormItem label="Last">
+              <Textarea aria-labelledby="external-label" />
+            </FormItem>
+          </Form>
+        ));
+        await flushPromises();
+        const textareas = wrapper.findAll('textarea');
+        expect(textareas[0].attributes('aria-labelledby')).toBeUndefined();
+        expect(textareas[1].attributes('aria-label')).toBe('Custom notes');
+        expect(textareas[1].attributes('aria-labelledby')).toBeUndefined();
+        expect(textareas[2].attributes('aria-labelledby')).toBe('external-label');
+        width.value = 100;
+        await flushPromises();
+        expect(textareas[0].attributes('aria-labelledby')).toBe(wrapper.findAll('label')[0].attributes('id'));
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7137
+      it('associates the visible form label with its textarea without manual IDs', async () => {
+        const wrapper = mount(() => (
+          <Form>
+            <FormItem label="备注">
+              <Textarea />
+            </FormItem>
+          </Form>
+        ));
+        await flushPromises();
+        const label = wrapper.get('label');
+        expect(label.attributes('id')).toBeTruthy();
+        expect(wrapper.get('textarea').attributes('aria-labelledby')).toBe(label.attributes('id'));
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7137
+      it('keeps explicit for/id association on the native textarea', async () => {
+        const wrapper = mount(() => (
+          <Form>
+            <FormItem label="备注" for="notes">
+              {h(Textarea, { id: 'notes' })}
+            </FormItem>
+          </Form>
+        ));
+        await flushPromises();
+        expect(wrapper.get('label').attributes('for')).toBe('notes');
+        expect(wrapper.get('textarea').attributes('id')).toBe('notes');
+        expect(wrapper.findAll('#notes')).toHaveLength(1);
+        wrapper.unmount();
+      });
+    });
+
     describe('--last', () => {
       // 借 `t-form-item__{name}` 反解出被标记为末位的表单项，避免断言依赖 DOM 顺序
       const getLastItemNames = (wrapper: VueWrapper<any>) =>
