@@ -23,6 +23,12 @@ describe('Pagination', () => {
       wrapper2.unmount();
     });
 
+    it('names the native page jump input', () => {
+      const wrapper = mount(<Pagination total={100} showJumper />);
+      expect(wrapper.get('.t-pagination__jump input').attributes('aria-label')).toBe('跳至');
+      wrapper.unmount();
+    });
+
     it(':current[number]', async () => {
       // defaultCurrent
       const wrapper1 = mount(<Pagination total={100} defaultCurrent={3} />);
