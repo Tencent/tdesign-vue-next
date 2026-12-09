@@ -298,4 +298,28 @@ describe('Checkbox', () => {
       expect(onParentClick).not.toHaveBeenCalled();
     });
   });
+  describe('scenarios', () => {
+    describe('accessible names', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('forwards explicit names to the native input and retains wrapper attributes', async () => {
+        const wrapper = mount(Checkbox, {
+          attrs: {
+            'aria-label': 'Select Alice',
+            'aria-labelledby': 'alice-name',
+            class: 'custom-checkbox',
+            'data-test': 'select',
+          },
+        });
+        expect(wrapper.get('input').attributes('aria-label')).toBe('Select Alice');
+        expect(wrapper.get('input').attributes('aria-labelledby')).toBe('alice-name');
+        expect(wrapper.attributes('aria-label')).toBeUndefined();
+        expect(wrapper.attributes('aria-labelledby')).toBeUndefined();
+        expect(wrapper.classes()).toContain('custom-checkbox');
+        expect(wrapper.attributes('data-test')).toBe('select');
+        await wrapper.setProps({ name: 'control', ...{ 'aria-label': 'Select Bob' } });
+        expect(wrapper.get('input').attributes('aria-label')).toBe('Select Bob');
+        wrapper.unmount();
+      });
+    });
+  });
 });
