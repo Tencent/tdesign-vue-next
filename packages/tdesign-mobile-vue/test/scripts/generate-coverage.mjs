@@ -1,9 +1,7 @@
-const fs = require('fs');
-const path = require('path');
-const camelCase = require('lodash.camelcase');
-
-const DomParser = require('dom-parser');
-const parser = new DomParser();
+import fs from 'fs';
+import path from 'path';
+import camelCase from 'lodash.camelcase';
+import { parseFromString } from 'dom-parser';
 
 function resolveCwd(...args) {
   args.unshift(process.cwd());
@@ -26,7 +24,7 @@ fs.readFile(resolveCwd('coverage/index.html'), 'utf8', (err, html) => {
   }
 
   if (!err) {
-    const dom = parser.parseFromString(html);
+    const dom = parseFromString(html);
     const tds = dom.getElementsByTagName('td');
 
     const size = 10;
@@ -57,7 +55,7 @@ fs.readFile(resolveCwd('coverage/index.html'), 'utf8', (err, html) => {
       }
     });
 
-    const finalRes = `export default ${JSON.stringify(resultCoverage)};`;
+    const finalRes = `export default ${JSON.stringify(resultCoverage, null, 2)};\n`;
     fs.writeFileSync(resolveCwd('../site/web/test-coverage.js'), finalRes);
     console.log('successful re-generate coverage');
   }

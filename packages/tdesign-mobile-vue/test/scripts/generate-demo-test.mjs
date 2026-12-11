@@ -1,7 +1,10 @@
-const fs = require('fs');
-const path = require('path');
-const camelCase = require('lodash.camelcase');
-const upperFirst = require('lodash.upperfirst');
+import fs from 'fs';
+import path, { dirname } from 'path';
+import { fileURLToPath } from 'url';
+import camelCase from 'lodash.camelcase';
+import upperFirst from 'lodash.upperfirst';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
 
 function resolveCwd(...args) {
   args.unshift(process.cwd());
