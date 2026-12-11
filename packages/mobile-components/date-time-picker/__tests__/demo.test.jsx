@@ -5,16 +5,16 @@
 import { mount } from '@vue/test-utils';
 import MockDate from 'mockdate';
 
-import dateAllVue from '@/date-time-picker/_example/date-all.vue';
-import hourMinuteSecondVue from '@/date-time-picker/_example/hour-minute-second.vue';
-import hourMinuteVue from '@/date-time-picker/_example/hour-minute.vue';
-import mobileVue from '@/date-time-picker/_example/mobile.vue';
-import showWeekVue from '@/date-time-picker/_example/show-week.vue';
-import stepsVue from '@/date-time-picker/_example/steps.vue';
-import withTitleVue from '@/date-time-picker/_example/with-title.vue';
-import withoutTitleVue from '@/date-time-picker/_example/without-title.vue';
-import yearMonthDateVue from '@/date-time-picker/_example/year-month-date.vue';
-import yearMonthVue from '@/date-time-picker/_example/year-month.vue';
+import dateAllVue from '../_example/date-all.vue';
+import hourMinuteSecondVue from '../_example/hour-minute-second.vue';
+import hourMinuteVue from '../_example/hour-minute.vue';
+import mobileVue from '../_example/mobile.vue';
+import showWeekVue from '../_example/show-week.vue';
+import stepsVue from '../_example/steps.vue';
+import withTitleVue from '../_example/with-title.vue';
+import withoutTitleVue from '../_example/without-title.vue';
+import yearMonthDateVue from '../_example/year-month-date.vue';
+import yearMonthVue from '../_example/year-month.vue';
 
 MockDate.set('2020-12-28');
 

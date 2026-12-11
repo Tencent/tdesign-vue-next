@@ -72,7 +72,7 @@ function outputOneComponentTestFile(component, demoFiles) {
     if (filterCom.includes(component) && filterDemo[component].includes(demo.replace('.vue', ''))) return;
 
     const name = camelCase(demo);
-    imports.push(`import ${name} from '@/${component}/_example/${demo}';`);
+    imports.push(`import ${name} from '../_example/${demo}';`);
     demos.push(`  ${name},`);
   });
   if (fixedDateComponentList.includes(component)) {

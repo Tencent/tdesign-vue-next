@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import advanceVue from '@/fab/_example/advance.vue';
-import baseVue from '@/fab/_example/base.vue';
-import collapsibleVue from '@/fab/_example/collapsible.vue';
-import draggableVue from '@/fab/_example/draggable.vue';
-import mobileVue from '@/fab/_example/mobile.vue';
+import advanceVue from '../_example/advance.vue';
+import baseVue from '../_example/base.vue';
+import collapsibleVue from '../_example/collapsible.vue';
+import draggableVue from '../_example/draggable.vue';
+import mobileVue from '../_example/mobile.vue';
 
 const mapper = {
   advanceVue,

@@ -3,14 +3,14 @@
  */
 
 import { mount } from '@vue/test-utils';
-import actionVue from '@/avatar/_example/action.vue';
-import badgeAvatarVue from '@/avatar/_example/badge-avatar.vue';
-import characterAvatarVue from '@/avatar/_example/character-avatar.vue';
-import exhibitionVue from '@/avatar/_example/exhibition.vue';
-import iconAvatarVue from '@/avatar/_example/icon-avatar.vue';
-import imageAvatarVue from '@/avatar/_example/image-avatar.vue';
-import mobileVue from '@/avatar/_example/mobile.vue';
-import sizeVue from '@/avatar/_example/size.vue';
+import actionVue from '../_example/action.vue';
+import badgeAvatarVue from '../_example/badge-avatar.vue';
+import characterAvatarVue from '../_example/character-avatar.vue';
+import exhibitionVue from '../_example/exhibition.vue';
+import iconAvatarVue from '../_example/icon-avatar.vue';
+import imageAvatarVue from '../_example/image-avatar.vue';
+import mobileVue from '../_example/mobile.vue';
+import sizeVue from '../_example/size.vue';
 
 const mapper = {
   actionVue,

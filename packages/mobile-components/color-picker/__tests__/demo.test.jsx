@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/color-picker/_example/base.vue';
-import formatVue from '@/color-picker/_example/format.vue';
-import mobileVue from '@/color-picker/_example/mobile.vue';
-import multipleVue from '@/color-picker/_example/multiple.vue';
-import usePopupVue from '@/color-picker/_example/use-popup.vue';
+import baseVue from '../_example/base.vue';
+import formatVue from '../_example/format.vue';
+import mobileVue from '../_example/mobile.vue';
+import multipleVue from '../_example/multiple.vue';
+import usePopupVue from '../_example/use-popup.vue';
 
 const mapper = {
   baseVue,

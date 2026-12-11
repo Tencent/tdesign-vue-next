@@ -3,14 +3,14 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/cascader/_example/base.vue';
-import checkStrictlyVue from '@/cascader/_example/check-strictly.vue';
-import keysVue from '@/cascader/_example/keys.vue';
-import lazyVue from '@/cascader/_example/lazy.vue';
-import mobileVue from '@/cascader/_example/mobile.vue';
-import themeTabVue from '@/cascader/_example/theme-tab.vue';
-import withTitleVue from '@/cascader/_example/with-title.vue';
-import withValueVue from '@/cascader/_example/with-value.vue';
+import baseVue from '../_example/base.vue';
+import checkStrictlyVue from '../_example/check-strictly.vue';
+import keysVue from '../_example/keys.vue';
+import lazyVue from '../_example/lazy.vue';
+import mobileVue from '../_example/mobile.vue';
+import themeTabVue from '../_example/theme-tab.vue';
+import withTitleVue from '../_example/with-title.vue';
+import withValueVue from '../_example/with-value.vue';
 
 const mapper = {
   baseVue,

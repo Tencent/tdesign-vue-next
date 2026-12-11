@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/progress/_example/base.vue';
-import circleVue from '@/progress/_example/circle.vue';
-import lineVue from '@/progress/_example/line.vue';
-import mobileVue from '@/progress/_example/mobile.vue';
-import plumpVue from '@/progress/_example/plump.vue';
+import baseVue from '../_example/base.vue';
+import circleVue from '../_example/circle.vue';
+import lineVue from '../_example/line.vue';
+import mobileVue from '../_example/mobile.vue';
+import plumpVue from '../_example/plump.vue';
 
 const mapper = {
   baseVue,

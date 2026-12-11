@@ -5,15 +5,15 @@
 import { mount } from '@vue/test-utils';
 import MockDate from 'mockdate';
 
-import baseVue from '@/form/_example/base.vue';
-import colonVue from '@/form/_example/colon.vue';
-import contentAlignVue from '@/form/_example/content-align.vue';
-import helpVue from '@/form/_example/help.vue';
-import labelAlignVue from '@/form/_example/label-align.vue';
-import labelWidthVue from '@/form/_example/label-width.vue';
-import mobileVue from '@/form/_example/mobile.vue';
-import requiredMarkVue from '@/form/_example/required-mark.vue';
-import rulesVue from '@/form/_example/rules.vue';
+import baseVue from '../_example/base.vue';
+import colonVue from '../_example/colon.vue';
+import contentAlignVue from '../_example/content-align.vue';
+import helpVue from '../_example/help.vue';
+import labelAlignVue from '../_example/label-align.vue';
+import labelWidthVue from '../_example/label-width.vue';
+import mobileVue from '../_example/mobile.vue';
+import requiredMarkVue from '../_example/required-mark.vue';
+import rulesVue from '../_example/rules.vue';
 
 MockDate.set('2020-12-28');
 

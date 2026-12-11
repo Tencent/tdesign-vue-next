@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import mobileVue from '@/popover/_example/mobile.vue';
-import placementVue from '@/popover/_example/placement.vue';
-import themeVue from '@/popover/_example/theme.vue';
-import typeVue from '@/popover/_example/type.vue';
+import mobileVue from '../_example/mobile.vue';
+import placementVue from '../_example/placement.vue';
+import themeVue from '../_example/theme.vue';
+import typeVue from '../_example/type.vue';
 
 const mapper = {
   mobileVue,

@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import doubleVue from '@/swipe-cell/_example/double.vue';
-import eventVue from '@/swipe-cell/_example/event.vue';
-import iconVue from '@/swipe-cell/_example/icon.vue';
-import leftVue from '@/swipe-cell/_example/left.vue';
-import mobileVue from '@/swipe-cell/_example/mobile.vue';
-import rightVue from '@/swipe-cell/_example/right.vue';
+import doubleVue from '../_example/double.vue';
+import eventVue from '../_example/event.vue';
+import iconVue from '../_example/icon.vue';
+import leftVue from '../_example/left.vue';
+import mobileVue from '../_example/mobile.vue';
+import rightVue from '../_example/right.vue';
 
 const mapper = {
   doubleVue,

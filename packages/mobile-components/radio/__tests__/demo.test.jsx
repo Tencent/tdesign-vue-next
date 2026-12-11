@@ -3,14 +3,14 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/radio/_example/base.vue';
-import cardVue from '@/radio/_example/card.vue';
-import customVue from '@/radio/_example/custom.vue';
-import horizontalVue from '@/radio/_example/horizontal.vue';
-import iconVue from '@/radio/_example/icon.vue';
-import mobileVue from '@/radio/_example/mobile.vue';
-import placementVue from '@/radio/_example/placement.vue';
-import statusVue from '@/radio/_example/status.vue';
+import baseVue from '../_example/base.vue';
+import cardVue from '../_example/card.vue';
+import customVue from '../_example/custom.vue';
+import horizontalVue from '../_example/horizontal.vue';
+import iconVue from '../_example/icon.vue';
+import mobileVue from '../_example/mobile.vue';
+import placementVue from '../_example/placement.vue';
+import statusVue from '../_example/status.vue';
 
 const mapper = {
   baseVue,

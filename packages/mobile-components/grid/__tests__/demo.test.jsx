@@ -3,15 +3,15 @@
  */
 
 import { mount } from '@vue/test-utils';
-import badgeVue from '@/grid/_example/badge.vue';
-import baseVue from '@/grid/_example/base.vue';
-import borderedVue from '@/grid/_example/bordered.vue';
-import cardVue from '@/grid/_example/card.vue';
-import descVue from '@/grid/_example/desc.vue';
-import iconVue from '@/grid/_example/icon.vue';
-import mobileVue from '@/grid/_example/mobile.vue';
-import multipleVue from '@/grid/_example/multiple.vue';
-import scrollVue from '@/grid/_example/scroll.vue';
+import badgeVue from '../_example/badge.vue';
+import baseVue from '../_example/base.vue';
+import borderedVue from '../_example/bordered.vue';
+import cardVue from '../_example/card.vue';
+import descVue from '../_example/desc.vue';
+import iconVue from '../_example/icon.vue';
+import mobileVue from '../_example/mobile.vue';
+import multipleVue from '../_example/multiple.vue';
+import scrollVue from '../_example/scroll.vue';
 
 const mapper = {
   badgeVue,

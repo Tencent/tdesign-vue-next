@@ -3,8 +3,8 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/overlay/_example/base.vue';
-import mobileVue from '@/overlay/_example/mobile.vue';
+import baseVue from '../_example/base.vue';
+import mobileVue from '../_example/mobile.vue';
 
 const mapper = {
   baseVue,

@@ -1,7 +1,7 @@
 import { config } from '@vue/test-utils';
 import { createApp } from 'vue';
 import { renderToString } from 'vue/server-renderer';
-import TDesign from '@/index';
+import TDesign from '../../../mobile-components/index';
 import DemoBlock from '../../site/mobile/components/demo-block.vue';
 
 // jsdom 未实现 Element.prototype.scrollTo，补充空实现避免组件调用时报错

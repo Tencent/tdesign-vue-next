@@ -3,17 +3,17 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/qrcode/_example/base.vue';
-import borderlessVue from '@/qrcode/_example/borderless.vue';
-import colorVue from '@/qrcode/_example/color.vue';
-import downloadVue from '@/qrcode/_example/download.vue';
-import iconVue from '@/qrcode/_example/icon.vue';
-import levelVue from '@/qrcode/_example/level.vue';
-import mobileVue from '@/qrcode/_example/mobile.vue';
-import sizeVue from '@/qrcode/_example/size.vue';
-import statusRenderVue from '@/qrcode/_example/status-render.vue';
-import statusVue from '@/qrcode/_example/status.vue';
-import typeVue from '@/qrcode/_example/type.vue';
+import baseVue from '../_example/base.vue';
+import borderlessVue from '../_example/borderless.vue';
+import colorVue from '../_example/color.vue';
+import downloadVue from '../_example/download.vue';
+import iconVue from '../_example/icon.vue';
+import levelVue from '../_example/level.vue';
+import mobileVue from '../_example/mobile.vue';
+import sizeVue from '../_example/size.vue';
+import statusRenderVue from '../_example/status-render.vue';
+import statusVue from '../_example/status.vue';
+import typeVue from '../_example/type.vue';
 
 const mapper = {
   baseVue,
