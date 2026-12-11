@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/stepper/_example/base.vue';
-import minMaxVue from '@/stepper/_example/min-max.vue';
-import mobileVue from '@/stepper/_example/mobile.vue';
-import sizeVue from '@/stepper/_example/size.vue';
-import statusVue from '@/stepper/_example/status.vue';
-import themeVue from '@/stepper/_example/theme.vue';
+import baseVue from '../_example/base.vue';
+import minMaxVue from '../_example/min-max.vue';
+import mobileVue from '../_example/mobile.vue';
+import sizeVue from '../_example/size.vue';
+import statusVue from '../_example/status.vue';
+import themeVue from '../_example/theme.vue';
 
 const mapper = {
   baseVue,

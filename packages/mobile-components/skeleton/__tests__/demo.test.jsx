@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import animationVue from '@/skeleton/_example/animation.vue';
-import cellGroupVue from '@/skeleton/_example/cell-group.vue';
-import gridVue from '@/skeleton/_example/grid.vue';
-import imageGroupVue from '@/skeleton/_example/image-group.vue';
-import mobileVue from '@/skeleton/_example/mobile.vue';
-import themeVue from '@/skeleton/_example/theme.vue';
+import animationVue from '../_example/animation.vue';
+import cellGroupVue from '../_example/cell-group.vue';
+import gridVue from '../_example/grid.vue';
+import imageGroupVue from '../_example/image-group.vue';
+import mobileVue from '../_example/mobile.vue';
+import themeVue from '../_example/theme.vue';
 
 const mapper = {
   animationVue,

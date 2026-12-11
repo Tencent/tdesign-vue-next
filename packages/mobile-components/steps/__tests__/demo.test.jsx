@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import horizontalVue from '@/steps/_example/horizontal.vue';
-import mobileVue from '@/steps/_example/mobile.vue';
-import specialVue from '@/steps/_example/special.vue';
-import statusVue from '@/steps/_example/status.vue';
-import verticalVue from '@/steps/_example/vertical.vue';
+import horizontalVue from '../_example/horizontal.vue';
+import mobileVue from '../_example/mobile.vue';
+import specialVue from '../_example/special.vue';
+import statusVue from '../_example/status.vue';
+import verticalVue from '../_example/vertical.vue';
 
 const mapper = {
   horizontalVue,

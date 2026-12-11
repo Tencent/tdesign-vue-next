@@ -1,6 +1,7 @@
 import { CanvasHTMLAttributes, CSSProperties, SVGAttributes } from 'vue';
 import type { ErrorCorrectionLevel, ImageSettings } from '@tdesign/common-js/qrcode/types';
 import { QRCodeConfig } from '../../config-provider/type';
+import { TNodeReturnValue } from '../../common';
 import { StatusRenderInfo, TdQRCodeProps } from '../type';
 
 export interface QRCodeSubComponent {
@@ -76,6 +77,6 @@ export interface QRCodeStatus {
   locale: QRCodeConfig;
   classPrefix: string;
   onRefresh?: TdQRCodeProps['onRefresh'];
-  statusRender?: TdQRCodeProps['statusRender'];
+  statusRender?: TNodeReturnValue;
   status: StatusRenderInfo['status'];
 }

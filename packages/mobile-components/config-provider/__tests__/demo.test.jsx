@@ -5,10 +5,10 @@
 import { mount } from '@vue/test-utils';
 import MockDate from 'mockdate';
 
-import mobileVue from '@/config-provider/_example/mobile.vue';
-import otherEnVue from '@/config-provider/_example/other-en.vue';
-import tableEnVue from '@/config-provider/_example/table-en.vue';
-import uploadEnVue from '@/config-provider/_example/upload-en.vue';
+import mobileVue from '../_example/mobile.vue';
+import otherEnVue from '../_example/other-en.vue';
+import tableEnVue from '../_example/table-en.vue';
+import uploadEnVue from '../_example/upload-en.vue';
 
 MockDate.set('2020-12-28');
 

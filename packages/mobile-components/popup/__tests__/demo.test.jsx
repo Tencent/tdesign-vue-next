@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/popup/_example/base.vue';
-import customCloseVue from '@/popup/_example/custom-close.vue';
-import mobileVue from '@/popup/_example/mobile.vue';
-import nestedVue from '@/popup/_example/nested.vue';
-import withTitleVue from '@/popup/_example/with-title.vue';
+import baseVue from '../_example/base.vue';
+import customCloseVue from '../_example/custom-close.vue';
+import mobileVue from '../_example/mobile.vue';
+import nestedVue from '../_example/nested.vue';
+import withTitleVue from '../_example/with-title.vue';
 
 const mapper = {
   baseVue,

@@ -3,14 +3,14 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/guide/_example/base.vue';
-import customPopoverVue from '@/guide/_example/custom-popover.vue';
-import dialogBodyVue from '@/guide/_example/dialog-body.vue';
-import dialogVue from '@/guide/_example/dialog.vue';
-import mobileVue from '@/guide/_example/mobile.vue';
-import myPopoverVue from '@/guide/_example/my-popover.vue';
-import noMaskVue from '@/guide/_example/no-mask.vue';
-import popoverDialogVue from '@/guide/_example/popover-dialog.vue';
+import baseVue from '../_example/base.vue';
+import customPopoverVue from '../_example/custom-popover.vue';
+import dialogBodyVue from '../_example/dialog-body.vue';
+import dialogVue from '../_example/dialog.vue';
+import mobileVue from '../_example/mobile.vue';
+import myPopoverVue from '../_example/my-popover.vue';
+import noMaskVue from '../_example/no-mask.vue';
+import popoverDialogVue from '../_example/popover-dialog.vue';
 
 const mapper = {
   baseVue,

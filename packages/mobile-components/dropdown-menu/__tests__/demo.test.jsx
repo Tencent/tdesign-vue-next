@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import customizedVue from '@/dropdown-menu/_example/customized.vue';
-import directionVue from '@/dropdown-menu/_example/direction.vue';
-import disabledVue from '@/dropdown-menu/_example/disabled.vue';
-import mobileVue from '@/dropdown-menu/_example/mobile.vue';
-import multipleVue from '@/dropdown-menu/_example/multiple.vue';
-import singleVue from '@/dropdown-menu/_example/single.vue';
+import customizedVue from '../_example/customized.vue';
+import directionVue from '../_example/direction.vue';
+import disabledVue from '../_example/disabled.vue';
+import mobileVue from '../_example/mobile.vue';
+import multipleVue from '../_example/multiple.vue';
+import singleVue from '../_example/single.vue';
 
 const mapper = {
   customizedVue,

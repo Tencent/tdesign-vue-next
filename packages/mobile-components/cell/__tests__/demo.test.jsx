@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import groupVue from '@/cell/_example/group.vue';
-import mobileVue from '@/cell/_example/mobile.vue';
-import multipleVue from '@/cell/_example/multiple.vue';
-import singleVue from '@/cell/_example/single.vue';
+import groupVue from '../_example/group.vue';
+import mobileVue from '../_example/mobile.vue';
+import multipleVue from '../_example/multiple.vue';
+import singleVue from '../_example/single.vue';
 
 const mapper = {
   groupVue,

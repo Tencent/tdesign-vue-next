@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/toast/_example/base.vue';
-import closeVue from '@/toast/_example/close.vue';
-import coverVue from '@/toast/_example/cover.vue';
-import mobileVue from '@/toast/_example/mobile.vue';
-import themeVue from '@/toast/_example/theme.vue';
+import baseVue from '../_example/base.vue';
+import closeVue from '../_example/close.vue';
+import coverVue from '../_example/cover.vue';
+import mobileVue from '../_example/mobile.vue';
+import themeVue from '../_example/theme.vue';
 
 const mapper = {
   baseVue,

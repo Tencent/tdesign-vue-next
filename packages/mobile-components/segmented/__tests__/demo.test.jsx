@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/segmented/_example/base.vue';
-import blockVue from '@/segmented/_example/block.vue';
-import disabledVue from '@/segmented/_example/disabled.vue';
-import mobileVue from '@/segmented/_example/mobile.vue';
+import baseVue from '../_example/base.vue';
+import blockVue from '../_example/block.vue';
+import disabledVue from '../_example/disabled.vue';
+import mobileVue from '../_example/mobile.vue';
 
 const mapper = {
   baseVue,

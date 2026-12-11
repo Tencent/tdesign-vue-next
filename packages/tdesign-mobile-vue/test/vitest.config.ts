@@ -8,7 +8,6 @@ export default defineConfig({
     alias: {
       'tdesign-mobile-vue/es': joinMobileComponentsRoot(),
       'tdesign-mobile-vue': joinMobileComponentsRoot(),
-      '@': joinMobileComponentsRoot(),
     },
   },
   plugins: [vue(), vueJsx()],

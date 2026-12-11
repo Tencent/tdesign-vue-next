@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/typography/_example/base.vue';
-import combinationVue from '@/typography/_example/combination.vue';
-import copyableVue from '@/typography/_example/copyable.vue';
-import ellipsisVue from '@/typography/_example/ellipsis.vue';
-import mobileVue from '@/typography/_example/mobile.vue';
-import themeVue from '@/typography/_example/theme.vue';
+import baseVue from '../_example/base.vue';
+import combinationVue from '../_example/combination.vue';
+import copyableVue from '../_example/copyable.vue';
+import ellipsisVue from '../_example/ellipsis.vue';
+import mobileVue from '../_example/mobile.vue';
+import themeVue from '../_example/theme.vue';
 
 const mapper = {
   baseVue,

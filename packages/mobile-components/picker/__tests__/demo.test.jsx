@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import areaVue from '@/picker/_example/area.vue';
-import baseVue from '@/picker/_example/base.vue';
-import customHeightVue from '@/picker/_example/custom-height.vue';
-import mobileVue from '@/picker/_example/mobile.vue';
-import withTitleVue from '@/picker/_example/with-title.vue';
+import areaVue from '../_example/area.vue';
+import baseVue from '../_example/base.vue';
+import customHeightVue from '../_example/custom-height.vue';
+import mobileVue from '../_example/mobile.vue';
+import withTitleVue from '../_example/with-title.vue';
 
 const mapper = {
   areaVue,

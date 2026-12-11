@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/sticky/_example/base.vue';
-import containerVue from '@/sticky/_example/container.vue';
-import mobileVue from '@/sticky/_example/mobile.vue';
-import offsetVue from '@/sticky/_example/offset.vue';
+import baseVue from '../_example/base.vue';
+import containerVue from '../_example/container.vue';
+import mobileVue from '../_example/mobile.vue';
+import offsetVue from '../_example/offset.vue';
 
 const mapper = {
   baseVue,

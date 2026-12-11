@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import alignVue from '@/action-sheet/_example/align.vue';
-import gridMultipleVue from '@/action-sheet/_example/grid-multiple.vue';
-import gridVue from '@/action-sheet/_example/grid.vue';
-import listVue from '@/action-sheet/_example/list.vue';
-import mobileVue from '@/action-sheet/_example/mobile.vue';
-import statusVue from '@/action-sheet/_example/status.vue';
+import alignVue from '../_example/align.vue';
+import gridMultipleVue from '../_example/grid-multiple.vue';
+import gridVue from '../_example/grid.vue';
+import listVue from '../_example/list.vue';
+import mobileVue from '../_example/mobile.vue';
+import statusVue from '../_example/status.vue';
 
 const mapper = {
   alignVue,

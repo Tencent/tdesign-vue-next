@@ -3,15 +3,15 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/swiper/_example/base.vue';
-import cardVue from '@/swiper/_example/card.vue';
-import controlVue from '@/swiper/_example/control.vue';
-import currentVue from '@/swiper/_example/current.vue';
-import customVue from '@/swiper/_example/custom.vue';
-import fractionVue from '@/swiper/_example/fraction.vue';
-import mobileVue from '@/swiper/_example/mobile.vue';
-import outsideVue from '@/swiper/_example/outside.vue';
-import verticalVue from '@/swiper/_example/vertical.vue';
+import baseVue from '../_example/base.vue';
+import cardVue from '../_example/card.vue';
+import controlVue from '../_example/control.vue';
+import currentVue from '../_example/current.vue';
+import customVue from '../_example/custom.vue';
+import fractionVue from '../_example/fraction.vue';
+import mobileVue from '../_example/mobile.vue';
+import outsideVue from '../_example/outside.vue';
+import verticalVue from '../_example/vertical.vue';
 
 const mapper = {
   baseVue,

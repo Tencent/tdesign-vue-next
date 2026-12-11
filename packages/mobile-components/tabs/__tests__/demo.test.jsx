@@ -3,15 +3,15 @@
  */
 
 import { mount } from '@vue/test-utils';
-import badgeVue from '@/tabs/_example/badge.vue';
-import contentVue from '@/tabs/_example/content.vue';
-import evenlyVue from '@/tabs/_example/evenly.vue';
-import iconVue from '@/tabs/_example/icon.vue';
-import isometricVue from '@/tabs/_example/isometric.vue';
-import mobileVue from '@/tabs/_example/mobile.vue';
-import sizeVue from '@/tabs/_example/size.vue';
-import statusVue from '@/tabs/_example/status.vue';
-import themeVue from '@/tabs/_example/theme.vue';
+import badgeVue from '../_example/badge.vue';
+import contentVue from '../_example/content.vue';
+import evenlyVue from '../_example/evenly.vue';
+import iconVue from '../_example/icon.vue';
+import isometricVue from '../_example/isometric.vue';
+import mobileVue from '../_example/mobile.vue';
+import sizeVue from '../_example/size.vue';
+import statusVue from '../_example/status.vue';
+import themeVue from '../_example/theme.vue';
 
 // scrollTo isn't implemented in JSDOM，see: https://github.com/vuejs/vue-test-utils/issues/319
 Element.prototype.scrollTo = () => {};
