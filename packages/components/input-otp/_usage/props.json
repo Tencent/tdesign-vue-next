@@ -1,0 +1,41 @@
+[
+  {
+    "name": "autofocus",
+    "type": "Boolean",
+    "defaultValue": false,
+    "options": []
+  },
+  {
+    "name": "disabled",
+    "type": "Boolean",
+    "defaultValue": false,
+    "options": []
+  },
+  {
+    "name": "length",
+    "type": "Number",
+    "defaultValue": 6,
+    "options": []
+  },
+  {
+    "name": "mask",
+    "type": "Boolean",
+    "defaultValue": false,
+    "options": []
+  },
+  {
+    "name": "status",
+    "type": "enum",
+    "defaultValue": "default",
+    "options": [
+      {
+        "label": "default",
+        "value": "default"
+      },
+      {
+        "label": "error",
+        "value": "error"
+      }
+    ]
+  }
+]
