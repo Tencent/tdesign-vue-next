@@ -29,6 +29,10 @@ export default {
   },
   /** 是否开启点击反馈 */
   hover: Boolean,
+  /** 格子固定宽度，单位 px，须为有限正数。未传或为无效值时保持原布局；仅传 itemWidth 时根据容器可用宽度和 gutter 自动计算列数（至少一列）；显式传入正整数 column 时保持指定宽度和列数，放不下则横向滚动；column 为 0 时按 itemWidth 自动排列。剩余空间靠左留白，不拉伸格子。此模式不随列数改变图标和文字尺寸 */
+  itemWidth: {
+    type: Number,
+  },
   /** 宫格的风格 */
   theme: {
     type: String as PropType<TdGridProps['theme']>,

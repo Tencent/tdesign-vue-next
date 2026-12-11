@@ -23,6 +23,9 @@
     <tdesign-demo-block summary="通栏宫格">
       <multipleDemo />
     </tdesign-demo-block>
+    <tdesign-demo-block summary="固定格子宽度">
+      <itemWidthDemo />
+    </tdesign-demo-block>
     <tdesign-demo-block summary="卡片宫格">
       <cardDemo />
     </tdesign-demo-block>
@@ -31,6 +34,7 @@
 
 <script lang="ts" setup>
 import baseDemo from './base.vue';
+import itemWidthDemo from './item-width.vue';
 import descDemo from './desc.vue';
 import borderedDemo from './bordered.vue';
 import badgeDemo from './badge.vue';
