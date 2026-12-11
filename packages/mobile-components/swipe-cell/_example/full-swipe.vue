@@ -35,24 +35,10 @@
         <div class="btn delete-btn" @click="handleClick('删除')">删除</div>
       </template>
     </t-swipe-cell>
-
-    <!-- 数组 · iOS 风格 -->
-    <t-swipe-cell
-      style="margin-top: 16px"
-      class="ios-swipe"
-      :class="{ 'ios-swipe--active': iosSwiping }"
-      full-swipe
-      :right="iosActions"
-      @change="(v?: string) => (iosSwiping = !!v)"
-    >
-      <t-cell title="胶囊型操作项（左滑到底删除）" note="数组"></t-cell>
-    </t-swipe-cell>
   </tdesign-demo-block>
 </template>
 
 <script setup lang="ts">
-import { h, ref } from 'vue';
-import { NotificationFilledIcon, DeleteIcon } from 'tdesign-icons-vue-next';
 import { Toast } from 'tdesign-mobile-vue';
 import type { SwipeActionItem } from 'tdesign-mobile-vue';
 
@@ -61,16 +47,6 @@ const singleAction: SwipeActionItem[] = [{ text: '删除', className: 'btn delet
 const multiActions: SwipeActionItem[] = [
   { text: '收藏', className: 'btn favor-btn', onClick: () => Toast('收藏') },
   { text: '删除', className: 'btn delete-btn', onClick: () => Toast('删除') },
-];
-
-const muteIcon = h(NotificationFilledIcon, { size: '22px' });
-const trashIcon = h(DeleteIcon, { size: '22px' });
-
-const iosSwiping = ref(false);
-
-const iosActions: SwipeActionItem[] = [
-  { text: '', icon: muteIcon, className: 'ios-btn ios-mute-btn', onClick: () => Toast('隐藏提醒') },
-  { text: '', icon: trashIcon, className: 'ios-btn ios-delete-btn', onClick: () => Toast('删除') },
 ];
 
 const handleClick = (value: string) => {
@@ -98,53 +74,5 @@ const handleClick = (value: string) => {
 
 .favor-btn {
   background-color: #0052d9;
-}
-
-/* 模拟苹果短信：圆形操作按钮，滑到底时删除按钮展开成胶囊 */
-.ios-swipe {
-  background-color: var(--td-bg-color-container);
-
-  &--active .t-cell {
-    background-color: var(--td-bg-color-secondarycontainer);
-    border-radius: var(--td-radius-extraLarge);
-    overflow: hidden;
-  }
-
-  .t-swipe-cell__right {
-    background-color: transparent;
-    align-items: stretch;
-    box-sizing: border-box;
-    padding: 8px;
-  }
-
-  .ios-btn {
-    height: 100%;
-    aspect-ratio: 1; // 正方形时为圆，拉伸时为胶囊
-    min-width: 0;
-    margin-left: 10px;
-    padding: 0;
-    border-radius: 9999px;
-    color: #fff;
-  }
-
-  .ios-mute-btn {
-    background-color: #7a67e8;
-  }
-
-  .ios-delete-btn {
-    background-color: #ff3b30;
-  }
-
-  // 滑到底：删除按钮拉伸占满剩余空间
-  .t-swipe-cell__action-sliding.ios-delete-btn {
-    flex: 1 1 0%;
-    aspect-ratio: auto;
-    justify-content: flex-start;
-    padding-left: 16px;
-  }
-
-  .t-swipe-cell__icon {
-    font-size: 22px;
-  }
 }
 </style>
