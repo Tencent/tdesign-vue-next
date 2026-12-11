@@ -20,51 +20,7 @@ jobs:
     # 在最新版本的 Ubuntu 环境中运行
     runs-on: ubuntu-latest
     steps:
-      # 检出代码仓库
-      - uses: actions/checkout@v4
-
-      # 检查 GitHub 提交记录中的邮箱
-      - name: check_github_primary_email
-        run: |
-          # 获取最新提交的作者邮箱和提交者邮箱
-          log_emails=$(git log --pretty=format:"%ae %ce" -1)
-          # 如果邮箱包含 'tdesign@tencent.com'，跳过验证
-          if [[ ${log_emails} =~ 'tdesign@tencent.com' ]];then 
-            echo "$log_emails 跳过验证"
-            exit 0
-          fi
-          # 如果邮箱包含 '@tencent.com'，校验失败，提示用户更改邮箱
-          if [[ ${log_emails} =~ '@tencent.com' ]];then 
-            echo "默认邮箱 $log_emails 校验非法，可以去 https://github.com/settings/emails 更改" 
-            exit 2;
-          else 
-            # 否则，校验通过
-            echo "邮箱 $log_emails 校验通过";
-          fi
-
-      # 再次检出代码仓库，这次使用 PR 的源分支的 SHA
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-
-      # 检查本地提交记录中的邮箱
-      - name: check_local_email
-        run: |
-          # 获取最新提交的作者邮箱和提交者邮箱
-          log_emails=$(git log --pretty=format:"%ae %ce" -1)
-          # 如果邮箱包含 'tdesign@tencent.com'，跳过验证
-          if [[ ${log_emails} =~ 'tdesign@tencent.com' ]];then 
-            echo "$log_emails 跳过验证"
-            exit 0
-          fi
-          # 如果邮箱包含 '@tencent.com'，校验失败，提示用户更改本地邮箱
-          if [[ ${log_emails} =~ '@tencent.com' ]];then 
-            echo "本地提交邮箱 $log_emails 校验非法，需要本地更改重新提交" 
-            exit 2;
-          else 
-            # 否则，校验通过
-            echo "邮箱 $log_emails 校验通过";
-          fi
+      - uses: TDesignOteam/workflows/actions/check-email@main
 
   lint:
     # 如果需要依赖 check 任务，可以取消注释
@@ -73,16 +29,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # 检出代码仓库，并递归初始化子模块
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
 
       # 设置 pnpm
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
       # 设置 Node.js 环境，版本为 22
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .node-version
           cache: 'pnpm'
@@ -94,7 +50,7 @@ jobs:
       - run: pnpm run lint
 
   test:
-    # 任务显示名：test (pc) / test (mobile)
+    # 任务显示名：test (web) / test (mobile)
     name: test (${{ matrix.scope }})
     # 如果需要依赖 check 任务，可以取消注释
     # needs: check
@@ -104,24 +60,24 @@ jobs:
       # 矩阵中某项失败时，其余项继续执行
       fail-fast: false
       matrix:
-        # scope：测试范围（pc / mobile），script：对应的测试命令
+        # scope：测试范围（web / mobile），script：对应的测试命令
         include:
-          - scope: pc
+          - scope: web
             script: test:web
           - scope: mobile
             script: test:mobile
     steps:
       # 检出代码仓库，并递归初始化子模块
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
 
       # 设置 pnpm
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
       # 设置 Node.js 环境，版本为 22
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .node-version
           cache: 'pnpm'
@@ -134,7 +90,7 @@ jobs:
         run: pnpm run ${{ matrix.script }}
 
   build:
-    # 任务显示名：build (pc) / build (mobile) / build (chat) / build (nuxt) / build (auto-import-resolver)
+    # 任务显示名：build (web) / build (mobile) / build (chat) / build (nuxt) / build (auto-import-resolver)
     name: build (${{ matrix.scope }})
     # 在最新版本的 Ubuntu 环境中运行
     runs-on: ubuntu-latest
@@ -144,7 +100,7 @@ jobs:
       matrix:
         # scope：构建范围，script：构建命令，package：dry-run 发布校验的包名
         include:
-          - scope: pc
+          - scope: web
             script: build:web
             package: tdesign-vue-next
           - scope: mobile
@@ -161,16 +117,16 @@ jobs:
             package: '@tdesign-vue-next/auto-import-resolver'
     steps:
       # 检出代码仓库，并递归初始化子模块
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
 
       # 设置 pnpm
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
       # 设置 Node.js 环境，版本为 22
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .node-version
           cache: 'pnpm'
