@@ -39,7 +39,8 @@ describe('Link', () => {
     });
 
     it('disabled[boolean]', async () => {
-      const onClick = vi.fn();
+      // 解除禁用后点击真实 href 会触发 jsdom 导航，阻止默认行为避免污染测试输出
+      const onClick = vi.fn((e: MouseEvent) => e.preventDefault());
       const wrapper = mount(Link, {
         props: { disabled: true, href: 'https://tdesign.tencent.com', onClick },
         slots: { default: () => '链接' },

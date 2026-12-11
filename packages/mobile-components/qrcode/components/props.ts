@@ -111,8 +111,9 @@ export const QRCodeStatusProps = {
   onRefresh: {
     type: Function as PropType<QRCodeStatus['onRefresh']>,
   },
+  // 父组件通过 renderTNodeJSX 渲染后传入，值为 VNode/数组等 TNodeReturnValue，而非渲染函数
   statusRender: {
-    type: Function as PropType<QRCodeStatus['statusRender']>,
+    type: [Object, Array, String, Boolean] as PropType<QRCodeStatus['statusRender']>,
   },
   status: {
     type: String as PropType<QRCodeStatus['status']>,
