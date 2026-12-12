@@ -86,8 +86,15 @@ export default function useRowEdit(props: PrimaryTableProps) {
   const validateRowData: PrimaryTableInstanceFunctions['validateRowData'] = (rowValue: any) =>
     new Promise((resolve, reject) => {
       validateOneRowData(rowValue).then(({ errors, errorMap }) => {
-        errorListMap.value = errorMap;
-        // 缺少校验文本显示
+        // 只更新当前行的单元格，并清除已通过校验的旧错误。
+        cellRuleMap.get(rowValue)?.forEach(({ col }) => {
+          const key = [rowValue, col.colKey].join('__');
+          if (errorMap[key]) {
+            errorListMap.value[key] = errorMap[key];
+          } else {
+            delete errorListMap.value[key];
+          }
+        });
         const tTrigger = 'parent';
         props.onRowValidate?.({ trigger: tTrigger, result: errors });
         resolve({ trigger: tTrigger, result: errors });
