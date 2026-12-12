@@ -62,7 +62,8 @@ export default defineComponent({
 
     const content = computed(() => renderContent('default', 'content'));
 
-    const renderCopy = (afterEllipsis?: boolean) => {
+    // 省略与非省略模式下统一渲染为 TButton，保证复制按钮的 DOM 结构、图标尺寸与交互一致
+    const renderCopy = () => {
       const { copyable } = props;
 
       let icon: any = isCopied.value ? () => <CheckIcon /> : () => <CopyIcon />;
@@ -84,17 +85,7 @@ export default defineComponent({
       }
       return (
         <TTooltip {...tooltipConf} content={tooltipText.value}>
-          {afterEllipsis ? (
-            <span onClick={(e) => onCopyClick(e, onCopy)}>{icon()}</span>
-          ) : (
-            <TButton
-              icon={icon}
-              shape="square"
-              theme="primary"
-              variant="text"
-              onClick={(e) => onCopyClick(e, onCopy)}
-            />
-          )}
+          <TButton icon={icon} shape="square" theme="primary" variant="text" onClick={(e) => onCopyClick(e, onCopy)} />
         </TTooltip>
       );
     };
@@ -127,11 +118,7 @@ export default defineComponent({
     return () => {
       const content = renderContent('default', 'content');
       return props.ellipsis ? (
-        <Ellipsis
-          ellipsis={props.ellipsis}
-          class={classList.value}
-          renderCopy={props.copyable ? () => renderCopy(true) : null}
-        >
+        <Ellipsis ellipsis={props.ellipsis} class={classList.value} renderCopy={props.copyable ? renderCopy : null}>
           {wrapperDecorations(props, content)}
         </Ellipsis>
       ) : (
