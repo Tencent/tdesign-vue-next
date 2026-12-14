@@ -8,19 +8,19 @@ export interface UseHoverParams {
 }
 
 export function useHover(props: UseHoverParams) {
-  const { disabled, readonly, onMouseenter, onMouseleave } = props;
   const isHover = ref<boolean>(false);
 
   const addHover = (context: { e: MouseEvent }) => {
-    if (readonly || disabled) return;
+    if (props.readonly || props.disabled) return;
     isHover.value = true;
-    onMouseenter?.(context);
+    props.onMouseenter?.(context);
   };
 
   const cancelHover = (context: { e: MouseEvent }) => {
-    if (readonly || disabled) return;
+    // Leaving must reset hover even when the input has become disabled or readonly.
     isHover.value = false;
-    onMouseleave?.(context);
+    if (props.readonly || props.disabled) return;
+    props.onMouseleave?.(context);
   };
 
   return { isHover, addHover, cancelHover };
