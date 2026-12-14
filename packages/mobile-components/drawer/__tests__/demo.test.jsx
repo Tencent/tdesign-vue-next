@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/drawer/_example/base.vue';
-import footerVue from '@/drawer/_example/footer.vue';
-import iconVue from '@/drawer/_example/icon.vue';
-import mobileVue from '@/drawer/_example/mobile.vue';
-import pluginVue from '@/drawer/_example/plugin.vue';
-import titleVue from '@/drawer/_example/title.vue';
+import baseVue from '../_example/base.vue';
+import footerVue from '../_example/footer.vue';
+import iconVue from '../_example/icon.vue';
+import mobileVue from '../_example/mobile.vue';
+import pluginVue from '../_example/plugin.vue';
+import titleVue from '../_example/title.vue';
 
 const mapper = {
   baseVue,

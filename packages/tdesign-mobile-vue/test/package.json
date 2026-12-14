@@ -13,8 +13,8 @@
     "test:unit-coverage": "vitest run --coverage",
     "test:snap": "cross-env TEST_TARGET=snap vitest run",
     "test:snap-update": "cross-env TEST_TARGET=snap vitest run -u",
-    "test:demo": "node scripts/generate-demo-test.js",
-    "generate:coverage-badge": "pnpm test:unit-coverage && node ./scripts/generate-coverage.js"
+    "test:demo": "node scripts/generate-demo-test.mjs",
+    "generate:coverage-badge": "pnpm test:unit-coverage && node ./scripts/generate-coverage.mjs"
   },
   "devDependencies": {
     "@tdesign/internal-utils": "workspace:^",

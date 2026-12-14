@@ -3,16 +3,16 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/button/_example/base.vue';
-import blockVue from '@/button/_example/block.vue';
-import ghostVue from '@/button/_example/ghost.vue';
-import groupVue from '@/button/_example/group.vue';
-import iconVue from '@/button/_example/icon.vue';
-import mobileVue from '@/button/_example/mobile.vue';
-import shapeVue from '@/button/_example/shape.vue';
-import sizeVue from '@/button/_example/size.vue';
-import statusVue from '@/button/_example/status.vue';
-import themeVue from '@/button/_example/theme.vue';
+import baseVue from '../_example/base.vue';
+import blockVue from '../_example/block.vue';
+import ghostVue from '../_example/ghost.vue';
+import groupVue from '../_example/group.vue';
+import iconVue from '../_example/icon.vue';
+import mobileVue from '../_example/mobile.vue';
+import shapeVue from '../_example/shape.vue';
+import sizeVue from '../_example/size.vue';
+import statusVue from '../_example/status.vue';
+import themeVue from '../_example/theme.vue';
 
 const mapper = {
   baseVue,

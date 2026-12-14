@@ -3,13 +3,13 @@
  */
 
 import { mount } from '@vue/test-utils';
-import confirmVue from '@/dialog/_example/confirm.vue';
-import feedbackVue from '@/dialog/_example/feedback.vue';
-import imageDialogVue from '@/dialog/_example/image-dialog.vue';
-import inputVue from '@/dialog/_example/input.vue';
-import mobileVue from '@/dialog/_example/mobile.vue';
-import multiStateVue from '@/dialog/_example/multi-state.vue';
-import pluginVue from '@/dialog/_example/plugin.vue';
+import confirmVue from '../_example/confirm.vue';
+import feedbackVue from '../_example/feedback.vue';
+import imageDialogVue from '../_example/image-dialog.vue';
+import inputVue from '../_example/input.vue';
+import mobileVue from '../_example/mobile.vue';
+import multiStateVue from '../_example/multi-state.vue';
+import pluginVue from '../_example/plugin.vue';
 
 const mapper = {
   confirmVue,

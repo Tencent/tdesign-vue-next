@@ -3,11 +3,11 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/side-bar/_example/base.vue';
-import customVue from '@/side-bar/_example/custom.vue';
-import mobileVue from '@/side-bar/_example/mobile.vue';
-import switchVue from '@/side-bar/_example/switch.vue';
-import withIconVue from '@/side-bar/_example/with-icon.vue';
+import baseVue from '../_example/base.vue';
+import customVue from '../_example/custom.vue';
+import mobileVue from '../_example/mobile.vue';
+import switchVue from '../_example/switch.vue';
+import withIconVue from '../_example/with-icon.vue';
 
 const mapper = {
   baseVue,

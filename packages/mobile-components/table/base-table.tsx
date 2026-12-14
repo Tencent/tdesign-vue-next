@@ -1,5 +1,5 @@
 import { defineComponent, computed, h, ref, toRefs, inject, watch } from 'vue';
-import { get } from 'lodash-es';
+import { get, isFunction } from 'lodash-es';
 import baseTableProps from './base-table-props';
 import useClassName from './hooks/useClassName';
 import useStyle, { formatCSSUnit } from './hooks/useStyle';
@@ -127,6 +127,19 @@ export default defineComponent({
     const tableElmClasses = computed(() => [[tableLayoutClasses[props.tableLayout || 'fixed']]]);
 
     const loadingClasses = computed(() => [`${classPrefix}-table__loading--full`]);
+
+    // 外部 loading 渲染内容：Function / 插槽自定义内容优先，loading=true 时回退默认加载样式
+    const renderExternalLoading = () => {
+      if (isFunction(props.loading)) {
+        return (props.loading as Function)(h);
+      }
+      const slotNode = renderTNodeJSX('loading');
+      if (slotNode) return slotNode;
+      if (props.loading === true) {
+        return <TLoading {...(props.loadingProps as TdLoadingProps)} />;
+      }
+      return null;
+    };
 
     const onInnerVirtualScroll = (e: Event) => {
       const target = (e.target || e.srcElement) as HTMLElement;
@@ -353,22 +366,15 @@ export default defineComponent({
           return renderPullRefreshLoading();
         }
         // 非 pull-refresh 模式，使用外部 loading 控制
-        if (!props.loading) return null;
-        return (
-          <div class={`${classPrefix}-table__loading--full`}>
-            <TLoading {...(props.loadingProps as TdLoadingProps)} />
-          </div>
-        );
+        const content = renderExternalLoading();
+        return content ? <div class={loadingClasses.value}>{content}</div> : null;
       };
 
-      // 外部传入 loading={true} 时的全屏 loading（pull-refresh 模式下也支持外部控制全屏 loading）
+      // pull-refresh 模式下，外部传入 loading 的全屏 loading
       const renderFullLoading = () => {
-        if (!props.loading || !isPullRefreshMode) return null;
-        return (
-          <div class={`${classPrefix}-table__loading--full`}>
-            <TLoading {...(props.loadingProps as TdLoadingProps)} />
-          </div>
-        );
+        if (!isPullRefreshMode) return null;
+        const content = renderExternalLoading();
+        return content ? <div class={loadingClasses.value}>{content}</div> : null;
       };
 
       const renderPaginationNode = () =>

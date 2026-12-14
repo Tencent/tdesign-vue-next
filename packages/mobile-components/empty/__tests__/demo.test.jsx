@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/empty/_example/base.vue';
-import buttonEmptyVue from '@/empty/_example/button-empty.vue';
-import imageEmptyVue from '@/empty/_example/image-empty.vue';
-import mobileVue from '@/empty/_example/mobile.vue';
+import baseVue from '../_example/base.vue';
+import buttonEmptyVue from '../_example/button-empty.vue';
+import imageEmptyVue from '../_example/image-empty.vue';
+import mobileVue from '../_example/mobile.vue';
 
 const mapper = {
   baseVue,

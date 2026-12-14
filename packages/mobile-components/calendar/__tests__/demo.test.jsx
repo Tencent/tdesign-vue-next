@@ -5,16 +5,16 @@
 import { mount } from '@vue/test-utils';
 import MockDate from 'mockdate';
 
-import baseVue from '@/calendar/_example/base.vue';
-import customTextSingleVue from '@/calendar/_example/custom-text-single.vue';
-import customTextVue from '@/calendar/_example/custom-text.vue';
-import disabledVue from '@/calendar/_example/disabled.vue';
-import localTextVue from '@/calendar/_example/local-text.vue';
-import mobileVue from '@/calendar/_example/mobile.vue';
-import multipleVue from '@/calendar/_example/multiple.vue';
-import rangeVue from '@/calendar/_example/range.vue';
-import switchModeVue from '@/calendar/_example/switch-mode.vue';
-import withoutPopupVue from '@/calendar/_example/without-popup.vue';
+import baseVue from '../_example/base.vue';
+import customTextSingleVue from '../_example/custom-text-single.vue';
+import customTextVue from '../_example/custom-text.vue';
+import disabledVue from '../_example/disabled.vue';
+import localTextVue from '../_example/local-text.vue';
+import mobileVue from '../_example/mobile.vue';
+import multipleVue from '../_example/multiple.vue';
+import rangeVue from '../_example/range.vue';
+import switchModeVue from '../_example/switch-mode.vue';
+import withoutPopupVue from '../_example/without-popup.vue';
 
 MockDate.set('2020-12-28');
 

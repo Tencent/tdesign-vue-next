@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import checkableVue from '@/tag/_example/checkable.vue';
-import closableVue from '@/tag/_example/closable.vue';
-import mobileVue from '@/tag/_example/mobile.vue';
-import sizeVue from '@/tag/_example/size.vue';
-import themeVue from '@/tag/_example/theme.vue';
-import typeVue from '@/tag/_example/type.vue';
+import checkableVue from '../_example/checkable.vue';
+import closableVue from '../_example/closable.vue';
+import mobileVue from '../_example/mobile.vue';
+import sizeVue from '../_example/size.vue';
+import themeVue from '../_example/theme.vue';
+import typeVue from '../_example/type.vue';
 
 const mapper = {
   checkableVue,

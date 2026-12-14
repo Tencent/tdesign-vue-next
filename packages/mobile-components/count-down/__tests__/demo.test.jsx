@@ -3,9 +3,9 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/count-down/_example/base.vue';
-import mobileVue from '@/count-down/_example/mobile.vue';
-import sizeVue from '@/count-down/_example/size.vue';
+import baseVue from '../_example/base.vue';
+import mobileVue from '../_example/mobile.vue';
+import sizeVue from '../_example/size.vue';
 
 const mapper = {
   baseVue,

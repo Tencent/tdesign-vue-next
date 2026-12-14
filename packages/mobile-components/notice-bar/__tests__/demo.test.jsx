@@ -3,15 +3,15 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/notice-bar/_example/base.vue';
-import customVue from '@/notice-bar/_example/custom.vue';
-import customizationVue from '@/notice-bar/_example/customization.vue';
-import eventVue from '@/notice-bar/_example/event.vue';
-import iconDemoVue from '@/notice-bar/_example/icon-demo.vue';
-import mobileVue from '@/notice-bar/_example/mobile.vue';
-import scrollingVue from '@/notice-bar/_example/scrolling.vue';
-import suffixIconVue from '@/notice-bar/_example/suffix-icon.vue';
-import themeVue from '@/notice-bar/_example/theme.vue';
+import baseVue from '../_example/base.vue';
+import customVue from '../_example/custom.vue';
+import customizationVue from '../_example/customization.vue';
+import eventVue from '../_example/event.vue';
+import iconDemoVue from '../_example/icon-demo.vue';
+import mobileVue from '../_example/mobile.vue';
+import scrollingVue from '../_example/scrolling.vue';
+import suffixIconVue from '../_example/suffix-icon.vue';
+import themeVue from '../_example/theme.vue';
 
 const mapper = {
   baseVue,

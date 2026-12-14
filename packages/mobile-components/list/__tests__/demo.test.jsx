@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/list/_example/base.vue';
-import errTipVue from '@/list/_example/err-tip.vue';
-import mobileVue from '@/list/_example/mobile.vue';
-import pullRefreshVue from '@/list/_example/pull-refresh.vue';
+import baseVue from '../_example/base.vue';
+import errTipVue from '../_example/err-tip.vue';
+import mobileVue from '../_example/mobile.vue';
+import pullRefreshVue from '../_example/pull-refresh.vue';
 
 const mapper = {
   baseVue,

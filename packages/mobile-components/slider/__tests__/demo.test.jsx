@@ -3,14 +3,14 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/slider/_example/base.vue';
-import capsuleVue from '@/slider/_example/capsule.vue';
-import disabledVue from '@/slider/_example/disabled.vue';
-import labelVue from '@/slider/_example/label.vue';
-import mobileVue from '@/slider/_example/mobile.vue';
-import rangeVue from '@/slider/_example/range.vue';
-import stepVue from '@/slider/_example/step.vue';
-import verticalVue from '@/slider/_example/vertical.vue';
+import baseVue from '../_example/base.vue';
+import capsuleVue from '../_example/capsule.vue';
+import disabledVue from '../_example/disabled.vue';
+import labelVue from '../_example/label.vue';
+import mobileVue from '../_example/mobile.vue';
+import rangeVue from '../_example/range.vue';
+import stepVue from '../_example/step.vue';
+import verticalVue from '../_example/vertical.vue';
 
 const mapper = {
   baseVue,

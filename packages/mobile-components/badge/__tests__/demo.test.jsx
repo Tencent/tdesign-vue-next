@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/badge/_example/base.vue';
-import mobileVue from '@/badge/_example/mobile.vue';
-import sizeVue from '@/badge/_example/size.vue';
-import themeVue from '@/badge/_example/theme.vue';
+import baseVue from '../_example/base.vue';
+import mobileVue from '../_example/mobile.vue';
+import sizeVue from '../_example/size.vue';
+import themeVue from '../_example/theme.vue';
 
 const mapper = {
   baseVue,

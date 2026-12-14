@@ -3,16 +3,16 @@
  */
 
 import { mount } from '@vue/test-utils';
-import actionVue from '@/rate/_example/action.vue';
-import baseVue from '@/rate/_example/base.vue';
-import colorVue from '@/rate/_example/color.vue';
-import countVue from '@/rate/_example/count.vue';
-import customVue from '@/rate/_example/custom.vue';
-import mobileVue from '@/rate/_example/mobile.vue';
-import placementVue from '@/rate/_example/placement.vue';
-import showTextVue from '@/rate/_example/show-text.vue';
-import sizeVue from '@/rate/_example/size.vue';
-import specialVue from '@/rate/_example/special.vue';
+import actionVue from '../_example/action.vue';
+import baseVue from '../_example/base.vue';
+import colorVue from '../_example/color.vue';
+import countVue from '../_example/count.vue';
+import customVue from '../_example/custom.vue';
+import mobileVue from '../_example/mobile.vue';
+import placementVue from '../_example/placement.vue';
+import showTextVue from '../_example/show-text.vue';
+import sizeVue from '../_example/size.vue';
+import specialVue from '../_example/special.vue';
 
 const mapper = {
   actionVue,

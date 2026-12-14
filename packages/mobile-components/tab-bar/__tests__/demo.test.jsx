@@ -3,14 +3,14 @@
  */
 
 import { mount } from '@vue/test-utils';
-import badgePropsVue from '@/tab-bar/_example/badge-props.vue';
-import baseVue from '@/tab-bar/_example/base.vue';
-import customVue from '@/tab-bar/_example/custom.vue';
-import mobileVue from '@/tab-bar/_example/mobile.vue';
-import pureIconVue from '@/tab-bar/_example/pure-icon.vue';
-import roundVue from '@/tab-bar/_example/round.vue';
-import textSpreadVue from '@/tab-bar/_example/text-spread.vue';
-import textVue from '@/tab-bar/_example/text.vue';
+import badgePropsVue from '../_example/badge-props.vue';
+import baseVue from '../_example/base.vue';
+import customVue from '../_example/custom.vue';
+import mobileVue from '../_example/mobile.vue';
+import pureIconVue from '../_example/pure-icon.vue';
+import roundVue from '../_example/round.vue';
+import textSpreadVue from '../_example/text-spread.vue';
+import textVue from '../_example/text.vue';
 
 const mapper = {
   badgePropsVue,

@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/pull-down-refresh/_example/base.vue';
-import loadingTextsVue from '@/pull-down-refresh/_example/loading-texts.vue';
-import mobileVue from '@/pull-down-refresh/_example/mobile.vue';
-import timeoutVue from '@/pull-down-refresh/_example/timeout.vue';
+import baseVue from '../_example/base.vue';
+import loadingTextsVue from '../_example/loading-texts.vue';
+import mobileVue from '../_example/mobile.vue';
+import timeoutVue from '../_example/timeout.vue';
 
 const mapper = {
   baseVue,

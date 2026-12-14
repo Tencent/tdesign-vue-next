@@ -7,5 +7,4 @@ if (!Element.prototype.scrollTo) {
 
 config.global.stubs = {
   teleport: false,
-  transition: true,
 };

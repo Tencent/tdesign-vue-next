@@ -3,15 +3,15 @@
  */
 
 import { mount } from '@vue/test-utils';
-import allVue from '@/checkbox/_example/all.vue';
-import baseVue from '@/checkbox/_example/base.vue';
-import cardVue from '@/checkbox/_example/card.vue';
-import horizontalVue from '@/checkbox/_example/horizontal.vue';
-import mobileVue from '@/checkbox/_example/mobile.vue';
-import rightVue from '@/checkbox/_example/right.vue';
-import specialVue from '@/checkbox/_example/special.vue';
-import statusVue from '@/checkbox/_example/status.vue';
-import typeVue from '@/checkbox/_example/type.vue';
+import allVue from '../_example/all.vue';
+import baseVue from '../_example/base.vue';
+import cardVue from '../_example/card.vue';
+import horizontalVue from '../_example/horizontal.vue';
+import mobileVue from '../_example/mobile.vue';
+import rightVue from '../_example/right.vue';
+import specialVue from '../_example/special.vue';
+import statusVue from '../_example/status.vue';
+import typeVue from '../_example/type.vue';
 
 const mapper = {
   allVue,

@@ -3,17 +3,17 @@
  */
 
 import { mount } from '@vue/test-utils';
-import attachVue from '@/loading/_example/attach.vue';
-import baseVue from '@/loading/_example/base.vue';
-import delayVue from '@/loading/_example/delay.vue';
-import fullscreenVue from '@/loading/_example/fullscreen.vue';
-import horzVue from '@/loading/_example/horz.vue';
-import mobileVue from '@/loading/_example/mobile.vue';
-import pureTextVue from '@/loading/_example/pure-text.vue';
-import serviceVue from '@/loading/_example/service.vue';
-import sizeVue from '@/loading/_example/size.vue';
-import speedVue from '@/loading/_example/speed.vue';
-import vertVue from '@/loading/_example/vert.vue';
+import attachVue from '../_example/attach.vue';
+import baseVue from '../_example/base.vue';
+import delayVue from '../_example/delay.vue';
+import fullscreenVue from '../_example/fullscreen.vue';
+import horzVue from '../_example/horz.vue';
+import mobileVue from '../_example/mobile.vue';
+import pureTextVue from '../_example/pure-text.vue';
+import serviceVue from '../_example/service.vue';
+import sizeVue from '../_example/size.vue';
+import speedVue from '../_example/speed.vue';
+import vertVue from '../_example/vert.vue';
 
 const mapper = {
   attachVue,

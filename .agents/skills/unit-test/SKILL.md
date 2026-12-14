@@ -1,25 +1,38 @@
 ---
-name: tdesign-vue-next-unit-test
-description: 按 tdesign-vue-next 规范编写、补充、迁移或审查 Vue 组件单元测试，并运行 Vitest 验证。适用于 packages/components 下的组件 API 测试、Issue 回归测试，以及相关 hooks、utils 测试。
+name: tdesign-unit-test
+description: 按 TDesign Vue 规范编写、补充、迁移或审查桌面端 tdesign-vue-next 与移动端 tdesign-mobile-vue 组件单元测试，并运行 Vitest 验证。适用于 packages/components、packages/mobile-components 下的组件 API 测试、Issue 回归测试，以及相关 hooks、utils 测试。
 ---
 
-# TDesign Vue Next Unit Test
+# TDesign Vue Unit Test
 
 ## 规范来源
 
-开始前阅读 `packages/tdesign-vue-next/test/README.md`，以其中的“单元测试规范”为唯一规范来源。Skill 只负责执行规范，不另行定义冲突规则。
+桌面端开始前阅读 `packages/tdesign-vue-next/test/README.md`，以其“单元测试规范”为唯一规范来源。移动端沿用同一套规范；Skill 只负责执行规范，不另行定义冲突规则。
+
+## 仓库结构
+
+- 桌面端源码：`packages/components/<component>/`
+- 桌面端测试工程：`packages/tdesign-vue-next/test/`
+- 移动端源码：`packages/mobile-components/<component>/`
+- 移动端测试工程：`packages/tdesign-mobile-vue/test/`
+
+移动端测试工程通过 Vitest alias 将 `tdesign-mobile-vue` 指向 `packages/mobile-components`，测试文件与组件源码位于同一目录。
 
 ## 工作流程
 
 1. 阅读目标组件源码、API 定义、现有测试和相邻组件测试，不根据文件名猜测行为。
 2. 列出需要覆盖的 `props`、`events`、`slots`、`instanceFunctions` 和 `scenarios`，确认现有覆盖后再修改。
-3. 将组件测试放在 `packages/components/<component>/__tests__/`，并沿用项目现有的 Vitest、Vue Test Utils 和 TSX 写法。
+3. 将组件测试放在对应端的组件目录下：
+   - 桌面端：`packages/components/<component>/__tests__/`
+   - 移动端：`packages/mobile-components/<component>/__tests__/`
+   并沿用该端现有的 Vitest、Vue Test Utils 和 TSX 写法。
 4. 仅修改任务涉及的测试。遇到不符合新结构的存量文件时，只整理本次新增或修改的用例；除非任务明确要求，不批量迁移无关用例。
-5. 完成后运行目标组件测试；用户要求覆盖率时再运行覆盖率检查。
+5. 移动端 `__tests__/demo.test.jsx` 由 `pnpm -C packages/tdesign-mobile-vue/test test:demo` 自动生成，不手写修改；示例变更后重新生成，并运行移动端快照测试。
+6. 完成后运行目标组件测试；用户要求覆盖率时再运行覆盖率检查。
 
 ## 分组规则
 
-在组件名对应的顶层 `describe` 下按需使用以下直接子分组：
+桌面端与移动端保持一致。在组件名对应的顶层 `describe` 下按需使用以下直接子分组：
 
 - `props`：单一 Prop 输入及其渲染或行为结果。
 - `events`：事件触发时机、次数和参数。
@@ -52,19 +65,31 @@ description: 按 tdesign-vue-next 规范编写、补充、迁移或审查 Vue �
 - 多子组件分别使用独立的组件测试文件，并各自遵循组件分组规则。
 - hooks 使用 `*.hooks.test.tsx`，utils 使用 `*.utils.test.tsx`；这类非组件测试不强制使用五类分组。
 - 多个测试文件共用的挂载逻辑可提取到 `mount.tsx`；其中只放 mount factory、测试数据、查询方法和清理逻辑，不直接编写测试用例，也不使用五类分组。仅被单个测试文件使用的辅助逻辑保留在原测试文件中。
+- 示例快照测试不适用五类分组：桌面端集中维护在 `packages/tdesign-vue-next/test/src/snap/`，移动端为组件目录下的 `demo.test.jsx`。
 
 ## 验证
 
 从仓库根目录运行目标组件测试：
 
 ```bash
+# 桌面端
 pnpm -C packages/tdesign-vue-next/test test:unit <component>
+
+# 移动端
+pnpm -C packages/tdesign-mobile-vue/test test:unit <component>
 ```
 
 需要覆盖率时运行：
 
 ```bash
 pnpm -C packages/tdesign-vue-next/test test:unit-coverage <component>
+pnpm -C packages/tdesign-mobile-vue/test test:unit-coverage <component>
+```
+
+移动端示例快照变更时运行：
+
+```bash
+pnpm -C packages/tdesign-mobile-vue/test test:snap <component>
 ```
 
 若调整存量测试结构，确保用例语义、断言和快照保持不变，并报告测试结果及未验证项。

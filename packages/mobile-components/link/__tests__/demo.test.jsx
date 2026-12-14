@@ -3,14 +3,14 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/link/_example/base.vue';
-import linkSizeVue from '@/link/_example/link-size.vue';
-import mobileVue from '@/link/_example/mobile.vue';
-import prefixVue from '@/link/_example/prefix.vue';
-import statusVue from '@/link/_example/status.vue';
-import suffixVue from '@/link/_example/suffix.vue';
-import themeVue from '@/link/_example/theme.vue';
-import underlineVue from '@/link/_example/underline.vue';
+import baseVue from '../_example/base.vue';
+import linkSizeVue from '../_example/link-size.vue';
+import mobileVue from '../_example/mobile.vue';
+import prefixVue from '../_example/prefix.vue';
+import statusVue from '../_example/status.vue';
+import suffixVue from '../_example/suffix.vue';
+import themeVue from '../_example/theme.vue';
+import underlineVue from '../_example/underline.vue';
 
 const mapper = {
   baseVue,

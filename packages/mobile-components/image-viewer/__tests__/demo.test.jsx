@@ -3,10 +3,10 @@
  */
 
 import { mount } from '@vue/test-utils';
-import alignVue from '@/image-viewer/_example/align.vue';
-import baseVue from '@/image-viewer/_example/base.vue';
-import mobileVue from '@/image-viewer/_example/mobile.vue';
-import operationVue from '@/image-viewer/_example/operation.vue';
+import alignVue from '../_example/align.vue';
+import baseVue from '../_example/base.vue';
+import mobileVue from '../_example/mobile.vue';
+import operationVue from '../_example/operation.vue';
 
 const mapper = {
   alignVue,

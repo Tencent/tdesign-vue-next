@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import accordionVue from '@/collapse/_example/accordion.vue';
-import actionVue from '@/collapse/_example/action.vue';
-import baseVue from '@/collapse/_example/base.vue';
-import cardVue from '@/collapse/_example/card.vue';
-import mobileVue from '@/collapse/_example/mobile.vue';
-import placementVue from '@/collapse/_example/placement.vue';
+import accordionVue from '../_example/accordion.vue';
+import actionVue from '../_example/action.vue';
+import baseVue from '../_example/base.vue';
+import cardVue from '../_example/card.vue';
+import mobileVue from '../_example/mobile.vue';
+import placementVue from '../_example/placement.vue';
 
 const mapper = {
   accordionVue,

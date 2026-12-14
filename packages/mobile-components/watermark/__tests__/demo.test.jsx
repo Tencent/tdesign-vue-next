@@ -3,15 +3,15 @@
  */
 
 import { mount } from '@vue/test-utils';
-import baseVue from '@/watermark/_example/base.vue';
-import grayVue from '@/watermark/_example/gray.vue';
-import imageVue from '@/watermark/_example/image.vue';
-import layoutVue from '@/watermark/_example/layout.vue';
-import mobileVue from '@/watermark/_example/mobile.vue';
-import movingImageVue from '@/watermark/_example/moving-image.vue';
-import movingTextVue from '@/watermark/_example/moving-text.vue';
-import multiLineVue from '@/watermark/_example/multi-line.vue';
-import multiLineGrayVue from '@/watermark/_example/multi-line-gray.vue';
+import baseVue from '../_example/base.vue';
+import grayVue from '../_example/gray.vue';
+import imageVue from '../_example/image.vue';
+import layoutVue from '../_example/layout.vue';
+import mobileVue from '../_example/mobile.vue';
+import movingImageVue from '../_example/moving-image.vue';
+import movingTextVue from '../_example/moving-text.vue';
+import multiLineVue from '../_example/multi-line.vue';
+import multiLineGrayVue from '../_example/multi-line-gray.vue';
 
 const mapper = {
   baseVue,

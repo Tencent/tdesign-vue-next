@@ -3,12 +3,12 @@
  */
 
 import { mount } from '@vue/test-utils';
-import actionVue from '@/search/_example/action.vue';
-import baseVue from '@/search/_example/base.vue';
-import maxLengthVue from '@/search/_example/max-length.vue';
-import mobileVue from '@/search/_example/mobile.vue';
-import otherVue from '@/search/_example/other.vue';
-import shapeVue from '@/search/_example/shape.vue';
+import actionVue from '../_example/action.vue';
+import baseVue from '../_example/base.vue';
+import maxLengthVue from '../_example/max-length.vue';
+import mobileVue from '../_example/mobile.vue';
+import otherVue from '../_example/other.vue';
+import shapeVue from '../_example/shape.vue';
 
 const mapper = {
   actionVue,

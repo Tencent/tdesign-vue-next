@@ -3,19 +3,19 @@
  */
 
 import { mount } from '@vue/test-utils';
-import alignVue from '@/input/_example/align.vue';
-import bannerVue from '@/input/_example/banner.vue';
-import baseVue from '@/input/_example/base.vue';
-import borderedVue from '@/input/_example/bordered.vue';
-import customVue from '@/input/_example/custom.vue';
-import labelVue from '@/input/_example/label.vue';
-import layoutVue from '@/input/_example/layout.vue';
-import maxLengthVue from '@/input/_example/maxlength.vue';
-import mobileVue from '@/input/_example/mobile.vue';
-import prefixVue from '@/input/_example/prefix.vue';
-import specialVue from '@/input/_example/special.vue';
-import statusVue from '@/input/_example/status.vue';
-import suffixVue from '@/input/_example/suffix.vue';
+import alignVue from '../_example/align.vue';
+import bannerVue from '../_example/banner.vue';
+import baseVue from '../_example/base.vue';
+import borderedVue from '../_example/bordered.vue';
+import customVue from '../_example/custom.vue';
+import labelVue from '../_example/label.vue';
+import layoutVue from '../_example/layout.vue';
+import maxLengthVue from '../_example/maxlength.vue';
+import mobileVue from '../_example/mobile.vue';
+import prefixVue from '../_example/prefix.vue';
+import specialVue from '../_example/special.vue';
+import statusVue from '../_example/status.vue';
+import suffixVue from '../_example/suffix.vue';
 
 const mapper = {
   alignVue,
