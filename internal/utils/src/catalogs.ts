@@ -48,6 +48,8 @@ export const catalogs = {
   deps: {
     '@babel/runtime': '^7.22.6',
     '@popperjs/core': '^2.11.8',
+    '@use-gesture/vanilla': '^10.3.0',
+    '@vueuse/core': '10.7.0',
     clipboard: '^2.0.11',
     dayjs: '^1.11.10',
     'highlight.js': '^11.9.0',
@@ -98,6 +100,7 @@ export const catalogs = {
   },
   test: {
     '@testing-library/dom': '^9.3.1',
+    '@vitest/coverage-v8': '^3.2.4',
     '@vue/test-utils': '^2.4.1',
     canvas: '^3.1.2',
     'dom-parser': '^1.1.5',

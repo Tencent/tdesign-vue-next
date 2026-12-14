@@ -71,6 +71,16 @@ export const getTdesignVueNextChatRoot = () => {
   return joinPosix(getPackagesRoot(), 'tdesign-vue-next-chat');
 };
 
+// packages/mobile-components
+export const getMobileComponentsRoot = () => {
+  return joinPosix(getPackagesRoot(), 'mobile-components');
+};
+
+// packages/tdesign-mobile-vue
+export const getTdesignMobileVueRoot = () => {
+  return joinPosix(getPackagesRoot(), 'tdesign-mobile-vue');
+};
+
 // joinPosix
 export const joinWorkspaceRoot = (...paths: string[]) => {
   return joinPosix(getWorkspaceRoot(), ...paths);
@@ -102,6 +112,14 @@ export const joinTdesignVueNextRoot = (...paths: string[]) => {
 
 export const joinTdesignVueNextChatRoot = (...paths: string[]) => {
   return joinPosix(getTdesignVueNextChatRoot(), ...paths);
+};
+
+export const joinMobileComponentsRoot = (...paths: string[]) => {
+  return joinPosix(getMobileComponentsRoot(), ...paths);
+};
+
+export const joinTdesignMobileVueRoot = (...paths: string[]) => {
+  return joinPosix(getTdesignMobileVueRoot(), ...paths);
 };
 
 /**

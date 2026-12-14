@@ -1,0 +1,494 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Message > Message baseVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="button-demo"
+    data-v-f25d88b9=""
+  >
+    <button
+      class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+      data-v-f25d88b9=""
+      tabindex="0"
+      type="button"
+    >
+      <!---->
+      <span
+        class="t-button__content"
+      >
+        
+        纯文字的通知
+        
+      </span>
+      <!---->
+    </button>
+    <button
+      class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+      data-v-f25d88b9=""
+      tabindex="0"
+      type="button"
+    >
+      <!---->
+      <span
+        class="t-button__content"
+      >
+        
+        带图标的通知
+        
+      </span>
+      <!---->
+    </button>
+    <button
+      class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+      data-v-f25d88b9=""
+      tabindex="0"
+      type="button"
+    >
+      <!---->
+      <span
+        class="t-button__content"
+      >
+        
+        带关闭的通知
+        
+      </span>
+      <!---->
+    </button>
+    <button
+      class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+      data-v-f25d88b9=""
+      tabindex="0"
+      type="button"
+    >
+      <!---->
+      <span
+        class="t-button__content"
+      >
+        
+        可滚动的通知
+        
+      </span>
+      <!---->
+    </button>
+    <button
+      class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+      data-v-f25d88b9=""
+      tabindex="0"
+      type="button"
+    >
+      <!---->
+      <span
+        class="t-button__content"
+      >
+        
+        带按钮的通知
+        
+      </span>
+      <!---->
+    </button>
+  </div>
+  <!-- 纯文字通知 -->
+  <!---->
+  <!-- 带图标通知 -->
+  <!---->
+  <!-- 带关闭通知 -->
+  <!---->
+  <!-- 滚动通知 -->
+  <!---->
+  <!-- 带按钮通知 -->
+  <!---->
+  
+</div>
+`;
+
+exports[`Message > Message closeAllVue demo works fine 1`] = `
+<div
+  class="button-demo button-demo-closeall"
+>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      打开多个通知
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      关闭所有通知
+      
+    </span>
+    <!---->
+  </button>
+</div>
+`;
+
+exports[`Message > Message mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Message 消息通知
+  </h1>
+  <p
+    class="summary"
+    style="margin: 8px 16px 0px;"
+  >
+    用于轻量级反馈或提示，不会打断用户操作。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        消息通知内容为文本、带操作按钮
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot with-padding"
+    >
+      
+      
+      <div
+        class="button-demo"
+        data-v-f25d88b9=""
+      >
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-f25d88b9=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            纯文字的通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-f25d88b9=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            带图标的通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-f25d88b9=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            带关闭的通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-f25d88b9=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            可滚动的通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          data-v-f25d88b9=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            带按钮的通知
+            
+          </span>
+          <!---->
+        </button>
+      </div>
+      <!-- 纯文字通知 -->
+      <!---->
+      <!-- 带图标通知 -->
+      <!---->
+      <!-- 带关闭通知 -->
+      <!---->
+      <!-- 滚动通知 -->
+      <!---->
+      <!-- 带按钮通知 -->
+      <!---->
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件风格
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        消息组件风格
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot with-padding"
+    >
+      
+      <div
+        class="button-demo"
+      >
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            普通通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            成功通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            警示通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            错误通知
+            
+          </span>
+          <!---->
+        </button>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        03 关闭所有通知
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        关闭所有通知
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot with-padding"
+    >
+      
+      <div
+        class="button-demo button-demo-closeall"
+      >
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            打开多个通知
+            
+          </span>
+          <!---->
+        </button>
+        <button
+          class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            关闭所有通知
+            
+          </span>
+          <!---->
+        </button>
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Message > Message themeVue demo works fine 1`] = `
+<div
+  class="button-demo"
+>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      普通通知
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      成功通知
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      警示通知
+      
+    </span>
+    <!---->
+  </button>
+  <button
+    class="t-button t-button--size-large t-button--outline t-button--primary t-button--rectangle t-button--block"
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      错误通知
+      
+    </span>
+    <!---->
+  </button>
+</div>
+`;

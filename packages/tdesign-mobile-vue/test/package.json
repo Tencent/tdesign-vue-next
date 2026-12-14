@@ -1,0 +1,40 @@
+{
+  "name": "@tdesign/mobile-vue-test",
+  "private": true,
+  "author": "tdesign",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "pnpm test:unit && pnpm test:snap",
+    "test:unit": "vitest run",
+    "test:update": "vitest run -u && pnpm test:snap-update",
+    "test:unit-dev": "vitest",
+    "test:unit-gui": "vitest --ui --coverage",
+    "test:unit-coverage": "vitest run --coverage",
+    "test:snap": "cross-env TEST_TARGET=snap vitest run",
+    "test:snap-update": "cross-env TEST_TARGET=snap vitest run -u",
+    "test:demo": "node scripts/generate-demo-test.js",
+    "generate:coverage-badge": "pnpm test:unit-coverage && node ./scripts/generate-coverage.js"
+  },
+  "devDependencies": {
+    "@tdesign/internal-utils": "workspace:^",
+    "@use-gesture/vanilla": "catalog:deps",
+    "@vitejs/plugin-vue": "catalog:bundle",
+    "@vitejs/plugin-vue-jsx": "catalog:bundle",
+    "@vue/test-utils": "catalog:test",
+    "@vueuse/core": "catalog:deps",
+    "canvas": "catalog:test",
+    "cross-env": "catalog:bundle",
+    "dom-parser": "catalog:test",
+    "glob": "catalog:bundle",
+    "lodash.camelcase": "^4.3.0",
+    "lodash.upperfirst": "^4.3.1",
+    "lodash-es": "catalog:deps",
+    "mockdate": "catalog:test",
+    "vite": "catalog:bundle",
+    "vitest": "catalog:test",
+    "vitest-fetch-mock": "catalog:test",
+    "vue": "catalog:deps",
+    "vue-router": "catalog:deps"
+  }
+}
