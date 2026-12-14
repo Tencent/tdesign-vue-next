@@ -44,7 +44,10 @@ export default function useRowEdit(props: PrimaryTableProps) {
     });
   };
 
-  // 保留校验通过的单元格，供调用方清除旧错误。
+  /**
+   * 校验指定行的数据，返回该行所有已注册单元格的校验结果。
+   * 校验通过或没有校验规则的单元格也会返回空的 errorList，供调用方清除对应的旧错误。
+   */
   const validateOneRowData = (rowValue: any) => {
     const rowRules = cellRuleMap.get(rowValue) || [];
     return Promise.all(
