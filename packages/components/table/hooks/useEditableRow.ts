@@ -18,11 +18,6 @@ import { AllValidateResult } from '../../form/type';
 import { getCellKey, getRowKeyFromCell } from './useRowspanAndColspan';
 import { OnEditableChangeContext, EditableCellInstance } from '../components/editable-cell';
 
-export interface TablePromiseErrorData {
-  errors: ErrorListObjectType<TableRowData>[];
-  errorMap: TableErrorListMap;
-}
-
 export default function useRowEdit(props: PrimaryTableProps) {
   const { editableRowKeys } = toRefs(props);
   const cellRuleMap = new Map<any, PrimaryTableRowEditContext<TableRowData>[]>();
@@ -37,9 +32,8 @@ export default function useRowEdit(props: PrimaryTableProps) {
   // EditableCell ref 映射
   const editableCellRefMap = ref<{ [cellKey: string]: EditableCellInstance }>({});
 
-  const getErrorListMapByErrors = (errors: ErrorListObjectType<TableRowData>[]): TableErrorListMap => {
-    const errorMap: TableErrorListMap = {};
-    errors.forEach(({ row, col, errorList }) => {
+  const updateErrorListMap = (errorMap: TableErrorListMap, results: ErrorListObjectType<TableRowData>[]) => {
+    results.forEach(({ row, col, errorList }) => {
       const rowValue = get(row, props.rowKey || 'id');
       const key = [rowValue, col.colKey].join('__');
       if (errorList?.length) {
@@ -48,58 +42,34 @@ export default function useRowEdit(props: PrimaryTableProps) {
         delete errorMap[key];
       }
     });
-    return errorMap;
   };
 
-  // 校验一行的数据
+  // 保留校验通过的单元格，供调用方清除旧错误。
   const validateOneRowData = (rowValue: any) => {
-    const rowRules = cellRuleMap.get(rowValue);
-    if (!rowRules) return;
-    const list = rowRules.map(
-      (item) =>
-        new Promise<ErrorListObjectType<TableRowData>>((resolve) => {
-          const { editedRow, col } = item;
-          const rules = isFunction(col.edit.rules) ? col.edit.rules(item) : col.edit.rules;
-          if (!col.edit || !rules || !rules.length) {
-            resolve({ ...item, errorList: [] });
-            return;
-          }
-          validate(get(editedRow, col.colKey), rules).then((r) => {
-            resolve({ ...item, errorList: r.filter((t) => !t.result) });
-          });
-        }),
+    const rowRules = cellRuleMap.get(rowValue) || [];
+    return Promise.all(
+      rowRules.map(async (item): Promise<ErrorListObjectType<TableRowData>> => {
+        const { editedRow, col } = item;
+        const rules = isFunction(col.edit?.rules) ? col.edit.rules(item) : col.edit?.rules;
+        if (!rules?.length) return { ...item, errorList: [] };
+
+        const results = await validate(get(editedRow, col.colKey), rules);
+        return { ...item, errorList: results.filter((t) => !t.result) };
+      }),
     );
-    return new Promise<TablePromiseErrorData>((resolve, reject) => {
-      Promise.all(list).then((errors) => {
-        resolve({
-          errors: errors.filter((t) => t.errorList?.length),
-          errorMap: getErrorListMapByErrors(errors),
-        });
-      }, reject);
-    });
   };
 
   /**
    * 校验表格单行数据（对外开放方法，修改时需慎重）
    * @param rowValue 行唯一标识
    */
-  const validateRowData: PrimaryTableInstanceFunctions['validateRowData'] = (rowValue: any) =>
-    new Promise((resolve, reject) => {
-      validateOneRowData(rowValue).then(({ errors, errorMap }) => {
-        // 只更新当前行的单元格，并清除已通过校验的旧错误。
-        cellRuleMap.get(rowValue)?.forEach(({ col }) => {
-          const key = [rowValue, col.colKey].join('__');
-          if (errorMap[key]) {
-            errorListMap.value[key] = errorMap[key];
-          } else {
-            delete errorListMap.value[key];
-          }
-        });
-        const tTrigger = 'parent';
-        props.onRowValidate?.({ trigger: tTrigger, result: errors });
-        resolve({ trigger: tTrigger, result: errors });
-      }, reject);
-    });
+  const validateRowData: PrimaryTableInstanceFunctions['validateRowData'] = async (rowValue) => {
+    const results = await validateOneRowData(rowValue);
+    updateErrorListMap(errorListMap.value, results);
+    const result = results.filter((item) => item.errorList.length);
+    props.onRowValidate?.({ trigger: 'parent', result });
+    return { trigger: 'parent', result };
+  };
 
   // 收集所有始终保持编辑态（keepEditMode）的可编辑列（含多级表头）
   const getKeepEditColumns = (columns: PrimaryTableCol<TableRowData>[] = []) => {
@@ -187,28 +157,18 @@ export default function useRowEdit(props: PrimaryTableProps) {
   /**
    * 校验整个表格数据（对外开放方法，修改时需慎重）
    */
-  const validateTableData: PrimaryTableInstanceFunctions['validateTableData'] = () => {
+  const validateTableData: PrimaryTableInstanceFunctions['validateTableData'] = async () => {
     if (Object.keys(editingCells.value).length) {
       return validateTableCellData();
     }
-    const promiseList: Promise<TablePromiseErrorData>[] = [];
-
-    const data = props.data || [];
-    for (let i = 0, len = data.length; i < len; i++) {
-      const rowValue = get(data[i], props.rowKey || 'id');
-      promiseList.push(validateOneRowData(rowValue));
-    }
-    return new Promise((resolve, reject) => {
-      Promise.all(promiseList).then((rList) => {
-        const allErrorListMap: TableErrorListMap = {};
-        rList.forEach(({ errorMap } = { errors: [], errorMap: {} }) => {
-          errorMap && Object.assign(allErrorListMap, errorMap);
-        });
-        errorListMap.value = allErrorListMap;
-        props.onValidate?.({ result: allErrorListMap });
-        resolve({ result: allErrorListMap });
-      }, reject);
-    });
+    const results = await Promise.all(
+      (props.data || []).map((row) => validateOneRowData(get(row, props.rowKey || 'id'))),
+    );
+    const result: TableErrorListMap = {};
+    results.forEach((rowResults) => updateErrorListMap(result, rowResults));
+    errorListMap.value = result;
+    props.onValidate?.({ result });
+    return { result };
   };
 
   /** 更新编辑态单元格数据 */
