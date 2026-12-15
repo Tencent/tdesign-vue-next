@@ -1,5 +1,5 @@
 /** 超出省略显示 */
-import { defineComponent, PropType, ref, computed, onMounted, onUpdated } from 'vue';
+import { defineComponent, PropType, ref, computed, onMounted, onUpdated, onBeforeUnmount } from 'vue';
 import { debounce } from 'lodash-es';
 import type { AttachNode, TNode } from '../../common';
 import { useContent } from '@tdesign/shared-hooks';
@@ -89,6 +89,8 @@ export default defineComponent({
     const onMouseAround = debounce((e: MouseEvent) => {
       e.type === 'mouseleave' ? onTriggerMouseleave() : onTriggerMouseenter();
     }, 80);
+
+    onBeforeUnmount(onMouseAround.cancel);
 
     return () => {
       const cellNode = renderContent('default', 'content');

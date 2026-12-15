@@ -54,11 +54,13 @@ export function getRowFixedStyles(
   rowAndColFixedPosition: RowAndColFixedPosition,
   tableRowFixedClasses: TableRowFixedClasses,
   // 和虚拟滚动搭配使用时，需要增加 style 的偏移量
-  virtualTranslateY = 0,
+  virtualTranslateY?: Ref<number>,
 ): { style: Styles; classes: ClassName } {
   if (!fixedRows || !fixedRows.length) return { style: undefined, classes: undefined };
   const fixedTop = rowIndex < fixedRows[0];
   const fixedBottom = rowIndex > rowLength - 1 - fixedRows[1];
+  // 只有固定行需要订阅虚拟窗口的位移。
+  const offset = fixedTop || fixedBottom ? virtualTranslateY?.value ?? 0 : 0;
   const firstFixedBottomRow = rowLength - fixedRows[1];
   const fixedPos = rowAndColFixedPosition?.get(rowId) || {};
   const rowClasses = {
@@ -68,8 +70,8 @@ export function getRowFixedStyles(
     [tableRowFixedClasses.withoutBorderBottom]: rowIndex === firstFixedBottomRow - 1,
   };
   const rowStyles = {
-    top: fixedTop ? `${fixedPos.top - virtualTranslateY}px` : undefined,
-    bottom: fixedBottom ? `${fixedPos.bottom + virtualTranslateY}px` : undefined,
+    top: fixedTop ? `${fixedPos.top - offset}px` : undefined,
+    bottom: fixedBottom ? `${fixedPos.bottom + offset}px` : undefined,
   };
   return {
     style: rowStyles,

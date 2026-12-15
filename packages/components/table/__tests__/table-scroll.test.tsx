@@ -1,7 +1,7 @@
-import { nextTick } from 'vue';
+import { nextTick, ref } from 'vue';
 import { mount } from '@vue/test-utils';
 import type { VueWrapper } from '@vue/test-utils';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { BaseTable, PrimaryTable, EnhancedTable } from '@tdesign/components/table';
 import type { BaseTableInstanceFunctions } from '@tdesign/components/table';
 
@@ -168,5 +168,177 @@ describe.each([
       const targetOffset = translateY + 47 + (255 - firstIndex) * 47 - container.scrollTop;
       expect(targetOffset).toBe(47);
     });
+  });
+});
+
+describe('virtual row reuse', () => {
+  let wrapper: VueWrapper;
+
+  beforeEach(() => {
+    vi.useFakeTimers();
+    const getRect = HTMLElement.prototype.getBoundingClientRect;
+    vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+      return { ...getRect.call(this), height: this.tagName === 'TR' ? 46 : 200, width: 600 };
+    });
+  });
+
+  afterEach(() => {
+    wrapper?.unmount();
+    vi.clearAllTimers();
+    vi.useRealTimers();
+    vi.restoreAllMocks();
+  });
+
+  const scrollTo = async (top: number) => {
+    const content = wrapper.get('.t-table__content');
+    content.element.scrollTop = top;
+    await content.trigger('scroll');
+    await vi.advanceTimersByTimeAsync(200);
+  };
+
+  it.each([5, 10])('flushes at 60% of a %i-row buffer and keeps trailing updates', async (bufferSize) => {
+    const rowHeight = 46;
+    wrapper = mount(BaseTable, {
+      props: {
+        rowKey: 'id',
+        columns,
+        data: Array.from({ length: 120 }, (_, id) => ({ id })),
+        height: 200,
+        scroll: { type: 'virtual', rowHeight, bufferSize, isFixedRowHeight: true },
+      },
+    });
+    await vi.advanceTimersByTimeAsync(300);
+    const content = wrapper.get('.t-table__content');
+    const move = async (row: number) => {
+      content.element.scrollTop = row * rowHeight;
+      await content.trigger('scroll');
+    };
+    const firstRow = () => Number(wrapper.get('tbody tr').text());
+    const distance = bufferSize === 5 ? 3 : 6;
+    await move(40);
+    await move(40 + distance - 1);
+    expect(firstRow()).toBe(40 - bufferSize);
+    await move(40 + distance);
+    expect(firstRow()).toBe(40 + distance - bufferSize);
+    await move(40);
+    expect(firstRow()).toBe(40 - bufferSize);
+    await move(41);
+    await vi.advanceTimersByTimeAsync(99);
+    expect(firstRow()).toBe(40 - bufferSize);
+    await vi.advanceTimersByTimeAsync(1);
+    expect(firstRow()).toBe(41 - bufferSize);
+  });
+
+  it('cancels pending virtual window updates on unmount', async () => {
+    wrapper = mount(BaseTable, {
+      props: {
+        rowKey: 'id',
+        columns,
+        data: Array.from({ length: 120 }, (_, id) => ({ id })),
+        height: 200,
+        scroll: { type: 'virtual', rowHeight: 46, isFixedRowHeight: true },
+      },
+    });
+    await vi.advanceTimersByTimeAsync(300);
+    const content = wrapper.get('.t-table__content');
+    for (const top of [460, 506]) {
+      content.element.scrollTop = top;
+      await content.trigger('scroll');
+    }
+    expect(vi.getTimerCount()).toBeGreaterThan(0);
+    wrapper.unmount();
+    wrapper = undefined;
+    expect(vi.getTimerCount()).toBe(0);
+  });
+
+  it('only renders incoming rows while correcting the estimated height', async () => {
+    const data = ref(Array.from({ length: 120 }, (_, id) => ({ id, label: String(id) })));
+    const label = vi.fn(({ row }) => row.label);
+    wrapper = mount(BaseTable, {
+      props: {
+        rowKey: 'id',
+        columns: [{ colKey: 'label' }],
+        data: data.value,
+        height: 200,
+        scroll: { type: 'virtual', rowHeight: 47 },
+      },
+      slots: { label },
+    });
+    await vi.advanceTimersByTimeAsync(300);
+    await scrollTo(2400);
+    const rows = () => wrapper.findAll('tbody tr').map((row) => row.element);
+    const cursor = () => wrapper.get('.t-table__virtual-scroll-cursor').attributes('style');
+    const before = rows();
+    const oldHeight = cursor();
+    label.mockClear();
+    await scrollTo(2446);
+    const after = rows();
+    expect(after[0]).toBe(before[1]);
+    expect(label).toHaveBeenCalledTimes(1);
+    expect(cursor()).not.toBe(oldHeight);
+
+    data.value[Number(after[0].textContent)].label = 'updated';
+    await nextTick();
+    expect(after[0].textContent).toBe('updated');
+  });
+
+  it('restores a merged cell when a reused row becomes the first row of the window', async () => {
+    wrapper = mount(BaseTable, {
+      props: {
+        rowKey: 'id',
+        columns: [{ colKey: 'group' }, ...columns],
+        data: Array.from({ length: 120 }, (_, id) => ({ id, group: `group-${id}` })),
+        height: 200,
+        scroll: { type: 'virtual', rowHeight: 46, isFixedRowHeight: true },
+        rowspanAndColspan: ({ rowIndex, colIndex }) => (rowIndex === 40 && colIndex === 0 ? { rowspan: 3 } : {}),
+      },
+    });
+    await vi.advanceTimersByTimeAsync(300);
+    await scrollTo(2300);
+    const body = wrapper.get('tbody').element as HTMLTableSectionElement;
+    const second = body.rows[1];
+    expect(second.textContent).toBe('41');
+    await scrollTo(2346);
+    expect(body.rows[0]).toBe(second);
+    expect(second.cells[0].textContent).toBe('group-40');
+    expect(second.cells[0].rowSpan).toBe(2);
+    await scrollTo(2300);
+    expect(second.textContent).toBe('41');
+  });
+
+  it('refreshes replaced slots and keeps fixed rows aligned when the window moves', async () => {
+    const data = Array.from({ length: 120 }, (_, id) => ({ id }));
+    const prefix = ref('a');
+    wrapper = mount({
+      setup: () => () => {
+        const value = prefix.value;
+        return (
+          <BaseTable
+            columns={columns}
+            data={data}
+            rowKey="id"
+            height={200}
+            fixedRows={[1, 1]}
+            scroll={{ type: 'virtual', rowHeight: 46, isFixedRowHeight: true }}
+            v-slots={{ id: ({ row }: { row: { id: number } }) => value + row.id }}
+          />
+        );
+      },
+    });
+    await vi.advanceTimersByTimeAsync(300);
+    await scrollTo(2300);
+    const body = wrapper.get('tbody').element as HTMLTableSectionElement;
+    const first = body.rows[0];
+    const last = body.rows[body.rows.length - 1];
+    const top = parseFloat(first.style.top);
+    const bottom = parseFloat(last.style.bottom);
+    await scrollTo(2346);
+    expect(parseFloat(first.style.top)).toBe(top - 46);
+    expect(parseFloat(last.style.bottom)).toBe(bottom + 46);
+    expect(first.textContent).toBe('a0');
+    prefix.value = 'b';
+    await nextTick();
+    expect(first.textContent).toBe('b0');
+    expect(last.textContent).toBe('b119');
   });
 });
