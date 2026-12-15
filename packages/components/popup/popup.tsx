@@ -87,9 +87,11 @@ function attachListeners(elm: Ref<Element>) {
   return {
     add<K extends keyof HTMLElementEventMap>(type: K, listener: (ev: HTMLElementEventMap[K]) => void) {
       if (!type) return;
-      on(elm.value, type, listener);
+      // 触发元素可动态切换，解绑时必须使用注册时的节点。
+      const target = elm.value;
+      on(target, type, listener);
       offs.push(() => {
-        off(elm.value, type, listener);
+        off(target, type, listener);
       });
     },
     clean() {
@@ -153,8 +155,8 @@ export default defineComponent({
     watch(
       () => [props.trigger, triggerEl.value],
       () => {
-        if (!triggerEl.value) return;
         trigger.clean();
+        if (!triggerEl.value) return;
 
         trigger.add(
           (
@@ -252,6 +254,7 @@ export default defineComponent({
     );
 
     onUnmounted(() => {
+      trigger.clean();
       destroyPopper();
       clearAllTimeout();
       off(document, 'mousedown', onDocumentMouseDown, true);
