@@ -97,7 +97,7 @@ import type { PropType } from 'vue';
 import { BrowseOffIcon } from 'tdesign-icons-vue-next';
 import type { DateValue, UploadFile } from 'tdesign-mobile-vue';
 
-const action = 'https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo';
+const action = 'https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo';
 
 const props = defineProps({
   labelAlign: {

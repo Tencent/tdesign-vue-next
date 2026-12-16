@@ -3,7 +3,7 @@
   <base-usage :code="usageCode" :config-list="configList" :panel-list="panelList" @panel-change="onPanelChange">
     <template #upload="{ configProps }"
       ><t-upload
-        action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
         v-bind="configProps"
     /></template>
   </base-usage>
@@ -19,7 +19,7 @@ const panelList = [{ label: 'upload', value: 'upload' }];
 
 const usageCodeMap = {
   upload:
-    '<t-upload action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo" v-bind="configProps" />',
+    '<t-upload action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo" v-bind="configProps" />',
 };
 const usageCode = ref(`<template>${usageCodeMap[panelList[0].value].trim()}</template>`);
 
