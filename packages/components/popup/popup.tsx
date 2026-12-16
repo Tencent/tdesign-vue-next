@@ -156,12 +156,10 @@ export default defineComponent({
       () => [props.trigger, triggerEl.value],
       ([, current], [, previous]) => {
         // 旧触发节点的延迟回调不能改变新节点的浮层状态。
-        if (previous && previous !== current) {
-          clearAllTimeout();
-          if (current && typeof props.triggerElement === 'string') updatePopper();
-        }
+        if (previous && previous !== current) clearAllTimeout();
         trigger.clean();
         if (!triggerEl.value) return;
+        if (previous !== current && typeof props.triggerElement === 'string') updatePopper();
 
         trigger.add(
           (
@@ -367,7 +365,7 @@ export default defineComponent({
     }
 
     function updatePopper() {
-      if (!popperEl.value || !visible.value) return;
+      if (!triggerEl.value || !popperEl.value || !visible.value) return;
       if (popper) {
         /**
          * web component 内的元素限制在了shadow root内，
@@ -488,7 +486,7 @@ export default defineComponent({
 
     function onMouseLeave(ev: MouseEvent) {
       isOverlayHover.value = false;
-      if (props.trigger !== 'hover' || triggerEl.value.contains(ev.target as Node)) return;
+      if (props.trigger !== 'hover' || triggerEl.value?.contains(ev.target as Node)) return;
 
       const root = (popperEl.value?.getRootNode() || triggerEl.value?.getRootNode()) as Document | ShadowRoot;
       const isCursorOverlaps = getPopperTree(id, false, root).some((el) => {

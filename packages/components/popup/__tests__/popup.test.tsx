@@ -618,6 +618,39 @@ describe('Popup', () => {
       expect(getExposed(wrapper).getPopper().state.elements.reference).toBe(second);
     });
 
+    it('handles mouseleave and updates while the external trigger is temporarily missing', async () => {
+      vi.useFakeTimers();
+      createExternalTriggers();
+      const onVisibleChange = vi.fn();
+      const wrapper = mountPopup(
+        { triggerElement: '#first-trigger', visible: false, content: contentText, onVisibleChange },
+        {},
+      );
+      await nextTick();
+      await setVisible(wrapper);
+      await wrapper.setProps({ triggerElement: '#missing-trigger' });
+      await vi.advanceTimersByTimeAsync(0);
+
+      getPopup().dispatchEvent(new MouseEvent('mouseleave'));
+      await vi.advanceTimersByTimeAsync(150);
+      expect(onVisibleChange).toHaveBeenCalledWith(false, expect.anything());
+      expect(() => getExposed(wrapper).update()).not.toThrow();
+    });
+
+    it('repositions a visible popup after a temporarily missing external trigger', async () => {
+      const { first, second } = createExternalTriggers();
+      const wrapper = mountPopup({ triggerElement: '#first-trigger', visible: false, content: contentText }, {});
+      await nextTick();
+      await setVisible(wrapper);
+      expect(getExposed(wrapper).getPopper().state.elements.reference).toBe(first);
+
+      await wrapper.setProps({ triggerElement: '#missing-trigger' });
+      await sleep(0);
+      await wrapper.setProps({ triggerElement: '#second-trigger' });
+      await sleep(0);
+      expect(getExposed(wrapper).getPopper().state.elements.reference).toBe(second);
+    });
+
     it.each(['switch', 'unmount'])('cleans up external focus keydown on %s', async (action) => {
       vi.useFakeTimers();
       const { first, second } = createExternalTriggers();
