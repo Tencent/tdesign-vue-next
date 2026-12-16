@@ -606,6 +606,50 @@ describe('Popup', () => {
       expect(onVisibleChange).toHaveBeenCalledTimes(1);
     });
 
+    it('moves a visible popup to the new external trigger without changing placement', async () => {
+      const { first, second } = createExternalTriggers();
+      const wrapper = mountPopup({ triggerElement: '#first-trigger', visible: false, content: contentText }, {});
+      await nextTick();
+      await setVisible(wrapper);
+      expect(getExposed(wrapper).getPopper().state.elements.reference).toBe(first);
+
+      await wrapper.setProps({ triggerElement: '#second-trigger' });
+      await sleep(0);
+      expect(getExposed(wrapper).getPopper().state.elements.reference).toBe(second);
+    });
+
+    it.each(['switch', 'unmount'])('cleans up external focus keydown on %s', async (action) => {
+      vi.useFakeTimers();
+      const { first, second } = createExternalTriggers();
+      const onVisibleChange = vi.fn();
+      const wrapper = mountPopup(
+        { triggerElement: '#first-trigger', trigger: 'focus', content: contentText, onVisibleChange },
+        {},
+      );
+      await nextTick();
+      first.dispatchEvent(new FocusEvent('focusin'));
+      await vi.advanceTimersByTimeAsync(0);
+      expect(onVisibleChange).toHaveBeenCalledWith(true, expect.anything());
+      onVisibleChange.mockClear();
+
+      if (action === 'switch') {
+        await wrapper.setProps({ triggerElement: '#second-trigger' });
+        await nextTick();
+      } else {
+        wrapper.unmount();
+        wrappers.splice(wrappers.indexOf(wrapper), 1);
+      }
+      first.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+      await vi.advanceTimersByTimeAsync(0);
+      expect(onVisibleChange).not.toHaveBeenCalled();
+
+      if (action === 'switch') {
+        second.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+        await vi.advanceTimersByTimeAsync(0);
+        expect(onVisibleChange).toHaveBeenCalledWith(false, expect.objectContaining({ trigger: 'keydown-esc' }));
+      }
+    });
+
     it.each(['mouseenter', 'mouseleave'])('cancels delayed %s when the external trigger changes', async (event) => {
       vi.useFakeTimers();
       const { first, second } = createExternalTriggers();

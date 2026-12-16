@@ -25,7 +25,7 @@ import {
   useKeepAnimation,
 } from '@tdesign/shared-hooks';
 
-import { off, on, once, isServer } from '@tdesign/shared-utils';
+import { off, on, isServer } from '@tdesign/shared-utils';
 import setStyle from '@tdesign/common-js/utils/setStyle';
 import Container from './container';
 import props from './props';
@@ -156,7 +156,10 @@ export default defineComponent({
       () => [props.trigger, triggerEl.value],
       ([, current], [, previous]) => {
         // 旧触发节点的延迟回调不能改变新节点的浮层状态。
-        if (previous && previous !== current) clearAllTimeout();
+        if (previous && previous !== current) {
+          clearAllTimeout();
+          if (current && typeof props.triggerElement === 'string') updatePopper();
+        }
         trigger.clean();
         if (!triggerEl.value) return;
 
@@ -228,17 +231,22 @@ export default defineComponent({
     );
 
     watch(
+      () => visible.value && props.trigger === 'focus' && triggerEl.value,
+      (el, _, cleanup) => {
+        if (!el) return;
+        const onKeydown = (ev: KeyboardEvent) => {
+          if (isEscapeKey(ev)) hide(ev);
+        };
+        el.addEventListener('keydown', onKeydown, { once: true });
+        cleanup(() => el.removeEventListener('keydown', onKeydown));
+      },
+    );
+
+    watch(
       () => visible.value,
       (visible) => {
         if (visible) {
           !isServer && on(document, 'mousedown', onDocumentMouseDown, true);
-          if (props.trigger === 'focus') {
-            once(triggerEl.value, 'keydown', (ev: KeyboardEvent) => {
-              if (isEscapeKey(ev)) {
-                hide(ev);
-              }
-            });
-          }
           return;
         }
         !isServer && off(document, 'mousedown', onDocumentMouseDown, true);
