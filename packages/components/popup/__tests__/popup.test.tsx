@@ -582,12 +582,17 @@ describe('Popup', () => {
       expect(onVisibleChange).toHaveBeenLastCalledWith(true, { trigger: 'trigger-element-click' });
     });
 
-    it('detaches the previous external element when only triggerElement changes', async () => {
+    function createExternalTriggers() {
       const first = document.createElement('button');
       const second = document.createElement('button');
       first.id = 'first-trigger';
       second.id = 'second-trigger';
       document.body.append(first, second);
+      return { first, second };
+    }
+
+    it('detaches the previous external element when only triggerElement changes', async () => {
+      const { first, second } = createExternalTriggers();
       const onVisibleChange = vi.fn();
       const wrapper = mountPopup({ trigger: 'click', triggerElement: '#first-trigger', onVisibleChange }, {});
       await nextTick();
@@ -599,6 +604,50 @@ describe('Popup', () => {
       second.click();
       await sleep(0);
       expect(onVisibleChange).toHaveBeenCalledTimes(1);
+    });
+
+    it.each(['mouseenter', 'mouseleave'])('cancels delayed %s when the external trigger changes', async (event) => {
+      vi.useFakeTimers();
+      const { first, second } = createExternalTriggers();
+      const onVisibleChange = vi.fn();
+      const wrapper = mountPopup(
+        { triggerElement: '#first-trigger', trigger: 'hover', content: contentText, delay: [20, 40], onVisibleChange },
+        {},
+      );
+      await vi.advanceTimersByTimeAsync(0);
+      if (event === 'mouseleave') {
+        first.dispatchEvent(new MouseEvent('mouseenter'));
+        await vi.advanceTimersByTimeAsync(20);
+        expect(onVisibleChange).toHaveBeenCalledWith(true, expect.anything());
+        onVisibleChange.mockClear();
+      }
+
+      const delay = event === 'mouseenter' ? 20 : 40;
+      first.dispatchEvent(new MouseEvent(event));
+      await vi.advanceTimersByTimeAsync(10);
+      await wrapper.setProps({ triggerElement: '#second-trigger' });
+      await vi.advanceTimersByTimeAsync(delay);
+      expect(onVisibleChange).not.toHaveBeenCalled();
+
+      second.dispatchEvent(new MouseEvent(event));
+      await vi.advanceTimersByTimeAsync(delay - 1);
+      expect(onVisibleChange).not.toHaveBeenCalled();
+      await vi.advanceTimersByTimeAsync(1);
+      expect(onVisibleChange).toHaveBeenCalledTimes(1);
+      expect(onVisibleChange).toHaveBeenCalledWith(event === 'mouseenter', expect.anything());
+    });
+
+    it('keeps the pending hover when a new selector matches the same element', async () => {
+      vi.useFakeTimers();
+      const { first } = createExternalTriggers();
+      const onVisibleChange = vi.fn();
+      const wrapper = mountPopup({ triggerElement: '#first-trigger', delay: 20, onVisibleChange }, {});
+      await vi.advanceTimersByTimeAsync(0);
+      first.dispatchEvent(new MouseEvent('mouseenter'));
+      await vi.advanceTimersByTimeAsync(10);
+      await wrapper.setProps({ triggerElement: 'button#first-trigger' });
+      await vi.advanceTimersByTimeAsync(10);
+      expect(onVisibleChange).toHaveBeenCalledWith(true, { trigger: 'trigger-element-hover' });
     });
 
     it(':triggerElement[function]', () => {

@@ -154,7 +154,9 @@ export default defineComponent({
 
     watch(
       () => [props.trigger, triggerEl.value],
-      () => {
+      ([, current], [, previous]) => {
+        // 旧触发节点的延迟回调不能改变新节点的浮层状态。
+        if (previous && previous !== current) clearAllTimeout();
         trigger.clean();
         if (!triggerEl.value) return;
 
