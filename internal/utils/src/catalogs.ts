@@ -47,6 +47,7 @@ export const catalogs = {
   },
   deps: {
     '@babel/runtime': '^7.22.6',
+    '@json-render/core': '^0.19.0',
     '@popperjs/core': '^2.11.8',
     '@use-gesture/vanilla': '^10.3.0',
     '@vueuse/core': '10.7.0',
@@ -64,7 +65,6 @@ export const catalogs = {
     validator: '^13.15.23',
     vue: '^3.5.0',
     'vue-router': '^4.2.4',
-    '@json-render/core': '^0.19.0',
   },
   docs: {
     assert: '^2.1.0',
@@ -93,8 +93,8 @@ export const catalogs = {
     prettier: '^2.8.1',
   },
   tdesign: {
-    '@tdesign/site-components': '^0.20.5',
-    '@tdesign/theme-generator': '^1.2.7',
+    '@tdesign/site-components': '^0.20.6',
+    '@tdesign/theme-generator': '^1.3.0',
     'tdesign-icons-vue-next': '^0.4.12',
     'tdesign-publish-cli': '^0.0.12',
   },
