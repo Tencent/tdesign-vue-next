@@ -548,12 +548,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -598,12 +593,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -652,12 +642,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -725,12 +710,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -766,12 +746,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1008,12 +983,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1062,12 +1032,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1120,12 +1085,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1197,12 +1157,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1242,12 +1197,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1462,12 +1412,7 @@ exports[`Cell > Cell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -2182,12 +2127,7 @@ exports[`Cell > Cell multipleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2236,12 +2176,7 @@ exports[`Cell > Cell multipleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2294,12 +2229,7 @@ exports[`Cell > Cell multipleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2371,12 +2301,7 @@ exports[`Cell > Cell multipleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2416,12 +2341,7 @@ exports[`Cell > Cell multipleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2636,12 +2556,7 @@ exports[`Cell > Cell multipleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2830,12 +2745,7 @@ exports[`Cell > Cell singleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2880,12 +2790,7 @@ exports[`Cell > Cell singleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -2934,12 +2839,7 @@ exports[`Cell > Cell singleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -3007,12 +2907,7 @@ exports[`Cell > Cell singleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >
@@ -3048,12 +2943,7 @@ exports[`Cell > Cell singleVue demo works fine 1`] = `
     <div
       class="t-cell"
     >
-      <div
-        class="t-cell__left"
-      >
-        <!---->
-        <!---->
-      </div>
+      <!---->
       <div
         class="t-cell__title"
       >

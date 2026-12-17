@@ -13514,12 +13514,7 @@ exports[`Calendar > Calendar baseVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -14610,12 +14605,7 @@ exports[`Calendar > Calendar customTextSingleVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -15727,12 +15717,7 @@ exports[`Calendar > Calendar customTextVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -16585,12 +16570,7 @@ exports[`Calendar > Calendar disabledVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -17444,12 +17424,7 @@ exports[`Calendar > Calendar localTextVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -31058,12 +31033,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -31919,12 +31889,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -33032,12 +32997,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
             <div
               class="t-cell"
             >
-              <div
-                class="t-cell__left"
-              >
-                <!---->
-                <!---->
-              </div>
+              <!---->
               <div
                 class="t-cell__title"
               >
@@ -34168,12 +34128,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
             <div
               class="t-cell"
             >
-              <div
-                class="t-cell__left"
-              >
-                <!---->
-                <!---->
-              </div>
+              <!---->
               <div
                 class="t-cell__title"
               >
@@ -34800,12 +34755,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
               <div
                 class="t-cell"
               >
-                <div
-                  class="t-cell__left"
-                >
-                  <!---->
-                  <!---->
-                </div>
+                <!---->
                 <div
                   class="t-cell__title"
                 >
@@ -35686,12 +35636,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
                 class="t-cell"
                 data-v-cd14670c=""
               >
-                <div
-                  class="t-cell__left"
-                >
-                  <!---->
-                  <!---->
-                </div>
+                <!---->
                 <div
                   class="t-cell__title"
                 >
@@ -36626,12 +36571,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
               <div
                 class="t-cell"
               >
-                <div
-                  class="t-cell__left"
-                >
-                  <!---->
-                  <!---->
-                </div>
+                <!---->
                 <div
                   class="t-cell__title"
                 >
@@ -37510,12 +37450,7 @@ exports[`Calendar > Calendar mobileVue demo works fine 1`] = `
               <div
                 class="t-cell"
               >
-                <div
-                  class="t-cell__left"
-                >
-                  <!---->
-                  <!---->
-                </div>
+                <!---->
                 <div
                   class="t-cell__title"
                 >
@@ -40918,12 +40853,7 @@ exports[`Calendar > Calendar multipleVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -41780,12 +41710,7 @@ exports[`Calendar > Calendar rangeVue demo works fine 1`] = `
     class="t-cell"
     data-v-cd14670c=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -42422,12 +42347,7 @@ exports[`Calendar > Calendar switchModeVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
