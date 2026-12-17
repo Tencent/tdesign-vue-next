@@ -1,6 +1,7 @@
 import { nextTick, ref } from 'vue';
 import { mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
+import Form from '../../form/form';
 import RangeInput from '../range-input';
 import type { RangeInputInstanceFunctions, RangeInputValue } from '../type';
 
@@ -328,6 +329,96 @@ describe('RangeInput', () => {
   });
 
   describe('scenarios', () => {
+    describe.each(['component', 'form'] as const)('readonly clearing from %s', (source) => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7181
+      it.each(['value', 'model', 'default'] as const)(
+        'preserves a readonly %s value and restores clearing when editable',
+        async (mode) => {
+          const readonly = ref(true);
+          const value = ref<RangeInputValue>(['100', '500']);
+          const onChange = vi.fn();
+          const onClear = vi.fn();
+          const wrapper = mount({
+            setup: () => () => {
+              const input =
+                mode === 'model' ? (
+                  <RangeInput
+                    v-model={value.value}
+                    clearable
+                    readonly={source === 'component' ? readonly.value : undefined}
+                    onChange={onChange}
+                    onClear={onClear}
+                  />
+                ) : (
+                  <RangeInput
+                    {...(mode === 'value'
+                      ? { value: value.value, 'onUpdate:value': (next: RangeInputValue) => (value.value = next) }
+                      : { defaultValue: ['100', '500'] })}
+                    clearable
+                    readonly={source === 'component' ? readonly.value : undefined}
+                    onChange={onChange}
+                    onClear={onClear}
+                  />
+                );
+              return source === 'form' ? <Form readonly={readonly.value}>{input}</Form> : input;
+            },
+          });
+          try {
+            expect(wrapper.findAll('input').every((input) => input.element.readOnly)).toBe(true);
+            await wrapper.find('.t-range-input').trigger('mouseenter');
+            expect(wrapper.find('.t-range-input__suffix-clear').exists()).toBe(false);
+            expect(wrapper.findAll('input').map((input) => input.element.value)).toEqual(['100', '500']);
+            expect(value.value).toEqual(['100', '500']);
+            expect(onChange).not.toHaveBeenCalled();
+            expect(onClear).not.toHaveBeenCalled();
+
+            readonly.value = false;
+            await nextTick();
+            expect(wrapper.findAll('input').every((input) => !input.element.readOnly)).toBe(true);
+            await wrapper.find('.t-range-input__suffix-clear').trigger('click');
+            expect(wrapper.findAll('input').map((input) => input.element.value)).toEqual(['', '']);
+            if (mode !== 'default') expect(value.value).toEqual(['', '']);
+            expect(onChange).toHaveBeenCalledExactlyOnceWith(
+              ['', ''],
+              expect.objectContaining({ trigger: 'clear', position: 'all' }),
+            );
+            expect(onClear).toHaveBeenCalledOnce();
+          } finally {
+            wrapper.unmount();
+          }
+        },
+      );
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7181
+    it('allows an explicit readonly false to override the Form state', async () => {
+      const wrapper = mount(() => (
+        <Form readonly>
+          <RangeInput readonly={false} clearable defaultValue={['100', '500']} />
+        </Form>
+      ));
+      try {
+        await wrapper.find('.t-range-input').trigger('mouseenter');
+        await wrapper.find('.t-range-input__suffix-clear').trigger('click');
+        expect(wrapper.findAll('input').map((input) => input.element.value)).toEqual(['', '']);
+      } finally {
+        wrapper.unmount();
+      }
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7181
+    it('preserves the showClearIconOnEmpty override used by composite controls', async () => {
+      const wrapper = mount(RangeInput, {
+        props: { readonly: true, showClearIconOnEmpty: true, defaultValue: ['', ''] },
+      });
+      try {
+        await wrapper.find('.t-range-input').trigger('mouseenter');
+        expect(wrapper.find('.t-range-input__suffix-clear').exists()).toBe(true);
+      } finally {
+        wrapper.unmount();
+      }
+    });
+
     describe.each(['model', 'default'])('clearing with %s value', (mode) => {
       describe.each(['object', 'array'])('inputProps as %s', (inputPropsType) => {
         // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7101
