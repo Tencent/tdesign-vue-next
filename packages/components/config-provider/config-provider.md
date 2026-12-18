@@ -132,6 +132,7 @@ icon | Object | - | 图标全局配置。TS 类型：`IconConfig` `type IconConf
 image | Object | - | 图片全局配置。TS 类型：`ImageConfig` | N
 imageViewer | Object | - | 图片预览器全局配置。TS 类型：`ImageViewerConfig` | N
 input | Object | - | 输入框组件全局配置。TS 类型：`InputConfig` | N
+inputNumber | Object | - | 数字输入框全局配置，decreaseLabel 和 increaseLabel 分别设置步进按钮的可访问名称。TS 类型：`InputNumberConfig` `interface InputNumberConfig { decreaseLabel?: string; increaseLabel?: string }`。[详细类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/config-provider/type.ts) | N
 list | Object | - | 列表组件全局配置。TS 类型：`ListConfig` | N
 loading | Object | - | 加载中组件全局配置。TS 类型：`LoadingConfig` | N
 message | Object | - | 消息组件全局配置。TS 类型：`MessageConfig` | N

@@ -132,6 +132,7 @@ icon | Object | - | icon config。Typescript: `IconConfig` `type IconConfig = Gl
 image | Object | - | image global configs。Typescript: `ImageConfig` | N
 imageViewer | Object | - | imageViewer global configs。Typescript: `ImageViewerConfig` | N
 input | Object | - | Input global configs。Typescript: `InputConfig` | N
+inputNumber | Object | - | Global configuration for InputNumber. decreaseLabel and increaseLabel set the accessible names of the step buttons. Typescript: `InputNumberConfig` `interface InputNumberConfig { decreaseLabel?: string; increaseLabel?: string }`. [see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/config-provider/type.ts) | N
 list | Object | - | List global configs。Typescript: `ListConfig` | N
 loading | Object | - | Loading global configs。Typescript: `LoadingConfig` | N
 message | Object | - | Message Component global configs。Typescript: `MessageConfig` | N

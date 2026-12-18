@@ -70388,6 +70388,7 @@ exports[`csr snapshot test > csr test ./packages/components/form/_example/valida
             data-v-1df6a0f4=""
           >
             <button
+              aria-label="减少"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
               href=""
               tabindex="0"
@@ -70434,6 +70435,7 @@ exports[`csr snapshot test > csr test ./packages/components/form/_example/valida
               <!---->
             </div>
             <button
+              aria-label="增加"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
               href=""
               tabindex="0"
@@ -82450,6 +82452,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
           class="t-input-number t-size-m t-input-number--row"
         >
           <button
+            aria-label="减少"
             class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
             href=""
             tabindex="0"
@@ -82496,6 +82499,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
             <!---->
           </div>
           <button
+            aria-label="增加"
             class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
             href=""
             tabindex="0"
@@ -82529,6 +82533,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
           class="t-input-number t-size-m t-input-number--row"
         >
           <button
+            aria-label="减少"
             class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
             href=""
             tabindex="0"
@@ -82575,6 +82580,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
             <!---->
           </div>
           <button
+            aria-label="增加"
             class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
             href=""
             tabindex="0"
@@ -82608,6 +82614,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
           class="t-input-number t-size-m t-input-number--row"
         >
           <button
+            aria-label="减少"
             class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
             href=""
             tabindex="0"
@@ -82654,6 +82661,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
             <!---->
           </div>
           <button
+            aria-label="增加"
             class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
             href=""
             tabindex="0"
@@ -82827,6 +82835,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       class="t-input-number t-size-m t-input-number--row t-input-number--auto-width"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -82877,6 +82886,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -82910,6 +82920,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       class="t-input-number t-size-m t-is-controls-right t-input-number--column t-input-number--auto-width"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -82960,6 +82971,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83003,6 +83015,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       class="t-input-number t-size-m t-input-number--row t-input-number--auto-width"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83053,6 +83066,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83087,6 +83101,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       style="width: 200px;"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83133,6 +83148,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83167,6 +83183,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       style="width: 250px;"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83252,6 +83269,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
   class="t-input-number t-size-m t-input-number--row"
 >
   <button
+    aria-label="减少"
     class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
     href=""
     tabindex="0"
@@ -83298,6 +83316,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
     <!---->
   </div>
   <button
+    aria-label="增加"
     class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
     href=""
     tabindex="0"
@@ -83403,6 +83422,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
   class="t-input-number t-size-m t-input-number--row"
 >
   <button
+    aria-label="减少"
     class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
     href=""
     tabindex="0"
@@ -83449,6 +83469,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
     <!---->
   </div>
   <button
+    aria-label="增加"
     class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
     href=""
     tabindex="0"
@@ -83487,6 +83508,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       class="t-input-number t-size-m t-input-number--row t-input-number--auto-width"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83537,6 +83559,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83570,6 +83593,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       class="t-input-number t-size-m t-input-number--row t-input-number--auto-width"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83620,6 +83644,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83664,6 +83689,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       style="width: 300px;"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83710,6 +83736,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83744,6 +83771,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       style="width: 300px;"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83790,6 +83818,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83824,6 +83853,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       style="width: 300px;"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83870,6 +83900,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83913,6 +83944,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       class="t-input-number t-size-m t-is-controls-right t-input-number--column"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -83959,6 +83991,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -83993,6 +84026,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       style="width: 150px;"
     >
       <button
+        aria-label="减少"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
         href=""
         tabindex="0"
@@ -84043,6 +84077,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
         <!---->
       </div>
       <button
+        aria-label="增加"
         class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
         href=""
         tabindex="0"
@@ -84225,6 +84260,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
     class="t-input-number t-size-s t-input-number--row"
   >
     <button
+      aria-label="减少"
       class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
       href=""
       tabindex="0"
@@ -84271,6 +84307,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       <!---->
     </div>
     <button
+      aria-label="增加"
       class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
       href=""
       tabindex="0"
@@ -84298,6 +84335,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
     style="margin: 0px 50px;"
   >
     <button
+      aria-label="减少"
       class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
       href=""
       tabindex="0"
@@ -84344,6 +84382,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       <!---->
     </div>
     <button
+      aria-label="增加"
       class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
       href=""
       tabindex="0"
@@ -84370,6 +84409,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
     class="t-input-number t-size-l t-input-number--row"
   >
     <button
+      aria-label="减少"
       class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
       href=""
       tabindex="0"
@@ -84416,6 +84456,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
       <!---->
     </div>
     <button
+      aria-label="增加"
       class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
       href=""
       tabindex="0"
@@ -84576,6 +84617,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
             data-v-bea25a28=""
           >
             <button
+              aria-label="减少"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
               href=""
               tabindex="0"
@@ -84626,6 +84668,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
               </div>
             </div>
             <button
+              aria-label="增加"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
               href=""
               tabindex="0"
@@ -84685,6 +84728,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
             data-v-bea25a28=""
           >
             <button
+              aria-label="减少"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
               href=""
               tabindex="0"
@@ -84735,6 +84779,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
               </div>
             </div>
             <button
+              aria-label="增加"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
               href=""
               tabindex="0"
@@ -84794,6 +84839,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
             data-v-bea25a28=""
           >
             <button
+              aria-label="减少"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
               href=""
               tabindex="0"
@@ -84844,6 +84890,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
               </div>
             </div>
             <button
+              aria-label="增加"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
               href=""
               tabindex="0"
@@ -84903,6 +84950,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
             data-v-bea25a28=""
           >
             <button
+              aria-label="减少"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
               href=""
               tabindex="0"
@@ -84953,6 +85001,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
               </div>
             </div>
             <button
+              aria-label="增加"
               class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
               href=""
               tabindex="0"
@@ -84997,6 +85046,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
   class="t-input-number t-size-m t-input-number--row"
 >
   <button
+    aria-label="减少"
     class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__decrease"
     href=""
     tabindex="0"
@@ -85043,6 +85093,7 @@ exports[`csr snapshot test > csr test ./packages/components/input-number/_exampl
     <!---->
   </div>
   <button
+    aria-label="增加"
     class="t-button t-button--variant-outline t-button--theme-default t-button--shape-square t-button--icon-only t-input-number__increase"
     href=""
     tabindex="0"
