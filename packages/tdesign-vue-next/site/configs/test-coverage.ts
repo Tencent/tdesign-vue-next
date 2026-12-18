@@ -66,10 +66,10 @@ export default {
     lines: '100%',
   },
   cascader: {
-    statements: '97.48%',
-    branches: '90.24%',
+    statements: '100%',
+    branches: '100%',
     functions: '100%',
-    lines: '97.48%',
+    lines: '100%',
   },
   checkbox: {
     statements: '100%',
@@ -121,7 +121,7 @@ export default {
   },
   dialog: {
     statements: '99.05%',
-    branches: '92.78%',
+    branches: '92.75%',
     functions: '98%',
     lines: '99.05%',
   },
@@ -133,7 +133,7 @@ export default {
   },
   drawer: {
     statements: '99.59%',
-    branches: '96.77%',
+    branches: '96.81%',
     functions: '100%',
     lines: '99.59%',
   },

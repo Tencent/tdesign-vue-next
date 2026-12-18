@@ -1025,34 +1025,53 @@ describe('Cascader', () => {
     });
 
     it('falls back gracefully when ArrowLeft cannot find the visible parent', async () => {
-      let filterFirstColumn: (filter: string) => void = () => undefined;
-      const wrapper = renderCascader(
-        { popupVisible: true },
-        {
-          columnHeader: ({ onFilter, panelIndex }: { onFilter: (filter: string) => void; panelIndex: number }) => {
-            if (panelIndex === 0) filterFirstColumn = onFilter;
-            return null;
+      // 每个子场景独立挂载，避免 active 状态从上一个场景残留
+      const setup = async () => {
+        const filters: Record<number, (filter: string) => void> = {};
+        const wrapper = renderCascader(
+          { popupVisible: true },
+          {
+            columnHeader: ({ onFilter, panelIndex }: { onFilter: (filter: string) => void; panelIndex: number }) => {
+              filters[panelIndex] = onFilter;
+              return null;
+            },
           },
-        },
-      );
-      const panel = mountPanel(wrapper);
-      const input = wrapper.find('input');
-
-      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
-      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
-      await nextTick();
+        );
+        const panel = mountPanel(wrapper);
+        const input = wrapper.find('input');
+        // 进入子列：高亮 Parent A 后展开（Parent A 有可用子节点）
+        await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+        await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+        await nextTick();
+        return { filters, panel, input };
+      };
 
       // 父列只剩 Parent B，当前父节点 Parent A 不在其中，parentIndex 回退到 0
-      filterFirstColumn('b');
-      await nextTick();
-      await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
-      expect(hovered(panel, 0, 0)).toBe(true);
+      {
+        const { filters, panel, input } = await setup();
+        filters[0]('b');
+        await nextTick();
+        await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+        expect(hovered(panel, 0, 0)).toBe(true);
+      }
 
-      // 父列被筛空，直接返回且高亮态不变
-      filterFirstColumn('nonexistent');
-      await nextTick();
-      await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
-      expect(panel.findAll('.t-cascader__item--hover')).toHaveLength(0);
+      // 父列被筛空：parentNodes 为空直接返回，高亮态不变
+      {
+        const { filters, panel, input } = await setup();
+        filters[0]('nonexistent');
+        await nextTick();
+        await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+        expect(panel.findAll('.t-cascader__item--hover')).toHaveLength(0);
+      }
+
+      // 子列被筛空：active 指向的节点不存在（getActiveNode 为 undefined），parent 回退到 -1
+      {
+        const { filters, panel, input } = await setup();
+        filters[1]('nonexistent');
+        await nextTick();
+        await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+        expect(hovered(panel, 0, 0)).toBe(true);
+      }
     });
 
     it('ignores Enter when max limit disables the highlighted node', async () => {
