@@ -281,7 +281,7 @@ export default function useFixed(
       const lastRowInfo = initialColumnMap.get(lastRowId) || {};
       let defaultBottom = 0;
       if (i === data.length - 1) {
-        defaultBottom = tfoot?.getBoundingClientRect().height || 0;
+        defaultBottom = props.footerAffixedBottom ? tfoot?.getBoundingClientRect().height || 0 : 0;
       }
       thisRowInfo.bottom = (lastRowInfo.bottom || defaultBottom) + (lastRowInfo.height || 0);
       initialColumnMap.set(rowId, { ...thisRowInfo, height: tr?.getBoundingClientRect().height || 0 });
