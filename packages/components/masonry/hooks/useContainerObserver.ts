@@ -1,4 +1,4 @@
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import { resolveBreakpointValue } from '@tdesign/common-js/masonry/utils';
 import type { BreakpointValue } from '@tdesign/common-js/masonry/utils';
 import type { ComputedRef, Ref } from 'vue';
@@ -67,9 +67,7 @@ export default function useContainerObserver(
     observer.observe(target);
   };
 
-  watch(containerRef, (target) => setup(target));
-
-  onMounted(() => setup(containerRef.value));
+  watch(containerRef, (target) => setup(target), { immediate: true, flush: 'sync' });
   onBeforeUnmount(cleanup);
 
   const column = computed(() => resolveBreakpointValue(containerWidth.value, getColumn(), defaultColumn));
