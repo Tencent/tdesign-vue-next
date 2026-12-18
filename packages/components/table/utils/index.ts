@@ -97,7 +97,8 @@ export function getCurrentRowByKey<T extends { colKey?: string; children?: any[]
   if (col) return col;
   for (let i = 0, len = columns.length; i < len; i++) {
     if (columns[i]?.children?.length) {
-      return getCurrentRowByKey(columns[i]?.children, key);
+      const currentRow = getCurrentRowByKey(columns[i]?.children, key);
+      if (currentRow) return currentRow;
     }
   }
 }
