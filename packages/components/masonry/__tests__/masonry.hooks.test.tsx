@@ -1,3 +1,4 @@
+/* eslint-disable vue/one-component-per-file */
 import { mount } from '@vue/test-utils';
 import { computed, defineComponent, nextTick, ref } from 'vue';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -36,6 +37,12 @@ class ResizeObserverMock {
       this as unknown as ResizeObserver,
     );
   }
+}
+
+function findContainerObserver(wrapper: ReturnType<typeof mount>) {
+  const observer = ResizeObserverMock.instances.find((item) => item.observed.has(wrapper.element));
+  if (!observer) throw new Error('container observer not found');
+  return observer;
 }
 
 function mountContainerObserver(
@@ -118,7 +125,7 @@ describe('Masonry hooks', () => {
       expect(state.result.column.value).toBe(1);
       expect(state.result.gap.value).toBe(8);
 
-      const observer = ResizeObserverMock.instances.find((item) => item.observed.has(wrapper.element))!;
+      const observer = findContainerObserver(wrapper);
       expect(observer).toBeTruthy();
 
       observer.trigger([{ target: wrapper.element, width: 700, height: 300 }]);
@@ -138,7 +145,7 @@ describe('Masonry hooks', () => {
       const { wrapper, state } = mountContainerObserver({ 0: 2, 640: 3 }, { 0: 8, 640: 12 }, 500);
       expect(state.result.containerWidth.value).toBe(500);
 
-      const observer = ResizeObserverMock.instances.find((item) => item.observed.has(wrapper.element))!;
+      const observer = findContainerObserver(wrapper);
       observer.trigger([{ target: wrapper.element, width: 720, height: 200, useContentRect: true }]);
       await nextTick();
       expect(state.result.containerWidth.value).toBe(720);
@@ -160,7 +167,7 @@ describe('Masonry hooks', () => {
 
     it('ignores non-positive widths', async () => {
       const { wrapper, state } = mountContainerObserver(2, 8, 600);
-      const observer = ResizeObserverMock.instances.find((item) => item.observed.has(wrapper.element))!;
+      const observer = findContainerObserver(wrapper);
 
       observer.trigger([{ target: wrapper.element, width: 0, height: 100 }]);
       observer.trigger([{ target: wrapper.element, width: -10, height: 100 }]);
@@ -190,7 +197,7 @@ describe('Masonry hooks', () => {
 
     it('disconnects observer on unmount', () => {
       const { wrapper } = mountContainerObserver(2, 8, 600);
-      const observer = ResizeObserverMock.instances.find((item) => item.observed.has(wrapper.element))!;
+      const observer = findContainerObserver(wrapper);
       expect(observer.disconnect).not.toHaveBeenCalled();
       wrapper.unmount();
       expect(observer.disconnect).toHaveBeenCalled();

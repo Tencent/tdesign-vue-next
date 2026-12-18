@@ -47,7 +47,7 @@ const flush = async () => {
   await nextTick();
 };
 
-const findItemObserver = (wrapper: ReturnType<typeof mount>) =>
+const findItemObserver = () =>
   ResizeObserverMock.instances.find((instance) =>
     [...instance.observed].some((el) => el.classList.contains('t-masonry__item')),
   );
@@ -56,10 +56,10 @@ const triggerItemSizes = (
   wrapper: ReturnType<typeof mount>,
   sizes: Array<{ index: number; width: number; height: number }>,
 ) => {
-  const observer = findItemObserver(wrapper);
-  expect(observer).toBeTruthy();
+  const observer = findItemObserver();
+  if (!observer) throw new Error('masonry item observer not found');
   const elements = wrapper.findAll('.t-masonry__item');
-  observer!.trigger(
+  observer.trigger(
     sizes.map(({ index, width, height }) => ({
       target: elements[index].element,
       width,
@@ -245,7 +245,7 @@ describe('Masonry', () => {
         expect(items[0].attributes('style')).toContain('width: 176px');
         expect(items[0].attributes('style')).toContain('height: 120px');
         expect(items[1].attributes('style')).toContain('height: 80px');
-        expect(findItemObserver(wrapper)).toBeUndefined();
+        expect(findItemObserver()).toBeUndefined();
       });
 
       it('fixed-both falls back to measured height when item.height is absent', async () => {
@@ -366,7 +366,7 @@ describe('Masonry', () => {
       it('does not trigger when container width is unavailable', async () => {
         mockedContainerWidth = 0;
         const onLayoutChange = vi.fn();
-        const wrapper = mount(
+        mount(
           <Masonry
             type="fixed-both"
             items={[{ key: 1, text: 'one', height: 120 }]}
@@ -435,8 +435,7 @@ describe('Masonry', () => {
         await flush();
         expect(onLayoutChange).toHaveBeenCalledTimes(1);
 
-        const itemElements = wrapper.findAll('.t-masonry__item');
-        findItemObserver(wrapper)!.trigger([{ target: itemElements[2].element, width: 176, height: 120 }]);
+        triggerItemSizes(wrapper, [{ index: 2, width: 176, height: 120 }]);
         await flush();
 
         expect(onLayoutChange).toHaveBeenCalledTimes(2);
@@ -499,7 +498,8 @@ describe('Masonry', () => {
       expect(items[2].attributes('style')).toContain('translate3d(0px, 108px, 0');
 
       const containerObserver = ResizeObserverMock.instances.find((instance) => instance.observed.has(wrapper.element));
-      containerObserver!.trigger([{ target: wrapper.element, width: 724, height: 300 }]);
+      if (!containerObserver) throw new Error('container observer not found');
+      containerObserver.trigger([{ target: wrapper.element, width: 724, height: 300 }]);
       await flush();
 
       items = wrapper.findAll('.t-masonry__item');
