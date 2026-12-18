@@ -186,6 +186,14 @@ export const docs = [
         component: () => import('@tdesign/components/split/split.md'),
         componentEn: () => import('@tdesign/components/split/split.en-US.md'),
       },
+      {
+        title: 'Masonry 瀑布流',
+        titleEn: 'Masonry',
+        name: 'masonry',
+        path: '/vue-next/components/masonry',
+        component: () => import('@tdesign/components/masonry/masonry.md'),
+        componentEn: () => import('@tdesign/components/masonry/masonry.en-US.md'),
+      },
     ],
   },
   {
