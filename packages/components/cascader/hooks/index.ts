@@ -1,10 +1,8 @@
-import { Ref, ComputedRef, reactive, shallowRef, computed, toRefs, watch, nextTick } from 'vue';
+import { Ref, reactive, shallowRef, computed, toRefs, watch, nextTick } from 'vue';
 import { isEqual, isString, isFunction } from 'lodash-es';
 
 import TreeStore from '@tdesign/common-js/tree/tree-store';
 import { useVModel, useDisabled, useDefaultValue } from '@tdesign/shared-hooks';
-
-import { useKeyboardControl } from './useKeyboardControl';
 
 import {
   getTreeValue,
@@ -111,7 +109,7 @@ export const useContext = (
 };
 
 // 内聚组件核心的副作用与状态处理
-export const useCascaderContext = (props: TdCascaderProps, popupContentRef: ComputedRef<HTMLElement>) => {
+export const useCascaderContext = (props: TdCascaderProps) => {
   const isDisabled = useDisabled();
   const { value, modelValue, popupVisible, onChange: onChangeRef, onPopupVisibleChange } = toRefs(props);
   const [innerValue, setInnerValue] = useVModel(value, modelValue, props.defaultValue, onChangeRef);
@@ -127,14 +125,6 @@ export const useCascaderContext = (props: TdCascaderProps, popupContentRef: Comp
     innerPopupVisible,
     setPopupVisible,
   );
-
-  const { handleKeyDown } = useKeyboardControl({
-    cascaderContext,
-    statusContext,
-    filterState,
-    innerPopupVisible,
-    popupContentRef,
-  });
 
   const isFilterable = computed(() => {
     return Boolean(props.filterable || isFunction(props.filter));
@@ -272,9 +262,11 @@ export const useCascaderContext = (props: TdCascaderProps, popupContentRef: Comp
 
   return {
     cascaderContext,
+    statusContext,
+    filterState,
+    innerPopupVisible,
     isFilterable,
     innerValue,
     getCascaderItems,
-    handleKeyDown,
   };
 };

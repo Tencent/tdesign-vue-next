@@ -66,10 +66,10 @@ export default {
     lines: '100%',
   },
   cascader: {
-    statements: '100%',
-    branches: '100%',
+    statements: '97.48%',
+    branches: '90.24%',
     functions: '100%',
-    lines: '100%',
+    lines: '97.48%',
   },
   checkbox: {
     statements: '100%',
@@ -121,7 +121,7 @@ export default {
   },
   dialog: {
     statements: '99.05%',
-    branches: '92.75%',
+    branches: '92.78%',
     functions: '98%',
     lines: '99.05%',
   },
@@ -132,16 +132,16 @@ export default {
     lines: '100%',
   },
   drawer: {
-    statements: '99.58%',
-    branches: '96.02%',
+    statements: '99.59%',
+    branches: '96.77%',
     functions: '100%',
-    lines: '99.58%',
+    lines: '99.59%',
   },
   dropdown: {
-    statements: '94.53%',
-    branches: '85.93%',
-    functions: '78.26%',
-    lines: '94.53%',
+    statements: '95.12%',
+    branches: '87.64%',
+    functions: '80.76%',
+    lines: '95.12%',
   },
   empty: {
     statements: '99.28%',
@@ -228,10 +228,10 @@ export default {
     lines: '100%',
   },
   menu: {
-    statements: '99.12%',
-    branches: '94.53%',
-    functions: '100%',
-    lines: '99.12%',
+    statements: '99.13%',
+    branches: '93.29%',
+    functions: '97.33%',
+    lines: '99.13%',
   },
   message: {
     statements: '100%',
@@ -259,7 +259,7 @@ export default {
   },
   popup: {
     statements: '99.57%',
-    branches: '94.86%',
+    branches: '94.84%',
     functions: '100%',
     lines: '99.57%',
   },
@@ -294,16 +294,16 @@ export default {
     lines: '100%',
   },
   scrollbar: {
-    statements: '99.38%',
-    branches: '71.2%',
+    statements: '99.36%',
+    branches: '67.16%',
     functions: '100%',
-    lines: '99.38%',
+    lines: '99.36%',
   },
   select: {
-    statements: '93.15%',
-    branches: '89.88%',
+    statements: '93.18%',
+    branches: '90.07%',
     functions: '92.85%',
-    lines: '93.15%',
+    lines: '93.18%',
   },
   selectInput: {
     statements: '100%',
@@ -432,10 +432,10 @@ export default {
     lines: '99.68%',
   },
   typography: {
-    statements: '97.62%',
-    branches: '82.75%',
-    functions: '81.81%',
-    lines: '97.62%',
+    statements: '98.03%',
+    branches: '87.87%',
+    functions: '95.45%',
+    lines: '98.03%',
   },
   upload: {
     statements: '100%',
