@@ -1,4 +1,4 @@
-import { nextTick } from 'vue';
+import { nextTick, ref } from 'vue';
 import { mount, VueWrapper } from '@vue/test-utils';
 import { CloseCircleFilledIcon } from 'tdesign-icons-vue-next';
 import { Form, TagInput } from '@tdesign/components';
@@ -29,6 +29,63 @@ describe('TagInput', () => {
     wrappers.splice(0).forEach((wrapper) => wrapper.unmount());
     vi.restoreAllMocks();
     vi.useRealTimers();
+  });
+
+  describe('scenarios', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7169
+    it.each(['disabled', 'readonly'] as const)('restores clearing after the %s prop is released', async (state) => {
+      const onChange = vi.fn();
+      const onClear = vi.fn();
+      const wrapper = render({
+        clearable: true,
+        defaultValue: DEFAULT_TAGS,
+        [state]: true,
+        onChange,
+        onClear,
+      });
+
+      await wrapper.find('.t-input').trigger('mouseenter');
+      expect(wrapper.find('.t-tag-input__suffix-clear').exists()).toBe(false);
+
+      await wrapper.setProps({ [state]: false });
+      expect(getInput(wrapper).attributes(state)).toBeUndefined();
+      await wrapper.find('.t-input').trigger('mouseenter');
+      await wrapper.find('.t-tag-input__suffix-clear').trigger('click');
+
+      expect(wrapper.findAll('.t-tag')).toHaveLength(0);
+      expect(onChange).toHaveBeenCalledExactlyOnceWith([], expect.objectContaining({ trigger: 'clear' }));
+      expect(onClear).toHaveBeenCalledOnce();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7169
+    it.each(['disabled', 'readonly'] as const)(
+      'restores clearing after the inherited Form %s state is released',
+      async (state) => {
+        const locked = ref(true);
+        const onChange = vi.fn();
+        const onClear = vi.fn();
+        const wrapper = track(
+          mount(() => (
+            <Form {...{ [state]: locked.value }}>
+              <TagInput clearable defaultValue={DEFAULT_TAGS} onChange={onChange} onClear={onClear} />
+            </Form>
+          )),
+        );
+
+        await wrapper.find('.t-input').trigger('mouseenter');
+        expect(wrapper.find('.t-tag-input__suffix-clear').exists()).toBe(false);
+
+        locked.value = false;
+        await nextTick();
+        expect(getInput(wrapper).attributes(state)).toBeUndefined();
+        await wrapper.find('.t-input').trigger('mouseenter');
+        await wrapper.find('.t-tag-input__suffix-clear').trigger('click');
+
+        expect(wrapper.findAll('.t-tag')).toHaveLength(0);
+        expect(onChange).toHaveBeenCalledExactlyOnceWith([], expect.objectContaining({ trigger: 'clear' }));
+        expect(onClear).toHaveBeenCalledOnce();
+      },
+    );
   });
 
   describe('props', () => {
