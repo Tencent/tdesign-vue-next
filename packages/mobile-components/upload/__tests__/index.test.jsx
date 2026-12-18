@@ -40,7 +40,7 @@ const mockFileBar = new File([new ArrayBuffer(3)], 'bar.png', {
   type: 'image/png',
 });
 
-const action = 'http://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo';
+const action = 'http://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo';
 
 const requestMethod = (file) =>
   new Promise((resolve) => {
