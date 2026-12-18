@@ -1,4 +1,4 @@
-import { defineComponent, computed, ComputedRef } from 'vue';
+import { defineComponent, computed, ref, ComputedRef } from 'vue';
 import TCascaderSubPanel from './components/Panel';
 import SelectInput from '../select-input';
 import FakeArrow from '../common-components/fake-arrow';
@@ -38,8 +38,14 @@ export default defineComponent({
     const isReadonly = useReadonly();
     const renderTNodeJSX = useTNodeJSX();
 
+    const selectInputRef = ref();
+    const popupContentRef = computed(() => selectInputRef.value?.popupRef?.getOverlay() as HTMLElement);
+
     // 拿到全局状态的上下文
-    const { cascaderContext, innerValue, isFilterable, getCascaderItems } = useCascaderContext(props);
+    const { cascaderContext, innerValue, isFilterable, getCascaderItems, handleKeyDown } = useCascaderContext(
+      props,
+      popupContentRef,
+    );
 
     const displayValue = computed(() =>
       props.multiple ? getMultipleContent(cascaderContext.value) : getSingleContent(cascaderContext.value),
@@ -113,6 +119,12 @@ export default defineComponent({
           if (!isFilterable.value) return;
           setInputVal(`${value}`);
         },
+        onEnter: (_value, { e }) => {
+          // Input 的回车只派发 onEnter，方向键走 inputProps.onKeydown
+          if (!isDisabled.value && !isReadonly.value && cascaderContext.value.visible) {
+            handleKeyDown(e as KeyboardEvent);
+          }
+        },
         onPopupVisibleChange: (val: boolean, context) => {
           if (isDisabled.value) return;
           setVisible(val, context);
@@ -137,6 +149,7 @@ export default defineComponent({
 
       return (
         <SelectInput
+          ref={selectInputRef}
           class={cascaderClassNames.value}
           value={displayValue.value}
           inputValue={visible ? inputVal : ''}
@@ -167,7 +180,11 @@ export default defineComponent({
               (props.popupProps as TdCascaderProps['popupProps'])?.overlayClassName,
             ],
           }}
-          inputProps={{ size: props.size, ...(props.inputProps as TdCascaderProps['inputProps']) }}
+          inputProps={{
+            size: props.size,
+            ...(props.inputProps as TdCascaderProps['inputProps']),
+            onKeydown: (_value, { e }) => handleKeyDown(e),
+          }}
           tagInputProps={{
             size: props.size,
             ...(props.tagInputProps as TdCascaderProps['tagInputProps']),

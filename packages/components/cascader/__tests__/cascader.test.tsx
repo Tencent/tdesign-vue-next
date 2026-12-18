@@ -827,6 +827,132 @@ describe('Cascader', () => {
       expect(cascader.findComponent(SelectInput).props('inputValue')).toBe('');
     });
   });
+
+  describe('scenarios', () => {
+    const hovered = (panel: VueWrapper, column: number, index: number) =>
+      panel
+        .findAll('.t-cascader__menu')
+        [column].findAll('.t-cascader__item')
+        [index].classes()
+        .includes('t-cascader__item--hover');
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7174
+    it.each([false, true])('selects the highlighted option with Enter (multiple: %s)', async (multiple) => {
+      const onChange = vi.fn();
+      const wrapper = renderCascader({
+        multiple,
+        defaultValue: multiple ? [] : undefined,
+        popupVisible: false,
+        onChange,
+      });
+      const input = wrapper.find('input');
+      await wrapper.setProps({ popupVisible: true });
+      await nextTick();
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+
+      expect(onChange).toHaveBeenCalledTimes(1);
+      expect(onChange).toHaveBeenCalledWith(multiple ? ['a1'] : 'a1', expect.objectContaining({ source: 'check' }));
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7174
+    it.each([
+      { reason: 'no options', options: [], readonly: false },
+      {
+        reason: 'disabled options',
+        options: options.map((option) => ({ ...option, disabled: true })),
+        readonly: false,
+      },
+      { reason: 'readonly mode', options, readonly: true },
+    ])('ignores Enter with $reason', async ({ options: currentOptions, readonly }) => {
+      const onChange = vi.fn();
+      const wrapper = renderCascader({ options: currentOptions, readonly, popupVisible: false, onChange });
+      const input = wrapper.find('input');
+      await wrapper.setProps({ popupVisible: true });
+      await nextTick();
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+
+      expect(onChange).not.toHaveBeenCalled();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7174
+    it('moves the highlight with arrow keys and wraps at boundaries', async () => {
+      const wrapper = renderCascader({ popupVisible: true });
+      const panel = mountPanel(wrapper);
+      const input = wrapper.find('input');
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      expect(hovered(panel, 0, 0)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      expect(hovered(panel, 0, 1)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      expect(hovered(panel, 0, 0)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowUp', code: 'ArrowUp' });
+      expect(hovered(panel, 0, 1)).toBe(true);
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7174
+    it('expands with ArrowRight, skips disabled children, and returns with ArrowLeft', async () => {
+      const wrapper = renderCascader({ popupVisible: true });
+      const panel = mountPanel(wrapper);
+      const input = wrapper.find('input');
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await nextTick();
+
+      expect(panel.findAll('.t-cascader__menu')).toHaveLength(2);
+      expect(hovered(panel, 1, 0)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+      expect(hovered(panel, 0, 0)).toBe(true);
+
+      // Parent B 的唯一子节点 disabled，进入子列后高亮仍留在父节点
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await nextTick();
+      expect(hovered(panel, 0, 1)).toBe(true);
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7174
+    it('closes the popup with Escape', async () => {
+      const onPopupVisibleChange = vi.fn();
+      const wrapper = renderCascader({ popupVisible: true, onPopupVisibleChange });
+
+      await wrapper.find('input').trigger('keydown', { key: 'Escape', code: 'Escape' });
+
+      expect(onPopupVisibleChange).toHaveBeenCalledWith(false, expect.anything());
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7174
+    it('only navigates nodes visible under the column filter', async () => {
+      let onFilter: (filter: string) => void = () => undefined;
+      const wrapper = renderCascader(
+        { popupVisible: true },
+        {
+          columnHeader: ({ onFilter: callback }: { onFilter: (filter: string) => void }) => {
+            onFilter = callback;
+            return null;
+          },
+        },
+      );
+      const panel = mountPanel(wrapper);
+
+      onFilter('b');
+      await nextTick();
+      await wrapper.find('input').trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+
+      expect(panel.findAll('.t-cascader__menu')).toHaveLength(1);
+      expect(panel.findAll('.t-cascader__item')).toHaveLength(1);
+      expect(hovered(panel, 0, 0)).toBe(true);
+      expect(panel.find('.t-cascader__item').text()).toContain('Parent B');
+    });
+  });
 });
 
 describe('Cascader', () => {
