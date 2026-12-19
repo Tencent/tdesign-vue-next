@@ -374,6 +374,8 @@ export default defineComponent({
 
     // 使用 ResizeObserver 监听容器尺寸变化（安全，不会因 DOM 样式修改而循环触发）
     useResizeObserver(innerRef, handleResize);
+    // 操作区延迟渲染不会改变 inner 宽度，需单独监听以触发宽度重算
+    useResizeObserver(operationRef, handleResize);
 
     // 监听 logo 内部图片的加载
     watch(logoRef, (el) => {
