@@ -1,0 +1,33 @@
+[
+  {
+    "name": "column",
+    "type": "enum",
+    "defaultValue": 2,
+    "options": [
+      { "label": "1", "value": 1 },
+      { "label": "2", "value": 2 },
+      { "label": "3", "value": 3 },
+      { "label": "4", "value": 4 }
+    ]
+  },
+  {
+    "name": "strategy",
+    "type": "enum",
+    "defaultValue": "shortest",
+    "options": [
+      { "label": "shortest", "value": "shortest" },
+      { "label": "sequential", "value": "sequential" }
+    ]
+  },
+  {
+    "name": "type",
+    "type": "enum",
+    "defaultValue": "fixed-width",
+    "options": [
+      { "label": "fixed-width", "value": "fixed-width" },
+      { "label": "fixed-both", "value": "fixed-both" },
+      { "label": "fixed-height", "value": "fixed-height" },
+      { "label": "free-size", "value": "free-size" }
+    ]
+  }
+]
