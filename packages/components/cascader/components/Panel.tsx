@@ -38,8 +38,8 @@ export default defineComponent({
 
     const panels = computed(() => getPanels(props.cascaderContext.treeNodes));
 
-    // shallowRef：状态更新通过整体替换触发响应式
-    const filterState = shallowRef<FilterState | null>(null);
+    // 与键盘导航共享同一份列头筛选状态，保证方向键只落在可见节点上；单独挂载面板时回退到本地状态
+    const filterState = props.cascaderContext.filterState ?? shallowRef<FilterState | null>(null);
 
     const hasActiveFilter = computed(() => {
       const state = filterState.value;
@@ -159,7 +159,7 @@ export default defineComponent({
       onFilterCallbacks.clear();
     });
 
-    const renderItem = (node: TreeNode, index: number) => {
+    const renderItem = (node: TreeNode, index: number, itemIndex: number) => {
       const optionChild = node.data.content
         ? getDefaultNode(node.data.content(h))
         : renderTNodeJSXDefault('option', {
@@ -176,6 +176,8 @@ export default defineComponent({
           node={node}
           optionChild={optionChild}
           cascaderContext={props.cascaderContext}
+          panelIndex={index}
+          itemIndex={itemIndex}
           onClick={() => handleExpand(node, 'click', index)}
           onMouseenter={() => handleExpand(node, 'hover', index)}
           onChange={() => valueChangeEffect(node, props.cascaderContext)}
@@ -204,7 +206,7 @@ export default defineComponent({
           key={`${COMPONENT_NAME}__menu${index}`}
         >
           {renderTNodeJSX('columnHeader', { params: { ...columnParams, onFilter: getOnFilterCallback(index) } })}
-          {displayNodes.map((node: TreeNode) => renderItem(node, index))}
+          {displayNodes.map((node: TreeNode, itemIndex: number) => renderItem(node, index, itemIndex))}
           {renderTNodeJSX('columnFooter', { params: { ...columnParams, onFilter: getOnFilterCallback(index) } })}
         </ul>
       );
@@ -226,7 +228,7 @@ export default defineComponent({
           key={`${COMPONENT_NAME}__menu--filtered`}
         >
           {renderTNodeJSX('columnHeader', { params: columnParams })}
-          {treeNodes.map((node: TreeNode) => renderItem(node, 0))}
+          {treeNodes.map((node: TreeNode, itemIndex: number) => renderItem(node, 0, itemIndex))}
           {renderTNodeJSX('columnFooter', { params: columnParams })}
         </ul>
       );
