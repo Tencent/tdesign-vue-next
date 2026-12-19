@@ -63,6 +63,8 @@
     "**/cjs",
     "**/esm",
     "**/es",
-    "packages/mobile-components/global.d.ts"
+    "packages/mobile-components/global.d.ts",
+    "packages/atomic",
+    "packages/atomic-site"
   ]
 }
