@@ -25,7 +25,7 @@ import {
   useKeepAnimation,
 } from '@tdesign/shared-hooks';
 
-import { off, on, once, isServer } from '@tdesign/shared-utils';
+import { off, on, isServer } from '@tdesign/shared-utils';
 import setStyle from '@tdesign/common-js/utils/setStyle';
 import Container from './container';
 import props from './props';
@@ -87,9 +87,11 @@ function attachListeners(elm: Ref<Element>) {
   return {
     add<K extends keyof HTMLElementEventMap>(type: K, listener: (ev: HTMLElementEventMap[K]) => void) {
       if (!type) return;
-      on(elm.value, type, listener);
+      // 触发元素可动态切换，解绑时必须使用注册时的节点。
+      const target = elm.value;
+      on(target, type, listener);
       offs.push(() => {
-        off(elm.value, type, listener);
+        off(target, type, listener);
       });
     },
     clean() {
@@ -152,9 +154,12 @@ export default defineComponent({
 
     watch(
       () => [props.trigger, triggerEl.value],
-      () => {
-        if (!triggerEl.value) return;
+      ([, current], [, previous]) => {
+        // 旧触发节点的延迟回调不能改变新节点的浮层状态。
+        if (previous && previous !== current) clearAllTimeout();
         trigger.clean();
+        if (!triggerEl.value) return;
+        if (previous !== current && typeof props.triggerElement === 'string') updatePopper();
 
         trigger.add(
           (
@@ -224,17 +229,22 @@ export default defineComponent({
     );
 
     watch(
+      () => visible.value && props.trigger === 'focus' && triggerEl.value,
+      (el, _, cleanup) => {
+        if (!el) return;
+        const onKeydown = (ev: KeyboardEvent) => {
+          if (isEscapeKey(ev)) hide(ev);
+        };
+        el.addEventListener('keydown', onKeydown, { once: true });
+        cleanup(() => el.removeEventListener('keydown', onKeydown));
+      },
+    );
+
+    watch(
       () => visible.value,
       (visible) => {
         if (visible) {
           !isServer && on(document, 'mousedown', onDocumentMouseDown, true);
-          if (props.trigger === 'focus') {
-            once(triggerEl.value, 'keydown', (ev: KeyboardEvent) => {
-              if (isEscapeKey(ev)) {
-                hide(ev);
-              }
-            });
-          }
           return;
         }
         !isServer && off(document, 'mousedown', onDocumentMouseDown, true);
@@ -252,6 +262,7 @@ export default defineComponent({
     );
 
     onUnmounted(() => {
+      trigger.clean();
       destroyPopper();
       clearAllTimeout();
       off(document, 'mousedown', onDocumentMouseDown, true);
@@ -354,7 +365,7 @@ export default defineComponent({
     }
 
     function updatePopper() {
-      if (!popperEl.value || !visible.value) return;
+      if (!triggerEl.value || !popperEl.value || !visible.value) return;
       if (popper) {
         /**
          * web component 内的元素限制在了shadow root内，
@@ -475,7 +486,7 @@ export default defineComponent({
 
     function onMouseLeave(ev: MouseEvent) {
       isOverlayHover.value = false;
-      if (props.trigger !== 'hover' || triggerEl.value.contains(ev.target as Node)) return;
+      if (props.trigger !== 'hover' || triggerEl.value?.contains(ev.target as Node)) return;
 
       const root = (popperEl.value?.getRootNode() || triggerEl.value?.getRootNode()) as Document | ShadowRoot;
       const isCursorOverlaps = getPopperTree(id, false, root).some((el) => {
