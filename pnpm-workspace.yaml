@@ -1,13 +1,40 @@
 packages:
   - packages/**
   - internal/**
+  # packages/common 是 submodule：本身与 preset/tailwind 都要排除在 workspace 之外。
+  # 只写 '!packages/common' 挡不住其子目录（如 common dev/atomic 新增的
+  # packages/common/preset/tailwind），会被 'packages/**' 误收为 workspace 成员，
+  # 其 devDependencies（typescript@7 等）会进入根依赖图并破坏 hoisting。
+  # 注意 packages/common/docs|js|style 必须保留为成员（@tdesign/common-docs 等被引用）。
   - '!packages/common'
+  - '!packages/common/preset/**'
+  - '!packages/common/atomic-shared'
+# 钉住会被 lightningcss 连带重解析的既有解析（见上）：vitest/mocker 子树的 vite
+# 与 @vitejs/devtools-rolldown 子树的 floating-ui。作用域 override 不碰其它包。
+overrides:
+  'vitest@3.2.4>vite': 6.3.5
+  '@vitest/mocker@3.2.4>vite': 6.3.5
+  '@vitejs/devtools-rolldown@0.1.24>@floating-ui/dom': 1.7.6
+  '@floating-ui/dom@1.7.6>@floating-ui/core': 1.7.5
+  '@floating-ui/dom@1.7.6>@floating-ui/utils': 0.2.11
+  '@floating-ui/core@1.7.5>@floating-ui/utils': 0.2.11
+  'vite@7.3.3>postcss': 8.5.14
+  '@jridgewell/gen-mapping@0.3.12>@jridgewell/sourcemap-codec': 1.5.5
+  '@jridgewell/trace-mapping@0.3.31>@jridgewell/sourcemap-codec': 1.5.5
+  '@jridgewell/trace-mapping@0.3.9>@jridgewell/sourcemap-codec': 1.5.5
+  'rollup-plugin-dts@6.4.1>@jridgewell/sourcemap-codec': 1.5.5
+  'mermaid@11.16.0>es-toolkit': 1.49.0
 allowBuilds:
   canvas: true
   core-js: true
   esbuild: true
   msw: true
 catalogs:
+  atomic:
+    '@tailwindcss/vite': ^4.3.5
+    class-variance-authority: ^0.7.1
+    reka-ui: ^2.11.0
+    tailwindcss: ^4.3.5
   bundle:
     '@babel/cli': ^7.22.9
     '@babel/core': ^7.22.9
