@@ -4,6 +4,7 @@ import TrElement, { ROW_LISTENERS, TABLE_PROPS, TrProps } from './tr';
 
 import { useConfig, useTNodeJSX } from '@tdesign/shared-hooks';
 
+import useSharedEllipsis from '../hooks/useSharedEllipsis';
 import useClassName from '../hooks/useClassName';
 import baseTableProps from '../base-table-props';
 import { TNodeReturnValue } from '../../common';
@@ -24,6 +25,7 @@ export interface TableBodyProps extends BaseTableProps {
   tableWidth: number;
   isWidthOverflow: boolean;
   virtualConfig: VirtualScrollConfig;
+  cellSlots: TrProps['cellSlots'];
   // HTMLDivElement
   tableContentElm: any;
   cellEmptyContent: TdBaseTableProps['cellEmptyContent'];
@@ -80,17 +82,19 @@ export default defineComponent({
     renderExpandedRow: Function as PropType<TableBodyProps['renderExpandedRow']>,
     firstFullRow: [String, Function] as PropType<TableBodyProps['firstFullRow']>,
     lastFullRow: [String, Function] as PropType<TableBodyProps['lastFullRow']>,
+    cellSlots: Object as PropType<TableBodyProps['cellSlots']>,
     activeRow: [Array] as PropType<Array<string | number>>,
     hoverRow: [String, Number],
     ...pick(baseTableProps, extendTableProps),
   },
-  setup(props, { slots }) {
+  setup(props) {
     const renderTNode = useTNodeJSX();
     const { data, columns, rowKey, rowspanAndColspan } = toRefs(props);
     const { t, globalConfig } = useConfig('table', props.locale);
     const { tableFullRowClasses, tableBaseClass } = useClassName();
     const { skipSpansMap } = useRowspanAndColspan(data, columns, rowKey, rowspanAndColspan);
 
+    const { SharedTooltip, tagContentRef, onMouseover, onMouseout } = useSharedEllipsis(props);
     const tbodyClasses = computed(() => [tableBaseClass.body]);
 
     return () => {
@@ -147,7 +151,11 @@ export default defineComponent({
         'attach',
       ];
 
-      const renderData = props.virtualConfig.isVirtualScroll.value ? props.virtualConfig.visibleData.value : data.value;
+      const virtual = props.virtualConfig.isVirtualScroll.value;
+      const renderData = virtual ? props.virtualConfig.visibleData.value : data.value;
+      // Popup 通过 document 查询触发器，Shadow DOM 保持内联浮层。
+      const tableElement = props.tableElm as HTMLElement;
+      const shared = virtual && !!tableElement && tableElement.getRootNode() === document;
 
       const getFirstRowReviveInfo = () => {
         if (!props.virtualConfig.isVirtualScroll.value || !renderData?.length || !skipSpansMap.value.size) {
@@ -211,7 +219,8 @@ export default defineComponent({
 
         const trNode = (
           <TrElement
-            v-slots={slots}
+            cellSlots={props.cellSlots}
+            sharedEllipsis={shared ? tagContentRef : undefined}
             key={get(row, rowKey || 'id') || rowIndex}
             {...trProps}
             {...{ 'onRow-mounted': props.handleRowMounted }}
@@ -252,8 +261,14 @@ export default defineComponent({
           }
         : undefined;
 
+      if (shared && !isEmpty) list.push(<SharedTooltip />);
       return (
-        <tbody class={tbodyClasses.value} style={{ ...posStyle }}>
+        <tbody
+          class={tbodyClasses.value}
+          style={{ ...posStyle }}
+          onMouseover={shared ? onMouseover : undefined}
+          onMouseout={shared ? onMouseout : undefined}
+        >
           {isEmpty ? renderEmpty(columns.value) : list}
         </tbody>
       );

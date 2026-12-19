@@ -3,6 +3,9 @@ import {
   PropType,
   SetupContext,
   h,
+  isVNode,
+  type VNode,
+  type VNodeRef,
   computed,
   ref,
   reactive,
@@ -79,6 +82,8 @@ export interface TrProps extends TrCommonProps {
   tableContentElm?: any;
   cellEmptyContent: TdBaseTableProps['cellEmptyContent'];
   virtualConfig: VirtualScrollConfig;
+  cellSlots: SetupContext['slots'];
+  sharedEllipsis?: (tag: VNode) => VNodeRef;
   attach?: AttachNode;
   active?: boolean;
   isHover?: boolean;
@@ -153,6 +158,8 @@ export default defineComponent({
     // 虚拟滚动场景下，需要在窗口首行复活的合并单元格
     reviveCells: Map as PropType<TrProps['reviveCells']>,
     virtualConfig: Object as PropType<TrProps['virtualConfig']>,
+    cellSlots: Object as PropType<TrProps['cellSlots']>,
+    sharedEllipsis: Function as PropType<TrProps['sharedEllipsis']>,
     active: Boolean,
     isHover: Boolean,
     ...pick(baseTableProps, TABLE_PROPS),
@@ -182,7 +189,7 @@ export default defineComponent({
         props.fixedRows,
         props.rowAndColFixedPosition,
         tableRowFixedClasses,
-        props.virtualConfig.isVirtualScroll.value ? props.virtualConfig.translateY.value : 0,
+        props.virtualConfig.isVirtualScroll.value ? props.virtualConfig.translateY : undefined,
       ),
     );
 
@@ -256,12 +263,12 @@ export default defineComponent({
         content = col.ellipsis(h, cellParams);
       } else if (typeof col.ellipsis === 'object' && isFunction(col.ellipsis.content)) {
         content = col.ellipsis.content(h, cellParams);
-      } else if (context.slots[`ellipsis-${col.colKey}`]) {
+      } else if (props.cellSlots[`ellipsis-${col.colKey}`]) {
         // support ellipsis-<colKey> to define one column cell ellipsis-content
-        content = context.slots[`ellipsis-${col.colKey}`](cellParams);
-      } else if (context.slots.ellipsis) {
+        content = props.cellSlots[`ellipsis-${col.colKey}`](cellParams);
+      } else if (props.cellSlots.ellipsis) {
         // support ellipsis slot to define all table cell ellipsis-content
-        content = context.slots.ellipsis(cellParams);
+        content = props.cellSlots.ellipsis(cellParams);
       }
 
       let tooltipProps = {};
@@ -269,8 +276,36 @@ export default defineComponent({
         tooltipProps = 'props' in col.ellipsis ? col.ellipsis.props : col.ellipsis || undefined;
       }
       const tableElement = props.tableElm as HTMLDivElement;
+      // 仅优化虚拟表体的普通内容。编辑器、插槽和自定义浮层保持原有触发结构。
+      const plainText = typeof cellNode === 'string' || typeof cellNode === 'number';
+      const tag =
+        isVNode(cellNode) &&
+        typeof cellNode.type === 'object' &&
+        'name' in cellNode.type &&
+        cellNode.type.name === 'TTag';
+      const slots = props.cellSlots;
+      const customSlot =
+        slots[col.colKey] ||
+        (isString(col.cell) && slots[col.cell]) ||
+        slots.ellipsis ||
+        slots[`ellipsis-${col.colKey}`];
+      const editable = 'edit' in col && col.edit;
+
       let placement: TooltipProps['placement'] = colIndex === 0 ? 'top-left' : 'top';
       placement = colIndex === props.columns.length - 1 ? 'top-right' : placement;
+      if (props.sharedEllipsis && col.ellipsis === true && (plainText || tag) && !editable && !customSlot) {
+        return (
+          <div
+            class={[`${props.classPrefix}-table__ellipsis`, `${props.classPrefix}-text-ellipsis`]}
+            key={tag ? 'tag' : 'text'}
+            ref={tag ? props.sharedEllipsis(cellNode) : undefined}
+            data-ellipsis-placement={placement}
+            style={{ textOverflow: 'ellipsis' }}
+          >
+            {cellNode}
+          </div>
+        );
+      }
       return (
         <TEllipsis
           placement={placement}
@@ -288,7 +323,7 @@ export default defineComponent({
     function renderTd(params: BaseTableCellParams<TableRowData>, extra: RenderTdExtra) {
       const { col, colIndex, rowIndex } = params;
       const { cellSpans, dataLength, rowAndColFixedPosition } = extra;
-      const cellNode = renderCell(params, context.slots, {
+      const cellNode = renderCell(params, props.cellSlots, {
         cellEmptyContent: extra.cellEmptyContent,
         pagination: props.pagination,
       });

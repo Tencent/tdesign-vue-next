@@ -215,10 +215,30 @@ export default defineComponent({
     // 虚拟滚动相关数据
     const virtualScrollParams = computed(() => ({
       data: props.data,
+      // 快速滚动时预留约 40% 的单侧缓冲区给新行挂载，常规滚动沿用 100ms 节流。
+      bufferUpdateRatio: 0.6,
       // 传递 fixedRows 的配置
       scroll: { ...props.scroll, fixedRows: props.fixedRows },
     }));
     const virtualConfig = useVirtualScrollNew(tableContentRef, virtualScrollParams);
+
+    // 行高修正只需要移动占位元素，避免整个表格订阅 scrollHeight。
+    const VirtualScrollCursor = ({ headerHeight }: { headerHeight: number }) => {
+      const translate = `translate(0, ${
+        virtualConfig.scrollHeight.value + (tableFootHeight.value ?? 0) + headerHeight
+      }px)`;
+      return (
+        <div
+          class={virtualScrollClasses.cursor}
+          style={{
+            transform: translate,
+            '-ms-transform': translate,
+            '-moz-transform': translate,
+            '-webkit-transform': translate,
+          }}
+        />
+      );
+    };
 
     let lastScrollY = -1;
     const onInnerVirtualScroll = (e: WheelEvent) => {
@@ -569,16 +589,6 @@ export default defineComponent({
         </Affix>
       );
 
-      // 通过 translate 撑开虚拟滚动的高度，应该是内容高度加上表头和表尾的高度
-      const translate = `translate(0, ${
-        virtualConfig.scrollHeight.value + (tableFootHeight.value ?? 0) + (affixHeaderHeight.value ?? 0)
-      }px)`;
-      const virtualStyle = {
-        transform: translate,
-        '-ms-transform': translate,
-        '-moz-transform': translate,
-        '-webkit-transform': translate,
-      };
       const inheritedTableBodyProps = pick(
         props as unknown as Record<string, unknown>,
         extendTableProps,
@@ -590,6 +600,8 @@ export default defineComponent({
         showColumnShadow,
         data: data,
         virtualConfig,
+        // 父表更新时刷新插槽快照，单独移动虚拟窗口时保持引用稳定。
+        cellSlots: Object.assign(Object.create(null), context.slots),
         columns: spansAndLeafNodes.value.leafColumns,
         tableElm: tableRef.value,
         tableWidth: tableWidth.value,
@@ -614,7 +626,7 @@ export default defineComponent({
           style={{ ...tableContentStyles.value, overflowAnchor: 'none' }}
           onScroll={onInnerVirtualScroll}
         >
-          {virtualConfig.isVirtualScroll.value && <div class={virtualScrollClasses.cursor} style={virtualStyle} />}
+          {virtualConfig.isVirtualScroll.value && <VirtualScrollCursor headerHeight={affixHeaderHeight.value ?? 0} />}
 
           <table
             ref={tableElmRef}
