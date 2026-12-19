@@ -8,12 +8,7 @@ exports[`Picker > Picker areaVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -173,12 +168,7 @@ exports[`Picker > Picker baseVue demo works fine 1`] = `
     class="t-cell"
     data-v-244c2b51=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -224,12 +214,7 @@ exports[`Picker > Picker baseVue demo works fine 1`] = `
     class="t-cell"
     data-v-244c2b51=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -581,12 +566,7 @@ exports[`Picker > Picker customHeightVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -790,12 +770,7 @@ exports[`Picker > Picker mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-244c2b51=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -841,12 +816,7 @@ exports[`Picker > Picker mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-244c2b51=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1191,12 +1161,7 @@ exports[`Picker > Picker mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1369,12 +1334,7 @@ exports[`Picker > Picker mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-a9627241=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1420,12 +1380,7 @@ exports[`Picker > Picker mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-a9627241=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1570,12 +1525,7 @@ exports[`Picker > Picker mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1751,12 +1701,7 @@ exports[`Picker > Picker withTitleVue demo works fine 1`] = `
     class="t-cell"
     data-v-a9627241=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -1802,12 +1747,7 @@ exports[`Picker > Picker withTitleVue demo works fine 1`] = `
     class="t-cell"
     data-v-a9627241=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >

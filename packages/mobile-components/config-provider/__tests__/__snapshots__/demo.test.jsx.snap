@@ -3466,12 +3466,7 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-251344e3=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -3517,12 +3512,7 @@ exports[`ConfigProvider > ConfigProvider mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-251344e3=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -7034,12 +7024,7 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
     class="t-cell"
     data-v-251344e3=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -7085,12 +7070,7 @@ exports[`ConfigProvider > ConfigProvider otherEnVue demo works fine 1`] = `
     class="t-cell"
     data-v-251344e3=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >

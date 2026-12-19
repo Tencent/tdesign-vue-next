@@ -4609,12 +4609,7 @@ exports[`Form > Form mobileVue demo works fine 1`] = `
         <div
           class="t-cell"
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >

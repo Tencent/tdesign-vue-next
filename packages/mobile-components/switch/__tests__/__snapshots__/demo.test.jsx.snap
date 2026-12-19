@@ -4,12 +4,7 @@ exports[`Switch > Switch baseVue demo works fine 1`] = `
 <div
   class="t-cell"
 >
-  <div
-    class="t-cell__left"
-  >
-    <!---->
-    <!---->
-  </div>
+  <!---->
   <div
     class="t-cell__title"
   >
@@ -52,12 +47,7 @@ exports[`Switch > Switch colorVue demo works fine 1`] = `
 <div
   class="t-cell"
 >
-  <div
-    class="t-cell__left"
-  >
-    <!---->
-    <!---->
-  </div>
+  <!---->
   <div
     class="t-cell__title"
   >
@@ -104,12 +94,7 @@ exports[`Switch > Switch labelVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -153,12 +138,7 @@ exports[`Switch > Switch labelVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -256,12 +236,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -322,12 +297,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -371,12 +341,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -456,12 +421,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -526,12 +486,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -597,12 +552,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -673,12 +623,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -718,12 +663,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -790,12 +730,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-274571b7=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -837,12 +772,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-274571b7=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -884,12 +814,7 @@ exports[`Switch > Switch mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-274571b7=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -943,12 +868,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
     class="t-cell"
     data-v-274571b7=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -990,12 +910,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
     class="t-cell"
     data-v-274571b7=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -1037,12 +952,7 @@ exports[`Switch > Switch sizeVue demo works fine 1`] = `
     class="t-cell"
     data-v-274571b7=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -1092,12 +1002,7 @@ exports[`Switch > Switch statusVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -1163,12 +1068,7 @@ exports[`Switch > Switch statusVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -1239,12 +1139,7 @@ exports[`Switch > Switch statusVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -1284,12 +1179,7 @@ exports[`Switch > Switch statusVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >

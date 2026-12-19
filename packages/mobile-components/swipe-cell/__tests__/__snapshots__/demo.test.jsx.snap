@@ -49,12 +49,7 @@ exports[`SwipeCell > SwipeCell doubleVue demo works fine 1`] = `
         <div
           class="t-cell"
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >
@@ -165,12 +160,7 @@ exports[`SwipeCell > SwipeCell eventVue demo works fine 1`] = `
           class="t-cell"
           data-v-cfb22e99=""
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >
@@ -271,12 +261,7 @@ exports[`SwipeCell > SwipeCell iconVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -517,12 +502,7 @@ exports[`SwipeCell > SwipeCell iconVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -755,12 +735,7 @@ exports[`SwipeCell > SwipeCell iconVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1027,12 +1002,7 @@ exports[`SwipeCell > SwipeCell leftVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1111,12 +1081,7 @@ exports[`SwipeCell > SwipeCell leftVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1199,12 +1164,7 @@ exports[`SwipeCell > SwipeCell leftVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1300,12 +1260,7 @@ exports[`SwipeCell > SwipeCell leftVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1443,12 +1398,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1527,12 +1477,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1615,12 +1560,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1716,12 +1656,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1843,12 +1778,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -1935,12 +1865,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -2033,12 +1958,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -2279,12 +2199,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -2517,12 +2432,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -2793,12 +2703,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
             class="t-cell"
             data-v-cfb22e99=""
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -2905,12 +2810,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -3008,12 +2908,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -3105,12 +3000,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -3195,12 +3085,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -3279,12 +3164,7 @@ exports[`SwipeCell > SwipeCell mobileVue demo works fine 1`] = `
           <div
             class="t-cell"
           >
-            <div
-              class="t-cell__left"
-            >
-              <!---->
-              <!---->
-            </div>
+            <!---->
             <div
               class="t-cell__title"
             >
@@ -3472,12 +3352,7 @@ exports[`SwipeCell > SwipeCell rightVue demo works fine 1`] = `
         <div
           class="t-cell"
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >
