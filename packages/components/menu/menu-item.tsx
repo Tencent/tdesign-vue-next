@@ -55,7 +55,7 @@ export default defineComponent({
           }
         });
       }
-      submenu?.closeParentPopup?.(e);
+      submenu?.closeOnSelect?.();
     };
 
     // lifetimes

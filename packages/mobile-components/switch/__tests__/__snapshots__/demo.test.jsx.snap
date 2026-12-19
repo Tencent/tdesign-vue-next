@@ -1,0 +1,1331 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Switch > Switch baseVue demo works fine 1`] = `
+<div
+  class="t-cell"
+>
+  <div
+    class="t-cell__left"
+  >
+    <!---->
+    <!---->
+  </div>
+  <div
+    class="t-cell__title"
+  >
+    <div
+      class="t-cell__title-text"
+    >
+      基础开关
+      <!---->
+    </div>
+    <!---->
+  </div>
+  <!---->
+  <div
+    class="t-cell__right t-cell__right--middle"
+  >
+    <div
+      class="t-cell__right-icon"
+    >
+      
+      <div
+        class="t-switch t-switch--medium t-switch--checked"
+      >
+        <div
+          class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
+        >
+          <div
+            class="t-switch__label t-switch__label--medium t-switch__label--checked"
+          >
+            <!---->
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Switch > Switch colorVue demo works fine 1`] = `
+<div
+  class="t-cell"
+>
+  <div
+    class="t-cell__left"
+  >
+    <!---->
+    <!---->
+  </div>
+  <div
+    class="t-cell__title"
+  >
+    <div
+      class="t-cell__title-text"
+    >
+      自定义颜色开关
+      <!---->
+    </div>
+    <!---->
+  </div>
+  <!---->
+  <div
+    class="t-cell__right t-cell__right--middle"
+  >
+    <div
+      class="t-cell__right-icon"
+    >
+      
+      <div
+        class="t-switch t-switch--medium t-switch--checked custom-color"
+      >
+        <div
+          class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
+        >
+          <div
+            class="t-switch__label t-switch__label--medium t-switch__label--checked"
+          >
+            <!---->
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Switch > Switch labelVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-cell"
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        带文字开关
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--medium t-switch--checked"
+        >
+          <div
+            class="t-switch__dot t-switch__dot--medium t-switch__dot--checked"
+          >
+            <div
+              class="t-switch__label t-switch__label--medium t-switch__label--checked"
+            >
+              开
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="box"
+    style="height: 16px;"
+  />
+  <div
+    class="t-cell"
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        带图标开关
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--medium t-switch--checked"
+        >
+          <div
+            class="t-switch__dot t-switch__dot--medium t-switch__dot--checked"
+          >
+            <div
+              class="t-switch__label t-switch__label--medium t-switch__label--checked"
+            >
+              <svg
+                class="t-icon t-icon-check"
+                fill="none"
+                height="1em"
+                style="fill: none; font-size: 20px;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <g
+                  id="check"
+                >
+                  <path
+                    d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                    id="stroke1"
+                    stroke="currentColor"
+                    stroke-linecap="square"
+                    stroke-width="2"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`Switch > Switch mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Switch 开关
+  </h1>
+  <p
+    class="summary"
+  >
+    用于控制某个功能的开启和关闭。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        基础开关
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            基础开关
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--checked"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium t-switch__label--checked"
+                >
+                  <!---->
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        带描述开关
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            带文字开关
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--checked"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--checked"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium t-switch__label--checked"
+                >
+                  开
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="box"
+        style="height: 16px;"
+      />
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            带图标开关
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--checked"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--checked"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium t-switch__label--checked"
+                >
+                  <svg
+                    class="t-icon t-icon-check"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="check"
+                    >
+                      <path
+                        d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        自定义颜色开关
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            自定义颜色开关
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--checked custom-color"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium t-switch__label--checked"
+                >
+                  <!---->
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件状态
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        加载状态
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            加载状态
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--disabled"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--disabled"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium"
+                >
+                  <div
+                    class="t-loading t-switch__loading"
+                    style="font-size: 16px;"
+                  >
+                    <svg
+                      class="t-loading__gradient t-icon-loading"
+                      height="1em"
+                      style="animation-duration: 800ms; width: 16px; height: 16px;"
+                      version="1.1"
+                      viewBox="0 0 12 12"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <foreignobject
+                        height="12"
+                        width="12"
+                        x="0"
+                        y="0"
+                      >
+                        <div
+                          class="t-loading__gradient-conic"
+                        />
+                      </foreignobject>
+                    </svg>
+                    <!---->
+                    <!---->
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            加载状态
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--checked t-switch--disabled"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--disabled"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium t-switch__label--checked"
+                >
+                  <div
+                    class="t-loading t-switch__loading"
+                    style="font-size: 16px;"
+                  >
+                    <svg
+                      class="t-loading__gradient t-icon-loading"
+                      height="1em"
+                      style="animation-duration: 800ms; width: 16px; height: 16px;"
+                      version="1.1"
+                      viewBox="0 0 12 12"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <foreignobject
+                        height="12"
+                        width="12"
+                        x="0"
+                        y="0"
+                      >
+                        <div
+                          class="t-loading__gradient-conic"
+                        />
+                      </foreignobject>
+                    </svg>
+                    <!---->
+                    <!---->
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="demo__title"
+      >
+        禁用状态
+      </div>
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            禁用状态
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--disabled"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--plain t-switch__dot--disabled"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium"
+                >
+                  <!---->
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="t-cell"
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            禁用状态
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--checked t-switch--disabled"
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain t-switch__dot--disabled"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium t-switch__label--checked"
+                >
+                  <!---->
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        03 组件样式
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        开关尺寸
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="t-cell"
+        data-v-274571b7=""
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            大尺寸 32
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--large t-switch--checked"
+              data-v-274571b7=""
+            >
+              <div
+                class="t-switch__dot t-switch__dot--large t-switch__dot--checked t-switch__dot--plain"
+              >
+                <div
+                  class="t-switch__label t-switch__label--large t-switch__label--checked"
+                >
+                  <!---->
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="t-cell"
+        data-v-274571b7=""
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            中尺寸 28
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--medium t-switch--checked"
+              data-v-274571b7=""
+            >
+              <div
+                class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
+              >
+                <div
+                  class="t-switch__label t-switch__label--medium t-switch__label--checked"
+                >
+                  <!---->
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <div
+        class="t-cell"
+        data-v-274571b7=""
+      >
+        <div
+          class="t-cell__left"
+        >
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="t-cell__title"
+        >
+          <div
+            class="t-cell__title-text"
+          >
+            小尺寸 24
+            <!---->
+          </div>
+          <!---->
+        </div>
+        <!---->
+        <div
+          class="t-cell__right t-cell__right--middle"
+        >
+          <div
+            class="t-cell__right-icon"
+          >
+            
+            <div
+              class="t-switch t-switch--small t-switch--checked"
+              data-v-274571b7=""
+            >
+              <div
+                class="t-switch__dot t-switch__dot--small t-switch__dot--checked t-switch__dot--plain"
+              >
+                <div
+                  class="t-switch__label t-switch__label--small t-switch__label--checked"
+                >
+                  <!---->
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Switch > Switch sizeVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-cell"
+    data-v-274571b7=""
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        大尺寸 32
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--large t-switch--checked"
+          data-v-274571b7=""
+        >
+          <div
+            class="t-switch__dot t-switch__dot--large t-switch__dot--checked t-switch__dot--plain"
+          >
+            <div
+              class="t-switch__label t-switch__label--large t-switch__label--checked"
+            >
+              <!---->
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="t-cell"
+    data-v-274571b7=""
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        中尺寸 28
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--medium t-switch--checked"
+          data-v-274571b7=""
+        >
+          <div
+            class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain"
+          >
+            <div
+              class="t-switch__label t-switch__label--medium t-switch__label--checked"
+            >
+              <!---->
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="t-cell"
+    data-v-274571b7=""
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        小尺寸 24
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--small t-switch--checked"
+          data-v-274571b7=""
+        >
+          <div
+            class="t-switch__dot t-switch__dot--small t-switch__dot--checked t-switch__dot--plain"
+          >
+            <div
+              class="t-switch__label t-switch__label--small t-switch__label--checked"
+            >
+              <!---->
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`Switch > Switch statusVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="t-cell"
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        加载状态
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--medium t-switch--disabled"
+        >
+          <div
+            class="t-switch__dot t-switch__dot--medium t-switch__dot--disabled"
+          >
+            <div
+              class="t-switch__label t-switch__label--medium"
+            >
+              <div
+                class="t-loading t-switch__loading"
+                style="font-size: 16px;"
+              >
+                <svg
+                  class="t-loading__gradient t-icon-loading"
+                  height="1em"
+                  style="animation-duration: 800ms; width: 16px; height: 16px;"
+                  version="1.1"
+                  viewBox="0 0 12 12"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <foreignobject
+                    height="12"
+                    width="12"
+                    x="0"
+                    y="0"
+                  >
+                    <div
+                      class="t-loading__gradient-conic"
+                    />
+                  </foreignobject>
+                </svg>
+                <!---->
+                <!---->
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="t-cell"
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        加载状态
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--medium t-switch--checked t-switch--disabled"
+        >
+          <div
+            class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--disabled"
+          >
+            <div
+              class="t-switch__label t-switch__label--medium t-switch__label--checked"
+            >
+              <div
+                class="t-loading t-switch__loading"
+                style="font-size: 16px;"
+              >
+                <svg
+                  class="t-loading__gradient t-icon-loading"
+                  height="1em"
+                  style="animation-duration: 800ms; width: 16px; height: 16px;"
+                  version="1.1"
+                  viewBox="0 0 12 12"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <foreignobject
+                    height="12"
+                    width="12"
+                    x="0"
+                    y="0"
+                  >
+                    <div
+                      class="t-loading__gradient-conic"
+                    />
+                  </foreignobject>
+                </svg>
+                <!---->
+                <!---->
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="demo__title"
+  >
+    禁用状态
+  </div>
+  <div
+    class="t-cell"
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        禁用状态
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--medium t-switch--disabled"
+        >
+          <div
+            class="t-switch__dot t-switch__dot--medium t-switch__dot--plain t-switch__dot--disabled"
+          >
+            <div
+              class="t-switch__label t-switch__label--medium"
+            >
+              <!---->
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div
+    class="t-cell"
+  >
+    <div
+      class="t-cell__left"
+    >
+      <!---->
+      <!---->
+    </div>
+    <div
+      class="t-cell__title"
+    >
+      <div
+        class="t-cell__title-text"
+      >
+        禁用状态
+        <!---->
+      </div>
+      <!---->
+    </div>
+    <!---->
+    <div
+      class="t-cell__right t-cell__right--middle"
+    >
+      <div
+        class="t-cell__right-icon"
+      >
+        
+        <div
+          class="t-switch t-switch--medium t-switch--checked t-switch--disabled"
+        >
+          <div
+            class="t-switch__dot t-switch__dot--medium t-switch__dot--checked t-switch__dot--plain t-switch__dot--disabled"
+          >
+            <div
+              class="t-switch__label t-switch__label--medium t-switch__label--checked"
+            >
+              <!---->
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  
+</div>
+`;

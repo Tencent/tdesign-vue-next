@@ -1,0 +1,435 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Guide > Guide baseVue demo works fine 1`] = `
+<div
+  class="guide-demo"
+  data-v-7f29685a=""
+>
+  <button
+    class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+    data-v-7f29685a=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      用户引导
+    </span>
+    <!---->
+  </button>
+  <!---->
+</div>
+`;
+
+exports[`Guide > Guide customPopoverVue demo works fine 1`] = `
+<div
+  class="guide-demo"
+  data-v-e35a5fe2=""
+>
+  <button
+    class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+    data-v-e35a5fe2=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      用户引导
+      
+    </span>
+    <!---->
+  </button>
+  <!---->
+</div>
+`;
+
+exports[`Guide > Guide dialogBodyVue demo works fine 1`] = `
+<div
+  class="dialog-body"
+  data-v-e56eab9d=""
+>
+  <p
+    data-v-e56eab9d=""
+  >
+    用户引导的说明文案
+  </p>
+  <div
+    class="img-wrapper"
+    data-v-e56eab9d=""
+  >
+    <img
+      alt="demo"
+      data-v-e56eab9d=""
+      src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+    />
+  </div>
+</div>
+`;
+
+exports[`Guide > Guide dialogVue demo works fine 1`] = `
+<div
+  class="guide-demo"
+  data-v-15e268c5=""
+>
+  <button
+    class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+    data-v-15e268c5=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      用户引导
+      
+    </span>
+    <!---->
+  </button>
+  <!---->
+</div>
+`;
+
+exports[`Guide > Guide mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Guide 引导
+  </h1>
+  <p
+    class="summary"
+  >
+    逐步骤进行指引或解释说明的组件，常用于用户不熟悉的或需进行特别强调的页面。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        基础引导
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="guide-demo"
+        data-v-7f29685a=""
+      >
+        <button
+          class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+          data-v-7f29685a=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            用户引导
+          </span>
+          <!---->
+        </button>
+        <!---->
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        不带遮罩的引导
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="guide-demo"
+        data-v-808585e5=""
+      >
+        <button
+          class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+          data-v-808585e5=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            用户引导
+            
+          </span>
+          <!---->
+        </button>
+        <!---->
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        弹窗形式的引导
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="guide-demo"
+        data-v-15e268c5=""
+      >
+        <button
+          class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+          data-v-15e268c5=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            用户引导
+            
+          </span>
+          <!---->
+        </button>
+        <!---->
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        气泡与弹窗混合的引导
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="guide-demo"
+        data-v-5f142eaf=""
+      >
+        <button
+          class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+          data-v-5f142eaf=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            用户引导
+            
+          </span>
+          <!---->
+        </button>
+        <!---->
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        自定义气泡
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="guide-demo"
+        data-v-e35a5fe2=""
+      >
+        <button
+          class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+          data-v-e35a5fe2=""
+          tabindex="0"
+          type="button"
+        >
+          <!---->
+          <span
+            class="t-button__content"
+          >
+            
+            用户引导
+            
+          </span>
+          <!---->
+        </button>
+        <!---->
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Guide > Guide myPopoverVue demo works fine 1`] = `
+<div
+  class="my-popover"
+  data-v-f0518c81=""
+>
+  <svg
+    class="t-icon t-icon-arrow-up pop-icon"
+    data-v-f0518c81=""
+    fill="none"
+    height="1em"
+    style="fill: none;"
+    viewBox="0 0 24 24"
+    width="1em"
+  >
+    <g
+      id="arrow-up"
+    >
+      <path
+        d="M17.5 10.5L12 5L6.5 10.5M12 6.25V19.25"
+        id="stroke1"
+        stroke="currentColor"
+        stroke-linecap="square"
+        stroke-width="2"
+      />
+    </g>
+  </svg>
+  <p
+    class="popover-desc"
+    data-v-f0518c81=""
+  >
+    自定义的图形或说明文案，用来解释或指导该功能使用。
+  </p>
+  <div
+    class="popover-action"
+    data-v-f0518c81=""
+  >
+    <button
+      class="t-button t-button--size-extra-small t-button--base t-button--light t-button--rectangle"
+      data-v-f0518c81=""
+      tabindex="0"
+      type="button"
+    >
+      <!---->
+      <span
+        class="t-button__content"
+      >
+        
+         跳过 
+        
+      </span>
+      <!---->
+    </button>
+    <!--v-if-->
+    <!--v-if-->
+    <!--v-if-->
+  </div>
+</div>
+`;
+
+exports[`Guide > Guide noMaskVue demo works fine 1`] = `
+<div
+  class="guide-demo"
+  data-v-808585e5=""
+>
+  <button
+    class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+    data-v-808585e5=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      用户引导
+      
+    </span>
+    <!---->
+  </button>
+  <!---->
+</div>
+`;
+
+exports[`Guide > Guide popoverDialogVue demo works fine 1`] = `
+<div
+  class="guide-demo"
+  data-v-5f142eaf=""
+>
+  <button
+    class="t-button t-button--size-medium t-button--base t-button--primary t-button--rectangle"
+    data-v-5f142eaf=""
+    tabindex="0"
+    type="button"
+  >
+    <!---->
+    <span
+      class="t-button__content"
+    >
+      
+      用户引导
+      
+    </span>
+    <!---->
+  </button>
+  <!---->
+</div>
+`;

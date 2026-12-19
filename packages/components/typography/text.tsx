@@ -14,7 +14,7 @@ import type { TdTooltipProps } from '../tooltip/type';
 export default defineComponent({
   name: 'TTypographyText',
   props,
-  setup(props, { slots }) {
+  setup(props) {
     const COMPONENT_NAME = usePrefixClass('typography');
     const { globalConfig } = useConfig('typography');
     const isCopied = ref(false);
@@ -60,9 +60,7 @@ export default defineComponent({
       return null;
     });
 
-    const content = computed(() => {
-      return props.content || slots?.default();
-    });
+    const content = computed(() => renderContent('default', 'content'));
 
     const renderCopy = (afterEllipsis?: boolean) => {
       const { copyable } = props;
@@ -129,7 +127,11 @@ export default defineComponent({
     return () => {
       const content = renderContent('default', 'content');
       return props.ellipsis ? (
-        <Ellipsis {...props} class={classList.value} renderCopy={props.copyable ? () => renderCopy(true) : null}>
+        <Ellipsis
+          ellipsis={props.ellipsis}
+          class={classList.value}
+          renderCopy={props.copyable ? () => renderCopy(true) : null}
+        >
           {wrapperDecorations(props, content)}
         </Ellipsis>
       ) : (

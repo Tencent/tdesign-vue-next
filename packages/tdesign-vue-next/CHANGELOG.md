@@ -5,6 +5,67 @@ toc: false
 docClass: timeline
 ---
 
+## 🌈 1.21.1 `2026-12-08`
+
+### 🐞 Bug Fixes
+
+- `Dropdown`: 优化多级弹出菜单的鼠标斜向进入与返回体验，避免途经同级菜单项或面板间隙时意外切换、关闭弹层 @uyarn ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+- `Menu`: 优化多级弹出菜单的鼠标斜向进入与返回体验，避免途经同级菜单项或面板间隙时意外切换、关闭弹层 @RSS1102 ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+
+## 🌈 1.21.0 `2026-12-03`
+
+### 🚀 Features
+
+- `Checkbox`: 优化组件内部图标实现为 SVG 资源，提高展示一致性，有覆盖原伪元素实现的业务请注意此变更 ⚠️ @uyarn @RylanBot ([#7039](https://github.com/Tencent/tdesign-vue-next/pull/7039))
+- `Scrollbar`: 新增 Scrollbar 滚动条组件 @Wesley-0808 ([#7084](https://github.com/Tencent/tdesign-vue-next/pull/7084))
+- `Split`: 新增 Split 分割面板组件 @uyarn ([#7088](https://github.com/Tencent/tdesign-vue-next/pull/7088))
+- `Table`: 
+    - 可编辑表格 validateTrigger 新增 `blur` 类型 @uyarn ([#7128](https://github.com/Tencent/tdesign-vue-next/pull/7128))
+    - 增强存在固定列场景的阴影效果，有覆盖表格阴影效果的业务请注意此变更 ⚠️ @uyarn ([common#2804](https://github.com/Tencent/tdesign-common/pull/2804))
+
+### 🐞 Bug Fixes
+
+- `i18n`: 修复部分韩语翻译错误的问题 @wonjangcloud9 ([common#2804](https://github.com/Tencent/tdesign-common/pull/2804))
+- `Button`: 修复小尺寸圆形按钮的样式问题 @Hstealth ([#7092](https://github.com/Tencent/tdesign-vue-next/pull/7092))
+- `Dialog`: 修复销毁插件弹窗后释放节点清理遗留泄露的问题 @lanqing431 ([#7119](https://github.com/Tencent/tdesign-vue-next/pull/7119))
+- `Drawer`: 
+  - 修复开启`preventScrollThrough` 背景页面仍可滚动的问题 @lnuxe ([#7050](https://github.com/Tencent/tdesign-vue-next/pull/7050))
+  - 修复`drawerClassName` 应用节点错误的问题，修正后作用于内部节点，与如 Dialog 等其他类似组件效果一致，此前有基于错误逻辑应用 `drawerClassName` 请注意此变更 ⚠️ @lnuxe ([#7086](https://github.com/Tencent/tdesign-vue-next/pull/7086))
+- `Input`: 修复组合输入框悬停左侧输入框时右边框被遮挡的问题 @RSS1102 ([#7121](https://github.com/Tencent/tdesign-vue-next/pull/7121))
+- `InputNumber`: 修复大数模式下低于最小值的输入在失焦后未被纠正的问题 @yunfeizhu ([#7098](https://github.com/Tencent/tdesign-vue-next/pull/7098))
+- `RangeInput`: 修复单侧清空时误删另一侧的值并重复触发变更回调的问题 @yunfeizhu ([#7102](https://github.com/Tencent/tdesign-vue-next/pull/7102))
+- `Select`: 修复带分组下拉重新打开时未自动滚动到选中项的问题 @Hstealth ([#7095](https://github.com/Tencent/tdesign-vue-next/pull/7095))
+- `Table`: 修复选中背景使用透明主题色时，固定列透出滚动内容的问题 @Huuyii-sleeping ([common#2807](https://github.com/Tencent/tdesign-common/pull/2807))
+- `Transfer`: 
+  - 修复翻页后搜索有匹配项却显示暂无数据的问题 @yunfeizhu ([#7055](https://github.com/Tencent/tdesign-vue-next/pull/7055))
+  - 修复禁用后仍可搜索和翻页的问题。 @yunfeizhu ([#7091](https://github.com/Tencent/tdesign-vue-next/pull/7091))
+- `Typography`: 修复 `Text` 同时开启 `ellipsis` 与 `copyable` 时复制按钮被顶到文字下一行、容器高度异常的问题；修复 `Title` 开启 `ellipsis` 时标题样式丢失的问题 @liweijie0812 ([#7125](https://github.com/Tencent/tdesign-vue-next/pull/7125))
+
+## 🌈 1.20.11 `2026-11-05`
+
+### 🚀 Features
+
+- `Cascader`: 新增支持 bigint 类型 @RSS1102 ([#7017](https://github.com/Tencent/tdesign-vue-next/pull/7017))
+- `Tree`: 
+    - 修复`1.20.10` 版本禁用子节点参与父节点判断的逻辑移动，新增 `checkAllAffectedBy`，支持配置禁用子节点是否参与父节点全选、半选状态判定，默认为`all`，与 `1.20.9` 及之前的版本保持一致 @RSS1102 ([#7031](https://github.com/Tencent/tdesign-vue-next/pull/7031))
+    - 新增支持 bigint 类型  @RSS1102 ([#7017](https://github.com/Tencent/tdesign-vue-next/pull/7017))
+- `TreeSelect`: 新增支持 bigint 类型  @RSS1102 ([#7017](https://github.com/Tencent/tdesign-vue-next/pull/7017))
+
+### 🐞 Bug Fixes
+
+- 修复多个组件的斜八角动画无法铺满容器的问题 @RylanBot ([#7011](https://github.com/Tencent/tdesign-vue-next/pull/7011))
+- `Form`: 修复组件调用 `clearValidate` 后，未完成的异步校验重新显示错误信息的问题 @FOWEPJF255 ([#7010](https://github.com/Tencent/tdesign-vue-next/pull/7010))
+- `Link`: 修复禁用状态下仍可点击触发 Popconfirm 等行为的问题 @PointerL ([#7020](https://github.com/Tencent/tdesign-vue-next/pull/7020))
+- `Select`: 修复下拉面板打开后动态禁用组件时仍可选择选项并触发 change 事件的问题 @Xapollon430 ([#7041](https://github.com/Tencent/tdesign-vue-next/pull/7041))
+- `Table`: 修复`validateTableData` 方法在 `1.20.5` 版本之后获取不到最新数据导致功能异常的问题 @uyarn ([#7044](https://github.com/Tencent/tdesign-vue-next/pull/7044))
+- `Tree`: 修复节点激活、零值节点操作及混合类型节点值导致的树数据异常的问题 @RSS1102 ([#7017](https://github.com/Tencent/tdesign-vue-next/pull/7017))
+- `TreeSelect`: 修复自定义 keys 下对象选中值的解析、父节点展开和重复选择判断的问题 @RSS1102 ([#7019](https://github.com/Tencent/tdesign-vue-next/pull/7019))
+
+### 🚧 Others
+
+- `ColorPicker`: 调整颜色格式选择器宽度，优化展示不全的问题 @runoob-coder ([common#2726](https://github.com/Tencent/tdesign-common/pull/2726))
+- `Empty`: 使用图标库替换内置 SVG 文件 @liweijie0812 ([#7043](https://github.com/Tencent/tdesign-vue-next/pull/7043))
+
 ## 🌈 1.20.10 `2026-10-15`
 
 ### 🐞 Bug Fixes

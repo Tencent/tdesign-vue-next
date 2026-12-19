@@ -1,0 +1,4618 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Steps > Steps horizontalVue demo works fine 1`] = `
+<div>
+  <div
+    class="summary"
+  >
+    水平带序号步骤条
+  </div>
+  <div
+    class="steps-horizontal-demo-block"
+  >
+    <div
+      class="t-steps t-steps--horizontal t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--finish"
+          >
+            <svg
+              class="t-icon t-icon-check"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="check"
+              >
+                <path
+                  d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--process"
+          >
+            2
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--horizontal"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--default"
+          >
+            3
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--default"
+          >
+            4
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="summary"
+  >
+    水平带图标步骤条
+  </div>
+  <div
+    class="steps-horizontal-demo-block"
+  >
+    <div
+      class="t-steps t-steps--horizontal t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--finish"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--process"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--horizontal"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--default"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--default"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="summary"
+  >
+    水平简略步骤条
+  </div>
+  <div
+    class="steps-horizontal-demo-block"
+  >
+    <div
+      class="t-steps t-steps--horizontal t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--process"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--horizontal"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Steps > Steps mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo steps-demo"
+>
+  <h1
+    class="title"
+  >
+    Steps 步骤条
+  </h1>
+  <p
+    class="summary"
+  >
+    用于任务步骤展示或任务进度展示。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div>
+        <div
+          class="summary"
+        >
+          水平带序号步骤条
+        </div>
+        <div
+          class="steps-horizontal-demo-block"
+        >
+          <div
+            class="t-steps t-steps--horizontal t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--finish"
+                >
+                  <svg
+                    class="t-icon t-icon-check"
+                    fill="none"
+                    height="1em"
+                    style="fill: none;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="check"
+                    >
+                      <path
+                        d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--process"
+                >
+                  2
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--horizontal"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--default"
+                >
+                  3
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--default"
+                >
+                  4
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+        <div
+          class="summary"
+        >
+          水平带图标步骤条
+        </div>
+        <div
+          class="steps-horizontal-demo-block"
+        >
+          <div
+            class="t-steps t-steps--horizontal t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--finish"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--process"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--horizontal"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--default"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--default"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+        <div
+          class="summary"
+        >
+          水平简略步骤条
+        </div>
+        <div
+          class="steps-horizontal-demo-block"
+        >
+          <div
+            class="t-steps t-steps--horizontal t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--process"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--horizontal"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+      </div>
+      <div>
+        <div
+          class="summary"
+        >
+          垂直带序号步骤条
+        </div>
+        <div
+          class="steps-vertical-demo-block"
+        >
+          <div
+            class="t-steps t-steps--vertical t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--finish"
+                >
+                  <svg
+                    class="t-icon t-icon-check"
+                    fill="none"
+                    height="1em"
+                    style="fill: none;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="check"
+                    >
+                      <path
+                        d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--process"
+                >
+                  2
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--default"
+                >
+                  3
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--default"
+                >
+                  4
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+        <div
+          class="summary"
+        >
+          垂直带图标步骤条
+        </div>
+        <div
+          class="steps-vertical-demo-block"
+        >
+          <div
+            class="t-steps t-steps--vertical t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--finish"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--process"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--default"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--default"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+        <div
+          class="summary"
+        >
+          垂直简略步骤条
+        </div>
+        <div
+          class="steps-vertical-demo-block"
+        >
+          <div
+            class="t-steps t-steps--vertical t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--process"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+        <div
+          class="summary"
+        >
+          垂直带可自定义此处内容步骤条
+        </div>
+        <div
+          class="steps-vertical-demo-block"
+        >
+          <div
+            class="t-steps t-steps--vertical t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--process"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+                >
+                  
+                  <div
+                    class="t-image t-image--square"
+                    mode="widthFix"
+                    style="width: 100%;"
+                  >
+                    <div
+                      class="t-image__mask"
+                    >
+                      <div
+                        class="t-loading"
+                        style="font-size: 20px;"
+                      >
+                        <div
+                          class="t-loading__dots"
+                          style="animation-duration: 800ms; width: 20px; height: 20px;"
+                        >
+                          
+                          <div
+                            class="t-loading__dot"
+                            style="animation-duration: 0.8s; animation-delay: 0s;"
+                          />
+                          <div
+                            class="t-loading__dot"
+                            style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                          />
+                          <div
+                            class="t-loading__dot"
+                            style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                          />
+                          
+                        </div>
+                        <!---->
+                        <!---->
+                      </div>
+                    </div>
+                    <picture>
+                      <!---->
+                      <img
+                        alt="图标"
+                        class="t-image__img"
+                        src="https://tdesign.gtimg.com/mobile/demos/steps1.png"
+                        style="object-fit: fill; object-position: center;"
+                      />
+                    </picture>
+                  </div>
+                  
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+                >
+                  未完成步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件状态
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div>
+        <div
+          class="summary"
+        >
+          选项卡状态
+        </div>
+        <div
+          class="steps-horizontal-demo-block"
+        >
+          <div
+            class="t-steps t-steps--horizontal t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--finish"
+                >
+                  <svg
+                    class="t-icon t-icon-check"
+                    fill="none"
+                    height="1em"
+                    style="fill: none;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="check"
+                    >
+                      <path
+                        d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--error"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--error"
+                >
+                  <svg
+                    class="t-icon t-icon-close"
+                    fill="none"
+                    height="1em"
+                    style="fill: none;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="close"
+                    >
+                      <path
+                        d="M16.9503 7.05029L12.0005 12M12.0005 12L7.05078 16.9498M12.0005 12L16.9503 16.9498M12.0005 12L7.05078 7.05029"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--error t-step-item__title--horizontal"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--error t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--error t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--default"
+                >
+                  3
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__circle t-step-item__circle--default"
+                >
+                  4
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+        <div
+          class="steps-horizontal-demo-block"
+        >
+          <div
+            class="t-steps t-steps--horizontal t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--finish"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--error"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--error"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--error t-step-item__title--horizontal"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--error t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--error t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--default"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__icon t-step-item__icon--default"
+                >
+                  
+                  <svg
+                    class="t-icon t-icon-cart"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 20px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="cart"
+                    >
+                      <path
+                        d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+        <div
+          class="steps-horizontal-demo-block"
+        >
+          <div
+            class="t-steps t-steps--horizontal t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+                >
+                  已完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--error"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--error"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--error t-step-item__title--horizontal"
+                >
+                  当前步骤
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--error t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--error t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--horizontal t-step-item--default"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--horizontal"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--default"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+                >
+                  未完成
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+                >
+                  辅助信息
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        03 特殊类型
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div>
+        <div
+          class="summary"
+        >
+          垂直自定义步骤条
+        </div>
+        <div
+          class="steps-vertical-demo-block"
+        >
+          <div
+            class="t-steps t-steps--vertical t-steps--positive"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  已完成步骤
+                  
+                  <svg
+                    class="t-icon t-icon-chevron-right"
+                    color="rgba(0, 0, 0, .4)"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 22px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="chevron-right"
+                    >
+                      <path
+                        d="M9.5 17.5L15 12L9.5 6.5"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  已完成步骤
+                  
+                  <svg
+                    class="t-icon t-icon-chevron-right"
+                    color="rgba(0, 0, 0, .4)"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 22px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="chevron-right"
+                    >
+                      <path
+                        d="M9.5 17.5L15 12L9.5 6.5"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  已完成步骤
+                  
+                  <svg
+                    class="t-icon t-icon-chevron-right"
+                    color="rgba(0, 0, 0, .4)"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 22px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="chevron-right"
+                    >
+                      <path
+                        d="M9.5 17.5L15 12L9.5 6.5"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--process"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--process"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+                >
+                  当前步骤
+                  
+                  <svg
+                    class="t-icon t-icon-chevron-right"
+                    color="rgba(0, 0, 0, .4)"
+                    fill="none"
+                    height="1em"
+                    style="fill: none; font-size: 22px;"
+                    viewBox="0 0 24 24"
+                    width="1em"
+                  >
+                    <g
+                      id="chevron-right"
+                    >
+                      <path
+                        d="M9.5 17.5L15 12L9.5 6.5"
+                        id="stroke1"
+                        stroke="currentColor"
+                        stroke-linecap="square"
+                        stroke-width="2"
+                      />
+                    </g>
+                  </svg>
+                  
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+                >
+                  
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+          <button
+            class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
+            style="margin-top: 32px; width: 100%;"
+            tabindex="0"
+            type="button"
+          >
+            <!---->
+            <span
+              class="t-button__content"
+            >
+              
+              下一步
+              
+            </span>
+            <!---->
+          </button>
+        </div>
+        <div
+          class="summary"
+        >
+          纯展示步骤条
+        </div>
+        <div
+          class="steps-vertical-demo-block"
+        >
+          <div
+            class="t-steps t-steps--vertical t-steps--positive t-steps--readonly"
+          >
+            
+            
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  步骤展示
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  步骤展示
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  步骤展示
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            <div
+              class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+            >
+              <div
+                class="t-step-item__anchor t-step-item__anchor--vertical"
+              >
+                <div
+                  class="t-step-item__dot t-step-item__dot--finish"
+                />
+              </div>
+              <div
+                class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+              >
+                <div
+                  class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+                >
+                  步骤展示
+                  <!---->
+                </div>
+                <div
+                  class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+                >
+                  可自定义此处内容
+                </div>
+                <div
+                  class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+                >
+                  <!---->
+                </div>
+              </div>
+              <!---->
+            </div>
+            
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Steps > Steps specialVue demo works fine 1`] = `
+<div>
+  <div
+    class="summary"
+  >
+    垂直自定义步骤条
+  </div>
+  <div
+    class="steps-vertical-demo-block"
+  >
+    <div
+      class="t-steps t-steps--vertical t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            已完成步骤
+            
+            <svg
+              class="t-icon t-icon-chevron-right"
+              color="rgba(0, 0, 0, .4)"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 22px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="chevron-right"
+              >
+                <path
+                  d="M9.5 17.5L15 12L9.5 6.5"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            已完成步骤
+            
+            <svg
+              class="t-icon t-icon-chevron-right"
+              color="rgba(0, 0, 0, .4)"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 22px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="chevron-right"
+              >
+                <path
+                  d="M9.5 17.5L15 12L9.5 6.5"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            已完成步骤
+            
+            <svg
+              class="t-icon t-icon-chevron-right"
+              color="rgba(0, 0, 0, .4)"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 22px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="chevron-right"
+              >
+                <path
+                  d="M9.5 17.5L15 12L9.5 6.5"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--process"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+          >
+            当前步骤
+            
+            <svg
+              class="t-icon t-icon-chevron-right"
+              color="rgba(0, 0, 0, .4)"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 22px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="chevron-right"
+              >
+                <path
+                  d="M9.5 17.5L15 12L9.5 6.5"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+          >
+            
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+    <button
+      class="t-button t-button--size-large t-button--base t-button--light t-button--rectangle"
+      style="margin-top: 32px; width: 100%;"
+      tabindex="0"
+      type="button"
+    >
+      <!---->
+      <span
+        class="t-button__content"
+      >
+        
+        下一步
+        
+      </span>
+      <!---->
+    </button>
+  </div>
+  <div
+    class="summary"
+  >
+    纯展示步骤条
+  </div>
+  <div
+    class="steps-vertical-demo-block"
+  >
+    <div
+      class="t-steps t-steps--vertical t-steps--positive t-steps--readonly"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            步骤展示
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            步骤展示
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            步骤展示
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            步骤展示
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Steps > Steps statusVue demo works fine 1`] = `
+<div>
+  <div
+    class="summary"
+  >
+    选项卡状态
+  </div>
+  <div
+    class="steps-horizontal-demo-block"
+  >
+    <div
+      class="t-steps t-steps--horizontal t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--finish"
+          >
+            <svg
+              class="t-icon t-icon-check"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="check"
+              >
+                <path
+                  d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--error"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--error"
+          >
+            <svg
+              class="t-icon t-icon-close"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="close"
+              >
+                <path
+                  d="M16.9503 7.05029L12.0005 12M12.0005 12L7.05078 16.9498M12.0005 12L16.9503 16.9498M12.0005 12L7.05078 7.05029"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--error t-step-item__title--horizontal"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--error t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--error t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--default"
+          >
+            3
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--default"
+          >
+            4
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="steps-horizontal-demo-block"
+  >
+    <div
+      class="t-steps t-steps--horizontal t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--finish"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--error"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--error"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--error t-step-item__title--horizontal"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--error t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--error t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--default"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--default"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="steps-horizontal-demo-block"
+  >
+    <div
+      class="t-steps t-steps--horizontal t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--horizontal"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--error"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--error"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--error t-step-item__title--horizontal"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--error t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--error t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--horizontal t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--horizontal"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--horizontal t-step-item__content--horizontal t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--horizontal"
+          >
+            未完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--horizontal"
+          >
+            辅助信息
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--horizontal"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Steps > Steps verticalVue demo works fine 1`] = `
+<div>
+  <div
+    class="summary"
+  >
+    垂直带序号步骤条
+  </div>
+  <div
+    class="steps-vertical-demo-block"
+  >
+    <div
+      class="t-steps t-steps--vertical t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--finish"
+          >
+            <svg
+              class="t-icon t-icon-check"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="check"
+              >
+                <path
+                  d="M19.5708 7.37842L10.3785 16.5708L5.42871 11.6211"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--process"
+          >
+            2
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--default"
+          >
+            3
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__circle t-step-item__circle--default"
+          >
+            4
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="summary"
+  >
+    垂直带图标步骤条
+  </div>
+  <div
+    class="steps-vertical-demo-block"
+  >
+    <div
+      class="t-steps t-steps--vertical t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--finish"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--process"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--default"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__icon t-step-item__icon--default"
+          >
+            
+            <svg
+              class="t-icon t-icon-cart"
+              fill="none"
+              height="1em"
+              style="fill: none; font-size: 20px;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <g
+                id="cart"
+              >
+                <path
+                  d="M1 2H4L7 13L6 17H21M7 21C7 21.5523 6.55228 22 6 22C5.44772 22 5 21.5523 5 21C5 20.4477 5.44772 20 6 20C6.55228 20 7 20.4477 7 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21ZM6.99947 13H18.9995L21.9995 4H4.54492L6.99947 13Z"
+                  id="stroke1"
+                  stroke="currentColor"
+                  stroke-linecap="square"
+                  stroke-width="2"
+                />
+              </g>
+            </svg>
+            
+          </div>
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="summary"
+  >
+    垂直简略步骤条
+  </div>
+  <div
+    class="steps-vertical-demo-block"
+  >
+    <div
+      class="t-steps t-steps--vertical t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--process"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="summary"
+  >
+    垂直带可自定义此处内容步骤条
+  </div>
+  <div
+    class="steps-vertical-demo-block"
+  >
+    <div
+      class="t-steps t-steps--vertical t-steps--positive"
+    >
+      
+      
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--finish"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--finish"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--finish t-step-item__title--vertical"
+          >
+            已完成
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--finish t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--finish t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--process"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--process"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--process t-step-item__title--vertical"
+          >
+            当前步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--process t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--process t-step-item__extra--vertical"
+          >
+            
+            <div
+              class="t-image t-image--square"
+              mode="widthFix"
+              style="width: 100%;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt="图标"
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/mobile/demos/steps1.png"
+                  style="object-fit: fill; object-position: center;"
+                />
+              </picture>
+            </div>
+            
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      <div
+        class="t-step-item t-step-item--vertical t-step-item--default"
+      >
+        <div
+          class="t-step-item__anchor t-step-item__anchor--vertical"
+        >
+          <div
+            class="t-step-item__dot t-step-item__dot--default"
+          />
+        </div>
+        <div
+          class="t-step-item__content t-step-item__content--vertical t-step-item__content--vertical t-step-item__content--last"
+        >
+          <div
+            class="t-step-item__title t-step-item__title--default t-step-item__title--vertical"
+          >
+            未完成步骤
+            <!---->
+          </div>
+          <div
+            class="t-step-item__description t-step-item__description--default t-step-item__description--vertical"
+          >
+            可自定义此处内容
+          </div>
+          <div
+            class="t-step-item__extra t-step-item__extra--default t-step-item__extra--vertical"
+          >
+            <!---->
+          </div>
+        </div>
+        <!---->
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
