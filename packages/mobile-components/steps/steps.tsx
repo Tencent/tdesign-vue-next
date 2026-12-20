@@ -1,7 +1,8 @@
 import { provide, defineComponent, reactive, ComponentPublicInstance, computed, toRefs } from 'vue';
 import props from './props';
 import { TdStepsProps } from './type';
-import { stepsInjectionKey, StepsState } from './constants';
+import { stepsInjectionKey } from './constants';
+import type { StepsState } from './constants';
 import useVModel from '../hooks/useVModel';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
