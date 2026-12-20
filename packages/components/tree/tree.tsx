@@ -22,7 +22,7 @@ import useTreeStyles from './hooks/useTreeStyles';
 import props from './props';
 import { TreeNodeState, TreeNodeValue, TypeTreeNodeModel } from './types';
 import { getNode } from './utils';
-import { useTNodeJSX } from '@tdesign/shared-hooks';
+import { useKeepAnimation, useTNodeJSX } from '@tdesign/shared-hooks';
 
 // 2022.11.02 tabliang 备注
 // 之前尝试实现了嵌套布局，原本预期嵌套布局能够提升大数据量下，全部渲染节点时的性能表现
@@ -42,6 +42,7 @@ export default defineComponent({
     const classPrefix = usePrefixClass();
     const componentName = usePrefixClass('tree');
     const renderTNodeJSX = useTNodeJSX();
+    const { keepExpand } = useKeepAnimation();
 
     // 用于 hooks 传递数据
     const { state } = useTreeState(props, context);
@@ -66,6 +67,7 @@ export default defineComponent({
       treeClasses,
       treeContentRef,
       renderTNodeJSX,
+      keepExpand,
 
       rebuild,
       updateStoreConfig,
@@ -143,7 +145,7 @@ export default defineComponent({
         list = [item];
       }
       list.forEach((item) => {
-        const val = item?.value || '';
+        const val = item?.value ?? '';
         const node = getNode(store, val);
         if (node) {
           store.appendNodes(para, node);
@@ -155,7 +157,7 @@ export default defineComponent({
     // 在指定节点之前插入单个节点数据
     insertBefore(value: TreeNodeValue, item: TypeTreeOptionData) {
       const { store } = this;
-      const val = item?.value || '';
+      const val = item?.value ?? '';
       const node = getNode(store, val);
       if (node) {
         store.insertBefore(value, node);
@@ -166,7 +168,7 @@ export default defineComponent({
     // 在指定节点之后插入单个节点数据
     insertAfter(value: TreeNodeValue, item: TypeTreeOptionData) {
       const { store } = this;
-      const val = item?.value || '';
+      const val = item?.value ?? '';
       const node = getNode(store, val);
       if (node) {
         store.insertAfter(value, node);
@@ -204,15 +206,15 @@ export default defineComponent({
     // 提供树结构原始数据
     getTreeData(value?: TreeNodeValue): TypeTreeOptionData[] {
       let list: TreeNode[] = [];
-      if (value) {
+      if (value != null) {
         const node = this.store.getNode(value);
         if (!node) return [];
-        list = this.store.getNodes(value);
+        list = node.walk();
       } else {
         list = this.store.getNodes();
       }
       // 一维结构树节点转树结构数据
-      const nodeMap: Record<string, TreeNodeState & { value: string; children?: TreeNodeState[] | boolean }> = {};
+      const nodeMap = new Map<TreeNodeValue, TypeTreeOptionData>();
       const treeNodes: TypeTreeOptionData[] = [];
       list.forEach((item: TreeNode) => {
         const { value } = item;
@@ -223,13 +225,13 @@ export default defineComponent({
         if (itemData.children !== true) {
           delete itemData.children;
         }
-        nodeMap[value] = itemData;
+        nodeMap.set(value, itemData);
         const parent = item.getParent();
         if (!parent) {
           // 是根节点
           treeNodes.push(itemData);
         } else {
-          const parentData = nodeMap[parent.value];
+          const parentData = nodeMap.get(parent.value);
           if (!parentData) {
             // 为目标节点范围内的根节点
             treeNodes.push(itemData);
@@ -287,7 +289,7 @@ export default defineComponent({
     const { transition } = $props;
 
     let treeNodeList = null;
-    if (!transition || (isVirtual && isScrolling)) {
+    if (!transition || !this.keepExpand || (isVirtual && isScrolling)) {
       // vue3 不使用 transition group 会导致展开收起动作异常
       treeNodeList = (
         <div class={`${cname}__list`} style={scrollStyles}>

@@ -1,4 +1,4 @@
-import { App, ref, Plugin, defineComponent, h, onMounted, nextTick, AppContext, createVNode, render } from 'vue';
+import { App, ref, Plugin, defineComponent, h, onMounted, AppContext, createVNode, render, VNode } from 'vue';
 import DialogComponent from './dialog';
 import { getAttach } from '@tdesign/shared-utils';
 import { DialogOptions, DialogMethod, DialogConfirmMethod, DialogAlertMethod, DialogInstance } from './type';
@@ -6,32 +6,25 @@ import { omit } from 'lodash-es';
 
 const createDialog: DialogMethod = (props, context) => {
   const options = { ...props };
-  const wrapper = document.createElement('div');
+  let wrapper: HTMLDivElement | null = document.createElement('div');
   const visible = ref(false);
   const { className, style } = options;
 
-  let preClassName = className;
+  const customClassName = ref(className);
+  const customStyle = ref(style);
 
   const updateClassNameStyle = (className: string, style: DialogOptions['style']) => {
-    if (className && wrapper.firstElementChild) {
-      if (preClassName && preClassName !== className) {
-        wrapper.firstElementChild.classList.remove(...preClassName.split(' ').map((name) => name.trim()));
-      }
-      className.split(' ').forEach((name) => {
-        wrapper.firstElementChild.classList.add(name.trim());
-      });
-    }
-
-    if (style && wrapper.firstElementChild) {
-      (wrapper.firstElementChild as HTMLElement).style.cssText += style;
-    }
-
-    preClassName = className;
+    if (className) customClassName.value = className;
+    if (style) customStyle.value = `${customStyle.value || ''};${style}`;
   };
 
   function destroySelf() {
-    render(null, wrapper);
-    wrapper.remove();
+    if (!wrapper) return;
+    const mountedWrapper = wrapper;
+    wrapper = null;
+    dialog = null;
+    render(null, mountedWrapper);
+    mountedWrapper.remove();
   }
 
   const component = defineComponent({
@@ -41,10 +34,6 @@ const createDialog: DialogMethod = (props, context) => {
         visible.value = true;
         // 处理 https://github.com/Tencent/tdesign-vue-next/issues/394
         (document.activeElement as HTMLElement).blur();
-        // 避免元素未挂载就触发样式获取，子元素为空的问题
-        nextTick(() => {
-          updateClassNameStyle(className, style);
-        });
       });
       const update = (newOptions: DialogOptions) => {
         dialogOptions.value = {
@@ -72,6 +61,9 @@ const createDialog: DialogMethod = (props, context) => {
         delete options.style;
         return h(DialogComponent, {
           ...dialogOptions.value,
+          // 样式绑定到组件根节点，避免 Teleport 后落在空的插件容器上。
+          class: customClassName.value,
+          style: customStyle.value,
           onClose,
           lazy: dialogOptions.value.lazy ?? true,
           visible: visible.value,
@@ -79,7 +71,7 @@ const createDialog: DialogMethod = (props, context) => {
       };
     },
   });
-  const dialog = createVNode(component);
+  let dialog: VNode | null = createVNode(component);
   // eslint-disable-next-line no-underscore-dangle
   if (context ?? DialogPlugin._context) {
     // eslint-disable-next-line no-underscore-dangle
@@ -97,24 +89,26 @@ const createDialog: DialogMethod = (props, context) => {
 
   const dialogNode: DialogInstance = {
     show: () => {
-      visible.value = true;
+      if (dialog) visible.value = true;
     },
     hide: () => {
-      visible.value = false;
+      if (dialog) visible.value = false;
     },
     update: (newOptions: DialogOptions) => {
+      if (!dialog) return;
       // className & style由updateClassNameStyle来处理
       dialog.component.exposed.update(omit(newOptions, ['className', 'style']));
       updateClassNameStyle(newOptions.className, newOptions.style);
     },
     destroy: () => {
+      if (!dialog) return;
       visible.value = false;
       setTimeout(() => {
         destroySelf();
       }, 300);
     },
     setConfirmLoading: (val: boolean) => {
-      dialog.component.exposed.update({ confirmLoading: val });
+      dialog?.component.exposed.update({ confirmLoading: val });
     },
   };
   return dialogNode;

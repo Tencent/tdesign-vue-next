@@ -10,7 +10,7 @@ import { mountColorPickerAndTriggerPanel } from './mount';
 import { clickAtPosition, simulateInputChange, userEvent } from '@tdesign/internal-tests';
 
 describe('ColorPicker', () => {
-  describe(':props', () => {
+  describe('props', () => {
     it(':borderless[boolean]', async () => {
       const wrapper = mount(<ColorPicker borderless={false}></ColorPicker>);
       expect(wrapper.find('.t-input--borderless').exists()).toBe(false);
@@ -58,13 +58,21 @@ describe('ColorPicker', () => {
 
     it(':enableAlpha[boolean]', async () => {
       const value = '#0052d9';
-      const { panel: panel1 } = await mountColorPickerAndTriggerPanel({ props: { value } });
+      const { wrapper: wrapper1, panel: panel1 } = await mountColorPickerAndTriggerPanel({ props: { value } });
       const alpha1 = panel1.find('.t-color-picker__alpha');
       expect(alpha1.exists()).toBeFalsy();
+      const triggerColor1 = wrapper1.find('.color-inner');
+      expect(triggerColor1.classes()).not.toContain('t-color-picker--bg-alpha');
+      expect(triggerColor1.find('span').exists()).toBeFalsy();
 
-      const { panel: panel2 } = await mountColorPickerAndTriggerPanel({ props: { value, enableAlpha: true } });
+      const { wrapper: wrapper2, panel: panel2 } = await mountColorPickerAndTriggerPanel({
+        props: { value, enableAlpha: true },
+      });
       const alpha2 = panel2.find('.t-color-picker__alpha');
       expect(alpha2.exists()).toBeTruthy();
+      const triggerColor2 = wrapper2.find('.color-inner');
+      expect(triggerColor2.classes()).toContain('t-color-picker--bg-alpha');
+      expect(triggerColor2.find('span').exists()).toBeTruthy();
     });
 
     it(':enableMultipleGradient[boolean]', async () => {
@@ -169,6 +177,27 @@ describe('ColorPicker', () => {
       expect(getItemsBgColor(2)).toBe(recentColors[2]);
     });
 
+    it(':recentColors[boolean]', async () => {
+      const { panel: panel1 } = await mountColorPickerAndTriggerPanel({
+        props: { value: '0052d9', recentColors: false },
+      });
+      const titles1 = panel1.findAll('.t-color-picker__swatches--title');
+      expect(titles1.length).toBe(1);
+      expect(titles1[0].text()).not.toContain('最近使用颜色');
+
+      const handleRecentColorsChange = vi.fn();
+      const { panel: panel2 } = await mountColorPickerAndTriggerPanel({
+        props: { value: '#0052d9', recentColors: true, onRecentColorsChange: handleRecentColorsChange },
+      });
+      const titles2 = panel2.findAll('.t-color-picker__swatches--title');
+      expect(titles2.length).toBe(2);
+      expect(titles2[0].text()).toContain('最近使用颜色');
+      expect(panel2.findAll('.t-color-picker__swatches')[0].findAll('.t-color-picker__swatches--item').length).toBe(0);
+      await panel2.find('.t-color-picker__swatches').find('.t-color-picker__icon').trigger('click');
+      expect(handleRecentColorsChange).toBeCalled();
+      expect(Array.isArray(handleRecentColorsChange.mock.calls[0][0])).toBeTruthy();
+    });
+
     it(':selectInputProps[object]', async () => {
       const { panel } = await mountColorPickerAndTriggerPanel({
         props: { value: '0052d9', selectInputProps: { disabled: true } },
@@ -220,7 +249,7 @@ describe('ColorPicker', () => {
     });
   });
 
-  describe(':events', () => {
+  describe('events', () => {
     it('change', async () => {
       const data = ref('rgb(0, 82, 217)');
       const fn = vi.fn();

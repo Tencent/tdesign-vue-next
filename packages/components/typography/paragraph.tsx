@@ -21,11 +21,13 @@ export default defineComponent({
 
     return () => {
       return props.ellipsis ? (
-        <Ellipsis {...props} class={COMPONENT_NAME.value}>
+        <Ellipsis ellipsis={props.ellipsis} style={props.style} class={COMPONENT_NAME.value}>
           {content.value}
         </Ellipsis>
       ) : (
-        <p class={COMPONENT_NAME.value}>{content.value}</p>
+        <p class={COMPONENT_NAME.value} style={props.style}>
+          {content.value}
+        </p>
       );
     };
   },

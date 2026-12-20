@@ -2,6 +2,7 @@ import { onBeforeUnmount, onMounted, computed, defineComponent, nextTick, onUpda
 import { CloseIcon as TdCloseIcon } from 'tdesign-icons-vue-next';
 import {
   useConfig,
+  useAttach,
   useContent,
   useTNodeJSX,
   useTeleport,
@@ -41,7 +42,8 @@ export default defineComponent({
     const isMounted = ref(false);
 
     // teleport容器
-    const teleportElement = useTeleport(() => props.attach);
+    const attach = useAttach('drawer', () => props.attach);
+    const teleportElement = useTeleport(attach);
 
     const confirmBtnAction = (e: MouseEvent) => {
       props.onConfirm?.({ e });
@@ -60,7 +62,6 @@ export default defineComponent({
         [`${COMPONENT_NAME.value}--attach`]: props.showInAttachedElement,
         [`${COMPONENT_NAME.value}--without-mask`]: !props.showOverlay,
       },
-      props.drawerClassName,
     ]);
 
     const sizeValue = computed(() => {
@@ -84,6 +85,7 @@ export default defineComponent({
     const wrapperClasses = computed(() => [
       `${COMPONENT_NAME.value}__content-wrapper`,
       `${COMPONENT_NAME.value}__content-wrapper--${props.placement}`,
+      props.drawerClassName,
     ]);
 
     const parentNode = computed<HTMLElement>(() => drawerEle.value?.parentNode as HTMLElement);
@@ -116,9 +118,6 @@ export default defineComponent({
         styleEl.value?.parentNode?.removeChild?.(styleEl.value);
         styleEl.value = null;
       }, 150);
-      nextTick(() => {
-        drawerEle.value?.focus?.();
-      });
     };
 
     const TRANSITION_CSS_MARGIN = 'transition: margin 300ms cubic-bezier(0.7, 0.3, 0.1, 1) 0s;';
@@ -224,6 +223,7 @@ export default defineComponent({
       setTimeout(() => (isVisible.value = value));
     };
 
+    // 防滚动穿透：注入 html body { overflow-y: hidden } 锁滚动样式
     const addStyleElToHead = () => {
       if (
         !props.showInAttachedElement &&
@@ -240,16 +240,25 @@ export default defineComponent({
       }
     };
 
+    watch(isVisible, (value) => {
+      if (value) {
+        addStyleElToHead();
+      } else {
+        clearStyleEl();
+      }
+    });
+
     watch(
       () => props.visible,
       (value) => {
         if (isServer) return;
         if (value) {
-          addStyleElToHead();
           props.onBeforeOpen?.();
         } else {
-          clearStyleEl();
           props.onBeforeClose?.();
+          nextTick(() => {
+            drawerEle.value?.focus?.();
+          });
         }
 
         updateVisibleState(value);
@@ -305,7 +314,7 @@ export default defineComponent({
       const defaultFooter = getDefaultFooter();
 
       return (
-        <Teleport disabled={!props.attach || !teleportElement.value} to={teleportElement.value}>
+        <Teleport disabled={!attach.value || !teleportElement.value} to={teleportElement.value}>
           <div
             ref={drawerEle}
             class={drawerClasses.value}

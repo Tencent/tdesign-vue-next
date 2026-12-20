@@ -1,4 +1,5 @@
 node_modules
+.pnpm-store
 .DS_Store
 
 # build files
@@ -11,8 +12,6 @@ _example-js/
 .nuxt
 .output
 
-_site
-_static_site
 package
 tmp*
 temp*
@@ -32,6 +31,5 @@ Dockerfile
 robotMsg.json
 .gitlogmap
 .eslintcache
-.codebuddy
 .tico
 .claude

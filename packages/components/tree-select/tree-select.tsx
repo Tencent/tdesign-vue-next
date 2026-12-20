@@ -8,7 +8,6 @@ import SelectInput, { TdSelectInputProps } from '../select-input';
 import FakeArrow from '../common-components/fake-arrow';
 import { PopupVisibleChangeContext } from '../popup';
 
-import { INodeOptions } from './types';
 import { TreeSelectValue, TdTreeSelectProps, TreeSelectValueChangeTrigger } from './type';
 import { TreeOptionData } from '../common';
 import props from './props';
@@ -65,15 +64,32 @@ export default defineComponent({
       'inputValue',
     );
 
+    const realValue = computed(() => {
+      if (!isEmpty(props.treeProps) && !isEmpty((props.treeProps as TreeProps).keys)) {
+        return (props.treeProps as TreeProps).keys.value || 'value';
+      }
+      return props.keys?.value || 'value';
+    });
+
+    const getObjectValue = (value: TreeSelectValue): TreeNodeValue => {
+      const option = value as Record<string, TreeNodeValue>;
+      return option?.[realValue.value] ?? option?.value;
+    };
+
     /**
      * 设置树的所有父节点展开
      */
     const setTreeParentsExpanded = () => {
       const getParents = (value: TreeSelectValue) =>
-        findParentValues(props.data, value, realValue.value, realChildren.value);
+        findParentValues(
+          props.data,
+          isObjectValue.value ? getObjectValue(value) : value,
+          realValue.value,
+          realChildren.value,
+        );
 
       let treeParents: TreeSelectValue[] = [];
-      if (treeSelectValue.value) {
+      if (!isNil(treeSelectValue.value) && treeSelectValue.value !== '') {
         if (Array.isArray(treeSelectValue.value) && props.multiple) {
           treeParents = treeSelectValue.value.flatMap(getParents);
         } else if (!Array.isArray(treeSelectValue.value) && !props.multiple) {
@@ -145,7 +161,7 @@ export default defineComponent({
       if (props.multiple) {
         if (isObjectValue.value) {
           return isArray(treeSelectValue.value)
-            ? (treeSelectValue.value as Array<TreeSelectValue>).map((item) => (item as INodeOptions).value)
+            ? (treeSelectValue.value as Array<TreeSelectValue>).map(getObjectValue)
             : [];
         }
         return isArray(treeSelectValue.value)
@@ -171,13 +187,6 @@ export default defineComponent({
       return props.keys?.label || 'label';
     });
 
-    const realValue = computed(() => {
-      if (!isEmpty(props.treeProps) && !isEmpty((props.treeProps as TreeProps).keys)) {
-        return (props.treeProps as TreeProps).keys.value || 'value';
-      }
-      return props.keys?.value || 'value';
-    });
-
     const realChildren = computed(() => {
       if (!isEmpty(props.treeProps) && !isEmpty((props.treeProps as TreeProps).keys)) {
         return (props.treeProps as TreeProps).keys.children || 'children';
@@ -187,13 +196,17 @@ export default defineComponent({
 
     onMounted(async () => {
       setTreeParentsExpanded();
-      if (!treeSelectValue.value && props.defaultValue) {
+      if (
+        (isNil(treeSelectValue.value) || treeSelectValue.value === '') &&
+        !isNil(props.defaultValue) &&
+        props.defaultValue !== ''
+      ) {
         change(props.defaultValue, null, 'uncheck');
       }
       if (isObjectValue.value) {
         actived.value = isArray(treeSelectValue.value)
-          ? (treeSelectValue.value as Array<TreeSelectValue>).map((item) => (item as INodeOptions)?.value)
-          : [(treeSelectValue.value as INodeOptions)?.value];
+          ? (treeSelectValue.value as Array<TreeSelectValue>).map(getObjectValue)
+          : [getObjectValue(treeSelectValue.value)];
       } else {
         (actived.value as TreeSelectValue) = isArray(treeSelectValue.value)
           ? treeSelectValue.value
@@ -251,7 +264,8 @@ export default defineComponent({
         return;
       }
       // 单选模式重复选择不清空
-      if (treeSelectValue.value === context.node.data[realValue.value]) {
+      const selectedValue = isObjectValue.value ? getObjectValue(treeSelectValue.value) : treeSelectValue.value;
+      if (selectedValue === context.node.data[realValue.value]) {
         return;
       }
       let current: TreeSelectValue = valueParam;
@@ -283,10 +297,54 @@ export default defineComponent({
       props.onSearch?.(String(value));
     };
 
+    const getTagRelatedValues = (value: TreeNodeValue) => {
+      const node: TreeNodeModel = treeRef.value?.getItem(value);
+      const parents = node
+        ? node.getParents().map((parent) => parent.value)
+        : findParentValues(props.data, value, realValue.value, realChildren.value);
+      const related = new Set([value, ...parents]);
+      const collectChildren = (nodeValue: TreeNodeValue, data: TreeOptionData) => {
+        const item: TreeNodeModel = treeRef.value?.getItem(nodeValue);
+        const treeNode = treeRef.value?.store.getNode(nodeValue);
+        // setItem 可能覆盖 data，因此优先读取节点的实际状态。
+        const checkable =
+          treeNode?.isCheckable() ??
+          (isBoolean(data.checkable) ? data.checkable : props.treeProps?.checkable ?? props.multiple);
+        const disabled =
+          treeNode?.isDisabledState() ??
+          (props.treeProps?.disabled ||
+            props.treeProps?.disableCheck === true ||
+            data[(props.treeProps?.keys?.disabled || props.keys?.disabled || 'disabled') as keyof TreeOptionData] ===
+              true);
+        if (!checkable || disabled) return false;
+        const children = item ? item.getChildren(false) : data[realChildren.value];
+        if (!isArray(children)) return true;
+        children.forEach((child) => {
+          const childValue = item ? child.value : child[realValue.value];
+          if (collectChildren(childValue, item ? child.data : child)) related.add(childValue);
+        });
+        return true;
+      };
+      const data = node?.data ?? getTreeNode(props.data, value);
+      if (data) collectChildren(value, data as TreeOptionData);
+      return related;
+    };
+
     const tagChange: TdSelectInputProps['onTagChange'] = (value, context) => {
       const { trigger, index } = context;
-      if (['tag-remove', 'backspace'].includes(trigger)) {
-        isArray(treeSelectValue.value) && (treeSelectValue.value as Array<TreeSelectValue>).splice(index, 1);
+      if (['tag-remove', 'backspace'].includes(trigger) && isArray(treeSelectValue.value)) {
+        const values = treeSelectValue.value as Array<TreeSelectValue>;
+        const [removed] = values.splice(index, 1);
+        if (props.multiple && props.treeProps?.valueMode === 'all' && !props.treeProps.checkStrictly) {
+          const getValue = (item: TreeSelectValue) =>
+            isObjectValue.value ? getObjectValue(item) : (item as TreeNodeValue);
+          const related = getTagRelatedValues(getValue(removed));
+          let remaining = 0;
+          values.forEach((item) => {
+            if (!related.has(getValue(item))) values[remaining++] = item;
+          });
+          values.splice(remaining);
+        }
       }
       props.onRemove?.({ value, data: null, e: context && (context.e as MouseEvent) });
       change(treeSelectValue.value, null, trigger as 'tag-remove' | 'backspace', context?.e as MouseEvent, index);
@@ -299,7 +357,7 @@ export default defineComponent({
     };
     const changeNodeInfo = async () => {
       if (!props.multiple) {
-        if (treeSelectValue.value || treeSelectValue.value === 0) {
+        if (!isNil(treeSelectValue.value) && treeSelectValue.value !== '') {
           nodeInfo.value = getSingleNodeInfo();
         } else {
           nodeInfo.value = '';
@@ -316,13 +374,13 @@ export default defineComponent({
     };
 
     const getSingleNodeInfo = () => {
-      const nodeValue = isObjectValue.value ? (treeSelectValue.value as INodeOptions).value : treeSelectValue.value;
+      const nodeValue = isObjectValue.value ? getObjectValue(treeSelectValue.value) : treeSelectValue.value;
       return getNodeItem(nodeValue);
     };
 
     const getMultipleNodeInfo = () => {
       return (treeSelectValue.value as Array<TreeSelectValue>).map((value) => {
-        const nodeValue = isObjectValue.value ? (value as INodeOptions).value : value;
+        const nodeValue = isObjectValue.value ? getObjectValue(value) : value;
         return getNodeItem(nodeValue);
       });
     };

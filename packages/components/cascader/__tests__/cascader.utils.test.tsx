@@ -62,9 +62,20 @@ describe('Cascader utils', () => {
       expect(getSingleContent(asContext({ multiple: true, value: 'child', treeStore }))).toBe('');
       expect(getSingleContent(asContext({ multiple: false, value: '', treeStore }))).toBe('');
       expect(getSingleContent(asContext({ multiple: false, value: ['child'], treeStore }))).toBe('');
-      expect(getSingleContent(asContext({ multiple: false, value: 0, treeStore }))).toBe(0);
+      expect(getSingleContent(asContext({ multiple: false, value: 0, treeStore }))).toBe('0');
+      expect(getSingleContent(asContext({ multiple: false, value: 1596595651, treeStore }))).toBe('1596595651');
       expect(getSingleContent(asContext({ multiple: false, value: 'unknown', treeStore }))).toBe('unknown');
     });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/6798
+    it.each([null, undefined, Number.NaN])(
+      'getSingleContent() treats %s as empty without looking up nodes',
+      (value) => {
+        const treeStore = { getNodes: vi.fn(() => []) };
+        expect(getSingleContent(asContext({ multiple: false, value, treeStore }))).toBe('');
+        expect(treeStore.getNodes).not.toHaveBeenCalled();
+      },
+    );
 
     it('getSingleContent() returns either the full path or leaf label', () => {
       const { child } = createPathNodes();
@@ -82,6 +93,7 @@ describe('Cascader utils', () => {
       expect(getSingleContent(asContext({ multiple: false, value: 'raw', treeStore, showAllLevels: true }))).toBe(
         'raw',
       );
+      expect(getSingleContent(asContext({ multiple: false, value: 42, treeStore, showAllLevels: true }))).toBe('42');
     });
 
     it('getMultipleContent() handles incompatible and missing values', () => {

@@ -8,14 +8,14 @@ import coloPickerPaneProps from '@tdesign/components/color-picker/color-picker-p
  * 因为在 color-picker 中已经测试过基本的 props 了，因此这里只是做额外的测试
  */
 describe('ColorPickerPanel', () => {
-  describe(':ui', () => {
+  describe('scenarios', () => {
     it(':mount', () => {
       const wrapper = mount(() => <ColorPickerPanel />);
       expect(wrapper.element).toMatchSnapshot();
     });
   });
 
-  describe(':props', () => {
+  describe('props', () => {
     it(':format', () => {
       const validator = coloPickerPaneProps.format.validator;
       expect(validator(undefined)).toBe(true);
@@ -47,9 +47,30 @@ describe('ColorPickerPanel', () => {
       );
       expect(wrapper.find('.t-color-picker__swatches .t-color-picker__icon').exists()).toBeFalsy();
     });
+
+    it(':recentColors[boolean]', async () => {
+      const wrapper1 = mount(() => <ColorPickerPanel recentColors={false} />);
+      const titles1 = wrapper1.findAll('.t-color-picker__swatches--title');
+      expect(titles1.length).toBe(1);
+      expect(titles1[0].text()).not.toContain('最近使用颜色');
+
+      const handleRecentColorsChange = vi.fn();
+      const wrapper2 = mount(() => (
+        <ColorPickerPanel value="#0052d9" recentColors={true} onRecentColorsChange={handleRecentColorsChange} />
+      ));
+      const titles2 = wrapper2.findAll('.t-color-picker__swatches--title');
+      expect(titles2.length).toBe(2);
+      expect(titles2[0].text()).toContain('最近使用颜色');
+      expect(wrapper2.findAll('.t-color-picker__swatches')[0].findAll('.t-color-picker__swatches--item').length).toBe(
+        0,
+      );
+      await wrapper2.find('.t-color-picker__swatches').find('.t-color-picker__icon').trigger('click');
+      expect(handleRecentColorsChange).toBeCalled();
+      expect(Array.isArray(handleRecentColorsChange.mock.calls[0][0])).toBeTruthy();
+    });
   });
 
-  describe(':event', () => {
+  describe('events', () => {
     it(':change', async () => {
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
       const fn1 = vi.fn((value: string, context: { color: ColorObject; trigger: ColorPickerChangeTrigger }) => {});

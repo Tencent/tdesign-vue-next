@@ -23,10 +23,13 @@ export interface TdMenuInterface {
 }
 
 export interface TdSubMenuInterface {
+  popupVisible?: boolean;
+  popupTrigger?: HTMLElement;
   value?: MenuValue;
   hasIcon?: boolean;
   addMenuItem?: (item: TdMenuItem) => void;
   setSubPopup?: (popupRef: HTMLElement) => void;
   closeParentPopup?: (e: MouseEvent) => void;
+  closeOnSelect?: () => void;
   cancelHideTimer?: () => void;
 }

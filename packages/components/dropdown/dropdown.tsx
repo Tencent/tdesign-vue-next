@@ -1,4 +1,4 @@
-import { defineComponent, ref, computed } from 'vue';
+import { defineComponent, ref, computed, provide, nextTick, onBeforeUnmount } from 'vue';
 import { omit, isArray, isNumber } from 'lodash-es';
 
 import Popup, { PopupVisibleChangeContext } from '../popup/index';
@@ -8,6 +8,7 @@ import props from './props';
 import { useTNodeJSX, usePrefixClass } from '@tdesign/shared-hooks';
 
 import useDropdownOptions from './hooks/useDropdownOptions';
+import { dropdownHoverKey } from './constants';
 
 export default defineComponent({
   name: 'TDropdown',
@@ -17,6 +18,26 @@ export default defineComponent({
     const COMPONENT_NAME = usePrefixClass('dropdown');
     const popupElem = ref(null);
     const isPopupVisible = ref(false);
+    const menuRef = ref<InstanceType<typeof DropdownMenu>>();
+    let protecting = false;
+    let pendingClose: PopupVisibleChangeContext | undefined;
+
+    provide(dropdownHoverKey, (active, event) => {
+      protecting = active;
+      if (active) return;
+      // A deeper branch may replace the released path during the same native event.
+      nextTick(() => {
+        if (protecting || !pendingClose) return;
+        const context = pendingClose;
+        pendingClose = undefined;
+        const target = event?.type === 'mouseleave' || event?.type === 'mouseout' ? event.relatedTarget : event?.target;
+        if (target && menuRef.value?.$el?.contains(target)) return;
+        handleVisibleChange(false, { ...context, e: event ?? context.e });
+      });
+    });
+    onBeforeUnmount(() => {
+      pendingClose = undefined;
+    });
 
     const manualCloseTimeout = computed(() => {
       const delay = props.popupProps?.delay;
@@ -39,6 +60,11 @@ export default defineComponent({
     };
 
     const handleVisibleChange = (visible: boolean, context: PopupVisibleChangeContext) => {
+      if (!visible && context.trigger === 'trigger-element-hover' && protecting) {
+        pendingClose = context;
+        return;
+      }
+      pendingClose = undefined;
       isPopupVisible.value = visible;
 
       props.popupProps?.onVisibleChange?.(visible, context);
@@ -75,6 +101,7 @@ export default defineComponent({
             content: () =>
               options.value?.length ? (
                 <DropdownMenu
+                  ref={menuRef}
                   {...omit(props, 'onClick')}
                   options={options.value}
                   onClick={handleMenuClick}

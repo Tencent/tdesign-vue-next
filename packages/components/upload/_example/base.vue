@@ -25,7 +25,7 @@
       <t-upload
         ref="uploadRef1"
         v-model="files1"
-        action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
         :headers="{ a: 'N1', b: 'N2' }"
         :placeholder="multiple ? '文件数量不超过 5 个' : '要求文件大小在 1M 以内'"
         :multiple="multiple"
@@ -53,7 +53,7 @@
         :is-batch-upload="isBatchUpload"
         :trigger-button-props="{ theme: 'primary', variant: 'base' }"
         placeholder="这是一段没有文件时的占位文本"
-        action="//service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="//1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
         :style="{ marginLeft: '40px' }"
         @fail="handleFail"
         @progress="handleProgress"
@@ -71,7 +71,7 @@
         :is-batch-upload="isBatchUpload"
         :format-response="formatResponse"
         placeholder="文件上传失败示例"
-        action="//service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="//1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
         :style="{ marginLeft: '60px' }"
         @fail="handleFail"
       >

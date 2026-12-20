@@ -5,6 +5,120 @@ toc: false
 docClass: timeline
 ---
 
+## 🌈 1.21.1 `2026-12-08`
+
+### 🐞 Bug Fixes
+
+- `Dropdown`: Improved the mouse interaction experience when moving diagonally into and out of multi-level pop-up menus, preventing accidental switching or closing of the menu panel when passing by items or gaps in the same level of menu @uyarn ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+- `Menu`: Improved the mouse interaction experience when moving diagonally into and out of multi-level pop-up menus, preventing accidental switching or closing of the menu panel when passing by items or gaps in the same level of menu @RSS1102 ([#7040](https://github.com/Tencent/tdesign-vue-next/pull/7040))
+
+## 🌈 1.21.0 `2026-12-03`
+
+### 🚀 Features
+
+- `Checkbox`: The icons inside this component have been optimized to use SVG resources, improving consistency in appearance @uyarn @RylanBot ([#7039](https://github.com/Tencent/tdesign-vue-next/pull/7039))
+- `Scrollbar`: A new `Scrollbar` component has been added @Wesley-0808 ([#7084](https://github.com/Tencent/tdesign-vue-next/pull/7084))
+- `Split`: A new Split panel component has been added @uyarn ([#7088](https://github.com/Tencent/tdesign-vue-next/pull/7088))
+- `Table`: 
+    - For editable tables, a new `blur` type has been added to the validateTrigger option @uyarn ([#7128](https://github.com/Tencent/tdesign-vue-next/pull/7128))
+    - Enhance shadow effects for tables with fixed columns @uyarn ([common#2804](https://github.com/Tencent/tdesign-common/pull/2804))
+
+### 🐞 Bug Fixes
+
+- `i18n`: Fixed incorrect Korean translations @wonjangcloud9 ([common#2804](https://github.com/Tencent/tdesign-common/pull/2804))
+- `Button`: Fixed style issues with small circular buttons @Hstealth ([#7092](https://github.com/Tencent/tdesign-vue-next/pull/7092))
+- `Dialog`: Fixed an issue where nodes were not properly cleaned up after the dialog was closed, leading to memory leaks @lanqing431 ([#7119](https://github.com/Tencent/tdesign-vue-next/pull/7119))
+- `Drawer`:
+  - Fixed the issue where scrolling was still possible on the background page when `preventScrollThrough` was enabled @lnuxe ([#7050](https://github.com/Tencent/tdesign-vue-next/pull/7050))
+  - Fixed an error in how `drawerClassName` was applied to nodes; it now affects only the internal nodes, resulting in the same behavior as other similar components like Dialog. Those who previously applied `drawerClassName` using incorrect logic should be aware of this change ⚠️ @lnuxe ([#7086](https://github.com/Tencent/tdesign-vue-next/pull/7086))
+- `Input`: Fixed an issue where the right input field was obscured when hovering over the left input field in a combined input box @RSS1102 ([#7121](https://github.com/Tencent/tdesign-vue-next/pull/7121))
+- `InputNumber`: Fixed an issue where inputs below the minimum value value were not corrected after losing focus in large-number mode @yunfeizhu ([#7098](https://github.com/Tencent/tdesign-vue-next/pull/7098))
+- `RangeInput`: Fixed an issue where clearing one side accidentally deleted values from the other side and triggered change callbacks repeatedly @yunfeizhu ([#7102](https://github.com/Tencent/tdesign-vue-next/pull/7102))
+- `Select`: Fixed an issue where the selected item was not automatically scrolled to when reopening a dropdown with grouping options @Hstealth ([#7095](https://github.com/Tencent/tdesign-vue-next/pull/7095))
+- `Table`: Fixed an issue where scrollable content was visible through fixed columns when a transparent theme color was used for the selection background @Huuyii-sleeping ([common#2807](https://github.com/Tencent/tdesign-common/pull/2807))
+- `Transfer`:
+  - Fixed an issue where no results were displayed despite matches found after paging @yunfeizhu ([#7055](https://github.com/Tencent/tdesign-vue-next/pull/7055))
+  - Fixed an issue where searching and paging were still possible even after the component was disabled @yunfeizhu ([#7091](https://github.com/Tencent/tdesign-vue-next/pull/7091))
+- `Typography`: Fixed issues where, when `ellipsis` and `copyable` were both enabled for `Text`, the copy button ended up on the next line below the text and the container height became abnormal; also fixed an issue where the title style was lost when `ellipsis` was enabled for `Title` @liweijie0812 ([#7125](https://github.com/Tencent/tdesign-vue-next/pull/7125))
+
+## 🌈 1.20.11 `2026-11-05`
+
+### 🚀 Features
+
+- `Cascader`: Supports `bigint` values for selections @RSS1102 ([#7017](https://github.com/Tencent/tdesign-vue-next/pull/7017))
+- `Tree`: 
+    - Fixed the logic in version `1.20.10` that prevented child nodes from being considered in parent node evaluations; added `checkAllAffectedBy` to allow configuration of whether child nodes should be included in the determination of full/selective states for parent nodes, with the default value set to `all`, consistent with versions `1.20.9` and earlier @RSS1102 ([#7031](https://github.com/Tencent/tdesign-vue-next/pull/7031))
+    - Supports `bigint` values for node data @RSS1102 ([#7017]
+- `TreeSelect`: Supports `bigint` values for selections @RSS1102 ([#7017](https://github.com/Tencent/tdesign-vue-next/pull/7017))
+
+### 🐞 Bug Fixes
+
+- Fixed the issue where the diagonal corner animation of multiple components could not fill the container completely @RylanBot ([#7011](https://github.com/Tencent/tdesign-vue-next/pull/7011))
+- `Form`: Fixed the problem where error messages reappeared after calling `clearValidate`, even when asynchronous validation was still in progress @FOWEPJF255 ([#7010](https://github.com/Tencent/tdesign-vue-next/pull/7010))
+- `Link`: Fixed the issue where clicking on elements while they were disabled could still trigger actions such as Popconfirm @PointerL ([#7020](https://github.com/Tencent/tdesign-vue-next/pull/7020))
+- `Select`: Fixed the problem where options could still be selected and the `change` event could be triggered even when the dropdown panel was dynamically disabled after it had been opened @Xapollon430 ([#7041](https://github.com/Tencent/tdesign-vue-next/pull/7041))
+- `Table`: Fixed issues caused by the `validateTableData` method failing to retrieve the latest data after version `1.20.5`, resulting in functional abnormalities @uyarn ([#7044](https://github.com/Tencent/tdesign-vue-next/pull/7044))
+- `Tree`: Supports `bigint` values for node data; fixed issues related to node activation, operations on nodes with zero values, and abnormal tree data due to mixed-type node values. @RSS1102 ([#7017](https://github.com/Tencent/tdesign-vue-next/pull/7017))
+- `TreeSelect`:  Fixed issues related to the parsing of selected values for objects using custom keys, the expansion of parent nodes, and determining duplicate selections @RSS1102 ([#7019](https://github.com/Tencent/tdesign-vue-next/pull/7019))
+
+### 🚧 Others
+
+- `ColorPicker`: Adjusted the width of the color format selector to improve display by addressing issues of incomplete rendering @runoob-coder ([common#2726](https://github.com/Tencent/tdesign-common/pull/2726))
+- `Empty`: Replaced built-in SVG files with icons from an icon library @liweijie0812 ([#7043](https://github.com/Tencent/tdesign-vue-next/pull/7043))
+
+## 🌈 1.20.10 `2026-10-15`
+
+### 🐞 Bug Fixes
+
+- `Cascader`: Fixed a placeholder type warning triggered when expanding the panel if a numeric value does not exist in `options` @Blackn-L ([#6993](https://github.com/Tencent/tdesign-vue-next/pull/6993))
+- `Dialog`: Fixed pressing Enter inside a Textarea to insert a line break incorrectly confirming the dialog when `confirmOnEnter` is enabled @lifuyue ([#6991](https://github.com/Tencent/tdesign-vue-next/pull/6991))
+- `Form`: Fixed Form styling regressions introduced after version `1.20.8` @uyarn ([#7005](https://github.com/Tencent/tdesign-vue-next/pull/7005))
+- `InputNumber`: Fixed empty input not restoring the value retained by the parent after losing focus, ensuring Slider numeric inputs correctly display the current value while inputs that accept empty values remain empty @dvd233 ([#6995](https://github.com/Tencent/tdesign-vue-next/pull/6995))
+- `Table`: Fixed the `scrollToElement` method not supporting zero-valued row identifiers and incorrect positioning offsets during virtual scrolling @Blackn-L ([#6994](https://github.com/Tencent/tdesign-vue-next/pull/6994))
+- `Tree`: 
+  - Fixed an incorrect parent node select-all display when disabled child nodes exist @RSS1102 ([#6999](https://github.com/Tencent/tdesign-vue-next/pull/6999))
+  - Fixed parent nodes not being included in the returned value when disabled child nodes exist and `valueMode` is set to `all` @RSS1102 ([#6999](https://github.com/Tencent/tdesign-vue-next/pull/6999))
+- `TreeSelect`: Fixed values and tree checked states becoming out of sync after removing tags in `all` mode @dvd233 ([#6998](https://github.com/Tencent/tdesign-vue-next/pull/6998))
+
+### 📝 Documentation
+
+- `Comment`: Corrected the type description of the `avatar` property and removed the unsupported `AvatarProps` type @liweijie0812 ([#7008](https://github.com/Tencent/tdesign-vue-next/pull/7008))
+
+## 🌈 1.20.9 `2026-09-30`
+
+### 🚀 Features
+
+- `Calendar`: The `value` property now supports setting a null value @uyarn ([#6986](https://github.com/Tencent/tdesign-vue-next/pull/6986))
+- `ConfigProvider`: A new `attach` property has been added to enable unified configuration of the mounting nodes for Dialog, Drawer, Popup, and ImageViewer; component properties take precedence while the original default behaviors are retained @SadWood ([#6976](https://github.com/Tencent/tdesign-vue-next/pull/6976))
+
+### 🐞 Bug Fixes
+
+- `ColorPicker`: Fixed issues related to the boolean data type of `recentColors` as well as related warnings @liweijie0812 ([#6984](https://github.com/Tencent/tdesign-vue-next/pull/6984))
+- `Dialog`: Fixed the problem where custom styles were not applied to the actual nodes after the plugin’s overlay was mounted @SadWood ([#6976](https://github.com/Tencent/tdesign-vue-next/pull/6976))
+- `Drawer`: Fixed the problem where custom styles were not applied to the actual nodes after the plugin’s overlay was mounted @SadWood ([#6976](https://github.com/Tencent/tdesign-vue-next/pull/6976))
+- `Form`: Fixed an issue where consecutive validation attempts failed when using regex patterns with `g` or `y` flags in the `pattern` setting @kwy404 ([#6982](https://github.com/Tencent/tdesign-vue-next/pull/6982))
+- `Popup`: Fixed the problem where the popup closed accidentally when clicking on its content or when a nested popup was displayed within it in Shadow DOM environments @liweijie0812 ([#6980](https://github.com/Tencent/tdesign-vue-next/pull/6980))
+
+## 🌈 1.20.8 `2026-09-17`
+
+### 🚀 Features
+
+- `Form`: A `--last` identifier is added to the last form field, ensuring that the `margin` style is applied correctly @Zn-Dk ([#6952](https://github.com/Tencent/tdesign-vue-next/pull/6952))
+
+### 🐞 Bug Fixes
+
+- `Breadcrumb`: Fixed the issue where the `icon` was compressed when long text was used. @dvd233 ([common #2687](https://github.com/Tencent/tdesign-common/pull/2687)） ([#6963](https://github.com/Tencent/tdesign-vue-next/pull/6963))
+- `ColorPicker`: Improved the appearance of the input field when the alpha channel is enabled. @uyarn ([#6970](https://github.com/Tencent/tdesign-vue-next/pull/6970))
+- `Dropdown`: Fixed the issue where the type of parameters passed to the `onClick` callback did not match what was actually used at runtime. @dvd233 ([#6959](https://github.com/Tencent/tdesign-vue-next/pull/6959))
+- `Icon`: Corrected the layer ID error for the USB icon, which caused rendering issues in dark mode. @uyarn ([icons#298](https://github.com/Tencent/tdesign-icons/pull/298)) ([#6947](https://github.com/Tencent/tdesign-vue-next/pull/6947))
+- `Menu`: Fixed errors related to the failure to render sub-menus in certain scenarios that occurred after the `1.20.7` version update. @dvd233 ([#6967](https://github.com/Tencent/tdesign-vue-next/pull/6967))
+- `Swiper`: 
+  - Fixed the issue where the `current` value of `0` was overridden by `defaultCurrent`. @zhangpaopao0609 ([#6889](https://github.com/Tencent/tdesign-vue-next/pull/6889))
+  - Fixed the issue where custom navigation elements were not displayed when a function was passed as the `navigation` parameter. @zhangpaopao0609 ([#6889](https://github.com/Tencent/tdesign-vue-next/pull/6889))
+- `Upload`: 
+  - Fixed the issue where no progress updates were sent when `useMockProgress=false`. @anlyyao ([common#2690](https://github.com/Tencent/tdesign-common/pull/2690))
+  - Fixed the issue where changes to the list of attached files were overwritten after automatic uploading, causing previously deleted files to reappear. @yunfeizhu ([#6969](https://github.com/Tencent/tdesign-vue-next/pull/6969))
+
 ## 🌈 1.20.7 `2026-08-27`
 
 ### 🐞 Bug Fixes

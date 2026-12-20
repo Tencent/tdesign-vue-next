@@ -6,7 +6,7 @@ import InputNumberProps from '@tdesign/components/input-number/props';
 import { TdInputNumberProps, InputNumberValue } from '@tdesign/components/input-number/type';
 
 describe('InputNumber', () => {
-  describe(':props', () => {
+  describe('props', () => {
     it(':align[string]', () => {
       const alignList: TdInputNumberProps['align'][] = ['center', 'right', 'left'];
       alignList.forEach((align) => {
@@ -509,7 +509,7 @@ describe('InputNumber', () => {
     });
   });
 
-  describe(':events', () => {
+  describe('events', () => {
     it(':onBlur', async () => {
       const value = ref(100);
       const fn = vi.fn();
@@ -693,6 +693,155 @@ describe('InputNumber', () => {
 
       expect(decreaseBtn.classes()).toContain('t-is-disabled');
     });
+  });
+
+  describe('scenarios', () => {
+    describe.each(['model', 'default'])('large-number blur limits with %s value', (mode) => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7097
+      it.each([
+        {
+          min: '10000000000000000001',
+          input: '10000000000000000000',
+          expected: '10000000000000000001',
+          allowInputOverLimit: false,
+        },
+        {
+          min: '-10000000000000000001',
+          input: '-10000000000000000002',
+          expected: '-10000000000000000001',
+          allowInputOverLimit: false,
+        },
+        {
+          min: '0.10000000000000000002',
+          input: '0.10000000000000000001',
+          expected: '0.10000000000000000002',
+          allowInputOverLimit: false,
+        },
+        {
+          min: '10000000000000000001',
+          input: '10000000000000000010',
+          expected: '10000000000000000009',
+          allowInputOverLimit: false,
+        },
+        {
+          min: '10000000000000000001',
+          input: '10000000000000000004',
+          expected: '10000000000000000004',
+          allowInputOverLimit: false,
+        },
+        {
+          min: '10000000000000000001',
+          input: '10000000000000000000',
+          expected: '10000000000000000000',
+          allowInputOverLimit: true,
+        },
+        { min: '10000000000000000001', input: '', expected: '', allowInputOverLimit: false },
+      ])(
+        'blurs $input with min=$min and allowInputOverLimit=$allowInputOverLimit',
+        async ({ min, input: enteredValue, expected, allowInputOverLimit }) => {
+          const value = ref(min);
+          const onChange = vi.fn();
+          const onBlur = vi.fn();
+          const props = { min, max: '10000000000000000009', largeNumber: true, allowInputOverLimit, onChange, onBlur };
+          const wrapper = mount(() =>
+            mode === 'model' ? (
+              <InputNumber {...props} v-model={value.value} />
+            ) : (
+              <InputNumber {...props} defaultValue={min} />
+            ),
+          );
+          const input = wrapper.find('input');
+          await input.trigger('focus');
+          await input.setValue(enteredValue);
+          onChange.mockClear();
+
+          await input.trigger('blur');
+
+          expect((input.element as HTMLInputElement).value).toBe(expected);
+          expect(onBlur).toHaveBeenCalledExactlyOnceWith(expected, { e: expect.any(FocusEvent) });
+          expect(onChange).toHaveBeenCalledTimes(enteredValue === expected ? 0 : 1);
+          if (enteredValue !== expected) {
+            expect(onChange).toHaveBeenCalledWith(expected, { type: 'blur', e: expect.any(FocusEvent) });
+          }
+          if (mode === 'model') expect(value.value).toBe(expected);
+          wrapper.unmount();
+        },
+      );
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/5832
+    it.each([0, 50])('restores the retained value %i after empty input on blur', async (value) => {
+      const onChange = vi.fn();
+      const onBlur = vi.fn();
+      const onValidate = vi.fn();
+      const wrapper = mount(<InputNumber value={value} onChange={onChange} onBlur={onBlur} onValidate={onValidate} />);
+      const input = wrapper.find('input');
+      onValidate.mockClear();
+
+      await input.trigger('focus');
+      await input.setValue('');
+      expect((input.element as HTMLInputElement).value).toBe('');
+      await input.trigger('blur');
+
+      expect((input.element as HTMLInputElement).value).toBe(String(value));
+      expect(onChange.mock.calls.map(([, context]) => context.type)).toEqual(['input', 'blur']);
+      expect(onChange.mock.calls.every(([value]) => value === undefined)).toBe(true);
+      expect(onBlur).toHaveBeenCalledExactlyOnceWith(undefined, { e: expect.any(FocusEvent) });
+      expect(onValidate).not.toHaveBeenCalled();
+      wrapper.unmount();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/5832
+    it('restores formatting and decimal places after empty input on blur', async () => {
+      const wrapper = mount(
+        <InputNumber value={12.5} decimalPlaces={2} format={(_, { fixedNumber }) => `$${fixedNumber}`} />,
+      );
+      const input = wrapper.find('input');
+      await input.trigger('focus');
+      await input.setValue('');
+      await input.trigger('blur');
+      expect((input.element as HTMLInputElement).value).toBe('$12.50');
+      wrapper.unmount();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/5832
+    it('preserves retained large-number precision after empty input on blur', async () => {
+      const value = '12345678901234567890';
+      const wrapper = mount(<InputNumber value={value} largeNumber />);
+      const input = wrapper.find('input');
+      await input.trigger('focus');
+      await input.setValue('');
+      await input.trigger('blur');
+      expect((input.element as HTMLInputElement).value).toBe(value);
+      wrapper.unmount();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/5832
+    it.each([
+      { mode: 'model', allowInputOverLimit: true },
+      { mode: 'model', allowInputOverLimit: false },
+      { mode: 'default', allowInputOverLimit: true },
+      { mode: 'default', allowInputOverLimit: false },
+    ])(
+      'keeps accepted empty input on blur with $mode value and allowInputOverLimit=$allowInputOverLimit',
+      async ({ mode, allowInputOverLimit }) => {
+        const value = ref<number | undefined>(50);
+        const wrapper = mount(() =>
+          mode === 'model' ? (
+            <InputNumber v-model={value.value} min={10} max={100} allowInputOverLimit={allowInputOverLimit} />
+          ) : (
+            <InputNumber defaultValue={50} min={10} max={100} allowInputOverLimit={allowInputOverLimit} />
+          ),
+        );
+        const input = wrapper.find('input');
+        await input.trigger('focus');
+        await input.setValue('');
+        await input.trigger('blur');
+        expect((input.element as HTMLInputElement).value).toBe('');
+        if (mode === 'model') expect(value.value).toBeUndefined();
+        wrapper.unmount();
+      },
+    );
   });
 
   describe('keyboard interaction', () => {

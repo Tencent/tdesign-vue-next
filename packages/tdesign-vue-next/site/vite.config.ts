@@ -10,6 +10,7 @@ import pwaConfig from './configs/pwa';
 
 import changelog2Json from './plugins/changelog-to-json';
 import tdDocToVue from './plugins/td-doc-to-vue';
+import generateLlms from './plugins/generate-llms';
 
 // eslint-disable-next-line no-underscore-dangle
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -22,6 +23,9 @@ const publicPathMap: Record<string, string> = {
 export default defineConfig(({ mode }) => {
   return {
     base: publicPathMap[mode],
+    define: {
+      'process.env.BABEL_TYPES_8_BREAKING': 'false',
+    },
     server: {
       port: 17000,
       host: '0.0.0.0',
@@ -29,6 +33,7 @@ export default defineConfig(({ mode }) => {
     },
     resolve: {
       alias: {
+        assert: 'assert/',
         '@': joinPosix(__dirname, './'),
         '@tdesign/vue-next': joinTdesignVueNextRoot(),
         '@tdesign/components': joinComponentsRoot(),
@@ -36,6 +41,6 @@ export default defineConfig(({ mode }) => {
         'tdesign-vue-next': joinComponentsRoot(),
       },
     },
-    plugins: [vue(), vueJsx(), tdDocToVue(), changelog2Json(), VitePWA(pwaConfig)],
+    plugins: [vue(), vueJsx(), tdDocToVue(), changelog2Json(), generateLlms(), VitePWA(pwaConfig)],
   };
 });
