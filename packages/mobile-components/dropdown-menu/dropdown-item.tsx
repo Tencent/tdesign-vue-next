@@ -6,8 +6,12 @@ import TPopup from '../popup';
 import TCheckbox, { CheckboxGroup as TCheckboxGroup } from '../checkbox';
 import { getWindowSize, uniqueFactory } from '../shared';
 import props from './dropdown-item-props';
-import { DropdownMenuControl, DropdownMenuState } from './context';
-import { DropdownValue, TdDropdownMenuProps } from './type';
+import {
+  dropdownMenuPropsInjectionKey,
+  dropdownMenuStateInjectionKey,
+  dropdownMenuControlInjectionKey,
+} from './constants';
+import { DropdownValue } from './type';
 import { KeysType } from '../common';
 import useVModel from '../hooks/useVModel';
 import { useContent, useTNodeJSX } from '../hooks/tnode';
@@ -32,9 +36,9 @@ export default defineComponent({
     const { value, modelValue } = toRefs(props);
     const [passInValue, setValue] = useVModel(value, modelValue, props.defaultValue);
     // 从父组件取属性、状态和控制函数
-    const menuProps = inject('dropdownMenuProps') as TdDropdownMenuProps;
-    const menuState = inject('dropdownMenuState') as DropdownMenuState;
-    const { expandMenu, collapseMenu, emitEvents } = inject('dropdownMenuControl') as DropdownMenuControl;
+    const menuProps = inject(dropdownMenuPropsInjectionKey);
+    const menuState = inject(dropdownMenuStateInjectionKey);
+    const { expandMenu, collapseMenu, emitEvents } = inject(dropdownMenuControlInjectionKey);
 
     // 组件样式
     const classes = computed(() => [`${dropdownItemClass.value}`]);

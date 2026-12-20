@@ -2,6 +2,7 @@ import { defineComponent, computed, inject } from 'vue';
 import { isFunction, isString, isObject } from 'lodash-es';
 import { Hover } from '../shared';
 import props from './grid-item-props';
+import { gridInjectionKey } from './constants';
 import { useTNodeJSX } from '../hooks/tnode';
 import TImage from '../image';
 import TBadge from '../badge';
@@ -19,7 +20,7 @@ export default defineComponent({
     const gridItemClass = usePrefixClass('grid-item');
 
     const renderTNodeJSX = useTNodeJSX();
-    const { column, border, align, gutter, hover } = inject<any>('grid');
+    const { column, border, align, gutter, hover } = inject(gridInjectionKey);
 
     const rootStyle = computed(() => {
       const percent = column.value > 0 ? `${100 / +column.value}%` : 0;

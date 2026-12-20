@@ -1,14 +1,6 @@
 import { Ref, inject, computed, getCurrentInstance } from 'vue';
 import { isBoolean } from 'lodash-es';
-import { TdFormProps } from './type';
-
-export interface FormDisabledProvider {
-  disabled: Ref<TdFormProps['disabled']>;
-}
-
-export interface FormReadonlyProvider {
-  readonly: Ref<TdFormProps['readonly']>;
-}
+import { FormDisabledInjectionKey, FormReadonlyInjectionKey } from './constants';
 
 /**
  * 用于实现 form 的全局禁用状态hook
@@ -18,7 +10,7 @@ export interface FormReadonlyProvider {
 export function useFormDisabled(extend?: Ref<boolean>) {
   const ctx = getCurrentInstance();
   const propsDisabled = computed(() => ctx?.props.disabled as boolean);
-  const { disabled } = inject<FormDisabledProvider>('formDisabled', Object.create(null));
+  const { disabled } = inject(FormDisabledInjectionKey, Object.create(null));
   return computed(() => {
     // 组件
     if (isBoolean(propsDisabled.value)) {
@@ -44,7 +36,7 @@ export function useFormDisabled(extend?: Ref<boolean>) {
 export function useReadonly(extend?: Ref<boolean>) {
   const ctx = getCurrentInstance();
   const propsReadonly = computed(() => ctx?.props.readonly as boolean);
-  const { readonly } = inject<FormReadonlyProvider>('formReadonly', Object.create(null));
+  const { readonly } = inject(FormReadonlyInjectionKey, Object.create(null));
   return computed(() => {
     // 组件
     if (isBoolean(propsReadonly.value)) {

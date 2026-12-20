@@ -1,4 +1,7 @@
-import { PickerWheelConfig } from './type';
+import { InjectionKey, ToRefs } from 'vue';
+import type { PickerWheelConfig, TdPickerProps } from '../type';
+
+export const pickerInjectionKey: InjectionKey<ToRefs<TdPickerProps>> = Symbol('PickerProvide');
 
 /** wheelConfig 默认值 */
 export const DEFAULT_WHEEL_CONFIG: Required<PickerWheelConfig> = {

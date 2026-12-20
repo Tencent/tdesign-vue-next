@@ -1,6 +1,7 @@
 import { defineComponent, getCurrentInstance, ComponentPublicInstance, computed, inject, onUnmounted } from 'vue';
 import props from './side-bar-item-props';
 import { TdSideBarItemProps } from './type';
+import { sideBarInjectionKey } from './constants';
 import TBadge from '../badge';
 import { useTNodeJSX } from '../hooks/tnode';
 
@@ -14,7 +15,7 @@ export default defineComponent({
     const renderTNodeJSX = useTNodeJSX();
     const internalInstance = getCurrentInstance();
     const proxy = internalInstance.proxy as ComponentPublicInstance<TdSideBarItemProps>;
-    const sideBarProvide: any = inject('sideBarProvide', undefined);
+    const sideBarProvide = inject(sideBarInjectionKey, undefined);
     sideBarProvide.relation(proxy);
 
     const isActive = computed(() => proxy.value === sideBarProvide.currentValue.value);

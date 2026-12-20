@@ -6,6 +6,7 @@ import { initName } from './useTabBar';
 import TabBarItemProps from './tab-bar-item-props';
 import { useTNodeJSX, useContent } from '../hooks/tnode';
 import { usePrefixClass, useConfig } from '../hooks/useClass';
+import { tabBarInjectionKey } from './constants';
 
 export default defineComponent({
   name: 'TTabBarItem',
@@ -17,7 +18,7 @@ export default defineComponent({
     const tabBarItemClass = usePrefixClass('tab-bar-item');
 
     const { t, globalConfig } = useConfig('tabBar');
-    const { split, shape, theme, defaultIndex, activeValue, itemCount, updateChild } = inject<any>('tab-bar');
+    const { split, shape, theme, defaultIndex, activeValue, itemCount, updateChild } = inject(tabBarInjectionKey);
     const currentName = initName(defaultIndex);
 
     const textNode = ref<HTMLElement>();

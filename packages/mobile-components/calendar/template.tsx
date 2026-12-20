@@ -9,7 +9,8 @@ import {
 import TButton from '../button';
 import props from './template-props';
 import { useTNodeJSX } from '../hooks/tnode';
-import { TdCalendarProps, TDate, TDateType, CalendarValue, TCalendarValue } from './type';
+import { TDate, TDateType, CalendarValue, TCalendarValue } from './type';
+import { calendarTemplatePropsInjectionKey } from './constants';
 import { usePrefixClass, useConfig } from '../hooks/useClass';
 import { getPrevMonth, getPrevYear, getNextMonth, getNextYear } from './utils';
 
@@ -22,7 +23,7 @@ export default defineComponent({
     const { t, globalConfig } = useConfig('calendar');
     const calendarClass = usePrefixClass('calendar');
 
-    const props = inject('templateProps') as TdCalendarProps;
+    const props = inject(calendarTemplatePropsInjectionKey);
     // 获取时间年月日起
     const getYearMonthDay = (date: Date) => {
       return {

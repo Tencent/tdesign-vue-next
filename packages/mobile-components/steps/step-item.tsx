@@ -1,6 +1,7 @@
 import { computed, inject, defineComponent, getCurrentInstance, h, onUnmounted, ComponentInternalInstance } from 'vue';
 import { CloseIcon, CheckIcon } from 'tdesign-icons-vue-next';
 import props from './step-item-props';
+import { stepsInjectionKey } from './constants';
 import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX } from '../hooks/tnode';
 
@@ -13,7 +14,7 @@ export default defineComponent({
 
     const internalInstance = getCurrentInstance();
     const { proxy } = internalInstance as ComponentInternalInstance;
-    const stepsProvide: any = inject('stepsProvide', undefined);
+    const stepsProvide = inject(stepsInjectionKey, undefined);
     stepsProvide.relation(proxy);
     const iconDefault = {
       check: h(CheckIcon),
@@ -37,7 +38,7 @@ export default defineComponent({
       const { status } = props;
       if (status !== 'default') return status;
       if (index.value === current.value) return stepsStatus.value;
-      if (index.value < current.value) return 'finish';
+      if (index.value < Number(current.value)) return 'finish';
       return status;
     });
 

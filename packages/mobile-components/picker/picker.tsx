@@ -8,7 +8,7 @@ import { useTNodeJSX } from '../hooks/tnode';
 import PickerItem from './picker-item';
 import { getPickerColumns } from './utils';
 import { usePrefixClass, useConfig } from '../hooks/useClass';
-import { DEFAULT_WHEEL_CONFIG } from './constants';
+import { DEFAULT_WHEEL_CONFIG, pickerInjectionKey } from './constants';
 
 const getIndexFromColumns = (column: PickerColumn, value: PickerValue, keys?: KeysType) => {
   // 0 和 '' 都是合法选项值，只有 undefined / null 才回退到第一项
@@ -110,7 +110,7 @@ export default defineComponent({
       });
     });
 
-    provide('picker', { ...toRefs(props) });
+    provide(pickerInjectionKey, { ...toRefs(props) });
 
     return () => {
       return (

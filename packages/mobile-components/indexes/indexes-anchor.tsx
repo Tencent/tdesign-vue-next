@@ -1,5 +1,6 @@
 import { ComponentInternalInstance, defineComponent, getCurrentInstance, inject, onBeforeUnmount } from 'vue';
 import indexesAnchorProps from './indexes-anchor-props';
+import { indexesInjectionKey } from './constants';
 import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX } from '../hooks/tnode';
 
@@ -10,7 +11,7 @@ export default defineComponent({
     const readerTNodeJSX = useTNodeJSX();
     const indexesAnchorClass = usePrefixClass('indexes-anchor');
     const instance = getCurrentInstance();
-    const indexesProvide: any = inject('indexesProvide', undefined);
+    const indexesProvide = inject(indexesInjectionKey, undefined);
     const { proxy } = instance as ComponentInternalInstance;
     indexesProvide.relation(proxy);
 

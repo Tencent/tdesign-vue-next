@@ -10,8 +10,7 @@ import {
   ValidateResultList,
 } from './type';
 import props from './props';
-import { FormInjectionKey, FormItemContext } from './const';
-import { FormDisabledProvider, FormReadonlyProvider } from './hooks';
+import { FormInjectionKey, FormItemContext, FormDisabledInjectionKey, FormReadonlyInjectionKey } from './constants';
 import { renderContent } from '../shared';
 import { preventDefault } from '../shared/dom';
 import { FormItemValidateResult } from './form-item';
@@ -59,11 +58,11 @@ export default defineComponent({
     const formRef = ref<HTMLFormElement>();
     const children = ref<FormItemContext[]>([]);
 
-    provide<FormDisabledProvider>('formDisabled', {
+    provide(FormDisabledInjectionKey, {
       disabled,
     });
 
-    provide<FormReadonlyProvider>('formReadonly', {
+    provide(FormReadonlyInjectionKey, {
       readonly,
     });
 

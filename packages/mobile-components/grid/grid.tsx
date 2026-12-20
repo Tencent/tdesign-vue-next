@@ -1,6 +1,7 @@
 import { defineComponent, provide, toRefs, computed } from 'vue';
 
 import props from './props';
+import { gridInjectionKey } from './constants';
 import { usePrefixClass } from '../hooks/useClass';
 
 export default defineComponent({
@@ -20,7 +21,7 @@ export default defineComponent({
       return ans;
     });
 
-    provide('grid', {
+    provide(gridInjectionKey, {
       column,
       border,
       align,

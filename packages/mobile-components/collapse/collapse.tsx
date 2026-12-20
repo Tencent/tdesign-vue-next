@@ -1,17 +1,9 @@
-import { toRefs, provide, defineComponent, computed, Ref, ComputedRef } from 'vue';
+import { toRefs, provide, defineComponent, computed } from 'vue';
 import props from './props';
+import { collapseInjectionKey, collapseRenderTNodeInjectionKey } from './constants';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
 import useVModel from '../hooks/useVModel';
-import { CollapseValue, TdCollapseProps } from './type';
-
-export interface CollapseProvide {
-  activeValue: Ref<CollapseValue | undefined>;
-  disabled: ComputedRef<boolean>;
-  expandIcon: ComputedRef<TdCollapseProps['expandIcon']>;
-  onPanelChange: (name: string | number, args: any) => void;
-  defaultExpandAll: boolean;
-}
 
 export default defineComponent({
   name: 'TCollapse',
@@ -45,14 +37,14 @@ export default defineComponent({
     const expandIcon = computed(() => props.expandIcon);
     const rootClass = computed(() => [collapseClass.value, `${collapseClass.value}--${props.theme}`]);
 
-    provide<CollapseProvide>('collapse', {
+    provide(collapseInjectionKey, {
       activeValue,
       disabled,
       expandIcon,
       onPanelChange,
       defaultExpandAll: props.defaultExpandAll,
     });
-    provide('renderParentTNode', renderTNodeJSX);
+    provide(collapseRenderTNodeInjectionKey, renderTNodeJSX);
 
     return () => <div class={rootClass.value}>{slots.default?.()}</div>;
   },

@@ -24,6 +24,7 @@ import { TdStickyProps } from '../sticky/type';
 import TBadge from '../badge';
 import { useTNodeJSX } from '../hooks/tnode';
 import { TdTabPanelProps, TabValue } from './type';
+import { tabsCurrentValueInjectionKey } from './constants';
 import { usePrefixClass } from '../hooks/useClass';
 import { useCommonClassName } from '../hooks/useCommonClassName';
 import { Styles } from '../common';
@@ -236,7 +237,7 @@ export default defineComponent({
       endY.value = 0;
     };
 
-    provide('currentValue', readonly(currentValue));
+    provide(tabsCurrentValueInjectionKey, readonly(currentValue));
 
     const readerNav = () => {
       return itemProps.value.map((item, index) => {

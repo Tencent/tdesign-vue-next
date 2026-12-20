@@ -1,5 +1,5 @@
-import { InjectionKey } from 'vue';
-import { FormItemValidateResult } from './form-item';
+import { InjectionKey, Ref } from 'vue';
+import { FormItemValidateResult } from '../form-item';
 import {
   AllValidateResult,
   Data,
@@ -9,9 +9,9 @@ import {
   TdFormProps,
   ValidateResultType,
   ValidateTriggerType,
-} from './type';
+} from '../type';
 
-import { renderContent } from '../shared';
+import { renderContent } from '../../shared';
 
 export const enum ValidateStatus {
   TO_BE_VALIDATED = 'not',
@@ -74,3 +74,15 @@ export const FormInjectionKey: InjectionKey<{
 export const FormItemInjectionKey: InjectionKey<{
   handleBlur: () => Promise<void>;
 }> = Symbol('FormItemProvide');
+
+export interface FormDisabledProvider {
+  disabled: Ref<TdFormProps['disabled']>;
+}
+
+export interface FormReadonlyProvider {
+  readonly: Ref<TdFormProps['readonly']>;
+}
+
+export const FormDisabledInjectionKey: InjectionKey<FormDisabledProvider> = Symbol('FormDisabledProvide');
+
+export const FormReadonlyInjectionKey: InjectionKey<FormReadonlyProvider> = Symbol('FormReadonlyProvide');

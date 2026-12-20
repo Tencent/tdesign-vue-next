@@ -1,6 +1,7 @@
-import { provide, defineComponent, reactive, ComponentInternalInstance, computed, toRefs } from 'vue';
+import { provide, defineComponent, reactive, ComponentPublicInstance, computed, toRefs } from 'vue';
 import props from './props';
 import { TdStepsProps } from './type';
+import { stepsInjectionKey, StepsState } from './constants';
 import useVModel from '../hooks/useVModel';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
@@ -28,19 +29,15 @@ export default defineComponent({
       'current',
     );
 
-    interface TState {
-      children: ComponentInternalInstance[];
-    }
-
-    const state: TState = reactive({
+    const state: StepsState = reactive({
       children: [],
     });
 
-    const relation = (child: ComponentInternalInstance) => {
+    const relation = (child: ComponentPublicInstance) => {
       child && state.children.push(child);
     };
 
-    const removeRelation = (child: ComponentInternalInstance) => {
+    const removeRelation = (child: ComponentPublicInstance) => {
       state.children = state.children.filter((item) => item !== child);
     };
 
@@ -48,7 +45,7 @@ export default defineComponent({
       setInnerCurrent(cur, prev, { e });
     };
 
-    provide('stepsProvide', {
+    provide(stepsInjectionKey, {
       ...props,
       state,
       current: innerCurrent,

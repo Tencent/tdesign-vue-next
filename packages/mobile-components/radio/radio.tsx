@@ -1,7 +1,7 @@
-import { inject, computed, defineComponent, Ref, toRefs } from 'vue';
+import { inject, computed, defineComponent, toRefs } from 'vue';
 import { Check1Icon as TdCheck1Icon, CheckIcon as TdCheckIcon } from 'tdesign-icons-vue-next';
 import props from './props';
-import { TdRadioGroupProps } from './type';
+import { radioGroupPropsInjectionKey, radioGroupValueInjectionKey, radioGroupChangeInjectionKey } from './constants';
 import useVModel from '../hooks/useVModel';
 import { useFormDisabled, useReadonly } from '../form/hooks';
 import { usePrefixClass } from '../hooks/useClass';
@@ -24,9 +24,9 @@ export default defineComponent({
       props.onChange,
       'checked',
     );
-    const rootGroupProps = inject('rootGroupProps', {}) as TdRadioGroupProps;
-    const rootGroupValue = inject('rootGroupValue', {}) as Ref;
-    const rootGroupChange = inject('rootGroupChange', undefined);
+    const rootGroupProps = inject(radioGroupPropsInjectionKey, {});
+    const rootGroupValue = inject(radioGroupValueInjectionKey, undefined);
+    const rootGroupChange = inject(radioGroupChangeInjectionKey, undefined);
 
     // extend radioGroup disabled props
     const groupDisabled = computed(() => rootGroupProps?.disabled);

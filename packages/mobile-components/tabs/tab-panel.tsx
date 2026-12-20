@@ -1,8 +1,8 @@
-import { defineComponent, inject, Ref, computed, ref, watch } from 'vue';
+import { defineComponent, inject, computed, ref, watch } from 'vue';
 import props from './tab-panel-props';
 import { useContent } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
-import { TabValue } from '.';
+import { tabsCurrentValueInjectionKey } from './constants';
 
 export default defineComponent({
   name: 'TTabPanel',
@@ -11,7 +11,7 @@ export default defineComponent({
     const renderTNodeContent = useContent();
     const tabPanelClass = usePrefixClass('tab-panel');
     const tabsClass = usePrefixClass('tabs');
-    const currentValue = inject<Ref<TabValue>>('currentValue');
+    const currentValue = inject(tabsCurrentValueInjectionKey);
     const isActive = computed(() => currentValue.value === props.value);
     const tabPanelClasses = computed(() => [`${tabPanelClass.value}`, `${tabsClass.value}__panel`]);
     const isMount = ref(props.lazy ? isActive.value : true);

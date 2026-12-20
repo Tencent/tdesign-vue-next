@@ -6,6 +6,7 @@ import {
   MinusIcon as TdMinusIcon,
 } from 'tdesign-icons-vue-next';
 import CheckboxProps from './props';
+import { checkboxGroupInjectionKey } from './constants';
 import { TNode } from '../shared';
 import useVModel from '../hooks/useVModel';
 import { useTNodeJSX, useContent } from '../hooks/tnode';
@@ -31,7 +32,7 @@ export default defineComponent({
       'checked',
     );
 
-    const checkboxGroup: any = inject('checkboxGroup', undefined);
+    const checkboxGroup = inject(checkboxGroupInjectionKey, undefined);
     const direction = computed(() => checkboxGroup?.direction?.value);
     const disabled = useFormDisabled(checkboxGroup?.disabled);
     const isReadonly = useReadonly(checkboxGroup?.readonly);

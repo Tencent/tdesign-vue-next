@@ -43,7 +43,7 @@ import {
   FormItemInjectionKey,
   SuccessListType,
   ValidateStatus,
-} from './const';
+} from './constants';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass, useConfig } from '../hooks/useClass';
 

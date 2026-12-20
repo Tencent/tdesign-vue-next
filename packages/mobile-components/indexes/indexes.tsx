@@ -15,6 +15,7 @@ import {
 import { throttle } from 'lodash-es';
 import { preventDefault } from '../shared/dom';
 import IndexesProps from './props';
+import { indexesInjectionKey } from './constants';
 import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX } from '../hooks/tnode';
 import { TdIndexesAnchorProps } from './type';
@@ -237,7 +238,7 @@ export default defineComponent({
       timeOut && clearTimeout(timeOut);
     });
 
-    provide('indexesProvide', {
+    provide(indexesInjectionKey, {
       relation,
       unRelation,
     });
