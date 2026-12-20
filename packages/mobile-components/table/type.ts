@@ -176,7 +176,10 @@ export interface BaseTableCol<T extends TableRowData = TableRowData> {
    * @default undefinde
    */
   ellipsisTitle?:
-    boolean | TNode<BaseTableColParams<T>> | PopupProps | { props: PopupProps; content: TNode<BaseTableColParams<T>> };
+    | boolean
+    | TNode<BaseTableColParams<T>>
+    | PopupProps
+    | { props: PopupProps; content: TNode<BaseTableColParams<T>> };
   /**
    * 固定列显示位置
    * @default left
@@ -200,10 +203,8 @@ export interface BaseTableCol<T extends TableRowData = TableRowData> {
   width?: string | number;
 }
 
-export interface TdPrimaryTableProps<T extends TableRowData = TableRowData> extends Omit<
-  TdBaseTableProps<T>,
-  'columns' | 'onCellClick'
-> {
+export interface TdPrimaryTableProps<T extends TableRowData = TableRowData>
+  extends Omit<TdBaseTableProps<T>, 'columns' | 'onCellClick'> {
   /**
    * 列配置，泛型 T 指表格数据类型
    * @default []
@@ -355,10 +356,8 @@ export interface TdPrimaryTableProps<T extends TableRowData = TableRowData> exte
   onSortChange?: (sort: TableSort, options: SortOptions<T>) => void;
 }
 
-export interface PrimaryTableCol<T extends TableRowData = TableRowData> extends Omit<
-  BaseTableCol,
-  'cell' | 'title' | 'render' | 'children'
-> {
+export interface PrimaryTableCol<T extends TableRowData = TableRowData>
+  extends Omit<BaseTableCol, 'cell' | 'title' | 'render' | 'children'> {
   /**
    * 自定义单元格渲染。值类型为 Function 表示以函数形式渲染单元格。值类型为 string 表示使用插槽渲染，插槽名称为 cell 的值。默认使用 colKey 作为插槽名称。优先级高于 render。泛型 T 指表格数据类型
    */
@@ -541,7 +540,8 @@ export interface BaseTableCellParams<T> {
 }
 
 export type TableColumnClassName<T extends TableRowData = TableRowData> =
-  ClassName | ((context: CellData<T>) => ClassName);
+  | ClassName
+  | ((context: CellData<T>) => ClassName);
 
 export interface CellData<T extends TableRowData = TableRowData> extends BaseTableCellParams<T> {
   type: 'th' | 'td';
@@ -654,7 +654,9 @@ export interface PrimaryTableCellParams<T> {
 }
 
 export type CheckProps<T> =
-  CheckboxProps | RadioProps | ((options: { row: T; rowIndex: number }) => CheckboxProps | RadioProps);
+  | CheckboxProps
+  | RadioProps
+  | ((options: { row: T; rowIndex: number }) => CheckboxProps | RadioProps);
 
 export interface PrimaryTableRenderParams<T> extends PrimaryTableCellParams<T> {
   type: RenderType;
