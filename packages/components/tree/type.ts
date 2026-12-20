@@ -477,7 +477,7 @@ export interface TreeNodeModel<T extends TreeOptionData = TreeOptionData> extend
   /**
    * 当前节点层级
    */
-  level: number;
+  level?: number;
 }
 
 export type TreeNodeValue = string | number | bigint;
