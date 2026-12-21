@@ -13,6 +13,7 @@ marks | Object / Array | - | Typescript：`Array<number> \| SliderMarks` `interf
 max | Number | 100 | \- | N
 min | Number | 0 | \- | N
 range | Boolean | false | \- | N
+rangeDraggable | Boolean | false | Allow dragging the selected range without changing its length. Only applies when `range` is enabled | N
 showStep | Boolean | false | \- | N
 step | Number | 1 | \- | N
 tooltipProps | Object | - | Typescript：`TooltipProps`，[Tooltip API Documents](./tooltip?tab=api)。[see more ts definition](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/slider/type.ts) | N

@@ -2,7 +2,7 @@
   <t-space direction="vertical" class="slider-demo-container">
     <t-slider v-model="value1" @change-end="onChangeEnd" />
 
-    <t-slider v-model="value2" range @change-end="onChangeEnd" />
+    <t-slider v-model="value2" range range-draggable @change-end="onChangeEnd" />
   </t-space>
 </template>
 <script lang="ts" setup>
