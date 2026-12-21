@@ -793,6 +793,40 @@ describe('DatePicker', () => {
       expect(order).toEqual(['clear', 'change']);
     });
 
+    it('clear icon click triggers onClear with mouse event (DatePicker)', async () => {
+      const onClear = vi.fn();
+      const wrapper = mount({
+        setup: () => () => <DatePicker clearable value="2020-12-10" onClear={onClear} />,
+      });
+
+      await wrapper.find('.t-input').trigger('mouseenter');
+      await nextTick();
+      const clearIcon = wrapper.find('.t-input__suffix-clear');
+      expect(clearIcon.exists()).toBe(true);
+      await clearIcon.trigger('click');
+      await nextTick();
+
+      expect(onClear).toHaveBeenCalledTimes(1);
+      expect(onClear.mock.calls[0][0].e).toBeInstanceOf(MouseEvent);
+    });
+
+    it('clear icon click triggers onClear with mouse event (DateRangePicker)', async () => {
+      const onClear = vi.fn();
+      const wrapper = mount({
+        setup: () => () => <DateRangePicker clearable value={['2020-12-10', '2020-12-20']} onClear={onClear} />,
+      });
+
+      await wrapper.find('.t-range-input').trigger('mouseenter');
+      await nextTick();
+      const clearIcon = wrapper.find('.t-range-input__suffix-clear');
+      expect(clearIcon.exists()).toBe(true);
+      await clearIcon.trigger('click');
+      await nextTick();
+
+      expect(onClear).toHaveBeenCalledTimes(1);
+      expect(onClear.mock.calls[0][0].e).toBeInstanceOf(MouseEvent);
+    });
+
     it('pick fires before change', async () => {
       const order: string[] = [];
       const attachClass = 'picker-event-order-pick-attach';
