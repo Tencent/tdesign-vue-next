@@ -353,6 +353,14 @@ export const docs = [
         componentEn: () => import('@tdesign/components/input-number/input-number.en-US.md'),
       },
       {
+        title: 'InputOTP 验证码输入框',
+        titleEn: 'InputOTP',
+        name: 'input-otp',
+        path: '/vue-next/components/input-otp',
+        component: () => import('@tdesign/components/input-otp/input-otp.md'),
+        componentEn: () => import('@tdesign/components/input-otp/input-otp.en-US.md'),
+      },
+      {
         title: 'TagInput 标签输入框',
         titleEn: 'TagInput',
         name: 'tag-input',

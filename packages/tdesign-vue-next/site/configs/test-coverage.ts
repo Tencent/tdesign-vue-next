@@ -203,6 +203,12 @@ export default {
     functions: '100%',
     lines: '100%',
   },
+  inputOtp: {
+    statements: '99.34%',
+    branches: '96.06%',
+    functions: '100%',
+    lines: '99.34%',
+  },
   layout: {
     statements: '100%',
     branches: '100%',
