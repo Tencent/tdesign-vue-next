@@ -1,5 +1,17 @@
 <script setup lang="ts">
-import { Button, Spinner } from '@tdesign/vue';
+import { Button, Spinner, Tag, TagCheck, TagCheckGroup } from '@tdesign/vue';
+
+const tagOptions = [
+  { label: '标签一', value: '1' },
+  { label: '标签二', value: '2' },
+  { label: '标签三', value: '3' },
+];
+
+const tagMultipleOptions = [
+  { label: '多选一', value: 'a' },
+  { label: '多选二', value: 'b' },
+  { label: '多选三', value: 'c' },
+];
 </script>
 
 <template>
@@ -30,6 +42,22 @@ import { Button, Spinner } from '@tdesign/vue';
       <span>Spinner：</span>
       <Spinner />
       <Spinner label="后台处理中" />
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <Tag>灰标签</Tag>
+      <Tag theme="primary">标签一</Tag>
+      <Tag theme="success" variant="light">标签二</Tag>
+      <Tag theme="warning" variant="outline">标签三</Tag>
+      <Tag theme="danger" variant="light-outline" closable>标签四</Tag>
+      <Tag color="#0052d9">自定义颜色</Tag>
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <TagCheck default-checked>可选标签</TagCheck>
+      <TagCheck :checked="true" disabled>选中禁用</TagCheck>
+      <TagCheckGroup :default-value="['1']" :options="tagOptions" />
+      <TagCheckGroup :default-value="['a']" :options="tagMultipleOptions" multiple />
     </section>
   </main>
 </template>

@@ -8,13 +8,12 @@ TDesign 的原子化 Vue 组件包，样式基于 Tailwind v4 与
 ```
 packages/
 ├── atomic/                    @tdesign/vue 包
-│   ├── components/
-│   │   ├── button/            button.vue、button.variants.ts、index.ts
-│   │   │   ├── _example/      10 个用法示例
-│   │   │   └── __test__/      行为测试（含 spinner 用例）
-│   │   ├── spinner/           spinner.vue、spinner.variants.ts、index.ts
-│   │   └── index.ts           导出 Button / Spinner
-│   ├── shared/                useRipple（Vue composable）
+│   ├── components/            每个组件一个目录
+│   │   ├── <name>/            <name>.vue、<name>.variants.ts、index.ts
+│   │   │   ├── _example/      用法示例
+│   │   │   └── __test__/      行为测试
+│   │   └── index.ts           汇总导出全部组件
+│   ├── shared/                跨组件共享的 composable 与渲染工具
 │   ├── index.ts               顶层导出
 │   ├── env.d.ts               CSS 模块声明
 │   ├── package.json           包声明（@tdesign/vue）

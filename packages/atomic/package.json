@@ -45,7 +45,8 @@
     "@tdesign/atomic-shared": "file:../common/atomic-shared",
     "@vueuse/core": "catalog:deps",
     "class-variance-authority": "catalog:atomic",
-    "reka-ui": "catalog:atomic"
+    "reka-ui": "catalog:atomic",
+    "tdesign-icons-vue-next": "catalog:tdesign"
   },
   "peerDependencies": {
     "vue": ">=3.5.0"

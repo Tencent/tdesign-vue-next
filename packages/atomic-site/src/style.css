@@ -1,5 +1,4 @@
 @import 'tailwindcss';
 @import '@tdesign/preset-tailwind/v4.css';
 
-/* Button/Spinner 源码在 site 目录之外的组件目录，需显式纳入扫描 */
 @source '../../atomic/components';
