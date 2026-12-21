@@ -754,6 +754,149 @@ describe('DatePicker', () => {
       expect(initialRangeOnChange).not.toHaveBeenCalled();
       expect(latestRangeOnChange).toHaveBeenCalledWith([], expect.objectContaining({ trigger: 'clear' }));
     });
+
+    it('clear fires before change', async () => {
+      const order: string[] = [];
+      const wrapper = mount({
+        setup: () => () =>
+          (
+            <DatePicker
+              clearable
+              value="2020-12-10"
+              onClear={() => order.push('clear')}
+              onChange={() => order.push('change')}
+            />
+          ),
+      });
+      const selectInput = wrapper.findComponent({ name: 'TSelectInput' });
+      selectInput.props('onClear')({ e: new MouseEvent('click') });
+      await nextTick();
+      expect(order).toEqual(['clear', 'change']);
+    });
+
+    it('range clear fires before change', async () => {
+      const order: string[] = [];
+      const wrapper = mount({
+        setup: () => () =>
+          (
+            <DateRangePicker
+              clearable
+              value={['2020-12-10', '2020-12-20']}
+              onClear={() => order.push('clear')}
+              onChange={() => order.push('change')}
+            />
+          ),
+      });
+      const rangeInput = wrapper.findComponent({ name: 'TRangeInput' });
+      rangeInput.props('onClear')({ e: new MouseEvent('click') });
+      await nextTick();
+      expect(order).toEqual(['clear', 'change']);
+    });
+
+    it('pick fires before change', async () => {
+      const order: string[] = [];
+      const attachClass = 'picker-event-order-pick-attach';
+      const wrapper = mount({
+        setup: () => () =>
+          (
+            <div class={attachClass}>
+              <DatePicker
+                value="2020-12-10"
+                popupProps={{ attach: `.${attachClass}` }}
+                onPick={() => order.push('pick')}
+                onChange={() => order.push('change')}
+              />
+            </div>
+          ),
+      });
+      const trigger = wrapper.find('.t-input');
+      await trigger.trigger('mousedown');
+      await trigger.trigger('mouseup');
+      await trigger.trigger('click');
+      await nextTick();
+      await new Promise((resolve) => setTimeout(resolve, 0));
+
+      const cell = wrapper
+        .findAll('td.t-date-picker__cell')
+        .find((c) => c.text() === '15' && !c.classes().some((name) => name.includes('--additional')));
+      expect(cell).toBeTruthy();
+      await cell?.trigger('click');
+      await nextTick();
+      expect(order.slice(0, 2)).toEqual(['pick', 'change']);
+    });
+
+    it('presetClick fires before change', async () => {
+      const order: string[] = [];
+      const attachClass = 'picker-event-order-preset-attach';
+      const wrapper = mount({
+        setup: () => () =>
+          (
+            <div class={attachClass}>
+              <DatePicker
+                value="2020-12-10"
+                presets={{ today: '2020-12-28' }}
+                popupProps={{ attach: `.${attachClass}` }}
+                onPresetClick={() => order.push('presetClick')}
+                onChange={() => order.push('change')}
+              />
+            </div>
+          ),
+      });
+      const trigger = wrapper.find('.t-input');
+      await trigger.trigger('mousedown');
+      await trigger.trigger('mouseup');
+      await trigger.trigger('click');
+      await nextTick();
+      await new Promise((resolve) => setTimeout(resolve, 0));
+
+      const todayButton = wrapper.findAll('.t-button').find((b) => b.text() === 'today');
+      expect(todayButton).toBeTruthy();
+      await todayButton?.trigger('click');
+      await nextTick();
+      expect(order.slice(0, 2)).toEqual(['presetClick', 'change']);
+    });
+
+    it('focus fires once per selection cycle', async () => {
+      const onFocus = vi.fn();
+      const wrapper = mount({
+        setup: () => () => <DatePicker value="2020-12-10" onFocus={onFocus} />,
+      });
+      const input = wrapper.find('input.t-input__inner');
+      await input.trigger('focus');
+      await input.trigger('focus');
+      await nextTick();
+      expect(onFocus).toHaveBeenCalledTimes(1);
+    });
+
+    it('range time selection fires onPick', async () => {
+      const onPick = vi.fn();
+      const attachClass = 'picker-event-order-range-time-attach';
+      const wrapper = mount({
+        setup: () => () =>
+          (
+            <div class={attachClass}>
+              <DateRangePicker
+                value={['2020-12-10 00:00:00', '2020-12-20 00:00:00']}
+                enableTimePicker={true}
+                popupProps={{ attach: `.${attachClass}` }}
+                onPick={onPick}
+              />
+            </div>
+          ),
+      });
+      const trigger = wrapper.findAll('input.t-input__inner')[0];
+      await trigger.trigger('mousedown');
+      await trigger.trigger('mouseup');
+      await trigger.trigger('click');
+      await nextTick();
+      await new Promise((resolve) => setTimeout(resolve, 0));
+
+      const hourCell = wrapper.findAll('.t-time-picker__panel li').find((item) => item.text() === '12');
+      expect(hourCell).toBeTruthy();
+      await hourCell?.trigger('click');
+      await nextTick();
+      expect(onPick).toHaveBeenCalled();
+    });
   });
 
   it('DatePickerPanel: enableTimePicker applied to dayjsValue (panel select time)', async () => {

@@ -64,6 +64,7 @@ export function useRange(props: TdDateRangePickerProps) {
       else context.e.stopPropagation();
 
       popupVisible.value = false;
+      props.onClear?.({ e: context instanceof MouseEvent ? context : context.e });
       onRawChange?.([], { dayjsValue: [], trigger: 'clear' });
     },
     onBlur: (newVal: string[], { e, position }: { e: MouseEvent; position: 'first' | 'second' }) => {
@@ -134,6 +135,9 @@ export function useRange(props: TdDateRangePickerProps) {
     onVisibleChange: (visible: boolean, context: any) => {
       if (isReadOnly.value) return;
 
+      // 面板已展开时点击输入框，popup 派发 false 但此处强制保持展开；
+      // 继续透传会让用户收到与真实状态不符的 false
+      if (!visible && popupVisible.value && context.trigger === 'trigger-element-click') return;
       // 这里劫持了进一步向 popup 传递的 onVisibleChange 事件，为了保证可以在 Datepicker 中使用 popupProps.onVisibleChange，故此处理
       props.popupProps?.onVisibleChange?.(visible, context);
       // TODO
