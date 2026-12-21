@@ -1,0 +1,20 @@
+{
+  "name": "@tdesign/atomic-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@tdesign/vue": "workspace:*",
+    "vue": "catalog:deps"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "catalog:atomic",
+    "@tdesign/preset-tailwind": "file:../common/preset/tailwind",
+    "@vitejs/plugin-vue": "catalog:bundle",
+    "tailwindcss": "catalog:atomic",
+    "typescript": "catalog:types",
+    "vite": "catalog:bundle"
+  }
+}

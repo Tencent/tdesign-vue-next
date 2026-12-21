@@ -1,0 +1,61 @@
+{
+  "name": "@tdesign/vue",
+  "version": "1.0.0-alpha.0",
+  "title": "@tdesign/vue",
+  "description": "TDesign atomic components for Vue",
+  "keywords": [
+    "vue",
+    "vue3",
+    "tdesign",
+    "atomic",
+    "tailwindcss"
+  ],
+  "license": "MIT",
+  "author": "tdesign",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tencent/tdesign-vue-next.git",
+    "directory": "packages/atomic"
+  },
+  "homepage": "https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/atomic/README.md",
+  "bugs": {
+    "url": "https://github.com/Tencent/tdesign-vue-next/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "components",
+    "shared",
+    "index.ts",
+    "env.d.ts",
+    "README.md"
+  ],
+  "main": "./index.ts",
+  "module": "./index.ts",
+  "types": "./index.ts",
+  "exports": {
+    ".": {
+      "types": "./index.ts",
+      "development": "./index.ts",
+      "default": "./index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@tdesign/atomic-shared": "file:../common/atomic-shared",
+    "@vueuse/core": "catalog:deps",
+    "class-variance-authority": "catalog:atomic",
+    "reka-ui": "catalog:atomic",
+    "tdesign-icons-vue-next": "catalog:tdesign"
+  },
+  "peerDependencies": {
+    "vue": ">=3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "catalog:bundle",
+    "typescript": "catalog:types",
+    "vite": "catalog:bundle",
+    "vue": "catalog:deps",
+    "vue-tsc": "catalog:types"
+  }
+}

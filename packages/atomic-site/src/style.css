@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+@import '@tdesign/preset-tailwind/v4.css';
+
+@source '../../atomic/components';

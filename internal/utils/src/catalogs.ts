@@ -1,4 +1,10 @@
 export const catalogs = {
+  atomic: {
+    '@tailwindcss/vite': '^4.3.5',
+    'class-variance-authority': '^0.7.1',
+    'reka-ui': '^2.11.0',
+    tailwindcss: '^4.3.5',
+  },
   bundle: {
     '@babel/cli': '^7.22.9',
     '@babel/core': '^7.22.9',

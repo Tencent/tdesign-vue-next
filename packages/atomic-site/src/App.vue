@@ -1,0 +1,63 @@
+<script setup lang="ts">
+import { Button, Spinner, Tag, TagCheck, TagCheckGroup } from '@tdesign/vue';
+
+const tagOptions = [
+  { label: '标签一', value: '1' },
+  { label: '标签二', value: '2' },
+  { label: '标签三', value: '3' },
+];
+
+const tagMultipleOptions = [
+  { label: '多选一', value: 'a' },
+  { label: '多选二', value: 'b' },
+  { label: '多选三', value: 'c' },
+];
+</script>
+
+<template>
+  <main class="flex flex-col gap-6 p-8">
+    <section class="flex flex-wrap items-center gap-4">
+      <Button theme="primary">填充按钮</Button>
+      <Button variant="outline">描边按钮</Button>
+      <Button variant="dashed">虚框按钮</Button>
+      <Button variant="text">文字按钮</Button>
+      <Button theme="danger" variant="outline" ghost>幽灵按钮</Button>
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <Button size="small">小按钮</Button>
+      <Button>中按钮</Button>
+      <Button size="large">大按钮</Button>
+      <Button shape="round" theme="primary">圆角按钮</Button>
+      <Button block theme="primary">块级按钮</Button>
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <Button disabled>禁用按钮</Button>
+      <Button loading theme="primary">加载按钮</Button>
+      <Button href="https://tdesign.tencent.com" tag="a">链接按钮</Button>
+    </section>
+
+    <section class="flex items-center gap-4">
+      <span>Spinner：</span>
+      <Spinner />
+      <Spinner label="后台处理中" />
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <Tag>灰标签</Tag>
+      <Tag theme="primary">标签一</Tag>
+      <Tag theme="success" variant="light">标签二</Tag>
+      <Tag theme="warning" variant="outline">标签三</Tag>
+      <Tag theme="danger" variant="light-outline" closable>标签四</Tag>
+      <Tag color="#0052d9">自定义颜色</Tag>
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <TagCheck default-checked>可选标签</TagCheck>
+      <TagCheck :checked="true" disabled>选中禁用</TagCheck>
+      <TagCheckGroup :default-value="['1']" :options="tagOptions" />
+      <TagCheckGroup :default-value="['a']" :options="tagMultipleOptions" multiple />
+    </section>
+  </main>
+</template>
