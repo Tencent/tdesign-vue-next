@@ -444,9 +444,9 @@ export default defineComponent({
     // 若继续塞在 inputProps 里会被 useEventForward 绕过守卫而在一个选择周期内反复派发
     const selectInputEvents = useEventForward(props.selectInputProps as TdDatePickerProps['selectInputProps'], {
       onClear: onTagClearClick,
-      onFocus: (_val: unknown, { e }: { e: FocusEvent }) => props.onFocus?.({ value: value.value, e }),
-      onBlur: (val: unknown, { e }: { e: FocusEvent }) =>
-        props.onBlur?.({ value: val as DateValue | DateMultipleValue, e }),
+      onFocus: (_val: unknown, context: { e: FocusEvent }) => props.onFocus?.({ value: value.value, e: context.e }),
+      onBlur: (val: unknown, context: { e?: MouseEvent | FocusEvent | KeyboardEvent }) =>
+        props.onBlur?.({ value: val as DateValue | DateMultipleValue, e: context.e as FocusEvent }),
     });
 
     return () => (
