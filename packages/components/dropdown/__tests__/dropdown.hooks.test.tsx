@@ -2,6 +2,7 @@ import { defineComponent, ref, type SetupContext } from 'vue';
 import { mount } from '@vue/test-utils';
 import { expect } from 'vitest';
 import useDropdownOptions from '@tdesign/components/dropdown/hooks/useDropdownOptions';
+import useDropdownHover from '@tdesign/components/dropdown/hooks/useDropdownHover';
 import type { DropdownOption } from '@tdesign/components/dropdown/type';
 
 const TestComponent = defineComponent({
@@ -110,6 +111,67 @@ describe('Dropdown hooks', () => {
       });
 
       expect(wrapper.vm.dropdownOptions).toEqual(options);
+    });
+  });
+
+  describe('useDropdownHover', () => {
+    type DispatchEnter = (item: ReturnType<ReturnType<typeof useDropdownHover>['getItem']>, li: HTMLElement) => void;
+
+    function enterItem(dispatchEnter: DispatchEnter) {
+      const root = ref<HTMLElement>();
+      let hover: ReturnType<typeof useDropdownHover>;
+      const wrapper = mount({
+        setup(): () => null {
+          hover = useDropdownHover(root, () => 'right');
+          return () => null;
+        },
+      });
+      const level = document.body.appendChild(document.createElement('ul'));
+      let unmounted = false;
+      try {
+        root.value = level;
+        const li = level.appendChild(document.createElement('li'));
+        const item = hover.getItem('b');
+        dispatchEnter(item, li);
+        expect(item.trigger.value).toBe(li);
+        expect(() => wrapper.unmount()).not.toThrow();
+        unmounted = true;
+      } finally {
+        if (!unmounted) wrapper.unmount();
+        level.remove();
+      }
+    }
+
+    it('uses the item that receives mouseenter', () => {
+      enterItem((item, li) => {
+        li.addEventListener('mouseenter', item.enter);
+        li.dispatchEvent(new MouseEvent('mouseenter'));
+      });
+    });
+
+    it('finds the item when a document listener replays the enter event', () => {
+      enterItem((item, li) => {
+        // The safe triangle replays a deferred enter from its capturing document listeners.
+        const replay = (event: MouseEvent) => item.enter(event);
+        document.addEventListener('pointerdown', replay, true);
+        try {
+          li.appendChild(document.createElement('span')).dispatchEvent(
+            new MouseEvent('pointerdown', { bubbles: true }),
+          );
+        } finally {
+          document.removeEventListener('pointerdown', replay, true);
+        }
+      });
+    });
+
+    it('finds the item when a timer replays the enter event', () => {
+      enterItem((item, li) => {
+        let stored: MouseEvent;
+        li.addEventListener('mousemove', (event) => (stored = event));
+        li.appendChild(document.createElement('span')).dispatchEvent(new MouseEvent('mousemove', { bubbles: true }));
+        // After dispatch the event has no currentTarget, as when the 300 ms rest timer replays it.
+        item.enter(stored);
+      });
     });
   });
 });
