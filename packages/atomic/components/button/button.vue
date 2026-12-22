@@ -2,7 +2,7 @@
 import type { TdButtonPropsBase } from '@tdesign/atomic-shared';
 import type { PrimitiveProps } from 'reka-ui';
 import type { VNode } from 'vue';
-import { useRipple } from '../../shared';
+import { filterForwardedAttrs, useRipple } from '../../shared';
 import { Primitive } from 'reka-ui';
 import { computed, createTextVNode, ref, useAttrs, useSlots } from 'vue';
 import { Spinner } from '../spinner';
@@ -58,16 +58,14 @@ function handleDisabledClick(event: MouseEvent) {
   event.stopPropagation();
 }
 
-const forwardedAttrs = computed(() => {
-  const rest: Record<string, unknown> = {};
-  for (const [key, value] of Object.entries(attrs)) {
-    if (key === 'class') continue;
-    if (shouldInterceptClick.value && key === 'onClick') continue;
-    rest[key] = value;
-  }
+function getForwardedAttrs() {
+  const rest = filterForwardedAttrs(attrs, {
+    disabled: shouldInterceptClick.value,
+    omitClass: true,
+  });
   if (shouldInterceptClick.value) rest.onClick = handleDisabledClick;
   return rest;
-});
+}
 </script>
 
 <template>
@@ -83,7 +81,7 @@ const forwardedAttrs = computed(() => {
     :aria-disabled="!isNativeButton && isDisabledLike ? 'true' : undefined"
     :tabindex="!isNativeButton && isDisabledLike ? -1 : undefined"
     :class="[buttonVariants({ size, variant, ghost, theme: mergedTheme, shape, block }), iconOnlyClass, $attrs.class]"
-    v-bind="forwardedAttrs"
+    v-bind="getForwardedAttrs()"
   >
     <Spinner v-if="loading" class="text-current" />
     <slot v-else name="icon">

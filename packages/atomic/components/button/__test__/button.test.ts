@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
-import { h } from 'vue';
+import { defineComponent, h, nextTick, reactive } from 'vue';
 import { TSpinner } from '../../spinner';
 import { TButton } from '../index';
 
@@ -328,6 +328,34 @@ describe('button', () => {
     });
     await wrapper.trigger('click');
     expect(onClick).toHaveBeenCalledTimes(1);
+  });
+
+  it('non-native disabled element blocks external click capture listeners', async () => {
+    const onClickCapture = vi.fn();
+    const wrapper = mount(TButton, {
+      props: { href: '/x', disabled: true } as never,
+      attrs: { onClickCapture },
+      slots: { default: () => 'Disabled Link' },
+    });
+    await wrapper.trigger('click');
+    expect(onClickCapture).not.toHaveBeenCalled();
+  });
+
+  it('forwards dynamically updated attrs to the root element', async () => {
+    const attrsState = reactive<Record<string, string>>({});
+    const Host = defineComponent({
+      setup() {
+        return () => h(TButton, attrsState, { default: () => 'Dynamic Button' });
+      },
+    });
+    const wrapper = mount(Host);
+    const button = wrapper.find('[data-slot="button"]');
+    expect(button.attributes('title')).toBeUndefined();
+    attrsState.title = 'hello';
+    attrsState['data-x'] = '1';
+    await nextTick();
+    expect(button.attributes('title')).toBe('hello');
+    expect(button.attributes('data-x')).toBe('1');
   });
 
   // --- ripple ---
