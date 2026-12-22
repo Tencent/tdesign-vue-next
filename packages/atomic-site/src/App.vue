@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Spinner, Tag, TagCheck, TagCheckGroup } from '@tdesign/vue';
+import { Avatar, AvatarGroup, Badge, Button, Divider, Link, Spinner, Tag, TagCheck, TagCheckGroup } from '@tdesign/vue';
 
 const tagOptions = [
   { label: '标签一', value: '1' },
@@ -58,6 +58,56 @@ const tagMultipleOptions = [
       <TagCheck :checked="true" disabled>选中禁用</TagCheck>
       <TagCheckGroup :default-value="['1']" :options="tagOptions" />
       <TagCheckGroup :default-value="['a']" :options="tagMultipleOptions" multiple />
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <span>Avatar：</span>
+      <Avatar>W</Avatar>
+      <Avatar size="small" shape="round">W</Avatar>
+      <Avatar size="large">W</Avatar>
+      <Avatar size="64px">W</Avatar>
+      <AvatarGroup :max="2">
+        <Avatar>A</Avatar>
+        <Avatar>B</Avatar>
+        <Avatar>C</Avatar>
+      </AvatarGroup>
+    </section>
+
+    <section class="flex flex-wrap items-center gap-6">
+      <span>Badge：</span>
+      <Badge :count="2">
+        <div class="size-10 rounded border border-gray-300 bg-gray-200" />
+      </Badge>
+      <Badge :count="0" show-zero>
+        <div class="size-10 rounded border border-gray-300 bg-gray-200" />
+      </Badge>
+      <Badge :count="100">
+        <div class="size-10 rounded border border-gray-300 bg-gray-200" />
+      </Badge>
+      <Badge dot>
+        <div class="size-10 rounded border border-gray-300 bg-gray-200" />
+      </Badge>
+    </section>
+
+    <section class="flex flex-col gap-2">
+      <span>Divider：</span>
+      <Divider />
+      <Divider dashed />
+      <Divider align="left">TDesign</Divider>
+      <div class="flex items-center">
+        <span>正直</span>
+        <Divider layout="vertical" />
+        <span>进取</span>
+      </div>
+    </section>
+
+    <section class="flex flex-wrap items-center gap-4">
+      <span>Link：</span>
+      <Link theme="default">跳转链接</Link>
+      <Link theme="primary" underline href="https://tdesign.tencent.com/" target="_blank"> 跳转链接 </Link>
+      <Link theme="danger" hover="color">跳转链接</Link>
+      <Link theme="warning" disabled>禁用链接</Link>
+      <Link theme="success">跳转链接</Link>
     </section>
   </main>
 </template>
