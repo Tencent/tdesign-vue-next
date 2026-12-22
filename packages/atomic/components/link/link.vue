@@ -5,6 +5,7 @@ import type { VNode } from 'vue';
 import { mergeRelForTargetBlank } from '@tdesign/atomic-shared';
 import { Primitive } from 'reka-ui';
 import { computed, useAttrs } from 'vue';
+import { filterForwardedAttrs } from '../../shared';
 import { linkClassMap, linkVariants } from './link.variants';
 
 export interface TdLinkProps extends TdLinkPropsBase<VNode>, PrimitiveProps {}
@@ -27,13 +28,7 @@ const attrs = useAttrs();
 const rel = computed(() => mergeRelForTargetBlank(props.target, props.rel));
 
 function getForwardedAttrs() {
-  const rest: Record<string, unknown> = {};
-  for (const [key, value] of Object.entries(attrs)) {
-    if (key === 'class') continue;
-    if (props.disabled && key.startsWith('onClick')) continue;
-    rest[key] = value;
-  }
-  return rest;
+  return filterForwardedAttrs(attrs, { disabled: props.disabled, omitClass: true });
 }
 
 function handleClick(e: MouseEvent) {
