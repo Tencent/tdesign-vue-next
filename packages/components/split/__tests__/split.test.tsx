@@ -245,5 +245,135 @@ describe('Split', () => {
         expect(onResize).toHaveBeenCalledWith([310, 290]);
       });
     });
+
+    describe('nested linked drag at divider junction', () => {
+      const createRect = (width: number, height: number, left = 0, top = 0): DOMRect =>
+        ({
+          x: left,
+          y: top,
+          left,
+          top,
+          right: left + width,
+          bottom: top + height,
+          width,
+          height,
+          toJSON: () => ({}),
+        } as DOMRect);
+
+      const mountNestedSplit = async () => {
+        const wrapper = mount(
+          <Split direction="vertical">
+            <SplitPanel defaultSize="50%">
+              <Split>
+                <SplitPanel>Top Left</SplitPanel>
+                <SplitPanel>Top Right</SplitPanel>
+              </Split>
+            </SplitPanel>
+            <SplitPanel>Bottom</SplitPanel>
+          </Split>,
+        );
+        await nextTick();
+        (wrapper.get('.t-split--vertical').element as HTMLElement).getBoundingClientRect = () => createRect(600, 400);
+        (wrapper.get('.t-split--horizontal').element as HTMLElement).getBoundingClientRect = () => createRect(600, 200);
+        return wrapper;
+      };
+
+      it('drags vertical and horizontal splits together when dragging the outer split at the junction', async () => {
+        const wrapper = await mountNestedSplit();
+        const outerSeparator = wrapper.get('.t-split--vertical > .t-split__bar > .t-split__bar-inner');
+
+        await outerSeparator.trigger('mousedown', { clientX: 300, clientY: 200 });
+        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 340, clientY: 230 }));
+        await nextTick();
+
+        expect(getPanelSizes(wrapper)).toEqual([230, 340, 260, 170]);
+
+        document.dispatchEvent(new MouseEvent('mouseup'));
+        await nextTick();
+        expect(getPanelSizes(wrapper)).toEqual([230, 340, 260, 170]);
+      });
+
+      it('drags vertical and horizontal splits together when dragging the inner split at the junction', async () => {
+        const wrapper = await mountNestedSplit();
+        const innerSeparator = wrapper.get('.t-split--horizontal > .t-split__bar > .t-split__bar-inner');
+
+        await innerSeparator.trigger('mousedown', { clientX: 300, clientY: 200 });
+        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 280, clientY: 180 }));
+        document.dispatchEvent(new MouseEvent('mouseup'));
+        await nextTick();
+
+        expect(getPanelSizes(wrapper)).toEqual([180, 280, 320, 220]);
+      });
+
+      it('drags splits in four directions from a cross junction', async () => {
+        const wrapper = mount(
+          <Split>
+            <SplitPanel>
+              <Split direction="vertical">
+                <SplitPanel>Top Left</SplitPanel>
+                <SplitPanel>Bottom Left</SplitPanel>
+              </Split>
+            </SplitPanel>
+            <SplitPanel>
+              <Split direction="vertical">
+                <SplitPanel>Top Right</SplitPanel>
+                <SplitPanel>Bottom Right</SplitPanel>
+              </Split>
+            </SplitPanel>
+          </Split>,
+        );
+        await nextTick();
+        (wrapper.get('.t-split--horizontal').element as HTMLElement).getBoundingClientRect = () => createRect(600, 400);
+        const verticalSplits = wrapper.findAll('.t-split--vertical');
+        (verticalSplits[0].element as HTMLElement).getBoundingClientRect = () => createRect(300, 400);
+        (verticalSplits[1].element as HTMLElement).getBoundingClientRect = () => createRect(300, 400, 300, 0);
+
+        await wrapper
+          .get('.t-split--horizontal > .t-split__bar > .t-split__bar-inner')
+          .trigger('mousedown', { clientX: 300, clientY: 200 });
+        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 320, clientY: 230 }));
+        document.dispatchEvent(new MouseEvent('mouseup'));
+        await nextTick();
+
+        expect(getPanelSizes(wrapper)).toEqual([320, 230, 170, 280, 230, 170]);
+      });
+
+      it('shows move cursor at the junction and resets it after dragging', async () => {
+        const wrapper = await mountNestedSplit();
+        const outerSeparator = wrapper.get('.t-split--vertical > .t-split__bar > .t-split__bar-inner');
+        const innerSeparator = wrapper.get('.t-split--horizontal > .t-split__bar > .t-split__bar-inner');
+
+        await outerSeparator.trigger('mousemove', { clientX: 500, clientY: 200 });
+        expect(outerSeparator.classes()).not.toContain('t-split__bar-inner--linked');
+        expect(innerSeparator.classes()).not.toContain('t-split__bar-inner--linked');
+        await outerSeparator.trigger('mousemove', { clientX: 300, clientY: 200 });
+        expect(outerSeparator.classes()).toContain('t-split__bar-inner--linked');
+        expect(innerSeparator.classes()).toContain('t-split__bar-inner--linked');
+
+        await outerSeparator.trigger('mousedown', { clientX: 300, clientY: 200 });
+        expect(outerSeparator.classes()).toContain('t-split__bar-inner--linked');
+        expect(innerSeparator.classes()).toContain('t-split__bar-inner--linked');
+        expect(document.body.style.cursor).toBe('move');
+
+        document.dispatchEvent(new MouseEvent('mouseup'));
+        await nextTick();
+        expect(outerSeparator.classes()).not.toContain('t-split__bar-inner--linked');
+        expect(innerSeparator.classes()).not.toContain('t-split__bar-inner--linked');
+        expect(document.body.style.cursor).toBe('');
+      });
+
+      it('only resizes the dragged split when dragging away from the junction', async () => {
+        const wrapper = await mountNestedSplit();
+
+        await wrapper
+          .get('.t-split--vertical > .t-split__bar > .t-split__bar-inner')
+          .trigger('mousedown', { clientX: 500, clientY: 200 });
+        document.dispatchEvent(new MouseEvent('mousemove', { clientX: 540, clientY: 230 }));
+        document.dispatchEvent(new MouseEvent('mouseup'));
+        await nextTick();
+
+        expect(getPanelSizes(wrapper)).toEqual([230, 300, 300, 170]);
+      });
+    });
   });
 });
