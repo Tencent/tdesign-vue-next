@@ -1,5 +1,6 @@
 // @ts-nocheck
 import { mount } from '@vue/test-utils';
+import { nextTick } from 'vue';
 import { Table, BaseTable, PrimaryTable, EnhancedTable } from '@tdesign/components/table';
 
 const data = new Array(5).fill(null).map((item, index) => ({
@@ -611,6 +612,73 @@ TABLES.forEach((TTable) => {
             expect(wrapper.findAll('.t-table__filter-icon').at(index).text()).toBe(filterIconText(item.colKey));
           });
         }
+      });
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/6432
+    // Rendering a plain object cell value must not write Vue vnode metadata (`_ctx`) into
+    // the user's source row data, otherwise `JSON.stringify(data)` throws on a circular structure.
+    describe(':props.ellipsis object cell (#6432)', () => {
+      const makeObjectData = () => [{ id: 1, time: { description: { content: 'hello' } } }];
+      const ellipsisColumns = [
+        { title: 'ID', colKey: 'id' },
+        { title: 'Time', colKey: 'time.description', ellipsis: true },
+      ];
+      const plainColumns = [
+        { title: 'ID', colKey: 'id' },
+        { title: 'Time', colKey: 'time.description' },
+      ];
+
+      it('does not write _ctx into the source data when rendering a plain object cell', async () => {
+        const objectData = makeObjectData();
+        const wrapper = mount({
+          render() {
+            return <TTable rowKey="id" data={objectData} columns={ellipsisColumns}></TTable>;
+          },
+        });
+        await nextTick();
+        expect(Object.keys(objectData[0].time.description)).toEqual(['content']);
+        expect(objectData[0].time.description['_ctx']).toBeUndefined();
+        expect(() => JSON.stringify(objectData)).not.toThrow();
+        wrapper.unmount();
+      });
+
+      it('renders a plain object cell the same way with and without ellipsis', async () => {
+        const ellipsisData = makeObjectData();
+        const plainData = makeObjectData();
+        const ellipsisWrapper = mount({
+          render() {
+            return <TTable rowKey="id" data={ellipsisData} columns={ellipsisColumns}></TTable>;
+          },
+        });
+        const plainWrapper = mount({
+          render() {
+            return <TTable rowKey="id" data={plainData} columns={plainColumns}></TTable>;
+          },
+        });
+        await nextTick();
+        const ellipsisText = ellipsisWrapper.find('tbody tr td:nth-child(2)').text();
+        const plainText = plainWrapper.find('tbody tr td:nth-child(2)').text();
+        expect(ellipsisText).toBe('[object Object]');
+        expect(ellipsisText).toBe(plainText);
+        ellipsisWrapper.unmount();
+        plainWrapper.unmount();
+      });
+
+      it('still renders primitive cell values with ellipsis', async () => {
+        const stringData = [{ id: 1, name: 'hello world' }];
+        const columns = [
+          { title: 'ID', colKey: 'id' },
+          { title: 'Name', colKey: 'name', ellipsis: true },
+        ];
+        const wrapper = mount({
+          render() {
+            return <TTable rowKey="id" data={stringData} columns={columns}></TTable>;
+          },
+        });
+        await nextTick();
+        expect(wrapper.find('tbody tr td:nth-child(2)').text()).toBe('hello world');
+        wrapper.unmount();
       });
     });
   });
