@@ -29,7 +29,13 @@ import Submenu from './submenu';
 import PopupOverflowContent from './components/popup-overflow-content';
 import { VMenu } from './utils';
 
-import { useVModel, usePrefixClass, useDefaultValue, useResizeObserver } from '@tdesign/shared-hooks';
+import {
+  useVModel,
+  usePrefixClass,
+  useDefaultValue,
+  useResizeObserver,
+  filterCommentNode,
+} from '@tdesign/shared-hooks';
 
 // 用于"更多"Submenu 的特殊 value，不会与任何实际菜单项冲突
 const MORE_SUBMENU_VALUE = '__t_head_menu_more__';
@@ -493,6 +499,8 @@ export default defineComponent({
     return () => {
       const logo = props.logo?.(h) || ctx.slots.logo?.();
       const operations = props.operations?.(h) || ctx.slots.operations?.() || ctx.slots.options?.();
+      const operationNodes = filterCommentNode((Array.isArray(operations) ? operations : [operations]) as VNode[]);
+      const hasOperations = operationNodes.some((node) => node != null && node !== false);
       const originalContent = ctx.slots.default?.() || ctx.slots.content?.() || [];
 
       // 扁平化 slot VNode，获取所有菜单项（解决封装组件场景）
@@ -559,7 +567,7 @@ export default defineComponent({
                 />
               )}
             </ul>
-            {operations && (
+            {hasOperations && (
               <div class={`${classPrefix.value}-menu__operations`} ref={operationRef}>
                 {operations}
               </div>
