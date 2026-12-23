@@ -13,15 +13,17 @@ import {
 } from 'vue';
 import { useChildComponentSlots, usePrefixClass, useResizeObserver, useTNodeJSX } from '@tdesign/shared-hooks';
 import {
+  createSplitDragController,
   fitSplitSizes,
   getSplitAvailableSize,
+  getSplitClientPoint,
   getSplitContainerSize,
   getSplitDefaultSizes,
-  getSplitEventPoint,
   getSplitPanelBounds,
   getSplitResizedSizes,
   isSplitDividerResizable,
   normalizeSplitSizes,
+  registerSplitDragInstance,
   type SplitPanelConfig,
   type SplitPanelSize,
 } from '@tdesign/common-js/split/utils';
@@ -40,14 +42,12 @@ export default defineComponent({
     const draggingIndex = ref(-1);
     const lastAvailableSize = ref(0);
     let panelCount = 0;
-    let dragStartPoint = 0;
-    let dragLastPoint = 0;
-    let dragStartSizes: number[] = [];
     let resizeObserverReady = false;
     let renderedPanels: VNode[] = [];
     let bodyCursor = '';
     let bodyUserSelect = '';
     let hasDragListeners = false;
+    const linkedHighlightedIndices = ref<number[]>([]);
 
     const isVertical = computed(() => props.direction === 'vertical');
 
@@ -146,38 +146,23 @@ export default defineComponent({
     };
 
     const handleDragMove = (event: MouseEvent | TouchEvent) => {
-      if (draggingIndex.value < 0) return;
+      if (!dragController.isDragging()) return;
       if ('cancelable' in event && event.cancelable) event.preventDefault();
-      dragLastPoint = getSplitEventPoint(event, isVertical.value);
-      const offset = dragLastPoint - dragStartPoint;
-      const nextSizes = getResizedSizes(draggingIndex.value, offset, dragStartSizes);
-      if (props.lazy) {
-        previewSizes.value = nextSizes;
-      } else {
-        sizes.value = nextSizes;
-      }
-      props.onResize?.([...nextSizes]);
+      dragController.move(getSplitClientPoint(event));
     };
 
     const handleDragEnd = () => {
-      if (draggingIndex.value < 0) return;
-      const finalSizes = props.lazy ? previewSizes.value : sizes.value;
-      if (props.lazy) sizes.value = [...finalSizes];
-      draggingIndex.value = -1;
-      previewSizes.value = [];
+      if (!dragController.isDragging()) return;
+      dragController.end();
       removeDragListeners();
-      props.onResizeEnd?.([...finalSizes]);
     };
 
     const handleDragStart = (index: number, event: MouseEvent | TouchEvent) => {
-      if (!isDividerResizable(index) || draggingIndex.value >= 0 || ('button' in event && event.button !== 0)) return;
+      if (!isDividerResizable(index) || dragController.isDragging() || ('button' in event && event.button !== 0)) {
+        return;
+      }
       event.preventDefault();
-      draggingIndex.value = index;
-      dragStartPoint = getSplitEventPoint(event, isVertical.value);
-      dragLastPoint = dragStartPoint;
-      dragStartSizes = [...sizes.value];
-      previewSizes.value = [...sizes.value];
-      props.onResizeStart?.([...sizes.value]);
+      if (!dragController.start(index, getSplitClientPoint(event))) return;
       document.addEventListener('mousemove', handleDragMove);
       document.addEventListener('mouseup', handleDragEnd);
       document.addEventListener('touchmove', handleDragMove, { passive: false });
@@ -186,21 +171,12 @@ export default defineComponent({
       hasDragListeners = true;
       bodyCursor = document.body.style.cursor;
       bodyUserSelect = document.body.style.userSelect;
-      document.body.style.cursor = isVertical.value ? 'row-resize' : 'col-resize';
+      document.body.style.cursor = dragController.isLinked() ? 'move' : isVertical.value ? 'row-resize' : 'col-resize';
       document.body.style.userSelect = 'none';
     };
 
     const handleKeydown = (index: number, event: KeyboardEvent) => {
-      const decreaseKey = isVertical.value ? 'ArrowUp' : 'ArrowLeft';
-      const increaseKey = isVertical.value ? 'ArrowDown' : 'ArrowRight';
-      if (![decreaseKey, increaseKey].includes(event.key) || !isDividerResizable(index)) return;
-      event.preventDefault();
-      const offset = event.key === increaseKey ? 10 : -10;
-      props.onResizeStart?.([...sizes.value]);
-      const nextSizes = getResizedSizes(index, offset, sizes.value);
-      sizes.value = nextSizes;
-      props.onResize?.([...nextSizes]);
-      props.onResizeEnd?.([...nextSizes]);
+      if (dragController.resizeByKeyboard(index, event.key)) event.preventDefault();
     };
 
     const handleContainerResize = () => {
@@ -218,7 +194,7 @@ export default defineComponent({
         sizes.value.map((size) => size * ratio),
         panels,
       );
-      if (draggingIndex.value >= 0) {
+      if (dragController.isDragging()) {
         if (props.lazy) {
           previewSizes.value = fitSizes(
             previewSizes.value.map((size) => size * ratio),
@@ -226,11 +202,49 @@ export default defineComponent({
           );
         }
         // 缩放后从当前预览和指针位置继续拖拽，避免旧尺寸覆盖缩放结果。
-        dragStartSizes = [...(props.lazy ? previewSizes.value : sizes.value)];
-        dragStartPoint = dragLastPoint;
+        dragController.syncAfterResize();
       }
       lastAvailableSize.value = availableSize;
     };
+
+    const handleDividerHover = (index: number, event: MouseEvent) => {
+      if (!isDividerResizable(index) || dragController.isDragging()) return;
+      dragController.hover(index, getSplitClientPoint(event));
+    };
+
+    const handleDividerLeave = (index: number) => {
+      dragController.leave(index);
+    };
+
+    const dragController = createSplitDragController({
+      getElement: () => splitRef.value ?? null,
+      getVertical: () => isVertical.value,
+      getLazy: () => props.lazy,
+      getSplitSize,
+      getSizes: () => sizes.value,
+      getPreviewSizes: () => previewSizes.value,
+      setSizes: (nextSizes) => {
+        sizes.value = nextSizes;
+      },
+      setPreviewSizes: (nextSizes) => {
+        previewSizes.value = nextSizes;
+      },
+      getResizedSizes: (index, offset, sourceSizes) => getResizedSizes(index, offset, sourceSizes),
+      isDividerResizable: (index) => isDividerResizable(index),
+      onResizeStart: (nextSizes) => props.onResizeStart?.([...nextSizes]),
+      onResize: (nextSizes) => props.onResize?.(nextSizes),
+      onResizeEnd: (nextSizes) => props.onResizeEnd?.(nextSizes),
+      onDraggingChange: (index) => {
+        draggingIndex.value = index;
+      },
+      setLinkedHighlight: (index, highlighted) => {
+        const next = new Set(linkedHighlightedIndices.value);
+        if (highlighted) next.add(index);
+        else next.delete(index);
+        linkedHighlightedIndices.value = [...next];
+      },
+    });
+    let unregisterDragInstance: (() => void) | undefined;
 
     useResizeObserver(splitRef, handleContainerResize);
 
@@ -242,13 +256,18 @@ export default defineComponent({
     );
 
     onMounted(() => {
+      unregisterDragInstance = registerSplitDragInstance(dragController);
       initializeSizes();
     });
     onUpdated(() => {
       const nextPanelCount = getPanels().length;
       if (nextPanelCount !== panelCount) nextTick(() => initializeSizes());
     });
-    onBeforeUnmount(removeDragListeners);
+    onBeforeUnmount(() => {
+      removeDragListeners();
+      dragController.clear();
+      unregisterDragInstance?.();
+    });
 
     expose({ getSizes, reset, setSizes });
 
@@ -279,7 +298,10 @@ export default defineComponent({
             class={[
               `${componentName.value}__bar-inner`,
               props.splitClassName,
-              { [`${componentName.value}__bar-inner--disabled`]: !resizable },
+              {
+                [`${componentName.value}__bar-inner--disabled`]: !resizable,
+                [`${componentName.value}__bar-inner--linked`]: linkedHighlightedIndices.value.includes(index),
+              },
             ]}
             style={innerStyle}
             role="separator"
@@ -288,6 +310,8 @@ export default defineComponent({
             tabindex={resizable ? 0 : -1}
             onMousedown={(event: MouseEvent) => handleDragStart(index, event)}
             onTouchstart={(event: TouchEvent) => handleDragStart(index, event)}
+            onMousemove={(event: MouseEvent) => handleDividerHover(index, event)}
+            onMouseleave={() => handleDividerLeave(index)}
             onKeydown={(event: KeyboardEvent) => handleKeydown(index, event)}
           >
             <span class={`${componentName.value}__dragger`}>{renderDragger()}</span>
