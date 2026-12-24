@@ -15,7 +15,14 @@ import TTabNavItem from './tab-nav-item';
 import TTabNavBar from './tab-nav-bar';
 
 // hooks
-import { useResize, useDragSort, useGlobalIcon, usePrefixClass, useCommonClassName } from '@tdesign/shared-hooks';
+import {
+  useResize,
+  useResizeObserver,
+  useDragSort,
+  useGlobalIcon,
+  usePrefixClass,
+  useCommonClassName,
+} from '@tdesign/shared-hooks';
 
 export default defineComponent({
   name: 'TTabNav',
@@ -55,6 +62,7 @@ export default defineComponent({
 
     // refs
     const navsContainerRef = ref();
+    const navScrollRef = ref<HTMLElement>();
     const navsWrapRef = ref();
     const leftOperationsRef = ref();
     const rightOperationsRef = ref();
@@ -88,10 +96,10 @@ export default defineComponent({
         transform: `translate3d(${-scrollLeft.value}px, 0, 0)`,
       };
     });
-    const navsContainerStyle = computed<CSSProperties>(() => {
-      const style = props.addable ? { minHeight: '48px' } : null;
-      return isVerticalPlacement.value ? { ...style, maxHeight: '100%', overflowY: 'auto' } : style;
-    });
+    const verticalHeight = computed(() => (isVerticalPlacement.value ? { height: '100%' } : undefined));
+    const navsContainerStyle = computed<CSSProperties>(() =>
+      props.addable ? { ...verticalHeight.value, minHeight: '48px' } : verticalHeight.value,
+    );
 
     // class
     const iconBaseClass = computed(() => {
@@ -163,24 +171,28 @@ export default defineComponent({
       }
     };
 
+    const scrollVerticalTabIntoView = () => {
+      const viewport = navScrollRef.value;
+      const activeTab = activeTabRef.value;
+      if (!viewport?.clientHeight || !activeTab || !viewport.contains(activeTab)) return;
+      const start = activeTab.offsetTop;
+      const end = start + activeTab.offsetHeight - viewport.clientHeight;
+      // 仅滚动标签列表，保持操作按钮固定。auto 模式下已完整可见的标签保持原位。
+      viewport.scrollTop = {
+        start,
+        center: (start + end) / 2,
+        end,
+        auto: Math.min(start, Math.max(end, viewport.scrollTop)),
+      }[props.scrollPosition];
+    };
+
     const handleActiveTabScroll = () => {
       setTimeout(() => {
-        const refs = getRefs();
-        if (!isVerticalPlacement.value) {
-          setOffset(calculateOffset(refs, scrollLeft.value, props.scrollPosition));
-          return;
+        if (isVerticalPlacement.value) {
+          scrollVerticalTabIntoView();
+        } else {
+          setOffset(calculateOffset(getRefs(), scrollLeft.value, props.scrollPosition));
         }
-        const { activeTab, navsContainer } = refs;
-        if (!activeTab || !navsContainer) return;
-        const start = activeTab.offsetTop;
-        const end = start + activeTab.offsetHeight - navsContainer.clientHeight;
-        // 仅滚动标签栏。auto 模式下，已完整可见的标签保持原位。
-        navsContainer.scrollTop = {
-          start,
-          center: (start + end) / 2,
-          end,
-          auto: Math.min(start, Math.max(end, navsContainer.scrollTop)),
-        }[props.scrollPosition];
       }, 0);
     };
 
@@ -198,6 +210,9 @@ export default defineComponent({
 
     // life times
     useResize(debounce(getMaxScrollLeft), navsContainerRef.value);
+    useResizeObserver(navScrollRef, () => {
+      if (isVerticalPlacement.value) scrollVerticalTabIntoView();
+    });
 
     const handleAddTab = (e: MouseEvent) => {
       props.onAdd?.({ e });
@@ -303,8 +318,13 @@ export default defineComponent({
     const renderNavs = () => {
       const navContent = renderNavsContent();
       return (
-        <div class={navContainerClass.value}>
-          <div class={navScrollContainerClass.value} onWheel={handleWheel}>
+        <div class={navContainerClass.value} style={verticalHeight.value}>
+          <div
+            ref={navScrollRef}
+            class={navScrollContainerClass.value}
+            style={isVerticalPlacement.value ? { maxHeight: '100%', overflowY: 'auto' } : undefined}
+            onWheel={handleWheel}
+          >
             <div ref={navsWrapRef} class={navsWrapClass.value} style={wrapTransformStyle.value}>
               {props.theme !== 'card' && (
                 <TTabNavBar placement={props.placement} value={props.value} navs={navContent} />
