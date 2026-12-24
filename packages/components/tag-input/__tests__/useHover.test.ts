@@ -1,3 +1,4 @@
+import { ref } from 'vue';
 import { useHover } from '../hooks/useHover';
 
 describe('useHover', () => {
@@ -93,6 +94,31 @@ describe('useHover', () => {
 
       expect(isHover.value).toBe(false);
       expect(onMouseleave).not.toHaveBeenCalled();
+    });
+
+    it(':addHover with reactive disabled/readonly', () => {
+      const disabled = ref(true);
+      const readonly = ref(false);
+      const onMouseenter = vi.fn();
+      const { isHover, addHover, cancelHover } = useHover({
+        disabled,
+        readonly,
+        onMouseenter,
+        onMouseleave: vi.fn(),
+      });
+      const context = { e: new MouseEvent('mouseenter') };
+
+      addHover(context);
+      expect(isHover.value).toBe(false);
+
+      disabled.value = false;
+      addHover(context);
+      expect(isHover.value).toBe(true);
+      expect(onMouseenter).toHaveBeenCalledOnce();
+
+      readonly.value = true;
+      cancelHover(context);
+      expect(isHover.value).toBe(false);
     });
   });
 });

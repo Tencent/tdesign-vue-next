@@ -1,8 +1,8 @@
-import { ref } from 'vue';
+import { ref, unref, Ref } from 'vue';
 
 export interface UseHoverParams {
-  readonly: boolean;
-  disabled: boolean;
+  readonly: boolean | Ref<boolean>;
+  disabled: boolean | Ref<boolean>;
   onMouseenter: (context: { e: MouseEvent }) => void;
   onMouseleave: (context: { e: MouseEvent }) => void;
 }
@@ -12,13 +12,16 @@ export function useHover(props: UseHoverParams) {
   const isHover = ref<boolean>(false);
 
   const addHover = (context: { e: MouseEvent }) => {
-    if (readonly || disabled) return;
+    if (unref(readonly) || unref(disabled)) return;
     isHover.value = true;
     onMouseenter?.(context);
   };
 
   const cancelHover = (context: { e: MouseEvent }) => {
-    if (readonly || disabled) return;
+    if (unref(readonly) || unref(disabled)) {
+      isHover.value = false;
+      return;
+    }
     isHover.value = false;
     onMouseleave?.(context);
   };

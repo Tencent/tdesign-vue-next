@@ -59,8 +59,8 @@ export default defineComponent({
     );
     const { excessTagsDisplayType, clearable, placeholder } = toRefs(props);
     const { isHover, addHover, cancelHover } = useHover({
-      readonly: isReadonly.value,
-      disabled: isDisabled.value,
+      readonly: isReadonly,
+      disabled: isDisabled,
       onMouseenter: props.onMouseenter,
       onMouseleave: props.onMouseleave,
     });

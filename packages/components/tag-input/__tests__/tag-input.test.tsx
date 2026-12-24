@@ -64,6 +64,27 @@ describe('TagInput', () => {
       expect(valueWrapper.find('.t-tag-input__suffix-clear').exists()).toBe(false);
     });
 
+    // https://github.com/Tencent/tdesign-vue-next/issues/7169
+    it(':clearable[boolean] shows clear icon after disabled/readonly is lifted', async () => {
+      const wrapper = render({ clearable: true, defaultValue: DEFAULT_TAGS, disabled: true });
+      await wrapper.find('.t-input').trigger('mouseenter');
+      expect(wrapper.find('.t-tag-input__suffix-clear').exists()).toBe(false);
+
+      await wrapper.setProps({ disabled: false });
+      await wrapper.find('.t-input').trigger('mouseenter');
+      expect(wrapper.find('.t-tag-input__suffix-clear').exists()).toBe(true);
+
+      await wrapper.find('.t-input').trigger('mouseleave');
+      await wrapper.setProps({ readonly: true });
+      await wrapper.find('.t-input').trigger('mouseenter');
+      expect(wrapper.find('.t-tag-input__suffix-clear').exists()).toBe(false);
+
+      await wrapper.find('.t-input').trigger('mouseleave');
+      await wrapper.setProps({ readonly: false });
+      await wrapper.find('.t-input').trigger('mouseenter');
+      expect(wrapper.find('.t-tag-input__suffix-clear').exists()).toBe(true);
+    });
+
     it(':collapsedItems[function]', () => {
       const collapsedItems = vi.fn((_createElement, params) => (
         <span class="collapsed-function">{params.collapsedSelectedItems.join(',')}</span>
