@@ -3,6 +3,7 @@ import { mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
 import RangeInput from '../range-input';
 import type { RangeInputInstanceFunctions, RangeInputValue } from '../type';
+import { Form } from '@tdesign/components';
 
 describe('RangeInput', () => {
   describe('props', () => {
@@ -396,6 +397,42 @@ describe('RangeInput', () => {
           trigger: 'clear',
         });
         expect(onClear).toHaveBeenCalledExactlyOnceWith({ e: expect.any(MouseEvent) });
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7181
+      it('hides clear icon when readonly prop is true', async () => {
+        const onChange = vi.fn();
+        const onClear = vi.fn();
+        const wrapper = mount(
+          <RangeInput clearable readonly value={['100', '500']} onChange={onChange} onClear={onClear} />,
+        );
+        await wrapper.find('.t-range-input').trigger('mouseenter');
+        expect(wrapper.find('.t-range-input__suffix-clear').exists()).toBe(false);
+
+        await wrapper.setProps({ readonly: false });
+        expect(wrapper.find('.t-range-input__suffix-clear').exists()).toBe(true);
+        expect(onChange).not.toHaveBeenCalled();
+        expect(onClear).not.toHaveBeenCalled();
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7181
+      it('hides clear icon when Form is readonly', async () => {
+        const readonly = ref(true);
+        const value = ref<RangeInputValue>(['100', '500']);
+        const wrapper = mount(() => (
+          <Form readonly={readonly.value}>
+            <RangeInput v-model={value.value} clearable />
+          </Form>
+        ));
+        await wrapper.find('.t-range-input').trigger('mouseenter');
+        expect(wrapper.find('.t-range-input__suffix-clear').exists()).toBe(false);
+
+        readonly.value = false;
+        await nextTick();
+        expect(wrapper.find('.t-range-input__suffix-clear').exists()).toBe(true);
+        expect(value.value).toEqual(['100', '500']);
         wrapper.unmount();
       });
     });
