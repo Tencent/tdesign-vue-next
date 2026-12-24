@@ -202,6 +202,47 @@ describe('TabNav', () => {
       expect(mocks.calculateOffset).toHaveBeenLastCalledWith(expect.any(Object), 0, 'center');
       expect(wrapper.find('.t-tabs__nav-wrap').attributes('style')).toContain('translate3d(-42px');
     });
+
+    it.each(['left', 'right'])('aligns the active tab vertically on the %s', async (placement) => {
+      const { wrapper } = mountNav({ placement, value: 'second' });
+      const nav = wrapper.element as HTMLElement;
+      const active = wrapper.find('.t-tabs__nav-item.t-is-active').element;
+      Object.defineProperty(nav, 'clientHeight', { value: 60 });
+      Object.defineProperties(active, { offsetTop: { value: 40 }, offsetHeight: { value: 40 } });
+
+      await settleMountedEffects();
+      expect(nav.scrollTop).toBe(20);
+      expect(nav.style.overflowY).toBe('auto');
+      for (const [scrollPosition, expected] of [
+        ['start', 40],
+        ['center', 30],
+        ['end', 20],
+      ] as const) {
+        await wrapper.setProps({ scrollPosition });
+        await settleMountedEffects();
+        expect(nav.scrollTop).toBe(expected);
+      }
+    });
+
+    it('keeps visible vertical tabs in place and reveals a tab above the viewport in auto mode', async () => {
+      const { wrapper } = mountNav({ value: 'third' });
+      const nav = wrapper.element as HTMLElement;
+      const items = wrapper.findAll('.t-tabs__nav-item');
+      Object.defineProperty(nav, 'clientHeight', { value: 100 });
+      items.forEach(({ element }, index) => {
+        Object.defineProperties(element, { offsetTop: { value: index * 40 }, offsetHeight: { value: 40 } });
+      });
+      await settleMountedEffects();
+      await wrapper.setProps({ placement: 'left' });
+      await settleMountedEffects();
+      expect(nav.scrollTop).toBe(20);
+      await wrapper.setProps({ value: 'second' });
+      await settleMountedEffects();
+      expect(nav.scrollTop).toBe(20);
+      await wrapper.setProps({ value: 'first' });
+      await settleMountedEffects();
+      expect(nav.scrollTop).toBe(0);
+    });
   });
 
   describe('events', () => {

@@ -1,4 +1,4 @@
-import { h, defineComponent, Transition, ref, computed, watch, onMounted, nextTick } from 'vue';
+import { h, defineComponent, Transition, ref, computed, watch, onMounted, nextTick, type CSSProperties } from 'vue';
 import { debounce, isFunction } from 'lodash-es';
 import {
   ChevronLeftIcon as TdChevronLeftIcon,
@@ -88,8 +88,9 @@ export default defineComponent({
         transform: `translate3d(${-scrollLeft.value}px, 0, 0)`,
       };
     });
-    const navsContainerStyle = computed(() => {
-      return props.addable ? { 'min-height': '48px' } : null;
+    const navsContainerStyle = computed<CSSProperties>(() => {
+      const style = props.addable ? { minHeight: '48px' } : null;
+      return isVerticalPlacement.value ? { ...style, maxHeight: '100%', overflowY: 'auto' } : style;
     });
 
     // class
@@ -164,13 +165,28 @@ export default defineComponent({
 
     const handleActiveTabScroll = () => {
       setTimeout(() => {
-        setOffset(calculateOffset(getRefs(), scrollLeft.value, props.scrollPosition));
+        const refs = getRefs();
+        if (!isVerticalPlacement.value) {
+          setOffset(calculateOffset(refs, scrollLeft.value, props.scrollPosition));
+          return;
+        }
+        const { activeTab, navsContainer } = refs;
+        if (!activeTab || !navsContainer) return;
+        const start = activeTab.offsetTop;
+        const end = start + activeTab.offsetHeight - navsContainer.clientHeight;
+        // 仅滚动标签栏。auto 模式下，已完整可见的标签保持原位。
+        navsContainer.scrollTop = {
+          start,
+          center: (start + end) / 2,
+          end,
+          auto: Math.min(start, Math.max(end, navsContainer.scrollTop)),
+        }[props.scrollPosition];
       }, 0);
     };
 
     const getMaxScrollLeft = () => {
       nextTick(() => {
-        maxScrollLeft.value = calcMaxOffset(getRefs());
+        maxScrollLeft.value = isVerticalPlacement.value ? 0 : calcMaxOffset(getRefs());
         // fix https://github.com/Tencent/tdesign-vue-next/issues/6292
         if (maxScrollLeft.value - scrollLeft.value <= 0) setOffset(maxScrollLeft.value);
       });
@@ -178,7 +194,7 @@ export default defineComponent({
 
     // watch
     watch([() => props.placement, () => props.panels], getMaxScrollLeft);
-    watch([() => props.scrollPosition], handleActiveTabScroll);
+    watch([() => props.scrollPosition, () => props.placement], handleActiveTabScroll);
 
     // life times
     useResize(debounce(getMaxScrollLeft), navsContainerRef.value);
