@@ -11,7 +11,7 @@ import {
   nextTick,
   onMounted,
 } from 'vue';
-import { get, pick, isString, isFunction, upperFirst } from 'lodash-es';
+import { get, pick, isString, isFunction, isPlainObject, upperFirst } from 'lodash-es';
 
 import { formatClassNames, formatRowAttributes, formatRowClassNames } from '../utils';
 import { getRowFixedStyles, getColumnFixedStyles } from '../hooks/useFixed';
@@ -268,6 +268,13 @@ export default defineComponent({
       if (typeof col.ellipsis === 'object') {
         tooltipProps = 'props' in col.ellipsis ? col.ellipsis.props : col.ellipsis || undefined;
       }
+      // A cell value may be a plain object (e.g. `{ content: '...' }`). Passing it as the
+      // TEllipsis default slot lets Vue's slot/vnode normalization write `_ctx` (and a
+      // back-reference to the vnode) onto the user's own row object, which breaks
+      // `JSON.stringify(data)` with a circular-structure error (issue #6432). Convert plain
+      // objects to a string first; this matches the non-ellipsis rendering, while VNodes,
+      // arrays and primitives are passed through unchanged.
+      const ellipsisCellNode = isPlainObject(cellNode) ? String(cellNode) : cellNode;
       const tableElement = props.tableElm as HTMLDivElement;
       let placement: TooltipProps['placement'] = colIndex === 0 ? 'top-left' : 'top';
       placement = colIndex === props.columns.length - 1 ? 'top-right' : placement;
@@ -280,7 +287,7 @@ export default defineComponent({
           overlayClassName={props.ellipsisOverlayClassName}
           classPrefix={props.classPrefix}
         >
-          {cellNode}
+          {ellipsisCellNode}
         </TEllipsis>
       );
     }
