@@ -85,6 +85,7 @@ export default defineComponent({
       };
       return (
         <div
+          style={['left', 'right'].includes(props.placement) ? { height: '100%' } : undefined}
           class={{
             [`${classPrefix.value}-tabs__header`]: true,
             [`${classPrefix.value}-is-${props.placement}`]: true,
