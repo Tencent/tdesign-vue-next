@@ -1308,6 +1308,7 @@ exports[`Upload Component > props.theme: theme=file-flow works fine 1`] = `
       
     </div>
     <!---->
+    
     <table
       class="t-upload__flow-table"
     >
@@ -1544,6 +1545,12 @@ exports[`Upload Component > props.theme: theme=file-flow works fine 1`] = `
         
       </tbody>
     </table>
+    <small
+      class="t-upload__tips t-size-s"
+    >
+      拖拽到此区域
+    </small>
+    
     <!---->
     
     <div
@@ -3044,6 +3051,11 @@ exports[`Upload Component > props.theme: theme=image-flow works fine 1`] = `
         </li>
         
       </ul>
+      <small
+        class="t-upload__tips t-size-s"
+      >
+        拖拽到此区域
+      </small>
     </div>
     <!---->
     <!---->
