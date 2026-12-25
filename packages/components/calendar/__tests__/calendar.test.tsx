@@ -271,21 +271,17 @@ describe('Calendar', () => {
       wrapper.unmount();
     });
 
-    it(':value[Date] with time', async () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7221
+    it(':value[Date] with time', () => {
       const value = new Date(2020, 11, 15, 10, 30);
       const single = mount(<Calendar year={2020} month={12} value={value} />);
       const checkedCells = single.findAll('.t-calendar__table-body-cell.t-is-checked');
       expect(checkedCells.length).toBe(1);
       expect(checkedCells[0].text()).toBe('15');
       single.unmount();
-
-      const multiple = mount(<Calendar year={2020} month={12} multiple={true} value={[value]} />);
-      expect(multiple.findAll('.t-calendar__table-body-cell.t-is-checked').length).toBe(1);
-      await multiple.find('.t-calendar__table-body-cell.t-is-checked').trigger('click');
-      expect(multiple.findAll('.t-calendar__table-body-cell.t-is-checked').length).toBe(0);
-      multiple.unmount();
     });
 
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7221
     it(':value[Date] on a day whose last hour is skipped by the clock change', () => {
       vi.stubEnv('TZ', 'America/Nuuk');
       onTestFinished(() => {
@@ -552,6 +548,18 @@ describe('Calendar', () => {
       const wrapper = mount(<Calendar year={1970} range={['1960-01', '1965-12']} />);
       expect(wrapper.exists()).toBe(true);
       wrapper.unmount();
+    });
+  });
+
+  describe('scenarios', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7221
+    it('deselects a day with time on click in multiple mode', async () => {
+      const value = new Date(2020, 11, 15, 10, 30);
+      const multiple = mount(<Calendar year={2020} month={12} multiple={true} value={[value]} />);
+      expect(multiple.findAll('.t-calendar__table-body-cell.t-is-checked').length).toBe(1);
+      await multiple.find('.t-calendar__table-body-cell.t-is-checked').trigger('click');
+      expect(multiple.findAll('.t-calendar__table-body-cell.t-is-checked').length).toBe(0);
+      multiple.unmount();
     });
   });
 });
