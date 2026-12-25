@@ -5,7 +5,30 @@ toc: false
 spline: explain
 ---
 
+## 🌈 0.7.1 `2026-12-25`
+
+> The lockfile updates `@tdesign/web-components-chat` from 1.3.3 to 1.3.5, covering changes in [1.3.4](https://github.com/TDesignOteam/tdesign-web-components/pull/443) and [1.3.5](https://github.com/TDesignOteam/tdesign-web-components/pull/448).
+
+### 🚀 Features
+
+- `ChatMessage`: Added SVG rendering in Markdown messages, including progressive drawing as responses stream in @RSS1102 ([WebC #445](https://github.com/TDesignOteam/tdesign-web-components/pull/445))
+- `Chatbot`: Added SVG rendering in Markdown messages, including progressive drawing as responses stream in @RSS1102 ([WebC #445](https://github.com/TDesignOteam/tdesign-web-components/pull/445))
+- `ChatEngine`: Added support for AG-UI Interrupts so conversations can pause for user input @LzhengH ([WebC #443](https://github.com/TDesignOteam/tdesign-web-components/pull/443))
+
+### 🐞 Bug Fixes
+
+- `ChatMessage`: Fixed SVGs in Markdown responses from GPT 6.3 Astra appearing blank or displaying the source of child elements @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `Chatbot`: Fixed SVGs in Markdown responses from GPT 6.3 Astra appearing blank or displaying the source of child elements @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Fixed successful replies being marked as `error` after an earlier request failed in the same conversation @RSS1102 ([WebC #446](https://github.com/TDesignOteam/tdesign-web-components/pull/446))
+- `ChatEngine`: Fixed exceptions when calling `destroy()` or `abortChat()` before `init()` @lnuxe ([WebC #446](https://github.com/TDesignOteam/tdesign-web-components/pull/446))
+- `ChatEngine`: Fixed an issue where a batch request could cancel a later request when it finished or timed out @LzhengH ([WebC #446](https://github.com/TDesignOteam/tdesign-web-components/pull/446))
+- `ChatEngine`: Fixed a leak caused by registering duplicate error listeners on successive batch requests @LzhengH ([WebC #446](https://github.com/TDesignOteam/tdesign-web-components/pull/446))
+- `ChatEngine`: Fixed extra blank lines in the output of `getMessageContentForCopy` when messages contain segments that cannot be copied @LzhengH ([WebC #446](https://github.com/TDesignOteam/tdesign-web-components/pull/446))
+- `ChatEngine`: Fixed the connection state after a failed SSE handshake. It now changes to `ERROR` instead of remaining `CONNECTED` @LzhengH ([WebC #446](https://github.com/TDesignOteam/tdesign-web-components/pull/446))
+
 ## 🌈 0.7.0 `2026-09-09`
+
+> Migrated from `tdesign-web-components@1.3.1-alpha.13` to `@tdesign/web-components-chat` 1.3.3. This includes changes from [1.3.2](https://github.com/TDesignOteam/tdesign-web-components/pull/438) and [1.3.3](https://github.com/TDesignOteam/tdesign-web-components/pull/439).
 
 ### 🚨 Breaking Changes
 
@@ -13,7 +36,9 @@ spline: explain
 
 ### 🚀 Features
 
-- `ChatEngine`: Added generative UI capabilities, including native A2UI protocol support, Catalog, Registry, custom components, Action execution, and two-way data binding. Supports rendering and streaming updates of JSON-render schemas through AG-UI Activity.
+- `ChatEngine`: Added generative UI capabilities, including native A2UI protocol support, Catalog, Registry, custom components, Action execution, and two-way data binding. Supports rendering and streaming updates of JSON-render schemas through AG-UI Activity. @RSS1102 @LzhengH @uyarn ([#6957](https://github.com/Tencent/tdesign-vue-next/pull/6957))
+- `ChatMessage`: Added support for named slots to customize how text, Markdown, images, and other message segments render when `allowContentSegmentCustom` is enabled @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
+- `ChatEngine`: Added support for updating multiple Markdown, reasoning, and Activity blocks in parallel within one AG-UI message using `messageId` @LzhengH ([WebC #433](https://github.com/TDesignOteam/tdesign-web-components/pull/433))
 
 ### 🐞 Bug Fixes
 
@@ -21,6 +46,18 @@ spline: explain
 - `Chat`: Resolved the problem where the old callback continued to be invoked after the chat component was updated @engvuchen ([#6931](https://github.com/Tencent/tdesign-vue-next/pull/6931))
 - `ChatMarkdown`: Fixed the issue with indentation styles in reference scenarios not matching expectations @RSS1102 ([#6957](https://github.com/Tencent/tdesign-vue-next/pull/6957))
 - `ChatSender`: Improved component compatibility @uyarn ([#6839](https://github.com/Tencent/tdesign-vue-next/pull/6839))
+- `Chatbot`: Fixed an issue where sending attachments froze external upload objects and prevented upload status updates @RSS1102 ([WebC #413](https://github.com/TDesignOteam/tdesign-web-components/pull/413)、[WebC #418](https://github.com/TDesignOteam/tdesign-web-components/pull/418))
+- `Chatbot`: Fixed premature message submission when pressing Enter while composing Chinese text with an input method editor @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
+- `Chatbot`: Fixed the action bar and other dynamic content appearing only after the next update once a message was complete @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
+- `Chatbot`: Fixed send and stop callbacks configured through `senderProps` failing to fire @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
+- `Chatbot`: Fixed production builds removing component registrations when importing components on demand @RSS1102 ([WebC #427](https://github.com/TDesignOteam/tdesign-web-components/pull/427))
+- `Chatbot`: Fixed input focus failures and unexpected borders around the thinking and search sections after the package split @RSS1102 ([WebC #428](https://github.com/TDesignOteam/tdesign-web-components/pull/428))
+- `Chat`: Fixed style variables not taking effect inside the shadow DOM @RSS1102 ([WebC #421](https://github.com/TDesignOteam/tdesign-web-components/pull/421))
+- `Chat`: Aligned the type declarations for message content and actions with their runtime behavior @RSS1102 ([WebC #409](https://github.com/TDesignOteam/tdesign-web-components/pull/409))
+- `ChatEngine`: Fixed parallel streams applying the first Activity block’s incremental updates or end event to the wrong block @liweijie0812 ([WebC #433](https://github.com/TDesignOteam/tdesign-web-components/pull/433))
+- `ChatEngine`: Fixed failures when reading or deep-cloning message state in Chrome 86 @RSS1102 ([WebC #433](https://github.com/TDesignOteam/tdesign-web-components/pull/433))
+- `ChatEngine`: Fixed handling of AG-UI `TEXT_MESSAGE_CHUNK` and `TEXT_MESSAGE_END` events that omit `messageId` @LzhengH ([WebC #439](https://github.com/TDesignOteam/tdesign-web-components/pull/439))
+- `ChatEngine`: Fixed compatibility issues in the A2UI adapter @LzhengH ([WebC #439](https://github.com/TDesignOteam/tdesign-web-components/pull/439))
 
 ### 📝 Documentation
 
