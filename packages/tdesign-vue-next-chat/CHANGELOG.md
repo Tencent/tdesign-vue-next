@@ -5,6 +5,13 @@ toc: false
 spline: explain
 ---
 
+## 🌈 0.7.1 `2026-12-25`
+
+### 🐞 Bug Fixes
+
+- `ChatMessage`: 支持 Markdown 消息中输出嵌套 SVG 的显示，修复 GPT 6.3 Astra 模型返回该类型内容时出现空白及子标签源码外露的问题 @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `Chatbot`: 支持 Markdown 消息中输出嵌套 SVG 的显示，修复 GPT 6.3 Astra 模型返回该类型内容时出现空白及子标签源码外露的问题 @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+
 ## 🌈 0.7.0 `2026-09-09`
 
 ### 🚨 Breaking Changes
