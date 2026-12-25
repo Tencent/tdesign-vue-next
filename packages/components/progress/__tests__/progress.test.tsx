@@ -186,6 +186,20 @@ describe('Progress', () => {
       }
     });
 
+    it('uses finite circle geometry for pixel and plain numeric stroke widths', async () => {
+      const wrapper = mount(Progress, { props: { theme: 'circle', percentage: 50, strokeWidth: '8px' } });
+      try {
+        expect(wrapper.get(CIRCLE_OUTER).attributes('stroke-width')).toBe('8');
+        expect(wrapper.get(CIRCLE_INNER).attributes('stroke-dasharray')).not.toContain('NaN');
+        await wrapper.setProps({ strokeWidth: '7.5' });
+        expect(wrapper.get(CIRCLE_OUTER).attributes('stroke-width')).toBe('7.5');
+        await wrapper.setProps({ strokeWidth: 'not-a-number' });
+        expect(wrapper.get(CIRCLE_OUTER).attributes('stroke-width')).toBe('6');
+      } finally {
+        wrapper.unmount();
+      }
+    });
+
     it(':status[success/error/warning/active]', () => {
       const validateStatus = progressProps.status.validator as (value?: string) => boolean;
       expect(validateStatus()).toBe(true);

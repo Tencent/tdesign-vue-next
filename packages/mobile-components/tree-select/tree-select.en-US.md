@@ -28,8 +28,8 @@ The component provides the following CSS variables, which can be used to customi
 Name | Default Value | Description
 -- | -- | --
 --td-tree-bg-color | @bg-color-container | -
---td-tree-colum-text-color | @text-color-primary | -
---td-tree-colum-width | 103px | -
+--td-tree-column-text-color | @text-color-primary | -
+--td-tree-column-width | 103px | -
 --td-tree-item-active-color | @brand-color | -
 --td-tree-item-disabled-color | @text-color-disabled | -
 --td-tree-item-font-size | 16px | -
