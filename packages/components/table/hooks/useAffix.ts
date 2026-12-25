@@ -251,10 +251,10 @@ export default function useAffix(props: TdBaseTableProps) {
   };
 
   const addHorizontalScrollListeners = () => {
+    removeHorizontalScrollListeners();
     on(window, 'mousedown', onMousedown);
     on(window, 'mouseup', onMouseup);
 
-    removeHorizontalScrollListeners();
     if (affixHeaderRef.value) {
       on(affixHeaderRef.value, 'mouseenter', onHeaderMouseEnter);
       on(affixHeaderRef.value, 'mouseleave', onHeaderMouseLeave);
