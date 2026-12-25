@@ -1,6 +1,6 @@
-import { SetupContext, h, defineComponent, PropType, toRefs } from 'vue';
+import { SetupContext, h, defineComponent, PropType, toRefs, ref, onMounted, onUpdated } from 'vue';
 import { get, isString, isFunction } from 'lodash-es';
-import { useTNodeJSX } from '@tdesign/shared-hooks';
+import { useResizeObserver, useTNodeJSX } from '@tdesign/shared-hooks';
 
 import { BaseTableCellParams, RowspanColspan, TableRowData, TdBaseTableProps } from '../type';
 import { formatRowAttributes, formatRowClassNames } from '../utils';
@@ -12,8 +12,8 @@ import { Styles } from '../../common';
 
 export interface TFootProps {
   rowKey: string;
-  // 是否固定表头
-  isFixedHeader: boolean;
+  // 是否固定表尾
+  isFixedFooter: boolean;
   // 固定列 left/right 具体值
   rowAndColFixedPosition: RowAndColFixedPosition;
   footData: TdBaseTableProps['footData'];
@@ -27,6 +27,8 @@ export interface TFootProps {
 
   // 是否虚拟滚动
   virtualScroll?: boolean;
+  // 非固定表尾在虚拟列表完整内容末尾的位置
+  virtualScrollHeight?: number;
 }
 
 export default defineComponent({
@@ -34,7 +36,7 @@ export default defineComponent({
 
   props: {
     rowKey: String,
-    isFixedHeader: Boolean,
+    isFixedFooter: Boolean,
     rowAndColFixedPosition: Map as PropType<TFootProps['rowAndColFixedPosition']>,
     footData: Array as PropType<TFootProps['footData']>,
     columns: Array as PropType<TFootProps['columns']>,
@@ -44,10 +46,24 @@ export default defineComponent({
     footerSummary: [String, Function] as PropType<TFootProps['footerSummary']>,
     rowspanAndColspanInFooter: Function as PropType<TFootProps['rowspanAndColspanInFooter']>,
     virtualScroll: Boolean,
+    virtualScrollHeight: Number,
   },
 
   // eslint-disable-next-line
   setup(props: TFootProps, context: SetupContext) {
+    const footerRef = ref<HTMLTableSectionElement>();
+    const spacerRef = ref<HTMLTableSectionElement>();
+    const bodyRef = ref<HTMLElement>();
+    const bodyHeight = ref(0);
+    const updateBodyHeight = () => {
+      if (props.virtualScrollHeight !== undefined) {
+        bodyRef.value = (spacerRef.value || footerRef.value)?.previousElementSibling as HTMLElement;
+        bodyHeight.value = bodyRef.value?.offsetHeight || 0;
+      }
+    };
+    onMounted(updateBodyHeight);
+    onUpdated(updateBodyHeight);
+    useResizeObserver(bodyRef, updateBodyHeight);
     const renderTNode = useTNodeJSX();
     const classnames = useClassName();
     const { footData, columns, rowKey, rowspanAndColspanInFooter } = toRefs(props);
@@ -66,9 +82,9 @@ export default defineComponent({
     return () => {
       if (!columns.value) return null;
       // 虚拟滚动情况下，不使用 sticky 定位，外部通过 affix 实现 footer
-      const theadClasses = [
+      const footerClasses = [
         classnames.tableFooterClasses.footer,
-        { [classnames.tableFooterClasses.fixed]: props.isFixedHeader },
+        { [classnames.tableFooterClasses.fixed]: props.isFixedFooter },
       ];
       const footerDomList = props.footData?.map((row, rowIndex) => {
         const trAttributes = formatRowAttributes(props.rowAttributes, { row, rowIndex, type: 'foot' });
@@ -118,9 +134,8 @@ export default defineComponent({
       const footerSummary = renderTNode('footerSummary');
       // 都不存在，则不需要渲染 footer
       if (!footerSummary && (!props.footData || !props.footData.length)) return null;
-      return (
-        // 虚拟滚动下，不显示 footer，但预留元素，用于高度计算
-        <tfoot class={theadClasses} style={{ visibility: props.virtualScroll ? 'hidden' : 'visible' }}>
+      const footer = (
+        <tfoot ref={footerRef} class={footerClasses} style={{ visibility: props.virtualScroll ? 'hidden' : 'visible' }}>
           {footerSummary && (
             <tr class={classnames.tableFullRowClasses.base}>
               <td colspan={columns.value.length}>
@@ -131,6 +146,23 @@ export default defineComponent({
           {footerDomList}
         </tfoot>
       );
+      if (props.virtualScrollHeight === undefined) return footer;
+      // 用实际表格占位补齐未渲染行的高度，确保非固定表尾位于完整虚拟列表末尾。
+      return [
+        <tbody ref={spacerRef} aria-hidden="true">
+          <tr>
+            <td
+              colspan={columns.value.length}
+              style={{
+                height: `${Math.max(0, props.virtualScrollHeight - bodyHeight.value)}px`,
+                padding: 0,
+                border: 0,
+              }}
+            />
+          </tr>
+        </tbody>,
+        footer,
+      ];
     };
   },
 });

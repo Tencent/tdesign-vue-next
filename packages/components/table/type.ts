@@ -113,7 +113,7 @@ export interface TdBaseTableProps<T extends TableRowData = TableRowData> {
    */
   footerAffixProps?: Partial<AffixProps>;
   /**
-   * 表尾吸底。使用该功能，需要非常注意表格是相对于哪一个父元素进行滚动。值为 `true`，则表示相对于整个窗口吸底。如果表格滚动的父元素不是整个窗口，请通过 `footerAffixedBottom.container` 调整固钉的吸顶范围。基于 Affix 组件开发，透传全部 Affix 组件属性
+   * 表尾吸底。值为 true 时，相对于窗口吸底；外层滚动容器不是窗口时，请通过 footerAffixedBottom.container 指定容器。基于 Affix 组件开发，透传全部 Affix 组件属性。Vue Next 中，该属性也控制 height/maxHeight 或虚拟滚动场景的表内表尾固定；false 时表尾随内容滚动。兼容性提示：Vue Next 原有受限高度表格默认固定表尾的页面，需显式设置 true 以保留原效果
    * @default false
    */
   footerAffixedBottom?: boolean | Partial<AffixProps>;
