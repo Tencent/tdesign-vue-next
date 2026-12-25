@@ -1381,12 +1381,7 @@ exports[`Badge > Badge mobileVue demo works fine 1`] = `
         <div
           class="t-cell"
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >
@@ -1427,12 +1422,7 @@ exports[`Badge > Badge mobileVue demo works fine 1`] = `
         <div
           class="t-cell"
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >
@@ -1479,12 +1469,7 @@ exports[`Badge > Badge mobileVue demo works fine 1`] = `
         <div
           class="t-cell"
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >
@@ -1525,12 +1510,7 @@ exports[`Badge > Badge mobileVue demo works fine 1`] = `
         <div
           class="t-cell"
         >
-          <div
-            class="t-cell__left"
-          >
-            <!---->
-            <!---->
-          </div>
+          <!---->
           <div
             class="t-cell__title"
           >
@@ -2388,12 +2368,7 @@ exports[`Badge > Badge themeVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -2434,12 +2409,7 @@ exports[`Badge > Badge themeVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -2486,12 +2456,7 @@ exports[`Badge > Badge themeVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -2532,12 +2497,7 @@ exports[`Badge > Badge themeVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >

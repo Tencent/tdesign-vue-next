@@ -42,10 +42,14 @@ export default defineComponent({
 
     const renderLeft = () => {
       const leftIcon = renderTNodeJSX('leftIcon');
+      const image = renderImage();
+      if (!leftIcon && !image) {
+        return null;
+      }
       return (
         <div class={`${cellClass.value}__left`}>
           {leftIcon && <div class={`${cellClass.value}__left-icon`}>{leftIcon}</div>}
-          {renderImage()}
+          {image}
         </div>
       );
     };

@@ -8,12 +8,7 @@ exports[`Cascader > Cascader baseVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -256,12 +251,7 @@ exports[`Cascader > Cascader checkStrictlyVue demo works fine 1`] = `
     class="t-cell"
     data-v-e29cd126=""
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -491,12 +481,7 @@ exports[`Cascader > Cascader keysVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -738,12 +723,7 @@ exports[`Cascader > Cascader lazyVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -985,12 +965,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1245,12 +1220,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1472,12 +1442,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1732,12 +1697,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -1992,12 +1952,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -2256,12 +2211,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -2486,12 +2436,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
         class="t-cell"
         data-v-e29cd126=""
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -2734,12 +2679,7 @@ exports[`Cascader > Cascader mobileVue demo works fine 1`] = `
       <div
         class="t-cell"
       >
-        <div
-          class="t-cell__left"
-        >
-          <!---->
-          <!---->
-        </div>
+        <!---->
         <div
           class="t-cell__title"
         >
@@ -3132,12 +3072,7 @@ exports[`Cascader > Cascader themeTabVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -3342,12 +3277,7 @@ exports[`Cascader > Cascader withTitleVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
@@ -3593,12 +3523,7 @@ exports[`Cascader > Cascader withValueVue demo works fine 1`] = `
   <div
     class="t-cell"
   >
-    <div
-      class="t-cell__left"
-    >
-      <!---->
-      <!---->
-    </div>
+    <!---->
     <div
       class="t-cell__title"
     >
