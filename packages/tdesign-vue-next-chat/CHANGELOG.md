@@ -28,8 +28,6 @@ spline: explain
 
 ## 🌈 0.7.0 `2026-09-09`
 
-> 从 `tdesign-web-components@1.3.1-alpha.13` 迁移到 `@tdesign/web-components-chat`，锁定版本为 1.3.3，涵盖 [1.3.2](https://github.com/TDesignOteam/tdesign-web-components/pull/438) 和 [1.3.3](https://github.com/TDesignOteam/tdesign-web-components/pull/439) 的变更。
-
 ### 🚨 Breaking Changes
 
 - 底层 Web Components 依赖迁移至 `@tdesign/web-components-chat`，调整 tdesign-vue-next 为 peerDependency，解决覆盖样式等问题  @RSS1102 @LzhengH ([#6957](https://github.com/Tencent/tdesign-vue-next/pull/6957))
@@ -37,8 +35,6 @@ spline: explain
 ### 🚀 Features
 
 - `ChatEngine`: 新增生成式 UI 能力，内置支持 A2UI 协议，支持 Catalog、Registry、自定义组件、Action 执行及数据双向绑定，支持通过 AG-UI Activity 渲染和流式更新 json-render Schema @RSS1102 @LzhengH @uyarn ([#6957](https://github.com/Tencent/tdesign-vue-next/pull/6957))
-- `ChatMessage`: 开启 `allowContentSegmentCustom` 后，可通过命名插槽自定义文本、Markdown、图片等消息片段的渲染 @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
-- `ChatEngine`: 支持按 `messageId` 并行更新同一条 AG-UI 消息中的多个 Markdown、推理和 Activity 内容块 @LzhengH ([WebC #433](https://github.com/TDesignOteam/tdesign-web-components/pull/433))
 
 ### 🐞 Bug Fixes
 
@@ -46,18 +42,6 @@ spline: explain
 - `Chat`: 修复聊天组件更新回调后仍调用旧回调的问题 @engvuchen ([#6931](https://github.com/Tencent/tdesign-vue-next/pull/6931))
 - `ChatMarkdown`: 修复引用场景下的缩进样式不符合预期的问题 @RSS1102 ([#6957](https://github.com/Tencent/tdesign-vue-next/pull/6957))
 - `ChatSender`: 优化组件兼容性问题 @uyarn ([#6839](https://github.com/Tencent/tdesign-vue-next/pull/6839))
-- `Chatbot`: 修复发送附件时外部上传对象被冻结、上传状态无法继续更新的问题 @RSS1102 ([WebC #413](https://github.com/TDesignOteam/tdesign-web-components/pull/413)、[WebC #418](https://github.com/TDesignOteam/tdesign-web-components/pull/418))
-- `Chatbot`: 修复使用中文输入法时，在拼音组合阶段按 Enter 误发消息的问题 @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
-- `Chatbot`: 修复消息完成后操作栏等动态内容需要等到下一次更新才显示的问题 @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
-- `Chatbot`: 修复通过 `senderProps` 配置的发送和停止回调不触发的问题 @LzhengH ([WebC #422](https://github.com/TDesignOteam/tdesign-web-components/pull/422))
-- `Chatbot`: 修复按需引入时生产构建可能移除底层组件注册代码的问题 @RSS1102 ([WebC #427](https://github.com/TDesignOteam/tdesign-web-components/pull/427))
-- `Chatbot`: 修复分包后输入框无法聚焦、思考和搜索区域出现多余边框的问题 @RSS1102 ([WebC #428](https://github.com/TDesignOteam/tdesign-web-components/pull/428))
-- `Chat`: 修复部分样式变量在 Shadow DOM 内不生效的问题 @RSS1102 ([WebC #421](https://github.com/TDesignOteam/tdesign-web-components/pull/421))
-- `Chat`: 修正上游消息内容和操作项的类型声明，使其与运行时行为一致 @RSS1102 ([WebC #409](https://github.com/TDesignOteam/tdesign-web-components/pull/409))
-- `ChatEngine`: 修复并行流式输出时，首个 Activity 的增量或结束事件可能更新其他内容块的问题 @liweijie0812 ([WebC #433](https://github.com/TDesignOteam/tdesign-web-components/pull/433))
-- `ChatEngine`: 修复在 Chrome 86 中读取和深拷贝消息状态失败的问题 @RSS1102 ([WebC #433](https://github.com/TDesignOteam/tdesign-web-components/pull/433))
-- `ChatEngine`: 修复 AG-UI 的 `TEXT_MESSAGE_CHUNK` 和 `TEXT_MESSAGE_END` 事件省略 `messageId` 时无法正确处理的问题 @LzhengH ([WebC #439](https://github.com/TDesignOteam/tdesign-web-components/pull/439))
-- `ChatEngine`: 修复 A2UI 协议适配中的兼容性问题 @LzhengH ([WebC #439](https://github.com/TDesignOteam/tdesign-web-components/pull/439))
 
 ### 📝 Documentation
 
