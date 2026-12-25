@@ -121,6 +121,7 @@ export default defineComponent({
     /** timeout id */
     let showTimeout: any;
     let hideTimeout: any;
+    let delayFromTrigger = false;
 
     const triggerEl = ref<HTMLElement>();
     const overlayEl = ref<HTMLElement>();
@@ -155,8 +156,8 @@ export default defineComponent({
     watch(
       () => [props.trigger, triggerEl.value],
       ([, current], [, previous]) => {
-        // 旧触发节点的延迟回调不能改变新节点的浮层状态。
-        if (previous && previous !== current) clearAllTimeout();
+        // 切换节点只取消旧触发器的延迟，保留文档和浮层安排的关闭。
+        if (delayFromTrigger && previous !== current) clearAllTimeout();
         trigger.clean();
         if (!triggerEl.value) return;
         if (previous !== current && typeof props.triggerElement === 'string') updatePopper();
@@ -366,51 +367,45 @@ export default defineComponent({
 
     function updatePopper() {
       if (!triggerEl.value || !popperEl.value || !visible.value) return;
-      if (popper) {
-        /**
-         * web component 内的元素限制在了shadow root内，
-         * 无法通过寻找父元素的方式判定是否在当前文档内
-         */
-        if (triggerEl.value.getRootNode() instanceof ShadowRoot) {
-          popper.state.elements.reference = triggerEl.value;
-          popper.update();
-        } else {
-          const rect = triggerEl.value.getBoundingClientRect();
-          let parent = triggerEl.value;
-          while (parent && parent !== document.body) {
-            parent = parent.parentElement;
-          }
-          const isHidden = parent !== document.body || (rect.width === 0 && rect.height === 0);
-          if (!isHidden) {
-            popper.state.elements.reference = triggerEl.value;
-            popper.update();
-          } else {
-            setVisible(false, { trigger: getTriggerType({ type: 'mouseenter' } as MouseEvent) });
-          }
+      // ShadowRoot 内的元素不能通过父元素判断是否仍在当前文档内。
+      let isHidden = false;
+      if (popper && !(triggerEl.value.getRootNode() instanceof ShadowRoot)) {
+        const rect = triggerEl.value.getBoundingClientRect();
+        let parent = triggerEl.value;
+        while (parent && parent !== document.body) {
+          parent = parent.parentElement;
         }
-        if (props.showArrow) {
-          arrowStyle.value = getArrowStyle();
-        }
-        return;
+        isHidden = parent !== document.body || (rect.width === 0 && rect.height === 0);
       }
 
-      popper = createPopper(triggerEl.value, popperEl.value, {
-        placement: getPopperPlacement(props.placement),
-        onFirstUpdate: () => {
-          nextTick(updatePopper);
-        },
-        ...props.popperOptions,
-      });
+      if (isHidden) {
+        setVisible(false, { trigger: getTriggerType({ type: 'mouseenter' } as MouseEvent) });
+      } else if (popper && popper.state.elements.reference === triggerEl.value) {
+        popper.update();
+      } else {
+        // Popper 创建时绑定参考节点的滚动祖先，切换节点时仅重建定位实例。
+        destroyPopperInstance();
+        popper = createPopper(triggerEl.value, popperEl.value, {
+          placement: getPopperPlacement(props.placement),
+          onFirstUpdate: () => {
+            nextTick(updatePopper);
+          },
+          ...props.popperOptions,
+        });
+      }
       if (props.showArrow) {
         arrowStyle.value = getArrowStyle();
       }
     }
 
+    function destroyPopperInstance() {
+      if (!popper) return;
+      popper.destroy();
+      popper = null;
+    }
+
     function destroyPopper() {
-      if (popper) {
-        popper?.destroy();
-        popper = null;
-      }
+      destroyPopperInstance();
       if (props.destroyOnClose) {
         containerRef.value?.unmountContent();
       }
@@ -418,6 +413,7 @@ export default defineComponent({
 
     function show(ev: PopupTriggerEvent) {
       clearAllTimeout();
+      delayFromTrigger = true;
       showTimeout = setTimeout(() => {
         setVisible(true, { trigger: getTriggerType(ev) });
       }, delay.value.show);
@@ -425,12 +421,14 @@ export default defineComponent({
 
     function hide(ev?: PopupTriggerEvent) {
       clearAllTimeout();
+      delayFromTrigger = !!ev && ev.currentTarget === triggerEl.value;
       hideTimeout = setTimeout(() => {
         setVisible(false, { trigger: getTriggerType(ev), e: ev });
       }, delay.value.hide);
     }
 
     function clearAllTimeout() {
+      delayFromTrigger = false;
       clearTimeout(showTimeout);
       clearTimeout(hideTimeout);
     }
