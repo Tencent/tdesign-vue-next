@@ -161,6 +161,9 @@ export default defineComponent({
         placeholder: props.placeholder,
         maxlength: (!props.allowInputOverMax && props.maxlength) || undefined,
         name: props.name || undefined,
+        id: attrs.id,
+        'aria-label': attrs['aria-label'],
+        'aria-labelledby': attrs['aria-labelledby'] || (!attrs['aria-label'] && formItem?.labelId?.value) || undefined,
       });
     });
     const characterNumber = computed(() => {
@@ -214,6 +217,7 @@ export default defineComponent({
     });
 
     onMounted(() => {
+      formItem?.registerLabel?.();
       adjustTextareaHeight();
     });
 
@@ -255,7 +259,7 @@ export default defineComponent({
         ));
 
       return (
-        <div class={textareaClasses.value} {...omit(attrs, ['style'])}>
+        <div class={textareaClasses.value} {...omit(attrs, ['style', 'id', 'aria-label', 'aria-labelledby'])}>
           <textarea
             onInput={handleInput}
             onCompositionstart={onCompositionstart}

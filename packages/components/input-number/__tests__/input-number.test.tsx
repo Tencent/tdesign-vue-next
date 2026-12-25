@@ -1,12 +1,22 @@
 import { mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
 import { nextTick, ref } from 'vue';
+import ConfigProvider from '@tdesign/components/config-provider';
+import enUS from '@tdesign/components/locale/en_US';
 import { InputNumber } from '@tdesign/components/input-number';
 import InputNumberProps from '@tdesign/components/input-number/props';
 import { TdInputNumberProps, InputNumberValue } from '@tdesign/components/input-number/type';
 
 describe('InputNumber', () => {
   describe('props', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7137
+    it.each(['row', 'column'] as const)('gives %s step buttons accessible names', (theme) => {
+      const wrapper = mount(() => <InputNumber theme={theme} />);
+      expect(wrapper.get('button.t-input-number__decrease').attributes('aria-label')).toBe('减少');
+      expect(wrapper.get('button.t-input-number__increase').attributes('aria-label')).toBe('增加');
+      wrapper.unmount();
+    });
+
     it(':align[string]', () => {
       const alignList: TdInputNumberProps['align'][] = ['center', 'right', 'left'];
       alignList.forEach((align) => {
@@ -696,6 +706,25 @@ describe('InputNumber', () => {
   });
 
   describe('scenarios', () => {
+    describe('accessible step buttons', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7137
+      it('uses locale names and supports reactive configuration overrides', async () => {
+        const config = ref({ inputNumber: { decreaseLabel: 'Subtract one', increaseLabel: 'Add one' } });
+        const wrapper = mount(() => (
+          <ConfigProvider globalConfig={config.value}>
+            <InputNumber />
+          </ConfigProvider>
+        ));
+        expect(wrapper.get('button.t-input-number__decrease').attributes('aria-label')).toBe('Subtract one');
+        expect(wrapper.get('button.t-input-number__increase').attributes('aria-label')).toBe('Add one');
+        config.value = { inputNumber: enUS.inputNumber };
+        await nextTick();
+        expect(wrapper.get('button.t-input-number__decrease').attributes('aria-label')).toBe('Decrease');
+        expect(wrapper.get('button.t-input-number__increase').attributes('aria-label')).toBe('Increase');
+        wrapper.unmount();
+      });
+    });
+
     describe.each(['model', 'default'])('large-number blur limits with %s value', (mode) => {
       // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7097
       it.each([

@@ -8,7 +8,7 @@ import {
 import TButton from '../button';
 import TInput from '../input';
 import props from './props';
-import { useEventForward, useGlobalIcon } from '@tdesign/shared-hooks';
+import { useEventForward, useGlobalIcon, useConfig } from '@tdesign/shared-hooks';
 import { TdInputNumberProps } from './type';
 import useInputNumber from './hooks/useInputNumber';
 
@@ -23,6 +23,7 @@ export default defineComponent({
       ChevronDownIcon: TdChevronDownIcon,
       ChevronUpIcon: TdChevronUpIcon,
     });
+    const { t, globalConfig } = useConfig('inputNumber');
     const p = useInputNumber(props);
     const { inputRef } = p;
     context.expose({ ...p });
@@ -43,6 +44,7 @@ export default defineComponent({
           {props.theme !== 'normal' && (
             <TButton
               class={p.reduceClasses.value}
+              aria-label={t(globalConfig.value.decreaseLabel)}
               disabled={p.tDisabled.value}
               onClick={p.handleReduce}
               variant="outline"
@@ -72,6 +74,7 @@ export default defineComponent({
           {props.theme !== 'normal' && (
             <TButton
               class={p.addClasses.value}
+              aria-label={t(globalConfig.value.increaseLabel)}
               disabled={p.tDisabled.value}
               onClick={p.handleAdd}
               variant="outline"
