@@ -9,6 +9,7 @@ import borderedVue from '@/grid/_example/bordered.vue';
 import cardVue from '@/grid/_example/card.vue';
 import descVue from '@/grid/_example/desc.vue';
 import iconVue from '@/grid/_example/icon.vue';
+import itemWidthVue from '@/grid/_example/item-width.vue';
 import mobileVue from '@/grid/_example/mobile.vue';
 import multipleVue from '@/grid/_example/multiple.vue';
 import scrollVue from '@/grid/_example/scroll.vue';
@@ -20,6 +21,7 @@ const mapper = {
   cardVue,
   descVue,
   iconVue,
+  itemWidthVue,
   mobileVue,
   multipleVue,
   scrollVue,
