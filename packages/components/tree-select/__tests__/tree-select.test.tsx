@@ -836,6 +836,16 @@ describe('TreeSelect', () => {
       expect(getSelectInput(wrapper).props('value')).toMatchObject({ label: '南京市', value: 'nanjing' });
     });
 
+    it('expands selected node parents when value changes', async () => {
+      const wrapper = await renderOpenTreeSelect({ value: '' });
+      expect(getTree(wrapper).props('expanded')).toEqual([]);
+
+      await wrapper.setProps({ value: 'shenzhen' });
+      await nextTick();
+
+      expect(getTree(wrapper).props('expanded')).toEqual(['guangdong']);
+    });
+
     it('clears selected node information when value becomes empty', async () => {
       const wrapper = renderTreeSelect({ value: 'shenzhen' });
       await wrapper.setProps({ value: '' });
