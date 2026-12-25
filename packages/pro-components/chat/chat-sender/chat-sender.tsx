@@ -55,6 +55,7 @@ export default defineComponent({
       });
     };
     const keydownFn = (value: string, context: { e: KeyboardEvent }) => {
+      props.textareaProps?.onKeydown?.(value, context);
       const {
         e: { key, shiftKey, keyCode },
       } = context;
@@ -109,11 +110,13 @@ export default defineComponent({
     const focusFn = (value: string, context: { e: FocusEvent }) => {
       focusFlag.value = true;
       emit('focus', value, context);
+      props.textareaProps?.onFocus?.(value, context);
     };
 
     const blurFn = (value: string, context: { e: FocusEvent }) => {
       focusFlag.value = false;
       emit('blur', value, context);
+      props.textareaProps?.onBlur?.(value, context);
     };
 
     const textChange = (value: string, context: { e: InputEvent }) => {
@@ -294,10 +297,10 @@ export default defineComponent({
                   maxRows: 5,
                 },
                 ...(props.textareaProps as TdChatSenderProps['textareaProps']),
+                onKeydown: keydownFn,
+                onFocus: focusFn,
+                onBlur: blurFn,
               }}
-              onKeydown={keydownFn}
-              onFocus={focusFn}
-              onBlur={blurFn}
             />
           </div>
           <div class={`${COMPONENT_NAME.value}-sender__footer`}>
