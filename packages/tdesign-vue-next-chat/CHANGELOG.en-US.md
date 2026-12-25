@@ -7,8 +7,6 @@ spline: explain
 
 ## 🌈 0.7.1 `2026-12-25`
 
-> The lockfile updates `@tdesign/web-components-chat` from 1.3.3 to 1.3.5, covering changes in [1.3.4](https://github.com/TDesignOteam/tdesign-web-components/pull/443) and [1.3.5](https://github.com/TDesignOteam/tdesign-web-components/pull/448).
-
 ### 🚀 Features
 
 - `ChatMessage`: Added SVG rendering in Markdown messages, including progressive drawing as responses stream in @RSS1102 ([WebC #445](https://github.com/TDesignOteam/tdesign-web-components/pull/445))

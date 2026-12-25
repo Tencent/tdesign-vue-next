@@ -7,8 +7,6 @@ spline: explain
 
 ## 🌈 0.7.1 `2026-12-25`
 
-> `@tdesign/web-components-chat` 的锁定版本从 1.3.3 升至 1.3.5，涵盖 [1.3.4](https://github.com/TDesignOteam/tdesign-web-components/pull/443) 和 [1.3.5](https://github.com/TDesignOteam/tdesign-web-components/pull/448) 的变更。
-
 ### 🚀 Features
 
 - `ChatMessage`: 支持 Markdown 中的 SVG 渲染及流式渐进绘制 @RSS1102 ([WebC #445](https://github.com/TDesignOteam/tdesign-web-components/pull/445))
