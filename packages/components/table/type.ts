@@ -987,10 +987,10 @@ export interface TableEditableCellConfig<T extends TableRowData = TableRowData> 
    */
   showEditIcon?: boolean;
   /**
-   * 触发校验的时机，有 2 种：退出编辑时和数据变化时
+   * 触发校验的时机，有 3 种：退出编辑时、数据变化时和失去焦点时
    * @default 'exit'
    */
-  validateTrigger?: 'exit' | 'change';
+  validateTrigger?: 'exit' | 'change' | 'blur';
 }
 
 export interface TableTreeConfig {

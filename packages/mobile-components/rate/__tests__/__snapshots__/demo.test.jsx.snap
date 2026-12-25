@@ -1,0 +1,4955 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Rate > Rate actionVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <p
+    class="summary"
+    data-v-1bdebf43=""
+  >
+    只可选全星时
+  </p>
+  <div
+    class="rate-demo-cell"
+    data-v-1bdebf43=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-1bdebf43=""
+    >
+      点击或滑动
+    </div>
+    <div
+      class="t-rate"
+      data-v-1bdebf43=""
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  <p
+    class="summary"
+    data-v-1bdebf43=""
+  >
+    可选半星时
+  </p>
+  <div
+    class="rate-demo-cell"
+    data-v-1bdebf43=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-1bdebf43=""
+    >
+      点击或滑动
+    </div>
+    <div
+      class="t-rate"
+      data-v-1bdebf43=""
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--unselected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--unselected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`Rate > Rate baseVue demo works fine 1`] = `
+<div
+  class="rate-demo-cell"
+  data-v-9fbfa099=""
+>
+  <div
+    class="rate-demo-cell__label"
+    data-v-9fbfa099=""
+  >
+    实心评分
+  </div>
+  <div
+    class="t-rate"
+    data-v-9fbfa099=""
+    variant="filled"
+  >
+    <div
+      class="t-rate__wrapper"
+    >
+      
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--unselected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--unselected"
+        style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      
+    </div>
+    <!---->
+    <!---->
+  </div>
+</div>
+`;
+
+exports[`Rate > Rate colorVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-1dc751d1=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-1dc751d1=""
+    >
+      填充评分
+    </div>
+    <div
+      class="t-rate"
+      data-v-1dc751d1=""
+      variant="filled"
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--unselected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--unselected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-1dc751d1=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-1dc751d1=""
+    >
+      线描评分
+    </div>
+    <div
+      class="t-rate"
+      data-v-1dc751d1=""
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--selected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--unselected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--unselected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #00A870;"
+        >
+          <div
+            class="t-rate__icon-left t-rate__icon-left--unselected"
+          >
+            <svg
+              class="t-icon t-icon-star-filled"
+              fill="none"
+              height="1em"
+              style="fill: none;"
+              viewBox="0 0 24 24"
+              width="1em"
+            >
+              <path
+                d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`Rate > Rate countVue demo works fine 1`] = `
+<div
+  class="rate-demo-cell"
+  data-v-92f724be=""
+>
+  <div
+    class="rate-demo-cell__label"
+    data-v-92f724be=""
+  >
+    自定义评分数量
+  </div>
+  <div
+    class="t-rate"
+    data-v-92f724be=""
+    variant="filled"
+  >
+    <div
+      class="t-rate__wrapper"
+    >
+      
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--unselected"
+        style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      
+    </div>
+    <!---->
+    <!---->
+  </div>
+</div>
+`;
+
+exports[`Rate > Rate customVue demo works fine 1`] = `
+<div
+  class="rate-demo-cell"
+  data-v-198260c9=""
+>
+  <div
+    class="rate-demo-cell__label"
+    data-v-198260c9=""
+  >
+    自定义评分
+  </div>
+  <div
+    class="t-rate"
+    data-v-198260c9=""
+  >
+    <div
+      class="t-rate__wrapper"
+    >
+      
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-thumb-up"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <defs>
+            <mask
+              height="24"
+              id="t-icon-thumb-up-instance-v0-overlap-fill1"
+              mask-type="luminance"
+              maskContentUnits="userSpaceOnUse"
+              maskUnits="userSpaceOnUse"
+              width="24"
+              x="0"
+              y="0"
+            >
+              <rect
+                fill="#fff"
+                height="24"
+                width="24"
+                x="0"
+                y="0"
+              />
+              <path
+                d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                fill="none"
+                stroke="#000"
+                stroke-linecap="square"
+                stroke-width="2"
+              />
+            </mask>
+          </defs>
+          <g
+            id="thumb-up"
+          >
+            <path
+              d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+              fill="transparent"
+              id="fill1"
+              mask="url(#t-icon-thumb-up-instance-v0-overlap-fill1)"
+            />
+            <path
+              d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+              id="stroke1"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-thumb-up"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <defs>
+            <mask
+              height="24"
+              id="t-icon-thumb-up-instance-v1-overlap-fill1"
+              mask-type="luminance"
+              maskContentUnits="userSpaceOnUse"
+              maskUnits="userSpaceOnUse"
+              width="24"
+              x="0"
+              y="0"
+            >
+              <rect
+                fill="#fff"
+                height="24"
+                width="24"
+                x="0"
+                y="0"
+              />
+              <path
+                d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                fill="none"
+                stroke="#000"
+                stroke-linecap="square"
+                stroke-width="2"
+              />
+            </mask>
+          </defs>
+          <g
+            id="thumb-up"
+          >
+            <path
+              d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+              fill="transparent"
+              id="fill1"
+              mask="url(#t-icon-thumb-up-instance-v1-overlap-fill1)"
+            />
+            <path
+              d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+              id="stroke1"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-thumb-up"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <defs>
+            <mask
+              height="24"
+              id="t-icon-thumb-up-instance-v2-overlap-fill1"
+              mask-type="luminance"
+              maskContentUnits="userSpaceOnUse"
+              maskUnits="userSpaceOnUse"
+              width="24"
+              x="0"
+              y="0"
+            >
+              <rect
+                fill="#fff"
+                height="24"
+                width="24"
+                x="0"
+                y="0"
+              />
+              <path
+                d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                fill="none"
+                stroke="#000"
+                stroke-linecap="square"
+                stroke-width="2"
+              />
+            </mask>
+          </defs>
+          <g
+            id="thumb-up"
+          >
+            <path
+              d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+              fill="transparent"
+              id="fill1"
+              mask="url(#t-icon-thumb-up-instance-v2-overlap-fill1)"
+            />
+            <path
+              d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+              id="stroke1"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--unselected"
+        style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-thumb-up"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <defs>
+            <mask
+              height="24"
+              id="t-icon-thumb-up-instance-v3-overlap-fill1"
+              mask-type="luminance"
+              maskContentUnits="userSpaceOnUse"
+              maskUnits="userSpaceOnUse"
+              width="24"
+              x="0"
+              y="0"
+            >
+              <rect
+                fill="#fff"
+                height="24"
+                width="24"
+                x="0"
+                y="0"
+              />
+              <path
+                d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                fill="none"
+                stroke="#000"
+                stroke-linecap="square"
+                stroke-width="2"
+              />
+            </mask>
+          </defs>
+          <g
+            id="thumb-up"
+          >
+            <path
+              d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+              fill="transparent"
+              id="fill1"
+              mask="url(#t-icon-thumb-up-instance-v3-overlap-fill1)"
+            />
+            <path
+              d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+              id="stroke1"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--unselected"
+        style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-thumb-up"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <defs>
+            <mask
+              height="24"
+              id="t-icon-thumb-up-instance-v4-overlap-fill1"
+              mask-type="luminance"
+              maskContentUnits="userSpaceOnUse"
+              maskUnits="userSpaceOnUse"
+              width="24"
+              x="0"
+              y="0"
+            >
+              <rect
+                fill="#fff"
+                height="24"
+                width="24"
+                x="0"
+                y="0"
+              />
+              <path
+                d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                fill="none"
+                stroke="#000"
+                stroke-linecap="square"
+                stroke-width="2"
+              />
+            </mask>
+          </defs>
+          <g
+            id="thumb-up"
+          >
+            <path
+              d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+              fill="transparent"
+              id="fill1"
+              mask="url(#t-icon-thumb-up-instance-v4-overlap-fill1)"
+            />
+            <path
+              d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+              id="stroke1"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+      </div>
+      
+    </div>
+    <!---->
+    <!---->
+  </div>
+</div>
+`;
+
+exports[`Rate > Rate mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Rate 评分
+  </h1>
+  <p
+    class="summary"
+  >
+    用于对某行为/事物进行打分。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        实心评分
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="rate-demo-cell"
+        data-v-9fbfa099=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-9fbfa099=""
+        >
+          实心评分
+        </div>
+        <div
+          class="t-rate"
+          data-v-9fbfa099=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        自定义评分
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="rate-demo-cell"
+        data-v-198260c9=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-198260c9=""
+        >
+          自定义评分
+        </div>
+        <div
+          class="t-rate"
+          data-v-198260c9=""
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-thumb-up"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <defs>
+                  <mask
+                    height="24"
+                    id="t-icon-thumb-up-instance-v5-overlap-fill1"
+                    mask-type="luminance"
+                    maskContentUnits="userSpaceOnUse"
+                    maskUnits="userSpaceOnUse"
+                    width="24"
+                    x="0"
+                    y="0"
+                  >
+                    <rect
+                      fill="#fff"
+                      height="24"
+                      width="24"
+                      x="0"
+                      y="0"
+                    />
+                    <path
+                      d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                      fill="none"
+                      stroke="#000"
+                      stroke-linecap="square"
+                      stroke-width="2"
+                    />
+                  </mask>
+                </defs>
+                <g
+                  id="thumb-up"
+                >
+                  <path
+                    d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+                    fill="transparent"
+                    id="fill1"
+                    mask="url(#t-icon-thumb-up-instance-v5-overlap-fill1)"
+                  />
+                  <path
+                    d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                    id="stroke1"
+                    stroke="currentColor"
+                    stroke-linecap="square"
+                    stroke-width="2"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-thumb-up"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <defs>
+                  <mask
+                    height="24"
+                    id="t-icon-thumb-up-instance-v6-overlap-fill1"
+                    mask-type="luminance"
+                    maskContentUnits="userSpaceOnUse"
+                    maskUnits="userSpaceOnUse"
+                    width="24"
+                    x="0"
+                    y="0"
+                  >
+                    <rect
+                      fill="#fff"
+                      height="24"
+                      width="24"
+                      x="0"
+                      y="0"
+                    />
+                    <path
+                      d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                      fill="none"
+                      stroke="#000"
+                      stroke-linecap="square"
+                      stroke-width="2"
+                    />
+                  </mask>
+                </defs>
+                <g
+                  id="thumb-up"
+                >
+                  <path
+                    d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+                    fill="transparent"
+                    id="fill1"
+                    mask="url(#t-icon-thumb-up-instance-v6-overlap-fill1)"
+                  />
+                  <path
+                    d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                    id="stroke1"
+                    stroke="currentColor"
+                    stroke-linecap="square"
+                    stroke-width="2"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-thumb-up"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <defs>
+                  <mask
+                    height="24"
+                    id="t-icon-thumb-up-instance-v7-overlap-fill1"
+                    mask-type="luminance"
+                    maskContentUnits="userSpaceOnUse"
+                    maskUnits="userSpaceOnUse"
+                    width="24"
+                    x="0"
+                    y="0"
+                  >
+                    <rect
+                      fill="#fff"
+                      height="24"
+                      width="24"
+                      x="0"
+                      y="0"
+                    />
+                    <path
+                      d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                      fill="none"
+                      stroke="#000"
+                      stroke-linecap="square"
+                      stroke-width="2"
+                    />
+                  </mask>
+                </defs>
+                <g
+                  id="thumb-up"
+                >
+                  <path
+                    d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+                    fill="transparent"
+                    id="fill1"
+                    mask="url(#t-icon-thumb-up-instance-v7-overlap-fill1)"
+                  />
+                  <path
+                    d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                    id="stroke1"
+                    stroke="currentColor"
+                    stroke-linecap="square"
+                    stroke-width="2"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-thumb-up"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <defs>
+                  <mask
+                    height="24"
+                    id="t-icon-thumb-up-instance-v8-overlap-fill1"
+                    mask-type="luminance"
+                    maskContentUnits="userSpaceOnUse"
+                    maskUnits="userSpaceOnUse"
+                    width="24"
+                    x="0"
+                    y="0"
+                  >
+                    <rect
+                      fill="#fff"
+                      height="24"
+                      width="24"
+                      x="0"
+                      y="0"
+                    />
+                    <path
+                      d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                      fill="none"
+                      stroke="#000"
+                      stroke-linecap="square"
+                      stroke-width="2"
+                    />
+                  </mask>
+                </defs>
+                <g
+                  id="thumb-up"
+                >
+                  <path
+                    d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+                    fill="transparent"
+                    id="fill1"
+                    mask="url(#t-icon-thumb-up-instance-v8-overlap-fill1)"
+                  />
+                  <path
+                    d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                    id="stroke1"
+                    stroke="currentColor"
+                    stroke-linecap="square"
+                    stroke-width="2"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-thumb-up"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <defs>
+                  <mask
+                    height="24"
+                    id="t-icon-thumb-up-instance-v9-overlap-fill1"
+                    mask-type="luminance"
+                    maskContentUnits="userSpaceOnUse"
+                    maskUnits="userSpaceOnUse"
+                    width="24"
+                    x="0"
+                    y="0"
+                  >
+                    <rect
+                      fill="#fff"
+                      height="24"
+                      width="24"
+                      x="0"
+                      y="0"
+                    />
+                    <path
+                      d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                      fill="none"
+                      stroke="#000"
+                      stroke-linecap="square"
+                      stroke-width="2"
+                    />
+                  </mask>
+                </defs>
+                <g
+                  id="thumb-up"
+                >
+                  <path
+                    d="M8 11L11.5 2.5L11.9932 2.5822C13.4398 2.82329 14.5 4.07486 14.5 5.54138V9H20.8195C21.4375 9 21.9075 9.55487 21.8059 10.1644L20.1393 20.1644C20.0589 20.6466 19.6417 21 19.1529 21H8V11Z"
+                    fill="transparent"
+                    id="fill1"
+                    mask="url(#t-icon-thumb-up-instance-v9-overlap-fill1)"
+                  />
+                  <path
+                    d="M3 21V11M8 11V21H19.1529C19.6417 21 20.0589 20.6466 20.1393 20.1644L21.8059 10.1644C21.9075 9.55487 21.4375 9 20.8195 9H14.5V5.54138C14.5 4.07486 13.4398 2.82329 11.9932 2.5822L11.5 2.5L8 11Z"
+                    id="stroke1"
+                    stroke="currentColor"
+                    stroke-linecap="square"
+                    stroke-width="2"
+                  />
+                </g>
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        自定义评分数量
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="rate-demo-cell"
+        data-v-92f724be=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-92f724be=""
+        >
+          自定义评分数量
+        </div>
+        <div
+          class="t-rate"
+          data-v-92f724be=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        带描述评分
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-16403bdb=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-16403bdb=""
+        >
+          带描述评分
+        </div>
+        <div
+          class="t-rate"
+          data-v-16403bdb=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <span
+            class="t-rate__text t-rate__text--active"
+          >
+            一般
+          </span>
+          <!---->
+        </div>
+      </div>
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-16403bdb=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-16403bdb=""
+        >
+          带描述评分
+        </div>
+        <div
+          class="t-rate"
+          data-v-16403bdb=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <span
+            class="t-rate__text t-rate__text--active"
+          >
+            5 分
+          </span>
+          <!---->
+        </div>
+      </div>
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-16403bdb=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-16403bdb=""
+        >
+          带描述评分
+        </div>
+        <div
+          class="t-rate"
+          data-v-16403bdb=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <span
+            class="t-rate__text"
+          >
+            未评分
+          </span>
+          <!---->
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        评分弹框位置
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-e5a1b756=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-e5a1b756=""
+        >
+          顶部显示
+        </div>
+        <div
+          class="t-rate"
+          data-v-e5a1b756=""
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-e5a1b756=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-e5a1b756=""
+        >
+          底部显示
+        </div>
+        <div
+          class="t-rate"
+          data-v-e5a1b756=""
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-e5a1b756=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-e5a1b756=""
+        >
+          不显示
+        </div>
+        <div
+          class="t-rate"
+          data-v-e5a1b756=""
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件状态
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <p
+        class="summary"
+        data-v-1bdebf43=""
+      >
+        只可选全星时
+      </p>
+      <div
+        class="rate-demo-cell"
+        data-v-1bdebf43=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-1bdebf43=""
+        >
+          点击或滑动
+        </div>
+        <div
+          class="t-rate"
+          data-v-1bdebf43=""
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      <p
+        class="summary"
+        data-v-1bdebf43=""
+      >
+        可选半星时
+      </p>
+      <div
+        class="rate-demo-cell"
+        data-v-1bdebf43=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-1bdebf43=""
+        >
+          点击或滑动
+        </div>
+        <div
+          class="t-rate"
+          data-v-1bdebf43=""
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--unselected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--unselected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        03 组件样式
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        评分大小
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-79c29be4=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-79c29be4=""
+        >
+          大尺寸 24
+        </div>
+        <div
+          class="t-rate"
+          data-v-79c29be4=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-79c29be4=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-79c29be4=""
+        >
+          小尺寸 20
+        </div>
+        <div
+          class="t-rate"
+          data-v-79c29be4=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 20px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block tdesign-mobile-demo-block_notitle"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <!--v-if-->
+      <p
+        class="tdesign-mobile-demo-block__summary tdesign-mobile-demo-block_subtitle"
+      >
+        设置评分颜色
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-1dc751d1=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-1dc751d1=""
+        >
+          填充评分
+        </div>
+        <div
+          class="t-rate"
+          data-v-1dc751d1=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--unselected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #FFC51C; --td-rate-unselected-color: #E8E8E8;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--unselected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      <div
+        class="rate-demo-cell rate-demo-cell--space"
+        data-v-1dc751d1=""
+      >
+        <div
+          class="rate-demo-cell__label"
+          data-v-1dc751d1=""
+        >
+          线描评分
+        </div>
+        <div
+          class="t-rate"
+          data-v-1dc751d1=""
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--selected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--unselected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #00A870;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--unselected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #00A870;"
+            >
+              <div
+                class="t-rate__icon-left t-rate__icon-left--unselected"
+              >
+                <svg
+                  class="t-icon t-icon-star-filled"
+                  fill="none"
+                  height="1em"
+                  style="fill: none;"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                >
+                  <path
+                    d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        04 特殊样式
+      </h2>
+      <p
+        class="tdesign-mobile-demo-block__summary"
+      >
+        竖向带描述评分
+      </p>
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      <div
+        class="rate-demo-cell space"
+        data-v-0df277b5=""
+      >
+        <div
+          class="t-rate"
+          data-v-0df277b5=""
+          variant="filled"
+        >
+          <div
+            class="t-rate__wrapper"
+          >
+            
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--selected"
+              style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div
+              class="t-rate__icon t-rate__icon--unselected"
+              style="font-size: 30px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+            >
+              <!---->
+              <svg
+                class="t-icon t-icon-star-filled"
+                fill="none"
+                height="1em"
+                style="fill: none;"
+                viewBox="0 0 24 24"
+                width="1em"
+              >
+                <path
+                  d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            
+          </div>
+          <!---->
+          <!---->
+        </div>
+        <div
+          class="desc desc--{{value > 3 ? 'active' : ''}}"
+          data-v-0df277b5=""
+        >
+          可以前往
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Rate > Rate placementVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-e5a1b756=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-e5a1b756=""
+    >
+      顶部显示
+    </div>
+    <div
+      class="t-rate"
+      data-v-e5a1b756=""
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-e5a1b756=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-e5a1b756=""
+    >
+      底部显示
+    </div>
+    <div
+      class="t-rate"
+      data-v-e5a1b756=""
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-e5a1b756=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-e5a1b756=""
+    >
+      不显示
+    </div>
+    <div
+      class="t-rate"
+      data-v-e5a1b756=""
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`Rate > Rate showTextVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-16403bdb=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-16403bdb=""
+    >
+      带描述评分
+    </div>
+    <div
+      class="t-rate"
+      data-v-16403bdb=""
+      variant="filled"
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <span
+        class="t-rate__text t-rate__text--active"
+      >
+        一般
+      </span>
+      <!---->
+    </div>
+  </div>
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-16403bdb=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-16403bdb=""
+    >
+      带描述评分
+    </div>
+    <div
+      class="t-rate"
+      data-v-16403bdb=""
+      variant="filled"
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <span
+        class="t-rate__text t-rate__text--active"
+      >
+        5 分
+      </span>
+      <!---->
+    </div>
+  </div>
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-16403bdb=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-16403bdb=""
+    >
+      带描述评分
+    </div>
+    <div
+      class="t-rate"
+      data-v-16403bdb=""
+      variant="filled"
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <span
+        class="t-rate__text"
+      >
+        未评分
+      </span>
+      <!---->
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`Rate > Rate sizeVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-79c29be4=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-79c29be4=""
+    >
+      大尺寸 24
+    </div>
+    <div
+      class="t-rate"
+      data-v-79c29be4=""
+      variant="filled"
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 24px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  <div
+    class="rate-demo-cell rate-demo-cell--space"
+    data-v-79c29be4=""
+  >
+    <div
+      class="rate-demo-cell__label"
+      data-v-79c29be4=""
+    >
+      小尺寸 20
+    </div>
+    <div
+      class="t-rate"
+      data-v-79c29be4=""
+      variant="filled"
+    >
+      <div
+        class="t-rate__wrapper"
+      >
+        
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--selected"
+          style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 20px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div
+          class="t-rate__icon t-rate__icon--unselected"
+          style="font-size: 20px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+        >
+          <!---->
+          <svg
+            class="t-icon t-icon-star-filled"
+            fill="none"
+            height="1em"
+            style="fill: none;"
+            viewBox="0 0 24 24"
+            width="1em"
+          >
+            <path
+              d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        
+      </div>
+      <!---->
+      <!---->
+    </div>
+  </div>
+  
+</div>
+`;
+
+exports[`Rate > Rate specialVue demo works fine 1`] = `
+<div
+  class="rate-demo-cell space"
+  data-v-0df277b5=""
+>
+  <div
+    class="t-rate"
+    data-v-0df277b5=""
+    variant="filled"
+  >
+    <div
+      class="t-rate__wrapper"
+    >
+      
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--selected"
+        style="font-size: 30px; margin-right: 8px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="t-rate__icon t-rate__icon--unselected"
+        style="font-size: 30px; margin-right: 0px; --td-rate-selected-color: #ED7B2F;"
+      >
+        <!---->
+        <svg
+          class="t-icon t-icon-star-filled"
+          fill="none"
+          height="1em"
+          style="fill: none;"
+          viewBox="0 0 24 24"
+          width="1em"
+        >
+          <path
+            d="M12.0012 0.63031L14.9039 8.98087L23.7427 9.16099L16.6978 14.502L19.2579 22.9639L12.0012 17.9143L4.74461 22.9639L7.30465 14.502L0.259766 9.16099L9.09859 8.98087L12.0012 0.63031Z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      
+    </div>
+    <!---->
+    <!---->
+  </div>
+  <div
+    class="desc desc--{{value > 3 ? 'active' : ''}}"
+    data-v-0df277b5=""
+  >
+    可以前往
+  </div>
+</div>
+`;

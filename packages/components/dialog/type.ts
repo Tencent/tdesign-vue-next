@@ -50,7 +50,7 @@ export interface TdDialogProps {
    */
   default?: string | TNode;
   /**
-   * 是否在关闭弹框的时候销毁子元素
+   * 是否在关闭对话框后销毁对话框渲染的 DOM 节点及内部子组件。启用后，再次打开时会重新创建，内部子组件的状态会重置；关闭时默认保留节点及内部子组件状态
    * @default false
    */
   destroyOnClose?: boolean;
@@ -79,7 +79,7 @@ export interface TdDialogProps {
    */
   header?: string | boolean | TNode;
   /**
-   * 是否启用对话框懒加载，启用时对话框内的内容不渲染
+   * 是否延迟到首次打开时再渲染对话框。启用且初始为关闭状态时，不创建对话框的 DOM 节点及内部子组件；首次打开后的关闭行为由 `destroyOnClose` 控制
    * @default false
    */
   lazy?: boolean;

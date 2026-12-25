@@ -1,0 +1,29 @@
+{
+  "name": "@tdesign/mobile-vue-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader runner",
+    "build": "vite build --configLoader runner",
+    "preview": "vite build --mode preview --configLoader runner && cp dist/index.html dist/404.html"
+  },
+  "author": "tdesign",
+  "license": "MIT",
+  "dependencies": {
+    "@tdesign/common-docs": "workspace:^",
+    "@tdesign/site-components": "catalog:tdesign",
+    "@tdesign/theme-generator": "catalog:tdesign",
+    "vue": "catalog:deps",
+    "vue-router": "catalog:deps"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "catalog:bundle",
+    "@vitejs/plugin-vue-jsx": "catalog:bundle",
+    "gray-matter": "catalog:docs",
+    "less": "catalog:bundle",
+    "typescript": "catalog:types",
+    "vite": "catalog:bundle",
+    "vite-plugin-tdoc": "catalog:bundle",
+    "vue-tsc": "catalog:types"
+  }
+}

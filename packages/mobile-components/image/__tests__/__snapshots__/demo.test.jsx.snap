@@ -1,0 +1,2688 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Image > Image baseVue demo works fine 1`] = `
+<div
+  class="image-example"
+  data-v-ce08b1d1=""
+>
+  <div
+    class="image-example-title"
+    data-v-ce08b1d1=""
+  >
+    不同填充模式的图片
+  </div>
+  <div
+    class="image-example-desc"
+    data-v-ce08b1d1=""
+  >
+    提供 fill、contain、cover、none、scale-down 5 种填充类型。
+  </div>
+  <div
+    class="image-group"
+    data-v-ce08b1d1=""
+  >
+    <div
+      class="image-demo"
+      data-v-ce08b1d1=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-ce08b1d1=""
+      >
+        fill
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-ce08b1d1=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: fill; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-ce08b1d1=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-ce08b1d1=""
+      >
+        contain
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-ce08b1d1=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: contain; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-ce08b1d1=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-ce08b1d1=""
+      >
+        cover
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-ce08b1d1=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: cover; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-ce08b1d1=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-ce08b1d1=""
+      >
+        none
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-ce08b1d1=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: none; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-ce08b1d1=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-ce08b1d1=""
+      >
+        scale-down
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-ce08b1d1=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: scale-down; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Image > Image mobileVue demo works fine 1`] = `
+<div
+  class="tdesign-mobile-demo"
+>
+  <h1
+    class="title"
+  >
+    Image 图片
+  </h1>
+  <p
+    class="summary"
+  >
+    用于展示效果，主要为上下左右居中裁切、拉伸、平铺等方式。
+  </p>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        01 组件类型
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot with-padding"
+    >
+      
+      <div
+        class="image-example"
+        data-v-ce08b1d1=""
+      >
+        <div
+          class="image-example-title"
+          data-v-ce08b1d1=""
+        >
+          不同填充模式的图片
+        </div>
+        <div
+          class="image-example-desc"
+          data-v-ce08b1d1=""
+        >
+          提供 fill、contain、cover、none、scale-down 5 种填充类型。
+        </div>
+        <div
+          class="image-group"
+          data-v-ce08b1d1=""
+        >
+          <div
+            class="image-demo"
+            data-v-ce08b1d1=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-ce08b1d1=""
+            >
+              fill
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-ce08b1d1=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: fill; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-ce08b1d1=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-ce08b1d1=""
+            >
+              contain
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-ce08b1d1=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: contain; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-ce08b1d1=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-ce08b1d1=""
+            >
+              cover
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-ce08b1d1=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: cover; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-ce08b1d1=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-ce08b1d1=""
+            >
+              none
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-ce08b1d1=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: none; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-ce08b1d1=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-ce08b1d1=""
+            >
+              scale-down
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-ce08b1d1=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: scale-down; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="image-example"
+        data-v-6961fc78=""
+      >
+        <div
+          class="image-example-title"
+          data-v-6961fc78=""
+        >
+          不同填充位置的图片
+        </div>
+        <div
+          class="image-example-desc"
+          data-v-6961fc78=""
+        >
+          当图片过大时，提供显示图片的局部左侧对齐、或右侧对齐的不同位置。
+        </div>
+        <div
+          class="image-group"
+          data-v-6961fc78=""
+        >
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              cover center
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: cover; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              cover left
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: cover; object-position: left;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              cover right
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 72px; height: 72px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: cover; object-position: right;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              cover top
+            </p>
+            <div
+              class="t-image t-image--square"
+              data-v-6961fc78=""
+              style="width: 240px; height: 80px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: cover; object-position: top;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              cover bottom
+            </p>
+            <div
+              class="t-image t-image--square"
+              data-v-6961fc78=""
+              style="width: 240px; height: 80px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: cover; object-position: bottom;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              contain top
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 72px; height: 80px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: contain; object-position: top;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              contain bottom
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 72px; height: 80px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: contain; object-position: bottom;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              contain center
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 72px; height: 80px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: contain; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              contain left
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 180px; height: 80px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: contain; object-position: left;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-6961fc78=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-6961fc78=""
+            >
+              contain right
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-6961fc78=""
+              style="width: 180px; height: 80px;"
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: contain; object-position: right;"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="image-example"
+        data-v-4647c7e5=""
+      >
+        <div
+          class="image-example-title"
+          data-v-4647c7e5=""
+        >
+          不同形状的图片
+        </div>
+        <div
+          class="image-example-desc"
+          data-v-4647c7e5=""
+        >
+           提供方形、圆角方形、圆角 3 种形状。 当图片长宽不相等时，无法使用 circle 展示一个正圆。 
+        </div>
+        <div
+          class="image-group"
+          data-v-4647c7e5=""
+        >
+          <div
+            class="image-demo"
+            data-v-4647c7e5=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-4647c7e5=""
+            >
+              方形
+            </p>
+            <div
+              class="t-image t-image--square image-container"
+              data-v-4647c7e5=""
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: fill; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-4647c7e5=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-4647c7e5=""
+            >
+              圆角方形
+            </p>
+            <div
+              class="t-image t-image--round image-container"
+              data-v-4647c7e5=""
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt=""
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: fill; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+          <div
+            class="image-demo"
+            data-v-4647c7e5=""
+          >
+            <p
+              class="image-demo-tip"
+              data-v-4647c7e5=""
+            >
+              圆形
+            </p>
+            <div
+              class="t-image t-image--circle image-container"
+              data-v-4647c7e5=""
+            >
+              <div
+                class="t-image__mask"
+              >
+                <div
+                  class="t-loading"
+                  style="font-size: 20px;"
+                >
+                  <div
+                    class="t-loading__dots"
+                    style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  >
+                    
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                    />
+                    <div
+                      class="t-loading__dot"
+                      style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                    />
+                    
+                  </div>
+                  <!---->
+                  <!---->
+                </div>
+              </div>
+              <picture>
+                <!---->
+                <img
+                  alt="一张图片"
+                  class="t-image__img"
+                  src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+                  style="object-fit: cover; object-position: center;"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <div
+    class="tdesign-mobile-demo-block"
+  >
+    <div
+      class="tdesign-mobile-demo-block__header"
+    >
+      <h2
+        class="tdesign-mobile-demo-block__title"
+      >
+        02 组件状态
+      </h2>
+      <!--v-if-->
+    </div>
+    <div
+      class="tdesign-mobile-demo-block__slot"
+    >
+      
+      
+      <div
+        class="row"
+        data-v-0cb44c64=""
+      >
+        <div
+          class="col"
+          data-v-0cb44c64=""
+        >
+          <p
+            class="tips"
+            data-v-0cb44c64=""
+          >
+            加载默认提示
+          </p>
+          <div
+            class="t-image t-image--round image-container"
+            data-v-0cb44c64=""
+          >
+            <div
+              class="t-image__mask"
+            >
+              <div
+                class="t-loading"
+                style="font-size: 20px;"
+              >
+                <div
+                  class="t-loading__dots"
+                  style="animation-duration: 800ms; width: 20px; height: 20px;"
+                >
+                  
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0s;"
+                  />
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                  />
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                  />
+                  
+                </div>
+                <!---->
+                <!---->
+              </div>
+            </div>
+            <picture>
+              <!---->
+              <img
+                alt=""
+                class="t-image__img"
+                src=""
+                style="object-fit: fill; object-position: center;"
+              />
+            </picture>
+          </div>
+        </div>
+        <div
+          class="col"
+          data-v-0cb44c64=""
+        >
+          <p
+            class="tips"
+            data-v-0cb44c64=""
+          >
+            加载自定义提示
+          </p>
+          <div
+            class="t-image t-image--round image-container"
+            data-v-0cb44c64=""
+          >
+            <div
+              class="t-image__mask"
+            >
+              
+              <div
+                class="t-loading"
+                data-v-0cb44c64=""
+                style="font-size: 20px;"
+              >
+                <svg
+                  class="t-loading__gradient t-icon-loading"
+                  height="1em"
+                  style="animation-duration: 800ms; width: 20px; height: 20px;"
+                  version="1.1"
+                  viewBox="0 0 12 12"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <foreignobject
+                    height="12"
+                    width="12"
+                    x="0"
+                    y="0"
+                  >
+                    <div
+                      class="t-loading__gradient-conic"
+                    />
+                  </foreignobject>
+                </svg>
+                <!---->
+                <!---->
+              </div>
+              
+            </div>
+            <picture>
+              <!---->
+              <img
+                alt=""
+                class="t-image__img"
+                src=""
+                style="object-fit: fill; object-position: center;"
+              />
+            </picture>
+          </div>
+        </div>
+      </div>
+      <div
+        class="row"
+        data-v-0cb44c64=""
+      >
+        <div
+          class="col"
+          data-v-0cb44c64=""
+        >
+          <p
+            class="tips"
+            data-v-0cb44c64=""
+          >
+            失败默认提示
+          </p>
+          <div
+            class="t-image t-image--round image-container"
+            data-v-0cb44c64=""
+          >
+            <div
+              class="t-image__mask"
+            >
+              <div
+                class="t-loading"
+                style="font-size: 20px;"
+              >
+                <div
+                  class="t-loading__dots"
+                  style="animation-duration: 800ms; width: 20px; height: 20px;"
+                >
+                  
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0s;"
+                  />
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                  />
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                  />
+                  
+                </div>
+                <!---->
+                <!---->
+              </div>
+            </div>
+            <picture>
+              <!---->
+              <img
+                alt=""
+                class="t-image__img"
+                src="x"
+                style="object-fit: fill; object-position: center;"
+              />
+            </picture>
+          </div>
+        </div>
+        <div
+          class="col"
+          data-v-0cb44c64=""
+        >
+          <p
+            class="tips"
+            data-v-0cb44c64=""
+          >
+            失败自定义提示
+          </p>
+          <div
+            class="t-image t-image--round image-container"
+            data-v-0cb44c64=""
+          >
+            <div
+              class="t-image__mask"
+            >
+              <div
+                class="t-loading"
+                style="font-size: 20px;"
+              >
+                <div
+                  class="t-loading__dots"
+                  style="animation-duration: 800ms; width: 20px; height: 20px;"
+                >
+                  
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0s;"
+                  />
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+                  />
+                  <div
+                    class="t-loading__dot"
+                    style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+                  />
+                  
+                </div>
+                <!---->
+                <!---->
+              </div>
+            </div>
+            <picture>
+              <!---->
+              <img
+                alt=""
+                class="t-image__img"
+                src="x"
+                style="object-fit: fill; object-position: center;"
+              />
+            </picture>
+          </div>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Image > Image positionVue demo works fine 1`] = `
+<div
+  class="image-example"
+  data-v-6961fc78=""
+>
+  <div
+    class="image-example-title"
+    data-v-6961fc78=""
+  >
+    不同填充位置的图片
+  </div>
+  <div
+    class="image-example-desc"
+    data-v-6961fc78=""
+  >
+    当图片过大时，提供显示图片的局部左侧对齐、或右侧对齐的不同位置。
+  </div>
+  <div
+    class="image-group"
+    data-v-6961fc78=""
+  >
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        cover center
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: cover; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        cover left
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: cover; object-position: left;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        cover right
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 72px; height: 72px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: cover; object-position: right;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        cover top
+      </p>
+      <div
+        class="t-image t-image--square"
+        data-v-6961fc78=""
+        style="width: 240px; height: 80px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: cover; object-position: top;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        cover bottom
+      </p>
+      <div
+        class="t-image t-image--square"
+        data-v-6961fc78=""
+        style="width: 240px; height: 80px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: cover; object-position: bottom;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        contain top
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 72px; height: 80px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: contain; object-position: top;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        contain bottom
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 72px; height: 80px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: contain; object-position: bottom;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        contain center
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 72px; height: 80px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: contain; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        contain left
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 180px; height: 80px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: contain; object-position: left;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-6961fc78=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-6961fc78=""
+      >
+        contain right
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-6961fc78=""
+        style="width: 180px; height: 80px;"
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: contain; object-position: right;"
+          />
+        </picture>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Image > Image shapeVue demo works fine 1`] = `
+<div
+  class="image-example"
+  data-v-4647c7e5=""
+>
+  <div
+    class="image-example-title"
+    data-v-4647c7e5=""
+  >
+    不同形状的图片
+  </div>
+  <div
+    class="image-example-desc"
+    data-v-4647c7e5=""
+  >
+     提供方形、圆角方形、圆角 3 种形状。 当图片长宽不相等时，无法使用 circle 展示一个正圆。 
+  </div>
+  <div
+    class="image-group"
+    data-v-4647c7e5=""
+  >
+    <div
+      class="image-demo"
+      data-v-4647c7e5=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-4647c7e5=""
+      >
+        方形
+      </p>
+      <div
+        class="t-image t-image--square image-container"
+        data-v-4647c7e5=""
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: fill; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-4647c7e5=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-4647c7e5=""
+      >
+        圆角方形
+      </p>
+      <div
+        class="t-image t-image--round image-container"
+        data-v-4647c7e5=""
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: fill; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="image-demo"
+      data-v-4647c7e5=""
+    >
+      <p
+        class="image-demo-tip"
+        data-v-4647c7e5=""
+      >
+        圆形
+      </p>
+      <div
+        class="t-image t-image--circle image-container"
+        data-v-4647c7e5=""
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt="一张图片"
+            class="t-image__img"
+            src="https://tdesign.gtimg.com/demo/demo-image-1.png"
+            style="object-fit: cover; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Image > Image statusVue demo works fine 1`] = `
+<div
+  data-v-app=""
+>
+  
+  <div
+    class="row"
+    data-v-0cb44c64=""
+  >
+    <div
+      class="col"
+      data-v-0cb44c64=""
+    >
+      <p
+        class="tips"
+        data-v-0cb44c64=""
+      >
+        加载默认提示
+      </p>
+      <div
+        class="t-image t-image--round image-container"
+        data-v-0cb44c64=""
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src=""
+            style="object-fit: fill; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="col"
+      data-v-0cb44c64=""
+    >
+      <p
+        class="tips"
+        data-v-0cb44c64=""
+      >
+        加载自定义提示
+      </p>
+      <div
+        class="t-image t-image--round image-container"
+        data-v-0cb44c64=""
+      >
+        <div
+          class="t-image__mask"
+        >
+          
+          <div
+            class="t-loading"
+            data-v-0cb44c64=""
+            style="font-size: 20px;"
+          >
+            <svg
+              class="t-loading__gradient t-icon-loading"
+              height="1em"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+              version="1.1"
+              viewBox="0 0 12 12"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <foreignobject
+                height="12"
+                width="12"
+                x="0"
+                y="0"
+              >
+                <div
+                  class="t-loading__gradient-conic"
+                />
+              </foreignobject>
+            </svg>
+            <!---->
+            <!---->
+          </div>
+          
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src=""
+            style="object-fit: fill; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+  </div>
+  <div
+    class="row"
+    data-v-0cb44c64=""
+  >
+    <div
+      class="col"
+      data-v-0cb44c64=""
+    >
+      <p
+        class="tips"
+        data-v-0cb44c64=""
+      >
+        失败默认提示
+      </p>
+      <div
+        class="t-image t-image--round image-container"
+        data-v-0cb44c64=""
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="x"
+            style="object-fit: fill; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+    <div
+      class="col"
+      data-v-0cb44c64=""
+    >
+      <p
+        class="tips"
+        data-v-0cb44c64=""
+      >
+        失败自定义提示
+      </p>
+      <div
+        class="t-image t-image--round image-container"
+        data-v-0cb44c64=""
+      >
+        <div
+          class="t-image__mask"
+        >
+          <div
+            class="t-loading"
+            style="font-size: 20px;"
+          >
+            <div
+              class="t-loading__dots"
+              style="animation-duration: 800ms; width: 20px; height: 20px;"
+            >
+              
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.26666666666666666s;"
+              />
+              <div
+                class="t-loading__dot"
+                style="animation-duration: 0.8s; animation-delay: 0.5333333333333333s;"
+              />
+              
+            </div>
+            <!---->
+            <!---->
+          </div>
+        </div>
+        <picture>
+          <!---->
+          <img
+            alt=""
+            class="t-image__img"
+            src="x"
+            style="object-fit: fill; object-position: center;"
+          />
+        </picture>
+      </div>
+    </div>
+  </div>
+  
+</div>
+`;

@@ -202,13 +202,13 @@ describe('MenuItem', () => {
     it('click', async () => {
       const parentClick = vi.fn();
       const onClick = vi.fn();
-      const closeParentPopup = vi.fn();
+      const closeOnSelect = vi.fn();
       const { menu } = createContext();
       const Host = defineComponent({
         name: 'TMenu',
         setup() {
           provide('TdMenu', menu);
-          provide('TdSubmenu', { value: 'parent', closeParentPopup });
+          provide('TdSubmenu', { value: 'parent', closeOnSelect });
           return () => (
             <div onClick={parentClick}>
               <MenuItem value="child" onClick={onClick} />
@@ -222,18 +222,18 @@ describe('MenuItem', () => {
 
       expect(menu.select).toHaveBeenCalledWith('child');
       expect(onClick).toHaveBeenCalledWith({ e: expect.any(MouseEvent), value: 'child' });
-      expect(closeParentPopup).toHaveBeenCalledWith(expect.any(MouseEvent));
+      expect(closeOnSelect).toHaveBeenCalledOnce();
       expect(parentClick).not.toHaveBeenCalled();
     });
 
     it('click (disabled)', async () => {
       const router = { push: vi.fn(() => Promise.resolve()) };
       const onClick = vi.fn();
-      const closeParentPopup = vi.fn();
+      const closeOnSelect = vi.fn();
       const { menu } = createContext();
       const { wrapper } = mountItem(
         { disabled: true, onClick, to: '/next', value: 'disabled' },
-        { menu, submenu: { value: 'parent', closeParentPopup }, router },
+        { menu, submenu: { value: 'parent', closeOnSelect }, router },
       );
 
       await wrapper.trigger('click');
@@ -241,7 +241,7 @@ describe('MenuItem', () => {
       expect(menu.select).not.toHaveBeenCalled();
       expect(onClick).not.toHaveBeenCalled();
       expect(router.push).not.toHaveBeenCalled();
-      expect(closeParentPopup).not.toHaveBeenCalled();
+      expect(closeOnSelect).not.toHaveBeenCalled();
     });
 
     it('mount/unmount', () => {

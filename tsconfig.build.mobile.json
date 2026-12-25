@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "globals.d.ts",
+    "jsx.d.ts",
+    "packages/common/**/*.ts",
+    "packages/mobile-components/**/*.ts",
+    "packages/mobile-components/**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/__tests__/**",
+    "**/_example/**"
+  ]
+}

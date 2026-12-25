@@ -8,7 +8,7 @@ on:
     types: [submitted]
 
   issue_comment:
-    types: [edited]
+    types: [created, edited]
 
 jobs:
   changelog:
@@ -17,7 +17,7 @@ jobs:
     steps:
       - run: echo ${{ github.event.pull_request.number }} > pr-id.txt
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pr-id
           path: pr-id.txt
@@ -32,7 +32,12 @@ jobs:
         with:
           token: ${{ secrets.TDESIGN_BOT_TOKEN }}
           mode: monorepo
-          packages: 'tdesign-vue-next,@tdesign-vue-next/chat,@tdesign-vue-next/nuxt,@tdesign-vue-next/auto-import-resolver'
+          packages: |
+            tdesign-vue-next
+            tdesign-mobile-vue
+            @tdesign-vue-next/chat
+            @tdesign-vue-next/nuxt
+            @tdesign-vue-next/auto-import-resolver
           translate-api-key: ${{ secrets.TRANSLATE_API_KEY }}
 
   commit-changelog:
@@ -44,4 +49,9 @@ jobs:
         with:
           token: ${{ secrets.TDESIGN_BOT_TOKEN }}
           mode: monorepo
-          packages: 'tdesign-vue-next,@tdesign-vue-next/chat,@tdesign-vue-next/nuxt,@tdesign-vue-next/auto-import-resolver'
+          packages: |
+            tdesign-vue-next
+            tdesign-mobile-vue
+            @tdesign-vue-next/chat
+            @tdesign-vue-next/nuxt
+            @tdesign-vue-next/auto-import-resolver
