@@ -48,6 +48,42 @@ describe.each([
     vi.restoreAllMocks();
   });
 
+  describe('scenarios', () => {
+    describe('pagination with an affixed header', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/6637
+      it('resets the affixed header when changing page outside the scroll area', async () => {
+        vi.useFakeTimers();
+        const getRect = HTMLElement.prototype.getBoundingClientRect;
+        vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+          return { ...getRect.call(this), width: 600, height: 200 };
+        });
+        const { wrapper, container, scrollTo, instance } = await renderTable({
+          headerAffixedTop: true,
+          pagination: { defaultCurrent: 1, defaultPageSize: 10, total: 120 },
+        });
+        instance.refreshTable();
+        await vi.advanceTimersByTimeAsync(30);
+        const header = wrapper.get('.t-table__affixed-header-elm').element as HTMLElement;
+        scrollTo.mockImplementation(({ top, left }: ScrollToOptions) => {
+          container.scrollTop = top;
+          container.scrollLeft = left;
+          container.dispatchEvent(new Event('scroll'));
+        });
+
+        container.dispatchEvent(new MouseEvent('mouseenter'));
+        container.scrollLeft = 200;
+        container.dispatchEvent(new Event('scroll'));
+        expect(header.scrollLeft).toBe(200);
+        container.dispatchEvent(new MouseEvent('mouseleave'));
+
+        await wrapper.get('.t-pagination__btn-next').trigger('click');
+
+        expect(container.scrollLeft).toBe(0);
+        expect(header.scrollLeft).toBe(0);
+      });
+    });
+  });
+
   describe('instanceFunctions', () => {
     it.each([{ key: 0 }, { index: 0 }])(
       'scrollToElement(%j) reaches the first row in a normal table',

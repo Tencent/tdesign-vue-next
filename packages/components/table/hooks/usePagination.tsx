@@ -9,6 +9,7 @@ export default function usePagination(
   props: TdBaseTableProps,
   context: SetupContext,
   tableContentRef: Ref<HTMLElement | null>,
+  syncHorizontalScroll: (element: HTMLElement) => void,
 ) {
   const { pagination, data, disableDataPage } = toRefs(props);
   const { classPrefix } = useConfig();
@@ -83,6 +84,7 @@ export default function usePagination(
               ref.scrollTop = 0;
               ref.scrollLeft = 0;
             }
+            syncHorizontalScroll(ref);
           }}
           v-slots={{ totalContent: context.slots.totalContent }}
         />

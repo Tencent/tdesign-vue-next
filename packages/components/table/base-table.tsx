@@ -123,6 +123,7 @@ export default defineComponent({
       props,
       context,
       tableContentRef,
+      onHorizontalScroll,
     );
 
     // 列宽拖拽逻辑
