@@ -240,6 +240,70 @@ export default defineComponent({
       return setValues(changeValue);
     };
 
+    // 双游标整体拖动
+    const canDragRange = computed(() => props.range && props.rangeDraggable && !isDisabled.value);
+    const pointerPosition = (event: PointerEvent) => (vertical.value ? -event.clientY : event.clientX);
+    let rangeDrag: { pointerId: number; start: number; size: number; low: number; high: number };
+    let suppressTrackClick = false;
+
+    const startRangeDrag = (event: PointerEvent) => {
+      if (event.button !== 0 || event.isPrimary === false || dragging.value || rangeDrag) return;
+      suppressTrackClick = false;
+      if (!sliderRef.value || props.step <= 0) return;
+      const { width, height } = sliderRef.value.getBoundingClientRect();
+      const size = vertical.value ? height : width;
+      if (!size || rangeDiff.value <= 0) return;
+
+      (event.currentTarget as HTMLElement).setPointerCapture(event.pointerId);
+      rangeDrag = {
+        pointerId: event.pointerId,
+        start: pointerPosition(event),
+        size,
+        low: minValue.value,
+        high: maxValue.value,
+      };
+    };
+
+    const moveRange = (event: PointerEvent) => {
+      if (!rangeDrag || event.pointerId !== rangeDrag.pointerId) return;
+      const { start, size, low, high } = rangeDrag;
+      const distance = pointerPosition(event) - start;
+      // 允许点击时的轻微抖动，拖动后则忽略浏览器合成的 click。
+      if (!dragging.value && Math.abs(distance) < 3) return;
+      dragging.value = true;
+      suppressTrackClick = true;
+
+      // 始终相对按下时的区间计算同一偏移量，避免触及边界时改变区间长度。
+      const delta = Math.round(((distance / size) * rangeDiff.value) / props.step) * props.step;
+      const offset = Math.max(props.min - low, Math.min(props.max - high, delta));
+      firstValue.value = formatPrecision(low + offset, precision.value);
+      secondValue.value = formatPrecision(high + offset, precision.value);
+    };
+
+    const endRangeDrag = (event: PointerEvent) => {
+      if (!rangeDrag || event.pointerId !== rangeDrag.pointerId) return;
+      const { low, high } = rangeDrag;
+      rangeDrag = undefined;
+      dragging.value = false;
+      if (event.type === 'pointerup' && suppressTrackClick && (low !== minValue.value || high !== maxValue.value)) {
+        props.onChangeEnd?.(getFixValue());
+      }
+    };
+
+    watch(canDragRange, (enabled) => {
+      if (!enabled && rangeDrag) {
+        rangeDrag = undefined;
+        dragging.value = false;
+      }
+    });
+
+    const onTrackClick = (event: MouseEvent) => {
+      if (suppressTrackClick) {
+        event.stopPropagation();
+        suppressTrackClick = false;
+      }
+    };
+
     // 全局点击
     const onSliderClick = (event: MouseEvent): void => {
       if (isDisabled.value || dragging.value) {
@@ -289,17 +353,8 @@ export default defineComponent({
     );
 
     watch([firstValue, secondValue, dragging], (newStates, prevStates) => {
-      if (newStates[0] !== prevStates[0]) {
-        if (props.range) {
-          emitChange([minValue.value, maxValue.value]);
-        } else {
-          emitChange(firstValue.value);
-        }
-      }
-      if (newStates[1] !== prevStates[1]) {
-        if (props.range) {
-          emitChange([minValue.value, maxValue.value]);
-        }
+      if (newStates[0] !== prevStates[0] || (props.range && newStates[1] !== prevStates[1])) {
+        emitChange(props.range ? [minValue.value, maxValue.value] : firstValue.value);
       }
       if (newStates[2] !== prevStates[2] && newStates[2] === false) {
         init();
@@ -316,6 +371,31 @@ export default defineComponent({
     });
 
     /** -------------------------- 渲染相关逻辑 start --------------------------  */
+    const renderTrack = () => {
+      const trackClass = `${COMPONENT_NAME.value}__track`;
+      if (!canDragRange.value) return <div class={trackClass} style={barStyle.value} />;
+
+      return (
+        <div
+          class={trackClass}
+          style={{
+            ...barStyle.value,
+            cursor: dragging.value && rangeDrag ? 'grabbing' : 'grab',
+            touchAction: vertical.value ? 'pan-x' : 'pan-y',
+          }}
+          onPointerdown={startRangeDrag}
+          onPointermove={moveRange}
+          onPointerup={endRangeDrag}
+          onPointercancel={endRangeDrag}
+          onLostpointercapture={endRangeDrag}
+          onClick={onTrackClick}
+        >
+          {/* 扩大触摸区域，保持轨道的可见宽度不变 */}
+          <span style={{ position: 'absolute', inset: vertical.value ? '0 -8px' : '-8px 0' }} />
+        </div>
+      );
+    };
+
     const markConfig = computed(() => ({
       max: props.max,
       min: props.min,
@@ -395,7 +475,7 @@ export default defineComponent({
           tooltip-props={props.tooltipProps}
         >
           <div class={sliderRailClass.value} style={runwayStyle.value} onClick={onSliderClick} ref={sliderRef}>
-            <div class={`${COMPONENT_NAME.value}__track`} style={barStyle.value} />
+            {renderTrack()}
             <TSliderButton
               vertical={vertical.value}
               value={firstValue.value}

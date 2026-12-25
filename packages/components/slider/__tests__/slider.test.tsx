@@ -5,7 +5,7 @@ import Slider from '@tdesign/components/slider';
 import sliderProps from '@tdesign/components/slider/props';
 import { formatLabel } from '@tdesign/common-js/slider/utils';
 
-import type { SliderMarks, SliderValue } from '@tdesign/components/slider';
+import type { SliderMarks, SliderProps, SliderValue } from '@tdesign/components/slider';
 
 describe('Slider', () => {
   describe('props', () => {
@@ -439,6 +439,133 @@ describe('Slider', () => {
   });
 
   describe('scenarios', () => {
+    describe('dragging the selected range', () => {
+      const setup = (props: SliderProps = {}) => {
+        const onChange = vi.fn();
+        const onChangeEnd = vi.fn();
+        const wrapper = mount(
+          <Slider
+            range
+            rangeDraggable
+            defaultValue={[20, 40]}
+            {...props}
+            onChange={onChange}
+            onChangeEnd={onChangeEnd}
+          />,
+        );
+        const rail = wrapper.get('.t-slider__rail');
+        const track = wrapper.get('.t-slider__track');
+        Object.defineProperty(rail.element, 'clientWidth', { value: 100 });
+        Object.defineProperty(rail.element, 'getBoundingClientRect', {
+          value: () => ({ left: 0, width: 100, height: 100 }),
+        });
+        Object.defineProperty(track.element, 'setPointerCapture', { value: vi.fn() });
+        const pointer = (event: string, position: number, pointerId = 1) =>
+          track.trigger(event, { pointerId, button: 0, clientX: position, clientY: position });
+        return { wrapper, track, pointer, onChange, onChangeEnd };
+      };
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7198
+      it('moves both handles in steps and ignores the click following a drag', async () => {
+        const { wrapper, track, pointer, onChange, onChangeEnd } = setup({
+          min: 8,
+          max: 18,
+          step: 0.5,
+          defaultValue: [9, 11],
+        });
+        await pointer('pointerdown', 20);
+        await pointer('pointermove', 69);
+        await pointer('pointermove', 71);
+        expect(onChange).toHaveBeenCalledExactlyOnceWith([14, 16]);
+        expect(onChangeEnd).not.toHaveBeenCalled();
+        await pointer('pointerup', 71);
+        await track.trigger('click', { clientX: 71 });
+        expect(onChangeEnd).toHaveBeenCalledExactlyOnceWith([14, 16]);
+        expect(onChange).toHaveBeenCalledTimes(1);
+        wrapper.unmount();
+      });
+
+      it('clamps the entire vertical range at either bound without accumulating rounding errors', async () => {
+        const { wrapper, pointer, onChange, onChangeEnd } = setup({
+          layout: 'vertical',
+          min: -1,
+          max: 1,
+          step: 0.1,
+          defaultValue: [-0.4, 0.2],
+        });
+        await pointer('pointerdown', 55);
+        await pointer('pointermove', -20);
+        await pointer('pointermove', 160);
+        await pointer('pointermove', 40);
+        await pointer('pointerup', 40);
+        expect(onChange.mock.calls).toEqual([[[0.4, 1]], [[-1, -0.4]], [[-0.1, 0.5]]]);
+        expect(onChangeEnd).toHaveBeenCalledExactlyOnceWith([-0.1, 0.5]);
+        wrapper.unmount();
+      });
+
+      it('keeps a track click available when the pointer did not drag', async () => {
+        const { wrapper, track, pointer, onChangeEnd } = setup();
+        await pointer('pointerdown', 25);
+        await pointer('pointerup', 25);
+        await track.trigger('click', { clientX: 25 });
+        expect(onChangeEnd).toHaveBeenCalledExactlyOnceWith([25, 40]);
+        wrapper.unmount();
+      });
+
+      it('does not commit a drag blocked by the range boundary', async () => {
+        const { wrapper, track, pointer, onChange, onChangeEnd } = setup({ defaultValue: [0, 40] });
+        await pointer('pointerdown', 20);
+        await pointer('pointermove', 10);
+        await pointer('pointerup', 10);
+        await track.trigger('click', { clientX: 10 });
+        expect(onChange).not.toHaveBeenCalled();
+        expect(onChangeEnd).not.toHaveBeenCalled();
+        wrapper.unmount();
+      });
+
+      it.each(['pointercancel', 'lostpointercapture'])(
+        'ignores other pointers and stops tracking on %s',
+        async (event) => {
+          const { wrapper, pointer, onChange, onChangeEnd } = setup();
+          await pointer('pointerdown', 30);
+          await pointer('pointermove', 60, 2);
+          await pointer('pointermove', 40);
+          await pointer(event, 40);
+          await pointer('pointermove', 50);
+          await pointer('pointerup', 50);
+          expect(onChange).toHaveBeenCalledExactlyOnceWith([30, 50]);
+          expect(onChangeEnd).not.toHaveBeenCalled();
+          wrapper.unmount();
+        },
+      );
+
+      it('cancels a drag when range dragging is turned off', async () => {
+        const { wrapper, pointer, onChange, onChangeEnd } = setup();
+        await pointer('pointerdown', 30);
+        await pointer('pointermove', 40);
+        await wrapper.setProps({ rangeDraggable: false });
+        await wrapper.setProps({ rangeDraggable: true });
+        await pointer('pointermove', 60);
+        await pointer('pointerup', 60);
+        expect(onChange).toHaveBeenCalledExactlyOnceWith([30, 50]);
+        expect(onChangeEnd).not.toHaveBeenCalled();
+        wrapper.unmount();
+      });
+
+      it.each([{ rangeDraggable: false }, { disabled: true }, { range: false, defaultValue: 30 }])(
+        'does not drag the track with %o',
+        async (props) => {
+          const { wrapper, pointer, onChange, onChangeEnd } = setup(props);
+          await pointer('pointerdown', 30);
+          await pointer('pointermove', 60);
+          await pointer('pointerup', 60);
+          expect(onChange).not.toHaveBeenCalled();
+          expect(onChangeEnd).not.toHaveBeenCalled();
+          wrapper.unmount();
+        },
+      );
+    });
+
     // Issue: https://github.com/Tencent/tdesign-vue-next/issues/5832
     it.each([0, 50])('restores slider value %i after empty input on blur', async (value) => {
       const onChange = vi.fn();

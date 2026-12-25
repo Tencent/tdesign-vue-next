@@ -13,6 +13,7 @@ marks | Object / Array | - | 刻度标记，示例：[0, 10, 40, 200] 或者 `{ 
 max | Number | 100 | 滑块范围最大值 | N
 min | Number | 0 | 滑块范围最小值 | N
 range | Boolean | false | 双游标滑块 | N
+rangeDraggable | Boolean | false | 双游标模式下是否允许拖动选中区间，保持区间长度不变 | N
 showStep | Boolean | false | 控制步长刻度值显示 | N
 step | Number | 1 | 步长 | N
 tooltipProps | Object | - | 透传提示组件属性。TS 类型：`TooltipProps`，[Tooltip API Documents](./tooltip?tab=api)。[详细类型定义](https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/components/slider/type.ts) | N

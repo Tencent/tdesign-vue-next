@@ -49,6 +49,11 @@ export interface TdSliderProps {
    */
   range?: boolean;
   /**
+   * 双游标模式下是否允许拖动选中区间，保持区间长度不变
+   * @default false
+   */
+  rangeDraggable?: boolean;
+  /**
    * 控制步长刻度值显示
    * @default false
    */

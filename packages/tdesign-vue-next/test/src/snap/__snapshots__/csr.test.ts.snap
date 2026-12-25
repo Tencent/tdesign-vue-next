@@ -117927,7 +117927,6 @@ exports[`csr snapshot test > csr test ./packages/components/slider/_example/base
           />
           <div
             class="t-slider__button-wrapper"
-            disabled="false"
             show-tooltip="true"
             style="left: 12%;"
             tabindex="0"
@@ -117970,11 +117969,14 @@ exports[`csr snapshot test > csr test ./packages/components/slider/_example/base
         >
           <div
             class="t-slider__track"
-            style="width: 40%; left: 30%;"
-          />
+            style="width: 40%; left: 30%; cursor: grab;"
+          >
+            <span
+              style="position: absolute; inset: -8px 0;"
+            />
+          </div>
           <div
             class="t-slider__button-wrapper"
-            disabled="false"
             show-tooltip="true"
             style="left: 30%;"
             tabindex="0"
@@ -117988,7 +117990,6 @@ exports[`csr snapshot test > csr test ./packages/components/slider/_example/base
           </div>
           <div
             class="t-slider__button-wrapper"
-            disabled="false"
             show-tooltip="true"
             style="left: 70%;"
             tabindex="0"
