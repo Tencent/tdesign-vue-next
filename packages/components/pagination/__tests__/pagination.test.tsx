@@ -2,6 +2,7 @@ import { ref, nextTick } from 'vue';
 import { mount } from '@vue/test-utils';
 import { expect, vi } from 'vitest';
 import { Pagination } from '@tdesign/components/pagination';
+import { ConfigProvider } from '@tdesign/components/config-provider';
 import paginationProps from '@tdesign/components/pagination/props';
 
 describe('Pagination', () => {
@@ -500,6 +501,33 @@ describe('Pagination', () => {
       expect(wrapper.find('.t-pagination').exists()).toBe(true);
       expect(wrapper.findAll('.t-pagination__number').length).toBe(1);
       wrapper.unmount();
+    });
+  });
+  describe('scenarios', () => {
+    describe('accessible jumper', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('updates the name when the ConfigProvider language changes', async () => {
+        const config = ref({ pagination: { jumpTo: 'Jump to' } });
+        const wrapper = mount(() => (
+          <ConfigProvider globalConfig={config.value}>
+            <Pagination total={100} showJumper />
+          </ConfigProvider>
+        ));
+        expect(wrapper.get('.t-pagination__jump input').attributes('aria-label')).toBe('Jump to');
+        config.value = { pagination: { jumpTo: '前往页码' } };
+        await nextTick();
+        expect(wrapper.get('.t-pagination__jump input').attributes('aria-label')).toBe('前往页码');
+        config.value = { pagination: { jumpTo: '跳至' } };
+        await nextTick();
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('names the native jumper input using the localized jump text', () => {
+        const wrapper = mount(<Pagination total={100} showJumper />);
+        expect(wrapper.get('.t-pagination__jump input').attributes('aria-label')).toBe('跳至');
+        wrapper.unmount();
+      });
     });
   });
 });

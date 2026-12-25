@@ -1078,4 +1078,28 @@ describe('Input', () => {
       expect(wrapper.find('input').attributes('placeholder')).toBeDefined();
     });
   });
+  describe('scenarios', () => {
+    describe('accessible names', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7135
+      it('forwards explicit names to the native input and retains wrapper attributes', async () => {
+        const wrapper = mount(Input, {
+          attrs: {
+            'aria-label': 'Target page',
+            'aria-labelledby': 'page-label',
+            class: 'custom-input',
+            'data-test': 'jump',
+          },
+        });
+        expect(wrapper.get('input').attributes('aria-label')).toBe('Target page');
+        expect(wrapper.get('input').attributes('aria-labelledby')).toBe('page-label');
+        expect(wrapper.attributes('aria-label')).toBeUndefined();
+        expect(wrapper.attributes('aria-labelledby')).toBeUndefined();
+        expect(wrapper.classes()).toContain('custom-input');
+        expect(wrapper.attributes('data-test')).toBe('jump');
+        await wrapper.setProps({ name: 'control', ...{ 'aria-label': 'Destination page' } });
+        expect(wrapper.get('input').attributes('aria-label')).toBe('Destination page');
+        wrapper.unmount();
+      });
+    });
+  });
 });
