@@ -171,6 +171,8 @@ export default defineComponent({
     // 日期点击
     function onCellClick(date: Date) {
       isHoverCell.value = false;
+      // 选中事件先于数据变更事件派发，与 DateRangePicker 保持一致
+      props.onPick?.(date);
       // date 模式自动切换年月
       if (props.mode === 'date') {
         year.value = date.getFullYear();
@@ -203,8 +205,6 @@ export default defineComponent({
         );
         popupVisible.value = false;
       }
-
-      props.onPick?.(date);
     }
 
     function processDate(date: Date, defaultTime?: string | string[]) {
@@ -264,8 +264,8 @@ export default defineComponent({
     function onTagClearClick({ e }: { e: MouseEvent }) {
       e.stopPropagation();
       popupVisible.value = false;
-      onChange?.(props.multiple ? [] : '', { dayjsValue: dayjs(), trigger: 'clear' });
       props.onClear?.({ e });
+      onChange?.(props.multiple ? [] : '', { dayjsValue: dayjs(), trigger: 'clear' });
     }
 
     // 头部快速切换
@@ -371,6 +371,7 @@ export default defineComponent({
     // 预设
     function onPresetClick(presetValue: DateValue | (() => DateValue), context: { preset: PresetDate; e: MouseEvent }) {
       const presetVal = isFunction(presetValue) ? presetValue() : presetValue;
+      props.onPresetClick?.(context);
       onChange?.(
         formatDate(presetVal, {
           format: formatRef.value.format,
@@ -386,7 +387,6 @@ export default defineComponent({
         format: formatRef.value.format,
       });
       popupVisible.value = false;
-      props.onPresetClick?.(context);
     }
 
     function onYearChange(nextYear: number) {
@@ -440,8 +440,13 @@ export default defineComponent({
       onPanelClick: () => inputRef.value?.focus?.(),
     }));
 
+    // 焦点事件走 SelectInput 顶层，复用其 isSingleFocus/hover 守卫；
+    // 若继续塞在 inputProps 里会被 useEventForward 绕过守卫而在一个选择周期内反复派发
     const selectInputEvents = useEventForward(props.selectInputProps as TdDatePickerProps['selectInputProps'], {
       onClear: onTagClearClick,
+      onFocus: (_val: unknown, context: { e: FocusEvent }) => props.onFocus?.({ value: value.value, e: context.e }),
+      onBlur: (val: unknown, context: { e?: MouseEvent | FocusEvent | KeyboardEvent }) =>
+        props.onBlur?.({ value: val as DateValue | DateMultipleValue, e: context.e as FocusEvent }),
     });
 
     return () => (
