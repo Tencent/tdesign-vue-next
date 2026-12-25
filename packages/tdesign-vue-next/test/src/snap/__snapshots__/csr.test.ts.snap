@@ -91669,7 +91669,7 @@ exports[`csr snapshot test > csr test ./packages/components/menu/_example/group-
       class="t-menu t-menu--scroll"
     >
       
-      <div
+      <li
         class="t-menu-group"
       >
         <div
@@ -91677,33 +91677,37 @@ exports[`csr snapshot test > csr test ./packages/components/menu/_example/group-
         >
           主导航
         </div>
-        
-        
-        <li
-          class="t-menu__item"
+        <ul
+          class="t-menu-group__content"
         >
           
-          <svg
-            class="t-icon t-icon-app"
-          >
-            <use
-              href="#t-icon-app"
-            />
-          </svg>
           
-          <span
-            class="t-menu__content"
+          <li
+            class="t-menu__item"
           >
             
-             仪表盘 
+            <svg
+              class="t-icon t-icon-app"
+            >
+              <use
+                href="#t-icon-app"
+              />
+            </svg>
             
-          </span>
-        </li>
-        <!---->
-        
-        
-      </div>
-      <div
+            <span
+              class="t-menu__content"
+            >
+              
+               仪表盘 
+              
+            </span>
+          </li>
+          <!---->
+          
+          
+        </ul>
+      </li>
+      <li
         class="t-menu-group"
       >
         <div
@@ -91711,122 +91715,180 @@ exports[`csr snapshot test > csr test ./packages/components/menu/_example/group-
         >
           组件
         </div>
-        
-        <li
-          class="t-submenu"
+        <ul
+          class="t-menu-group__content"
         >
           
-          <div
-            class="t-menu__item t-menu__item-spacer t-menu__item-spacer--right"
+          <li
+            class="t-submenu"
           >
             
+            <div
+              class="t-menu__item"
+            >
+              
+              
+              <svg
+                class="t-icon t-icon-server"
+              >
+                <use
+                  href="#t-icon-server"
+                />
+              </svg>
+              
+              <span
+                class="t-menu__content"
+              >
+                列表项
+              </span>
+              <svg
+                class="t-fake-arrow"
+                fill="none"
+                height="16"
+                style="transform: rotate(0deg); margin-left: auto;"
+                viewBox="0 0 16 16"
+                width="16"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3.75 5.7998L7.99274 10.0425L12.2361 5.79921"
+                  stroke="black"
+                  stroke-opacity="0.9"
+                  stroke-width="1.3"
+                />
+              </svg>
+              
+            </div>
+            <!---->
+            
+            <div
+              style="display: none;"
+            >
+              
+              <li
+                class="t-menu__item t-menu__item--plain t-submenu__item"
+              >
+                <!---->
+                <span
+                  class="t-menu__content"
+                >
+                  
+                  基础列表项
+                  
+                </span>
+              </li>
+              <li
+                class="t-menu__item t-menu__item--plain t-submenu__item"
+              >
+                <!---->
+                <span
+                  class="t-menu__content"
+                >
+                  
+                  卡片列表项
+                  
+                </span>
+              </li>
+              <li
+                class="t-menu__item t-menu__item--plain t-submenu__item"
+              >
+                <!---->
+                <span
+                  class="t-menu__content"
+                >
+                  
+                  筛选列表项
+                  
+                </span>
+              </li>
+              <li
+                class="t-menu__item t-menu__item--plain t-submenu__item"
+              >
+                <!---->
+                <span
+                  class="t-menu__content"
+                >
+                  
+                  树状筛选列表项
+                  
+                </span>
+              </li>
+              
+            </div>
+          </li>
+          
+          <li
+            class="t-menu__item"
+          >
             
             <svg
-              class="t-icon t-icon-server"
+              class="t-icon t-icon-edit-1"
             >
               <use
-                href="#t-icon-server"
+                href="#t-icon-edit-1"
               />
             </svg>
             
             <span
               class="t-menu__content"
             >
-              列表项
+              
+               表单项 
+              
             </span>
+          </li>
+          <!---->
+          
+          
+          <li
+            class="t-menu__item"
+          >
+            
             <svg
-              class="t-fake-arrow"
-              fill="none"
-              height="16"
-              style="transform: rotate(0deg); margin-left: auto;"
-              viewBox="0 0 16 16"
-              width="16"
-              xmlns="http://www.w3.org/2000/svg"
+              class="t-icon t-icon-root-list"
             >
-              <path
-                d="M3.75 5.7998L7.99274 10.0425L12.2361 5.79921"
-                stroke="black"
-                stroke-opacity="0.9"
-                stroke-width="1.3"
+              <use
+                href="#t-icon-root-list"
               />
             </svg>
             
-          </div>
+            <span
+              class="t-menu__content"
+            >
+              
+               详情页 
+              
+            </span>
+          </li>
           <!---->
           
-        </li>
-        
-        <li
-          class="t-menu__item"
-        >
           
-          <svg
-            class="t-icon t-icon-edit-1"
-          >
-            <use
-              href="#t-icon-edit-1"
-            />
-          </svg>
-          
-          <span
-            class="t-menu__content"
+          <li
+            class="t-menu__item"
           >
             
-             表单项 
+            <svg
+              class="t-icon t-icon-check"
+            >
+              <use
+                href="#t-icon-check"
+              />
+            </svg>
             
-          </span>
-        </li>
-        <!---->
-        
-        
-        <li
-          class="t-menu__item"
-        >
+            <span
+              class="t-menu__content"
+            >
+              
+               结果页 
+              
+            </span>
+          </li>
+          <!---->
           
-          <svg
-            class="t-icon t-icon-root-list"
-          >
-            <use
-              href="#t-icon-root-list"
-            />
-          </svg>
           
-          <span
-            class="t-menu__content"
-          >
-            
-             详情页 
-            
-          </span>
-        </li>
-        <!---->
-        
-        
-        <li
-          class="t-menu__item"
-        >
-          
-          <svg
-            class="t-icon t-icon-check"
-          >
-            <use
-              href="#t-icon-check"
-            />
-          </svg>
-          
-          <span
-            class="t-menu__content"
-          >
-            
-             结果页 
-            
-          </span>
-        </li>
-        <!---->
-        
-        
-      </div>
-      <div
+        </ul>
+      </li>
+      <li
         class="t-menu-group"
       >
         <div
@@ -91834,55 +91896,59 @@ exports[`csr snapshot test > csr test ./packages/components/menu/_example/group-
         >
           更多
         </div>
-        
-        
-        <li
-          class="t-menu__item"
+        <ul
+          class="t-menu-group__content"
         >
           
-          <svg
-            class="t-icon t-icon-user"
-          >
-            <use
-              href="#t-icon-user"
-            />
-          </svg>
           
-          <span
-            class="t-menu__content"
+          <li
+            class="t-menu__item"
           >
             
-             个人页 
+            <svg
+              class="t-icon t-icon-user"
+            >
+              <use
+                href="#t-icon-user"
+              />
+            </svg>
             
-          </span>
-        </li>
-        <!---->
-        
-        
-        <li
-          class="t-menu__item"
-        >
+            <span
+              class="t-menu__content"
+            >
+              
+               个人页 
+              
+            </span>
+          </li>
+          <!---->
           
-          <svg
-            class="t-icon t-icon-login"
-          >
-            <use
-              href="#t-icon-login"
-            />
-          </svg>
           
-          <span
-            class="t-menu__content"
+          <li
+            class="t-menu__item"
           >
             
-             登录页 
+            <svg
+              class="t-icon t-icon-login"
+            >
+              <use
+                href="#t-icon-login"
+              />
+            </svg>
             
-          </span>
-        </li>
-        <!---->
-        
-        
-      </div>
+            <span
+              class="t-menu__content"
+            >
+              
+               登录页 
+              
+            </span>
+          </li>
+          <!---->
+          
+          
+        </ul>
+      </li>
       
     </ul>
     <div
