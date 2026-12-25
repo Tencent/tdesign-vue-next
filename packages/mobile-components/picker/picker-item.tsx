@@ -2,9 +2,9 @@ import { ref, computed, onMounted, onBeforeUnmount, defineComponent, PropType, w
 import { get as lodashGet } from 'lodash-es';
 import Picker from './picker.class';
 import { KeysType } from '../common';
-import { PickerColumnItem, PickerValue, PickerWheelConfig, TdPickerProps } from './type';
+import { PickerColumnItem, PickerValue, PickerWheelConfig } from './type';
 import { usePrefixClass } from '../hooks/useClass';
-import { DEFAULT_WHEEL_CONFIG } from './constants';
+import { DEFAULT_WHEEL_CONFIG, pickerInjectionKey } from './constants';
 
 export default defineComponent({
   name: 'TPickerItem',
@@ -33,7 +33,7 @@ export default defineComponent({
   setup(props, context) {
     const pickerItemClass = usePrefixClass('picker-item');
 
-    const pickerProps: TdPickerProps = inject('picker', undefined);
+    const pickerProps = inject(pickerInjectionKey);
 
     const keys = computed(() => pickerProps && (pickerProps.keys?.value as KeysType));
 

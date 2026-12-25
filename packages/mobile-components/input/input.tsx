@@ -8,7 +8,7 @@ import { isFunction } from 'lodash-es';
 import InputProps from './props';
 import { InputValue } from './type';
 import { extendAPI } from '../shared';
-import { FormItemInjectionKey } from '../form/const';
+import { FormItemInjectionKey } from '../form/constants';
 import { useFormDisabled, useReadonly } from '../form/hooks';
 import useVModel from '../hooks/useVModel';
 import { usePrefixClass } from '../hooks/useClass';

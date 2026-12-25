@@ -1,6 +1,7 @@
 import { provide, computed, defineComponent, toRefs } from 'vue';
 import { get as lodashGet } from 'lodash-es';
 import props from './checkbox-group-props';
+import { checkboxGroupInjectionKey } from './constants';
 import { KeysType } from '../common';
 import log from '@tdesign/common-js/log/index';
 import Checkbox from './checkbox';
@@ -94,7 +95,7 @@ export default defineComponent({
       });
     };
 
-    provide('checkboxGroup', {
+    provide(checkboxGroupInjectionKey, {
       ...toRefs(props),
       innerValue,
       checkAllStatus,

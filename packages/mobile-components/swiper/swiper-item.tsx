@@ -2,13 +2,13 @@ import { ref, inject, computed, getCurrentInstance, onMounted, onUnmounted, watc
 import { useElementBounding } from '@vueuse/core';
 import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX } from '../hooks/tnode';
+import { swiperInjectionKey } from './constants';
 
 export default defineComponent({
   name: 'TSwiperItem',
   setup() {
-    const { addChild, removeChild, isVertical, root, items, setContainerHeight, moveDirection, loop } = inject(
-      'parent',
-    ) as any;
+    const { addChild, removeChild, isVertical, root, items, setContainerHeight, moveDirection, loop } =
+      inject(swiperInjectionKey);
     const swiperItemClass = usePrefixClass('swiper-item');
     const readerTNodeJSX = useTNodeJSX();
     const selfRef = ref(null);

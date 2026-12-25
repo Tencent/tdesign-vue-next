@@ -9,6 +9,11 @@ import {
   DropdownMenuExpandState,
   TriggerSource,
 } from './context';
+import {
+  dropdownMenuPropsInjectionKey,
+  dropdownMenuStateInjectionKey,
+  dropdownMenuControlInjectionKey,
+} from './constants';
 import useExpose from '../hooks/useExpose';
 import { findRelativeRect, findRelativeContainer } from './dom-utils';
 import { useContent } from '../hooks/tnode';
@@ -86,8 +91,8 @@ export default defineComponent({
     );
 
     // 提供子组件访问
-    provide('dropdownMenuProps', props);
-    provide('dropdownMenuState', state);
+    provide(dropdownMenuPropsInjectionKey, props);
+    provide(dropdownMenuStateInjectionKey, state);
     // 根结点样式
     const classes = computed(() => [`${dropdownMenuClass.value}`]);
     // 标题栏结点引用
@@ -159,7 +164,7 @@ export default defineComponent({
       },
     };
     // 提供子组件访问
-    provide('dropdownMenuControl', control);
+    provide(dropdownMenuControlInjectionKey, control);
     useExpose({
       toggle(idx?: number) {
         if (idx != null) {

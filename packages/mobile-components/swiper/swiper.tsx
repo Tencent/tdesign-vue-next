@@ -4,6 +4,8 @@ import { useSwipe } from '../swipe-cell/useSwipe';
 import props from './props';
 import { SwiperChangeSource, SwiperNavigation } from './type';
 import useVModel from '../hooks/useVModel';
+import { swiperInjectionKey } from './constants';
+import type { SwiperItemInstance } from './constants';
 import { preventDefault } from '../shared/dom';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
@@ -20,13 +22,6 @@ const DEFAULT_SWIPER_NAVIGATION: SwiperNavigation = {
  * 滑动触发阈值
  */
 const SWIPE_THRESHOLD = 100;
-
-// 定义 SwiperItem 的接口
-interface SwiperItemInstance {
-  uid: number;
-  proxy: any;
-  calcTranslateStyle: (index: number, activeIndex: number) => void;
-}
 
 export default defineComponent({
   name: 'TSwiper',
@@ -304,7 +299,7 @@ export default defineComponent({
       },
     );
 
-    provide('parent', {
+    provide(swiperInjectionKey, {
       loop: props.loop,
       root,
       items,

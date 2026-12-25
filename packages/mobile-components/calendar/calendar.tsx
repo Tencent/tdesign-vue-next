@@ -1,6 +1,7 @@
-import { provide, watch, ref, reactive, nextTick, onMounted, defineComponent, toRefs } from 'vue';
+import { provide, watch, ref, nextTick, onMounted, defineComponent, toRefs } from 'vue';
 import TPopup from '../popup';
 import props from './props';
+import { calendarTemplatePropsInjectionKey } from './constants';
 import { useTNodeJSX } from '../hooks/tnode';
 import TCalendarTemplate from './template';
 import { usePrefixClass } from '../hooks/useClass';
@@ -15,7 +16,7 @@ export default defineComponent({
     const calendarTemplateRef = ref();
     const renderTNodeJSX = useTNodeJSX();
 
-    provide('templateProps', reactive(props));
+    provide(calendarTemplatePropsInjectionKey, props);
     const selectedValueIntoView = () => {
       const type = props.type === 'range' ? 'start' : 'selected';
       const { templateRef } = calendarTemplateRef.value;

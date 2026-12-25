@@ -2,7 +2,8 @@ import { computed, defineComponent, inject } from 'vue';
 import TBadge from '../badge';
 import TImage from '../image';
 import AvatarProps from './props';
-import { TdAvatarGroupProps, TdAvatarProps } from './type';
+import { TdAvatarProps } from './type';
+import { avatarGroupInjectionKey } from './constants';
 import { useContent, useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
 import { isValidSize } from '@tdesign/common-js/avatar/utils';
@@ -15,7 +16,7 @@ export default defineComponent({
     const renderTNodeContent = useContent();
     const avatarClass = usePrefixClass('avatar');
 
-    const avatarGroupProps = inject<TdAvatarGroupProps>('avatarGroup', {});
+    const avatarGroupProps = inject(avatarGroupInjectionKey, {});
     const hasAvatarGroupProps = Object.keys(avatarGroupProps).length > 0;
 
     const shapeValue = computed(() => props.shape || avatarGroupProps?.shape || 'circle');

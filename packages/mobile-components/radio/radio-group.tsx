@@ -3,6 +3,7 @@ import { get as lodashGet } from 'lodash-es';
 import props from '../radio/radio-group-props';
 import { RadioOption, RadioOptionObj, RadioValue, TdRadioGroupProps } from '../radio/type';
 import TRadio from './radio';
+import { radioGroupPropsInjectionKey, radioGroupValueInjectionKey, radioGroupChangeInjectionKey } from './constants';
 import { KeysType } from '../common';
 import useVModel from '../hooks/useVModel';
 import { usePrefixClass } from '../hooks/useClass';
@@ -37,9 +38,9 @@ export default defineComponent({
       }
     };
 
-    provide('rootGroupProps', props);
-    provide('rootGroupValue', groupValue);
-    provide('rootGroupChange', handleRadioChange);
+    provide(radioGroupPropsInjectionKey, props);
+    provide(radioGroupValueInjectionKey, groupValue);
+    provide(radioGroupChangeInjectionKey, handleRadioChange);
     return () => {
       return (
         <div class={`${radioGroupClass.value} ${radioGroupClass.value}--${props.direction}`} role="radiogroup">

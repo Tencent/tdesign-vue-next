@@ -3,7 +3,7 @@ import useLengthLimit from '../hooks/useLengthLimit';
 import props from './props';
 import { TextareaValue } from './type';
 import calcTextareaHeight from '@tdesign/common-js/utils/calcTextareaHeight';
-import { FormItemInjectionKey } from '../form/const';
+import { FormItemInjectionKey } from '../form/constants';
 import { useFormDisabled, useReadonly } from '../form/hooks';
 import { usePrefixClass } from '../hooks/useClass';
 import { useTNodeJSX } from '../hooks/tnode';

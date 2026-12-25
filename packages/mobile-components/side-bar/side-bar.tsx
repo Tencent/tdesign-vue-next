@@ -1,6 +1,7 @@
-import { defineComponent, ref, Ref, toRefs, ComponentInternalInstance, provide } from 'vue';
+import { defineComponent, ref, Ref, toRefs, ComponentPublicInstance, provide } from 'vue';
 import props from './props';
 import { TdSideBarProps } from './type';
+import { sideBarInjectionKey } from './constants';
 import useVModel from '../hooks/useVModel';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
@@ -15,13 +16,13 @@ export default defineComponent({
     const { value, modelValue } = toRefs(props);
     const [currentValue, setCurrentValue] = useVModel(value, modelValue, props.defaultValue, props.onChange);
 
-    const children: Ref<ComponentInternalInstance[]> = ref([]);
+    const children: Ref<ComponentPublicInstance[]> = ref([]);
 
-    const relation = (child: ComponentInternalInstance) => {
+    const relation = (child: ComponentPublicInstance) => {
       child && children.value.push(child);
     };
 
-    const removeRelation = (child: ComponentInternalInstance) => {
+    const removeRelation = (child: ComponentPublicInstance) => {
       children.value = children.value.filter((item) => item !== child);
     };
 
@@ -30,7 +31,7 @@ export default defineComponent({
       props.onClick?.(cur, label);
     };
 
-    provide('sideBarProvide', {
+    provide(sideBarInjectionKey, {
       ...props,
       children,
       currentValue,

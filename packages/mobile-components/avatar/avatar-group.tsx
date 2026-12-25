@@ -1,5 +1,6 @@
 import { computed, defineComponent, Fragment, provide, RendererNode } from 'vue';
 import AvatarGroupProps from './avatar-group-props';
+import { avatarGroupInjectionKey } from './constants';
 import TAvatar from './avatar';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
@@ -12,7 +13,7 @@ export default defineComponent({
     const renderTNodeJSX = useTNodeJSX();
     const avatarGroupClass = usePrefixClass('avatar-group');
 
-    provide('avatarGroup', { ...props });
+    provide(avatarGroupInjectionKey, { ...props });
 
     const direction = props.cascading ? props.cascading.split('-')[0] : 'right';
     const isCustomSize = computed(() => !isValidSize(props.size));

@@ -5,6 +5,8 @@ import useVModel from '../hooks/useVModel';
 import { useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
 import useElementRect from '../hooks/useElementRect';
+import { tabBarInjectionKey } from './constants';
+import type { TdTabBarProps } from './type';
 
 export default defineComponent({
   name: 'TTabBar',
@@ -22,7 +24,7 @@ export default defineComponent({
     const defaultIndex: Ref<number> = ref(-1);
     const itemCount = ref(0);
 
-    const updateChild = (currentValue: number | string) => {
+    const updateChild = (currentValue: TdTabBarProps['value']) => {
       setActiveValue(currentValue);
     };
 
@@ -47,7 +49,7 @@ export default defineComponent({
 
     const tabBarHeight = computed(() => tabBarRect.value.height);
 
-    provide('tab-bar', {
+    provide(tabBarInjectionKey, {
       ...toRefs(props),
       defaultIndex,
       activeValue,

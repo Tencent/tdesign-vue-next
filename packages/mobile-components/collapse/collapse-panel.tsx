@@ -5,7 +5,7 @@ import props from './collapse-panel-props';
 import { findIndex } from './util';
 import { useContent, useTNodeJSX } from '../hooks/tnode';
 import { usePrefixClass } from '../hooks/useClass';
-import { CollapseProvide } from './collapse';
+import { collapseInjectionKey, collapseRenderTNodeInjectionKey } from './constants';
 
 export default defineComponent({
   name: 'TCollapsePanel',
@@ -17,8 +17,8 @@ export default defineComponent({
 
     const collapsePanelClass = usePrefixClass('collapse-panel');
 
-    const parent = inject<CollapseProvide>('collapse');
-    const renderParentTNode: Function = inject('renderParentTNode');
+    const parent = inject(collapseInjectionKey);
+    const renderParentTNode = inject(collapseRenderTNodeInjectionKey);
 
     const disabled = computed(() => parent?.disabled.value || props.disabled);
     const rootClass = computed(() => ({
