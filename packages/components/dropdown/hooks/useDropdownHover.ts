@@ -80,9 +80,11 @@ export default function useDropdownHover(
     };
     const enter = (event: MouseEvent) => {
       if (disabled) return;
-      trigger.value = event.currentTarget as HTMLElement;
-      // Deferred native events no longer have a currentTarget when replayed.
-      trigger.value ??= (event.target as Element).closest('li');
+      const current = event.currentTarget as HTMLElement | null;
+      // A replayed event has the document (from a document listener) or nothing (from a timer) as its
+      // currentTarget, so the item is found from the event target instead. `nodeType` also accepts
+      // elements from another window, such as an iframe.
+      trigger.value = current?.nodeType === Node.ELEMENT_NODE ? current : (event.target as Element).closest('li');
       triggerPoint = event;
       if (path.defer(event, enter)) return;
       const level = getLevel(trigger.value);
