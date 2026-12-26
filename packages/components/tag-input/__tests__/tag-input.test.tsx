@@ -670,6 +670,28 @@ describe('TagInput', () => {
       expect(onCompositionend).toHaveBeenCalledWith('Vue', expect.any(Object));
     });
 
+    it(':composition[backspace]', async () => {
+      const onRemove = vi.fn();
+      const onChange = vi.fn();
+      const onKeydown = vi.fn();
+      const wrapper = render({ defaultValue: DEFAULT_TAGS, onRemove, onChange, inputProps: { onKeydown } });
+      const input = getInput(wrapper);
+
+      await input.trigger('compositionstart');
+      await input.trigger('keydown', { key: 'Backspace', code: 'Backspace' });
+      expect(onKeydown).toHaveBeenCalledTimes(1);
+      expect(onRemove).not.toHaveBeenCalled();
+      expect(onChange).not.toHaveBeenCalled();
+      expect(wrapper.findAll('.t-tag')).toHaveLength(3);
+
+      await input.trigger('compositionend');
+      await input.trigger('keydown', { key: 'Backspace', code: 'Backspace', isComposing: true });
+      expect(onRemove).not.toHaveBeenCalled();
+      await input.trigger('keydown', { key: 'Backspace', code: 'Backspace' });
+      expect(onRemove).toHaveBeenCalledTimes(1);
+      expect(wrapper.findAll('.t-tag')).toHaveLength(2);
+    });
+
     it(':composition[enter]', async () => {
       const onEnter = vi.fn();
       const wrapper = render({ onEnter });
