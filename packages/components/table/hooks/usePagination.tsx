@@ -42,9 +42,10 @@ export default function usePagination(
     { immediate: true },
   );
 
-  // 非受控情况，只执行一次 Props 数据更新（pagination.defaultCurrent 和 pagination.defaultPageSize）
+  // 非受控情况：pagination.defaultCurrent 和 pagination.defaultPageSize 变化时同步
+  // data 引用或条数变化时也需重算，否则 splice 这类原地改动不会刷新本地分页数据
   watch(
-    [data],
+    [data, () => data.value.length],
     () => {
       if (!pagination.value || !pagination.value.defaultCurrent) return;
       const isControlled = Boolean(pagination.value.current);
