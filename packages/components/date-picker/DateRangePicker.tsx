@@ -81,8 +81,15 @@ export default defineComponent({
           props.defaultTime,
         ) as string[];
 
-        // 空数据重置为当前年月
-        if (!value.value.length) {
+        // [] 和 ['', ''] 都没有已选日期，不能把空字符串解析为当前日期。
+        if (value.value.every((date) => date === '')) {
+          const { year: defaultYear, month: defaultMonth } = initYearMonthTime({
+            value: [],
+            mode: props.mode,
+            format: formatRef.value.format,
+            enableTimePicker: props.enableTimePicker,
+          });
+
           if ((props.range && isArray(props.range)) || props.panelActiveDate) {
             let startRange = props.range as PickerDateRange;
             let endRange = props.range as PickerDateRange;
@@ -116,14 +123,6 @@ export default defineComponent({
             const rightYear = (endPanelActiveDate?.year ?? endYearFromRange) as number;
             const rightMonth = endPanelActiveDate?.month ? Number(endPanelActiveDate?.month) - 1 : endMonthFromRange;
 
-            // 获取默认值作为兜底
-            const { year: defaultYear, month: defaultMonth } = initYearMonthTime({
-              value: value.value,
-              mode: props.mode,
-              format: formatRef.value.format,
-              enableTimePicker: props.enableTimePicker,
-            });
-
             year.value = [leftYear ?? defaultYear[0], rightYear ?? defaultYear[1]];
             month.value = [leftMonth ?? defaultMonth[0], rightMonth ?? defaultMonth[1]];
 
@@ -136,12 +135,6 @@ export default defineComponent({
               }
             }
           } else {
-            const { year: defaultYear, month: defaultMonth } = initYearMonthTime({
-              value: value.value,
-              mode: props.mode,
-              format: formatRef.value.format,
-              enableTimePicker: props.enableTimePicker,
-            });
             year.value = defaultYear;
             month.value = defaultMonth;
           }
