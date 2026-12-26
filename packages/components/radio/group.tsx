@@ -75,7 +75,7 @@ export default defineComponent({
     };
 
     const calcBarStyle = (disableAnimation = false) => {
-      if (props.variant === 'outline') return;
+      if (props.variant === 'outline' || !radioGroupRef.value) return;
 
       const checkedRadio: HTMLElement = radioGroupRef.value.querySelector(checkedClassName.value);
 
@@ -113,15 +113,14 @@ export default defineComponent({
       calcBarStyle();
     });
 
+    const handleResize = throttle(async () => {
+      await nextTick();
+      calcBarStyle();
+    }, 300);
+
     onMounted(() => {
       calcBarStyle(true);
-      useResizeObserver(
-        radioGroupRef,
-        throttle(async () => {
-          await nextTick();
-          calcBarStyle();
-        }, 300),
-      );
+      useResizeObserver(radioGroupRef, handleResize);
 
       const checkedRadioLabel: HTMLElement = radioGroupRef.value.querySelector(
         `${checkedClassName.value} .${radioBtnName.value}__label`,
@@ -146,6 +145,7 @@ export default defineComponent({
       }
     });
     onUnmounted(() => {
+      handleResize.cancel();
       observerReturn?.stop();
     });
     /** calculate bar style end */
