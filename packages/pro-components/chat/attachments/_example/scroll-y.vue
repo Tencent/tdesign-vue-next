@@ -1,13 +1,13 @@
 <template>
-  <t-space>
-    <div style="width: 668px; height: 50px">
-      <t-attachments :items="filesList" overflow="scrollY" @remove="handleRemove"></t-attachments>
-    </div>
-  </t-space>
+  <div style="max-width: 668px; height: 120px">
+    <t-attachments :items="filesList" overflow="scrollY" @remove="handleRemove" />
+  </div>
 </template>
 
 <script setup lang="js">
-const filesList = [
+import { ref } from 'vue';
+
+const filesList = ref([
   {
     uid: '1',
     name: 'excel-file.xlsx',
@@ -61,5 +61,9 @@ const filesList = [
     status: 'progress',
     percent: '50',
   },
-];
+]);
+
+const handleRemove = (event) => {
+  filesList.value = filesList.value.filter((file) => file.uid !== event.detail.uid);
+};
 </script>
