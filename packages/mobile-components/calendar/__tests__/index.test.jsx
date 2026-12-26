@@ -128,6 +128,28 @@ describe('calendar', () => {
         expect(item.text()).toEqual(suffix);
       });
     });
+
+    it(': switchMode', async () => {
+      const mountCalendar = (value, minDate, maxDate) =>
+        mount(<Calendar usePopup={false} switchMode="month" value={value} minDate={minDate} maxDate={maxDate} />);
+      const getButtons = (wrapper) => wrapper.findAll(`.${name}-header__icon`);
+      const disabled = `${name}-header__icon--disabled`;
+
+      // 选中 1 月 31 日，2 月没有 31 日，仍可切换到 2 月
+      const wrapper = mountCalendar(new Date(2022, 0, 31), new Date(2022, 0, 1), new Date(2022, 1, 28));
+      expect(getButtons(wrapper)[1].classes()).not.toContain(disabled);
+      await getButtons(wrapper)[1].trigger('click');
+      expect(wrapper.findAll(`.${name}__dates-item`)).toHaveLength(28);
+      expect(getButtons(wrapper)[1].classes()).toContain(disabled);
+
+      // 选中的日期带有时间
+      const withTime = mountCalendar(new Date(2022, 0, 15, 10), new Date(2022, 0, 1), new Date(2022, 1, 28));
+      expect(getButtons(withTime)[1].classes()).not.toContain(disabled);
+
+      // 选中 3 月 31 日，minDate 为 3 月，不可切换到 2 月
+      const atMin = mountCalendar(new Date(2022, 2, 31), new Date(2022, 2, 1), new Date(2022, 5, 1));
+      expect(getButtons(atMin)[0].classes()).toContain(disabled);
+    });
   });
 
   describe('slots', () => {
