@@ -169,14 +169,16 @@ describe('HeadMenu', () => {
       await nextTick();
     };
 
-    const triggerResize = async () => {
+    const triggerResizeFor = async (className: string) => {
       const observer = resizeObservers.find((item) =>
-        [...item.elements].some((element) => (element as HTMLElement).classList.contains('t-head-menu__inner')),
+        [...item.elements].some((element) => (element as HTMLElement).classList.contains(className)),
       );
       observer?.callback([], observer);
       await nextTick();
       await nextTick();
     };
+
+    const triggerResize = () => triggerResizeFor('t-head-menu__inner');
 
     const mountHeadMenu = (options: Parameters<typeof mount<typeof HeadMenu>>[1] = {}) => {
       const wrapper = mount(HeadMenu, options);
@@ -425,6 +427,30 @@ describe('HeadMenu', () => {
         image.onload?.(new Event('load'));
         await nextTick();
         expect(children[1].style.display).toBe('');
+      });
+
+      it('recalculates width when operations render later', async () => {
+        innerWidth = 150;
+        auxiliaryWidth = 40;
+        const showOperations = ref(false);
+        const wrapper = mountHeadMenu({
+          props: { expandType: 'popup' },
+          slots: {
+            default: () => [<MenuItem value="one">One</MenuItem>, <MenuItem value="two">Two</MenuItem>],
+            operations: () => (showOperations.value ? <button>Operate</button> : null),
+          },
+        });
+        await settleLayout();
+        let children = topMenuChildren(wrapper);
+        expect(children.slice(0, 2).every((element) => element.style.display === '')).toBe(true);
+
+        showOperations.value = true;
+        await nextTick();
+        await triggerResizeFor('t-menu__operations');
+
+        children = topMenuChildren(wrapper);
+        expect(children[1].style.display).toBe('none');
+        expect(children[2].style.display).toBe('');
       });
 
       it('flattens fragments, array children, and slot-function wrappers', async () => {
