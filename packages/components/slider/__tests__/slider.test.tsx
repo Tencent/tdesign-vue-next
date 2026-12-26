@@ -475,6 +475,40 @@ describe('Slider', () => {
       wrapper.unmount();
     });
 
+    describe('interrupted drags', () => {
+      it('accepts rail clicks again after touchcancel without finishing the cancelled drag', async () => {
+        const onChangeEnd = vi.fn();
+        const wrapper = mount(<Slider modelValue={50} onChangeEnd={onChangeEnd} />);
+        const rail = wrapper.find('.t-slider__rail');
+        Object.defineProperty(rail.element, 'clientWidth', { value: 200 });
+        const button = wrapper.find('.t-slider__button-wrapper');
+        await button.trigger('touchstart', { touches: [{ clientX: 100, clientY: 10 }] });
+        window.dispatchEvent(new TouchEvent('touchcancel'));
+        await nextTick();
+
+        expect(onChangeEnd).not.toHaveBeenCalled();
+        await rail.trigger('click', { clientX: 150, clientY: 10 });
+        expect(onChangeEnd).toHaveBeenCalledTimes(1);
+        wrapper.unmount();
+      });
+
+      it('releases window listeners if the slider unmounts mid-drag', async () => {
+        const wrapper = mount(<Slider modelValue={50} />);
+        const add = vi.spyOn(window, 'addEventListener');
+        const remove = vi.spyOn(window, 'removeEventListener');
+        try {
+          await wrapper.find('.t-slider__button-wrapper').trigger('mousedown', { clientX: 100, clientY: 10 });
+          const move = add.mock.calls.find(([type]) => type === 'mousemove');
+          expect(move).toBeDefined();
+          wrapper.unmount();
+          expect(remove).toHaveBeenCalledWith('mousemove', move[1]);
+        } finally {
+          add.mockRestore();
+          remove.mockRestore();
+        }
+      });
+    });
+
     describe('showStep with step', () => {
       it.each([1, 2, 5, 10, 20, 25, 50, 100])('renders the expected tick count when step is %i', async (step) => {
         const wrapper = mount(<Slider showStep step={step} />);
