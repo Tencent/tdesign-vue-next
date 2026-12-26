@@ -5,7 +5,7 @@
  * 2. 支持滚动到特定元素，方便 Select 等组件展开时直接定位到选中元素
  * 3. 支持数据变化不重置，方便支持树形结构虚拟滚动
  */
-import { ref, computed, watch, Ref } from 'vue';
+import { ref, computed, watch, Ref, onBeforeUnmount } from 'vue';
 // TODO need refactor
 import { TScroll } from '../../../components/common';
 import { useResizeObserver } from '../useResizeObserver';
@@ -19,6 +19,7 @@ export type UseVirtualScrollParams = Ref<{
     fixedRows?: Array<number>;
   };
   preventResizeRefresh?: boolean;
+  bufferUpdateRatio?: number;
 }>;
 
 export interface ScrollToElementParams {
@@ -66,8 +67,7 @@ export function useVirtualScrollNew(container: Ref<HTMLElement | null>, params: 
   });
 
   // 一次循环遍历中计算可视范围的相关信息，减少大数据量时的遍历开销
-  function getVisibleRangeConfig() {
-    const scrollTop = container.value?.scrollTop ?? 0;
+  function getVisibleRangeConfig(scrollTop: number) {
     const fixedStart = tScroll.value.fixedRows[0];
 
     // 记录前置 buffer 的高度
@@ -124,9 +124,11 @@ export function useVirtualScrollNew(container: Ref<HTMLElement | null>, params: 
     };
   }
 
+  let lastUpdateTop = 0;
   const updateVisibleData = throttle(() => {
+    lastUpdateTop = container.value?.scrollTop ?? 0;
     // 计算前后的buffer偏移后的渲染数据
-    const { startIndex, endIndex, translateY: translateYValue } = getVisibleRangeConfig();
+    const { startIndex, endIndex, translateY: translateYValue } = getVisibleRangeConfig(lastUpdateTop);
 
     // 需要考虑固定行的情况
     const fixedRows = tScroll.value.fixedRows;
@@ -147,6 +149,7 @@ export function useVirtualScrollNew(container: Ref<HTMLElement | null>, params: 
       startAndEndIndex.value = [startIndex, endIndex];
     }
   }, 100);
+  onBeforeUnmount(updateVisibleData.cancel);
 
   // 固定高度场景，不需要通过行渲染获取高度（仅非固定高度场景需要）
   const handleRowMounted = (rowData: any) => {
@@ -165,6 +168,13 @@ export function useVirtualScrollNew(container: Ref<HTMLElement | null>, params: 
   const handleScroll = () => {
     if (!isVirtualScroll.value) return;
     updateVisibleData();
+
+    const { bufferUpdateRatio } = params.value;
+    if (!bufferUpdateRatio || !container.value) return;
+    const { bufferSize, rowHeight } = tScroll.value;
+    if (Math.abs(container.value.scrollTop - lastUpdateTop) >= bufferSize * rowHeight * bufferUpdateRatio) {
+      updateVisibleData.flush();
+    }
   };
 
   const refreshVirtualScroll = ([{ contentRect }]: [ResizeObserverEntry]) => {
