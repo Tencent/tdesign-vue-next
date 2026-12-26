@@ -719,6 +719,52 @@ describe('Select', () => {
   });
 
   describe('scenarios', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7167
+    it.each([false, true])('selects the highlighted option with Enter (multiple: %s)', async (multiple) => {
+      const onChange = vi.fn();
+      const wrapper = mount(Select, {
+        props: {
+          options: simpleOptions,
+          multiple,
+          defaultValue: multiple ? [] : undefined,
+          popupVisible: false,
+          onChange,
+        },
+      });
+      const input = wrapper.find('input');
+      await wrapper.setProps({ popupVisible: true });
+      await nextTick();
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+
+      expect(onChange).toHaveBeenCalledTimes(1);
+      expect(onChange).toHaveBeenCalledWith(multiple ? ['2'] : '2', expect.objectContaining({ trigger: 'check' }));
+      wrapper.unmount();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7167
+    it.each([
+      { reason: 'no options', options: [], readonly: false },
+      {
+        reason: 'disabled options',
+        options: simpleOptions.map((option) => ({ ...option, disabled: true })),
+        readonly: false,
+      },
+      { reason: 'readonly mode', options: simpleOptions, readonly: true },
+    ])('ignores Enter with $reason', async ({ options, readonly }) => {
+      const onChange = vi.fn();
+      const wrapper = mount(Select, { props: { options, readonly, popupVisible: false, onChange } });
+      const input = wrapper.find('input');
+      await wrapper.setProps({ popupVisible: true });
+      await nextTick();
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+
+      expect(onChange).not.toHaveBeenCalled();
+      wrapper.unmount();
+    });
+
     describe('scroll to selected option when reopening dropdown', () => {
       // Issue: https://github.com/Tencent/tdesign-vue-next/issues/6281
       it('scrolls grouped options to the selected item', async () => {

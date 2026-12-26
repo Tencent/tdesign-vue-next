@@ -262,8 +262,11 @@ export default defineComponent({
       },
     );
 
+    const debounceOnScrollBottom = debounce((e: WheelEvent) => props.onScrollToBottom?.({ e }), 100);
+
     onUnmounted(() => {
       trigger.clean();
+      debounceOnScrollBottom.cancel();
       destroyPopper();
       clearAllTimeout();
       off(document, 'mousedown', onDocumentMouseDown, true);
@@ -513,9 +516,6 @@ export default defineComponent({
 
     function handleOnScroll(e: WheelEvent) {
       const { scrollTop, clientHeight, scrollHeight } = e.target as HTMLDivElement;
-
-      // 防止多次触发添加截流
-      const debounceOnScrollBottom = debounce((e) => props.onScrollToBottom?.({ e }), 100);
 
       // 页面缩放时，scrollTop/clientHeight/scrollHeight 可能出现小数，使用容差值进行比较
       // When page is zoomed, scrollTop/clientHeight/scrollHeight may have decimal values, use tolerance for comparison

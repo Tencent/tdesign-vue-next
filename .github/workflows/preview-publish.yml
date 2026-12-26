@@ -7,6 +7,10 @@ on:
     types:
       - completed
 
+permissions:
+  actions: read
+  contents: read
+
 jobs:
   preview-context:
     if: github.event.workflow_run.conclusion == 'success'
@@ -26,19 +30,31 @@ jobs:
 
       - name: Set pr id
         id: pr
-        run: echo "id=$(cat pr-id.txt)" >> $GITHUB_OUTPUT
+        run: |
+          pr_id=$(cat pr-id.txt)
+          if ! [[ "$pr_id" =~ ^[0-9]+$ ]]; then
+            echo "::error::Invalid PR id in pr-id.txt: expected digits only"
+            exit 1
+          fi
+          echo "id=$pr_id" >> "$GITHUB_OUTPUT"
 
       - name: tdesign-vue-next-domain
         id: tdesign-vue-next-domain
-        run: echo "tdesign_vue_next_domain=https://preview-pr-${{ steps.pr.outputs.id }}-tdesign-vue-next.surge.sh" >> $GITHUB_OUTPUT
+        env:
+          PR_ID: ${{ steps.pr.outputs.id }}
+        run: echo "tdesign_vue_next_domain=https://preview-pr-${PR_ID}-tdesign-vue-next.surge.sh" >> "$GITHUB_OUTPUT"
 
       - name: tdesign-vue-next-chat-domain
         id: tdesign-vue-next-chat-domain
-        run: echo "tdesign_vue_next_chat_domain=https://preview-pr-${{ steps.pr.outputs.id }}-tdesign-vue-next-chat.surge.sh" >> $GITHUB_OUTPUT
+        env:
+          PR_ID: ${{ steps.pr.outputs.id }}
+        run: echo "tdesign_vue_next_chat_domain=https://preview-pr-${PR_ID}-tdesign-vue-next-chat.surge.sh" >> "$GITHUB_OUTPUT"
 
       - name: tdesign-mobile-vue-domain
         id: tdesign-mobile-vue-domain
-        run: echo "tdesign_mobile_vue_domain=https://preview-pr-${{ steps.pr.outputs.id }}-tdesign-mobile-vue.surge.sh" >> $GITHUB_OUTPUT
+        env:
+          PR_ID: ${{ steps.pr.outputs.id }}
+        run: echo "tdesign_mobile_vue_domain=https://preview-pr-${PR_ID}-tdesign-mobile-vue.surge.sh" >> "$GITHUB_OUTPUT"
 
   tdesign-vue-next:
     if: github.event.workflow_run.conclusion == 'success'
@@ -50,9 +66,12 @@ jobs:
           workflow: ${{ github.event.workflow_run.workflow_id }}
           run_id: ${{ github.event.workflow_run.id }}
           name: tdesign-vue-next-site
-      - run: |
-          export DEPLOY_DOMAIN=${{ needs.preview-context.outputs.tdesign_vue_next_domain }}
-          npx surge --project ./ --domain $DEPLOY_DOMAIN --token ${{ secrets.TDESIGN_SURGE_TOKEN }}
+          path: site
+      - name: Deploy preview
+        env:
+          DEPLOY_DOMAIN: ${{ needs.preview-context.outputs.tdesign_vue_next_domain }}
+          SURGE_TOKEN: ${{ secrets.TDESIGN_SURGE_TOKEN }}
+        run: npx surge --project ./site --domain "$DEPLOY_DOMAIN" --token "$SURGE_TOKEN"
 
   tdesign-vue-next-chat:
     if: github.event.workflow_run.conclusion == 'success'
@@ -64,9 +83,12 @@ jobs:
           workflow: ${{ github.event.workflow_run.workflow_id }}
           run_id: ${{ github.event.workflow_run.id }}
           name: tdesign-vue-next-chat-site
-      - run: |
-          export DEPLOY_DOMAIN=${{ needs.preview-context.outputs.tdesign_vue_next_chat_domain }}
-          npx surge --project ./ --domain $DEPLOY_DOMAIN --token ${{ secrets.TDESIGN_SURGE_TOKEN }}
+          path: site
+      - name: Deploy preview
+        env:
+          DEPLOY_DOMAIN: ${{ needs.preview-context.outputs.tdesign_vue_next_chat_domain }}
+          SURGE_TOKEN: ${{ secrets.TDESIGN_SURGE_TOKEN }}
+        run: npx surge --project ./site --domain "$DEPLOY_DOMAIN" --token "$SURGE_TOKEN"
 
   tdesign-mobile-vue:
     if: github.event.workflow_run.conclusion == 'success'
@@ -78,9 +100,12 @@ jobs:
           workflow: ${{ github.event.workflow_run.workflow_id }}
           run_id: ${{ github.event.workflow_run.id }}
           name: tdesign-mobile-vue-site
-      - run: |
-          export DEPLOY_DOMAIN=${{ needs.preview-context.outputs.tdesign_mobile_vue_domain }}
-          npx surge --project ./ --domain $DEPLOY_DOMAIN --token ${{ secrets.TDESIGN_SURGE_TOKEN }}
+          path: site
+      - name: Deploy preview
+        env:
+          DEPLOY_DOMAIN: ${{ needs.preview-context.outputs.tdesign_mobile_vue_domain }}
+          SURGE_TOKEN: ${{ secrets.TDESIGN_SURGE_TOKEN }}
+        run: npx surge --project ./site --domain "$DEPLOY_DOMAIN" --token "$SURGE_TOKEN"
 
   preview-comment:
     if: always()
@@ -90,16 +115,24 @@ jobs:
       - tdesign-vue-next-chat
       - tdesign-mobile-vue
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pull-requests: write
     steps:
       - name: jobs report
         id: report
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          PR_ID: ${{ needs.preview-context.outputs.pr_id }}
+          TDESIGN_VUE_NEXT_DOMAIN: ${{ needs.preview-context.outputs.tdesign_vue_next_domain }}
+          TDESIGN_VUE_NEXT_CHAT_DOMAIN: ${{ needs.preview-context.outputs.tdesign_vue_next_chat_domain }}
+          TDESIGN_MOBILE_VUE_DOMAIN: ${{ needs.preview-context.outputs.tdesign_mobile_vue_domain }}
         with:
           script: |
-            const pr_id = ${{ needs.preview-context.outputs.pr_id }};
-            const tdesign_vue_next_domain = "${{ needs.preview-context.outputs.tdesign_vue_next_domain }}";
-            const tdesign_vue_next_chat_domain = "${{ needs.preview-context.outputs.tdesign_vue_next_chat_domain }}";
-            const tdesign_mobile_vue_domain = "${{ needs.preview-context.outputs.tdesign_mobile_vue_domain }}";
+            const pr_id = Number(process.env.PR_ID);
+            const tdesign_vue_next_domain = process.env.TDESIGN_VUE_NEXT_DOMAIN;
+            const tdesign_vue_next_chat_domain = process.env.TDESIGN_VUE_NEXT_CHAT_DOMAIN;
+            const tdesign_mobile_vue_domain = process.env.TDESIGN_MOBILE_VUE_DOMAIN;
 
             const { data: { jobs } } = await github.rest.actions.listJobsForWorkflowRun({
               owner: context.repo.owner,
@@ -162,7 +195,7 @@ jobs:
       - name: comment
         uses: TDesignOteam/workflows/actions/maintain-one-comment@main
         with:
-          token: ${{ secrets.TDESIGN_BOT_TOKEN }}
-          number: ${{needs.preview-context.outputs.pr_id}}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          number: ${{ needs.preview-context.outputs.pr_id }}
           body: ${{ steps.report.outputs.comment }}
           body-include: '<!-- AUTO_PREVIEW_HOOK -->'
