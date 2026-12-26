@@ -22,6 +22,10 @@ packages/
 └── atomic-site/               最小可运行站点（验证原子类与 preset token 生成）
 ```
 
+## 组件
+
+Alert、Avatar、Badge、Button、ConfigProvider、Descriptions、Divider、Empty、Link、Spinner、Tag、Timeline。
+
 ## 样式用法
 
 ```css

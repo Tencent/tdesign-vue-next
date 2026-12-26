@@ -1,5 +1,23 @@
 <script setup lang="ts">
-import { Avatar, AvatarGroup, Badge, Button, Divider, Link, Spinner, Tag, TagCheck, TagCheckGroup } from '@tdesign/vue';
+import {
+  Alert,
+  Avatar,
+  AvatarGroup,
+  Badge,
+  Button,
+  ConfigProvider,
+  Descriptions,
+  DescriptionsItem,
+  Divider,
+  Empty,
+  Link,
+  Spinner,
+  Tag,
+  TagCheck,
+  TagCheckGroup,
+  Timeline,
+  TimelineItem,
+} from '@tdesign/vue';
 
 const tagOptions = [
   { label: '标签一', value: '1' },
@@ -108,6 +126,42 @@ const tagMultipleOptions = [
       <Link theme="danger" hover="color">跳转链接</Link>
       <Link theme="warning" disabled>禁用链接</Link>
       <Link theme="success">跳转链接</Link>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <span>Alert：</span>
+      <Alert theme="info" title="提示" message="这是一条普通的消息提示" close-btn />
+      <Alert theme="success" message="这是一条成功的消息提示" />
+      <Alert theme="warning" message="这是一条警示信息" />
+      <Alert theme="error" message="高危操作/出错信息提示" />
+    </section>
+
+    <section class="flex flex-wrap items-center gap-8">
+      <span>Empty：</span>
+      <Empty />
+      <Empty title="空状态 Empty" description="暂无数据 Description" />
+      <ConfigProvider :global-config="{ empty: { titleText: { empty: '这里空空如也' } } }">
+        <Empty />
+      </ConfigProvider>
+    </section>
+
+    <section class="flex flex-col gap-2">
+      <span>Descriptions：</span>
+      <Descriptions title="Shipping address" bordered :column="3">
+        <DescriptionsItem label="Name">TDesign</DescriptionsItem>
+        <DescriptionsItem label="Telephone Number">139****0609</DescriptionsItem>
+        <DescriptionsItem label="Area">China Tencent Headquarters</DescriptionsItem>
+        <DescriptionsItem label="Address">Shenzhen Penguin Island D1 4A Mail Center</DescriptionsItem>
+      </Descriptions>
+    </section>
+
+    <section class="flex flex-col gap-2">
+      <span>Timeline：</span>
+      <Timeline mode="same">
+        <TimelineItem label="2022-01-01" dot-color="primary">事件一</TimelineItem>
+        <TimelineItem label="2022-02-01" dot-color="success">事件二</TimelineItem>
+        <TimelineItem label="2022-03-01" dot-color="warning">事件三</TimelineItem>
+      </Timeline>
     </section>
   </main>
 </template>

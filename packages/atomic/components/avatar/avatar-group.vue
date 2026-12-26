@@ -81,7 +81,7 @@ function getChildren(content: VNode[] | undefined): VNode[] {
 
 <template>
   <Primitive data-slot="avatar-group" v-bind="forwarded" :class="avatarGroupVariants({ cascading })">
-    <template v-if="props.max > 0">
+    <template v-if="max > 0">
       <component :is="node" v-for="(node, index) in renderAvatars(getChildren(slots.default?.()))" :key="index" />
     </template>
     <slot v-else />

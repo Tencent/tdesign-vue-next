@@ -27,7 +27,7 @@ function onImageError(e: Event) {
     v-if="!tdContext.hideOnFailed.value"
     data-slot="avatar-image"
     v-bind="props"
-    :alt="props.alt || tdContext.alt.value"
+    :alt="alt || tdContext.alt.value"
     :class="avatarClassMap.image"
     @error="onImageError"
   />

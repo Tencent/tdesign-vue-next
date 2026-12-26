@@ -47,21 +47,21 @@ const contentOrDefault = computed(() => props.content || props.default);
   <TAvatarRoot
     ref="rootRef"
     :style="{ '--local-scale': scale }"
-    :size="props.size"
-    :shape="props.shape"
-    :alt="props.alt"
-    :on-error="props.onError"
-    :hide-on-load-failed="props.hideOnLoadFailed"
+    :size="size"
+    :shape="shape"
+    :alt="alt"
+    :on-error="onError"
+    :hide-on-load-failed="hideOnLoadFailed"
   >
     <slot>
-      <TAvatarImage v-if="props.image" :src="props.image" :alt="props.alt" />
+      <TAvatarImage v-if="image" :src="image" :alt="alt" />
       <RenderStringOrComponent
         v-else-if="contentOrDefault"
         ref="childRef"
         :content="contentOrDefault"
         :class="avatarClassMap.content"
       />
-      <component :is="props.icon" v-else-if="props.icon" />
+      <component :is="icon" v-else-if="icon" />
     </slot>
   </TAvatarRoot>
 </template>
