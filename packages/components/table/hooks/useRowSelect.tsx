@@ -179,10 +179,10 @@ export default function useRowSelect(
   function handleSelectAll(checked: boolean) {
     const reRowKey = props.rowKey || 'id';
     const canSelectedRowKeys = canSelectedRows.value.map((record) => get(record, reRowKey));
-    const disabledSelectedRowKeys = selectedRowKeys.value?.filter((id) => !canSelectedRowKeys.includes(id)) || [];
+    const disabledSelectedRowKeys = tSelectedRowKeys.value.filter((id) => !canSelectedRowKeys.includes(id));
     const allIds = checked ? [...disabledSelectedRowKeys, ...canSelectedRowKeys] : [...disabledSelectedRowKeys];
     setTSelectedRowKeys(allIds, {
-      selectedRowData: checked ? allIds.map((t) => selectedRowDataMap.value.get(t)) : [],
+      selectedRowData: allIds.map((t) => selectedRowDataMap.value.get(t)),
       type: checked ? 'check' : 'uncheck',
       currentRowKey: 'CHECK_ALL_BOX',
     });
