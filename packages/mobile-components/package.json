@@ -2,6 +2,9 @@
   "name": "@tdesign/mobile-components",
   "private": true,
   "main": "index.ts",
+  "scripts": {
+    "api:css": "cd ../.. && node packages/common/scripts/generate-css-vars.mjs 'Mobile(Vue)'"
+  },
   "author": "tdesign",
   "license": "MIT",
   "dependencies": {

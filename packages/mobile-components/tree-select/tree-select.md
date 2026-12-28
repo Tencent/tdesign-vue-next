@@ -28,8 +28,8 @@ change | `(value: TreeSelectValue, level: TreeLevel) ` | 点击任何节点均�
 名称 | 默认值 | 描述
 -- | -- | --
 --td-tree-bg-color | @bg-color-container | -
---td-tree-colum-text-color | @text-color-primary | -
---td-tree-colum-width | 103px | -
+--td-tree-column-text-color | @text-color-primary | -
+--td-tree-column-width | 103px | -
 --td-tree-item-active-color | @brand-color | -
 --td-tree-item-disabled-color | @text-color-disabled | -
 --td-tree-item-font-size | 16px | -
