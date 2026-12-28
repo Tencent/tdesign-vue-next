@@ -159,14 +159,15 @@ export default defineComponent({
         // 切换节点只取消旧触发器的延迟，保留文档和浮层安排的关闭。
         if (delayFromTrigger && previous !== current) clearAllTimeout();
         trigger.clean();
-        if (!triggerEl.value) {
-          if (typeof props.triggerElement === 'string') destroyPopperInstance();
-          return;
-        }
         if (previous !== current && typeof props.triggerElement === 'string') {
-          updateOverlayInnerStyle();
-          updatePopper();
+          if (current) {
+            updateOverlayInnerStyle();
+            updatePopper();
+          } else {
+            destroyPopperInstance();
+          }
         }
+        if (!triggerEl.value) return;
 
         trigger.add(
           (
