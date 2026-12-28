@@ -686,6 +686,22 @@ describe('Popup', () => {
       expect(onVisibleChange).toHaveBeenLastCalledWith(false, { trigger: 'document', e: event });
     });
 
+    it('recomputes overlayInnerStyle when the external trigger changes', async () => {
+      document.body.innerHTML = '<button id="first"></button><button id="second"></button>';
+      const overlayInnerStyle = (el: HTMLElement) => ({ width: el.id === 'first' ? '100px' : '200px' });
+      const wrapper = mountPopup(
+        { triggerElement: '#first', content: contentText, overlayInnerStyle, visible: false },
+        {},
+      );
+      await setVisible(wrapper);
+      const content = getPopupContent();
+      expect(content.style.width).toBe('100px');
+
+      await wrapper.setProps({ triggerElement: '#second' });
+      await flushPromises();
+      expect(content.style.width).toBe('200px');
+    });
+
     it('moves scroll listeners to the new trigger without remounting the popup content', async () => {
       const { createPopper } = await vi.importActual<typeof import('@popperjs/core')>('@popperjs/core');
       createPopperMock.mockImplementation(createPopper);
@@ -724,6 +740,20 @@ describe('Popup', () => {
       second.dispatchEvent(new Event('scroll'));
       await nextTick();
       expect(forceUpdate).toHaveBeenCalledTimes(1);
+
+      await wrapper.setProps({ triggerElement: '#missing' });
+      await flushPromises();
+      forceUpdate.mockClear();
+      second.dispatchEvent(new Event('scroll'));
+      await nextTick();
+      expect(forceUpdate).not.toHaveBeenCalled();
+      expect(getPopper()).toBeNull();
+      expect(getPopupContent()).toBe(content);
+
+      await wrapper.setProps({ triggerElement: '#first' });
+      await flushPromises();
+      expect(getPopper().state.elements.reference).toBe(first.firstElementChild);
+      expect(getPopupContent()).toBe(content);
     });
 
     it(':triggerElement[function]', () => {
