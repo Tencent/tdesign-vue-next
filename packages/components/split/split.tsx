@@ -12,14 +12,20 @@ import {
   watch,
 } from 'vue';
 import { useChildComponentSlots, usePrefixClass, useResizeObserver, useTNodeJSX } from '@tdesign/shared-hooks';
+import {
+  fitSplitSizes,
+  getSplitAvailableSize,
+  getSplitContainerSize,
+  getSplitDefaultSizes,
+  getSplitEventPoint,
+  getSplitPanelBounds,
+  getSplitResizedSizes,
+  isSplitDividerResizable,
+  normalizeSplitSizes,
+  type SplitPanelConfig,
+  type SplitPanelSize,
+} from '@tdesign/common-js/split/utils';
 import props from './props';
-
-type PanelSize = number | string | 'auto';
-
-const getEventPoint = (event: MouseEvent | TouchEvent, vertical: boolean) => {
-  const point = 'touches' in event ? event.touches[0] || event.changedTouches[0] : event;
-  return vertical ? point?.clientY ?? 0 : point?.clientX ?? 0;
-};
 
 export default defineComponent({
   name: 'TSplit',
@@ -50,36 +56,8 @@ export default defineComponent({
     // 分割条外层不占位，面板可以铺满容器，可见宽度由内部节点实现
     const getSplitSize = () => Math.max(0, props.splitSize);
 
-    const getContainerSize = () => {
-      const container = splitRef.value;
-      if (!container) return 0;
-      const clientSize = isVertical.value ? container.clientHeight : container.clientWidth;
-      if (clientSize) return clientSize;
-      const rect = container.getBoundingClientRect();
-      const rectSize = isVertical.value ? rect.height : rect.width;
-      // 未渲染出 clientWidth/clientHeight 时按 border-box 估算内容区尺寸
-      const style = window.getComputedStyle?.(container);
-      if (!style) return rectSize;
-      const insets = isVertical.value
-        ? [style.paddingTop, style.paddingBottom, style.borderTopWidth, style.borderBottomWidth]
-        : [style.paddingLeft, style.paddingRight, style.borderLeftWidth, style.borderRightWidth];
-      const insetSize = insets.reduce((sum, value) => sum + (Number.parseFloat(value) || 0), 0);
-      return Math.max(0, rectSize - insetSize);
-    };
-
-    const getAvailableSize = () => Math.max(0, getContainerSize());
-
-    const parseSize = (value: PanelSize | undefined, total: number): number | undefined => {
-      if (value === undefined || value === 'auto' || value === '') return undefined;
-      if (typeof value === 'number') return value;
-      const normalized = value.trim();
-      if (normalized.endsWith('%')) {
-        const percent = Number.parseFloat(normalized);
-        return Number.isFinite(percent) ? (percent / 100) * total : undefined;
-      }
-      const result = Number.parseFloat(normalized);
-      return Number.isFinite(result) ? result : undefined;
-    };
+    const getAvailableSize = () =>
+      getSplitAvailableSize(getSplitContainerSize(splitRef.value, isVertical.value), getPanels().length);
 
     // 模板中以短横线写法（如 default-size）传入时，vnode props 的键名不会被转换成驼峰，需要同时兼容两种写法
     const getPanelProps = (panel: VNode) => {
@@ -93,61 +71,29 @@ export default defineComponent({
       return normalizedProps;
     };
 
-    const getPanelBounds = (panel: VNode, total: number) => {
+    const getPanelConfig = (panel?: VNode): SplitPanelConfig | undefined => {
+      if (!panel) return undefined;
       const panelProps = getPanelProps(panel);
-      const min = parseSize((panelProps.min ?? props.panelSize?.min) as PanelSize | undefined, total) ?? 0;
-      const max =
-        parseSize((panelProps.max ?? props.panelSize?.max) as PanelSize | undefined, total) ?? Number.POSITIVE_INFINITY;
-      return { min: Math.max(0, min), max: Math.max(min, max) };
+      return {
+        defaultSize: panelProps.defaultSize as SplitPanelSize | undefined,
+        min: panelProps.min as SplitPanelSize | undefined,
+        max: panelProps.max as SplitPanelSize | undefined,
+        resizable: panelProps.resizable as boolean | undefined,
+      };
     };
 
-    const fitSizes = (requestedSizes: PanelSize[], panels = getPanels()) => {
+    const getPanelBounds = (panel: VNode, total: number) =>
+      getSplitPanelBounds(getPanelConfig(panel), props.panelSize, total);
+
+    const fitSizes = (requestedSizes: SplitPanelSize[], panels = getPanels()) => {
       const total = getAvailableSize();
       if (!panels.length) return [];
-
-      const parsedSizes = requestedSizes.map((size) => parseSize(size, total));
-      const specifiedTotal = parsedSizes.reduce((sum, size) => sum + (size ?? 0), 0);
-      const autoIndexes = parsedSizes.reduce<number[]>((indexes, size, index) => {
-        if (size === undefined) indexes.push(index);
-        return indexes;
-      }, []);
-
-      // 未指定尺寸的面板平分剩余空间；全部指定时按各自尺寸的比例缩放到容器大小，避免把差值都压到某个面板上
-      const autoCount = autoIndexes.length;
-      const nextSizes = parsedSizes.map((size) => {
-        if (size !== undefined) return size;
-        return autoCount ? Math.max(0, total - specifiedTotal) / autoCount : 0;
-      });
-      if (!autoCount && specifiedTotal !== total) {
-        nextSizes.forEach((size, index) => {
-          nextSizes[index] = (specifiedTotal ? size / specifiedTotal : 1 / nextSizes.length) * total;
-        });
-      }
-
       const bounds = panels.map((panel) => getPanelBounds(panel, total));
-      nextSizes.forEach((size, index) => {
-        nextSizes[index] = Math.min(bounds[index].max, Math.max(bounds[index].min, size));
-      });
-
-      let difference = total - nextSizes.reduce((sum, size) => sum + size, 0);
-      for (let pass = 0; pass < nextSizes.length && Math.abs(difference) > 0.01; pass += 1) {
-        const candidates = nextSizes
-          .map((size, index) => ({ size, index }))
-          .filter(({ size, index }) => (difference > 0 ? size < bounds[index].max : size > bounds[index].min));
-        if (!candidates.length) break;
-        const share = difference / candidates.length;
-        candidates.forEach(({ index }) => {
-          const before = nextSizes[index];
-          nextSizes[index] = Math.min(bounds[index].max, Math.max(bounds[index].min, nextSizes[index] + share));
-          difference -= nextSizes[index] - before;
-        });
-      }
-
-      return nextSizes.map((size) => Math.max(0, size));
+      return fitSplitSizes(requestedSizes, total, bounds);
     };
 
-    const getDefaultSizes = (panels = getPanels()): PanelSize[] =>
-      panels.map((panel) => (getPanelProps(panel).defaultSize as PanelSize | undefined) ?? 'auto');
+    const getDefaultSizes = (panels = getPanels()): SplitPanelSize[] =>
+      getSplitDefaultSizes(panels.map((panel) => getPanelConfig(panel) ?? {}));
 
     const initializeSizes = () => {
       const panels = getPanels();
@@ -158,9 +104,9 @@ export default defineComponent({
       resizeObserverReady = Boolean(lastAvailableSize.value);
     };
 
-    const setSizes = (newSizes: PanelSize[]) => {
+    const setSizes = (newSizes: SplitPanelSize[]) => {
       const panels = getPanels();
-      const normalizedSizes = panels.map((_, index) => newSizes[index] ?? 'auto');
+      const normalizedSizes = normalizeSplitSizes(newSizes, panels.length);
       sizes.value = fitSizes(normalizedSizes, panels);
       lastAvailableSize.value = getAvailableSize();
     };
@@ -171,26 +117,20 @@ export default defineComponent({
 
     const getSizes = () => [...sizes.value];
 
-    const isDividerResizable = (index: number, panels = getPanels()) => {
-      const previous = getPanelProps(panels[index]);
-      const next = getPanelProps(panels[index + 1]);
-      return previous.resizable !== false && next.resizable !== false;
-    };
+    const isDividerResizable = (index: number, panels = getPanels()) =>
+      isSplitDividerResizable(getPanelConfig(panels[index]), getPanelConfig(panels[index + 1]));
 
     const getResizedSizes = (index: number, offset: number, sourceSizes: number[]) => {
       const panels = getPanels();
       const total = getAvailableSize();
-      const previousBounds = getPanelBounds(panels[index], total);
-      const nextBounds = getPanelBounds(panels[index + 1], total);
-      const previousSize = sourceSizes[index];
-      const nextSize = sourceSizes[index + 1];
-      const minOffset = Math.max(previousBounds.min - previousSize, nextSize - nextBounds.max);
-      const maxOffset = Math.min(previousBounds.max - previousSize, nextSize - nextBounds.min);
-      const normalizedOffset = Math.min(maxOffset, Math.max(minOffset, offset));
-      const nextSizes = [...sourceSizes];
-      nextSizes[index] = previousSize + normalizedOffset;
-      nextSizes[index + 1] = nextSize - normalizedOffset;
-      return nextSizes;
+      return getSplitResizedSizes(
+        index,
+        offset,
+        sourceSizes,
+        total,
+        panels.map((panel) => getPanelConfig(panel) ?? {}),
+        props.panelSize,
+      );
     };
 
     const removeDragListeners = () => {
@@ -208,7 +148,7 @@ export default defineComponent({
     const handleDragMove = (event: MouseEvent | TouchEvent) => {
       if (draggingIndex.value < 0) return;
       if ('cancelable' in event && event.cancelable) event.preventDefault();
-      dragLastPoint = getEventPoint(event, isVertical.value);
+      dragLastPoint = getSplitEventPoint(event, isVertical.value);
       const offset = dragLastPoint - dragStartPoint;
       const nextSizes = getResizedSizes(draggingIndex.value, offset, dragStartSizes);
       if (props.lazy) {
@@ -233,7 +173,7 @@ export default defineComponent({
       if (!isDividerResizable(index) || draggingIndex.value >= 0 || ('button' in event && event.button !== 0)) return;
       event.preventDefault();
       draggingIndex.value = index;
-      dragStartPoint = getEventPoint(event, isVertical.value);
+      dragStartPoint = getSplitEventPoint(event, isVertical.value);
       dragLastPoint = dragStartPoint;
       dragStartSizes = [...sizes.value];
       previewSizes.value = [...sizes.value];

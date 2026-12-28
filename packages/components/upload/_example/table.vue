@@ -2,7 +2,7 @@
   <section class="tdesign-demo-upload-multiple" style="width: 570px">
     <header class="tdesign-demo-upload-multiple-header">
       <t-upload
-        action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
         :data="{ foo: 1, bar: 2 }"
         :files="files"
         :multiple="true"

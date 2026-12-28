@@ -550,7 +550,8 @@ export default defineComponent({
           props.onClear?.({ e });
         },
         onEnter: (val, { e }) => {
-          // onEnter和handleKeyDown的Enter事件同时触发，需要通过setTimeout设置先后
+          // Input 将回车单独派发给 onEnter，先选中高亮项，再通知外部。
+          if (!isReadonly.value && innerPopupVisible.value && selectPanelRef.value) handleKeyDown(e);
           setTimeout(() => {
             props.onEnter?.({ inputValue: `${innerInputValue.value}`, e, value: innerValue.value });
             handleCreate();

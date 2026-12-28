@@ -58,7 +58,7 @@ const onSelectChange = (files: Array<UploadFile>) => {
 const onClickUpload = ({ e }: { e: MouseEvent }) => {
   console.log('[onClickUpload]', e);
 };
-const action = 'https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo';
+const action = 'https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo';
 const files = ref([
   {
     url: 'https://tdesign.gtimg.com/mobile/demos/upload4.png',

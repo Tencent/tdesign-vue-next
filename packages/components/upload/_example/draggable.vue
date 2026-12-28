@@ -25,7 +25,7 @@
         :abridge-name="[10, 8]"
         :format-response="formatResponse"
         draggable
-        action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
       />
 
       <t-upload
@@ -36,7 +36,7 @@
         :abridge-name="[10, 8]"
         :format-response="formatResponse"
         draggable
-        action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
       />
     </t-space>
   </div>

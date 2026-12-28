@@ -24,7 +24,7 @@
         v-model="file1"
         :image-viewer-props="imageViewerProps"
         :size-limit="sizeLimit"
-        action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
         theme="image"
         tips="单张图片文件上传（上传成功状态演示）"
         accept="image/*"
@@ -47,7 +47,7 @@
 
       <t-upload
         v-model="fileFail"
-        action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+        action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
         theme="image"
         tips="单张图片文件上传（上传失败状态演示）"
         accept="image/*"
@@ -59,7 +59,7 @@
     <t-upload
       ref="uploadRef2"
       v-model="file2"
-      action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+      action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
       theme="image"
       accept="image/*"
       :disabled="disabled"
@@ -74,7 +74,7 @@
     <t-upload
       ref="uploadRef3"
       v-model="files"
-      action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+      action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
       theme="image"
       tips="允许选择多张图片文件上传，最多只能上传 3 张图片"
       accept="image/*"

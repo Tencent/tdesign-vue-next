@@ -19,8 +19,7 @@ import packageJson from '../../package.json';
 import siteConfig from '../docs.config';
 import { filterVersions, sortDocs } from './utils';
 
-const registryUrl =
-  'https://service-edbzjd6y-1257786608.hk.apigw.tencentcs.com/release/npm/versions/tdesign-mobile-vue';
+const registryUrl = 'https://1257786608-b35pypm2bf.ap-hongkong.tencentscf.com/npm/versions/tdesign-mobile-vue';
 const currentVersion = packageJson.version.replace(/\./g, '_');
 
 const { docs, enDocs } = JSON.parse(JSON.stringify(siteConfig).replace(/component:.+/g, ''));

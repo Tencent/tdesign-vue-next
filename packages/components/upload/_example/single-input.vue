@@ -3,7 +3,7 @@
     <!-- abridgeName 省略中间文本，首尾保留的文本字符 -->
     <t-upload
       v-model="files"
-      action="https://service-bv448zsw-1257786608.gz.apigw.tencentcs.com/api/upload-demo"
+      action="https://1257786608-c2bvwjpbxx.ap-guangzhou.tencentscf.com/api/upload-demo"
       :abridge-name="[8, 6]"
       theme="file-input"
       placeholder="未选择文件"
