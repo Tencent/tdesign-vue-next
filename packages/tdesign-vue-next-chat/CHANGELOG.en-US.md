@@ -5,6 +5,25 @@ toc: false
 spline: explain
 ---
 
+## 🌈 0.7.1 `2026-12-25`
+
+### 🚀 Features
+
+- `ChatMessage`: Added SVG rendering in Markdown messages, including progressive drawing as responses stream in @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `Chatbot`: Added SVG rendering in Markdown messages, including progressive drawing as responses stream in @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Added support for AG-UI Interrupts so conversations can pause for user input @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+
+### 🐞 Bug Fixes
+
+- `ChatMessage`: Fixed SVGs in Markdown responses from GPT 6.3 Astra appearing blank or displaying the source of child elements @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `Chatbot`: Fixed SVGs in Markdown responses from GPT 6.3 Astra appearing blank or displaying the source of child elements @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Fixed successful replies being marked as `error` after an earlier request failed in the same conversation @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Fixed exceptions when calling `destroy()` or `abortChat()` before `init()` @lnuxe ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Fixed an issue where a batch request could cancel a later request when it finished or timed out @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Fixed a leak caused by registering duplicate error listeners on successive batch requests @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Fixed extra blank lines in the output of `getMessageContentForCopy` when messages contain segments that cannot be copied @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: Fixed the connection state after a failed SSE handshake. It now changes to `ERROR` instead of remaining `CONNECTED` @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+
 ## 🌈 0.7.0 `2026-09-09`
 
 ### 🚨 Breaking Changes
