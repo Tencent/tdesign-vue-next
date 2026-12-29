@@ -12,6 +12,7 @@ import {
   getPanels,
   getSingleContent,
   getMultipleContent,
+  getMultipleTags,
 } from './utils';
 
 import {
@@ -76,7 +77,7 @@ export default defineComponent({
         value: innerValue.value,
         selectedOptions: options,
         onClose: (index: number) => {
-          handleRemoveTagEffect(cascaderContext.value, index, props.onRemove);
+          handleRemoveTagEffect(cascaderContext.value, index, props.onRemove, innerValue.value);
         },
         displayValue,
       };
@@ -107,7 +108,8 @@ export default defineComponent({
         onTagChange: (val: CascaderValue, ctx) => {
           // 按 enter 键不处理
           if (ctx.trigger === 'enter') return;
-          handleRemoveTagEffect(cascaderContext.value, ctx.index, props.onRemove);
+          const index = getMultipleTags(cascaderContext.value)[ctx.index]?.index;
+          handleRemoveTagEffect(cascaderContext.value, index, props.onRemove, innerValue.value);
         },
         onInputChange: (value) => {
           if (!isFilterable.value) return;

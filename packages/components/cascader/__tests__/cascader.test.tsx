@@ -768,6 +768,53 @@ describe('Cascader', () => {
       expect(onRemove).toHaveBeenCalledOnce();
     });
 
+    it.each([
+      { tag: 0, removed: 'a1', rest: ['x', 'a2'] },
+      { tag: 1, removed: 'a2', rest: ['x', 'a1'] },
+    ])('closing tag $tag only removes $removed when some values are not in the options', async (testCase) => {
+      const onChange = vi.fn();
+      const onRemove = vi.fn();
+      const wrapper = renderCascader({ multiple: true, onChange, onRemove, value: ['x', 'a1', 'a2'] });
+
+      expect(wrapper.findAll('.t-tag').map((tag) => tag.text())).toEqual(['Parent A/Child A1', 'Parent A/Child A2']);
+      await wrapper.findAll('.t-tag__icon-close')[testCase.tag].trigger('click');
+      const node = expect.objectContaining({ value: testCase.removed });
+      expect(onChange).toHaveBeenCalledWith(testCase.rest, { source: 'uncheck', node });
+      expect(onRemove).toHaveBeenCalledWith({ value: testCase.rest, node });
+    });
+
+    it('closing a tag keeps the full path of values that are not in the options', async () => {
+      const onChange = vi.fn();
+      const wrapper = renderCascader({
+        multiple: true,
+        onChange,
+        value: [
+          ['x', 'y'],
+          ['a', 'a1'],
+          ['a', 'a2'],
+        ],
+        valueType: 'full',
+      });
+
+      await wrapper.findAll('.t-tag__icon-close')[0].trigger('click');
+      expect(onChange).toHaveBeenCalledWith(
+        [
+          ['x', 'y'],
+          ['a', 'a2'],
+        ],
+        { source: 'uncheck', node: expect.objectContaining({ value: 'a1' }) },
+      );
+    });
+
+    it('valueDisplay can remove a value that is not in the options', () => {
+      const onChange = vi.fn();
+      const valueDisplay = vi.fn((_h: unknown, params: { onClose: (index: number) => void }) => String(!!params));
+      renderCascader({ multiple: true, onChange, value: ['a1', 'x'], valueDisplay });
+
+      valueDisplay.mock.lastCall[1].onClose(1);
+      expect(onChange).toHaveBeenCalledWith(['a1'], { source: 'uncheck', node: undefined });
+    });
+
     it('clear', () => {
       const onChange = vi.fn();
       const wrapper = renderCascader({ onChange, value: 'a1' });
