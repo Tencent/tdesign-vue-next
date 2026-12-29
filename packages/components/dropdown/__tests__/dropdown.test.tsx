@@ -880,5 +880,73 @@ describe('Dropdown', () => {
         },
       );
     });
+
+    describe('click on a leaf whose hover is deferred', () => {
+      beforeEach(() => vi.useFakeTimers());
+      afterEach(() => vi.useRealTimers());
+
+      it('selects the leaf once and closes the popup without errors', async () => {
+        const onClick = vi.fn();
+        // The replay runs in a document listener, so its error only reaches window. Cleanup errors go through Vue.
+        const onWindowError = vi.fn((event: ErrorEvent) => event.preventDefault());
+        const onVueError = vi.fn();
+        window.addEventListener('error', onWindowError);
+        const wrapper = mount(Dropdown, {
+          attachTo: document.body,
+          global: { config: { errorHandler: onVueError } },
+          props: {
+            trigger: 'click',
+            onClick,
+            options: [
+              { content: 'A', value: 'a', children: [{ content: 'A-1', value: 'a-1' }] },
+              { content: 'B', value: 'b' },
+            ],
+          },
+          slots: { default: () => <button>Open</button> },
+        });
+        try {
+          const button = wrapper.find('button');
+          // The popup treats a trigger without a size as hidden and closes.
+          vi.spyOn(button.element, 'getBoundingClientRect').mockReturnValue({ width: 82, height: 32 } as DOMRect);
+          await nextTick();
+          await button.trigger('click');
+          await vi.advanceTimersByTimeAsync(300);
+          const menu = wrapper.findComponent(DropdownMenu);
+          const [itemA, itemB] = menu.findAll('.t-dropdown__menu > div > li');
+          const panel = menu.find<HTMLElement>('.t-dropdown__submenu');
+          vi.spyOn(panel.element, 'getBoundingClientRect').mockReturnValue({
+            left: 84,
+            right: 166,
+            top: 0,
+            bottom: 44,
+            width: 82,
+            height: 44,
+          } as DOMRect);
+
+          // Rows are 82 x 28: move from the bottom of A to the top of B, towards the submenu of A.
+          await itemA.trigger('mouseenter', { clientX: 10, clientY: 26 });
+          await itemA.trigger('mousemove', { clientX: 10, clientY: 26 });
+          const move = { clientX: 45, clientY: 32 };
+          await itemA.trigger('mouseleave', { ...move, relatedTarget: itemB.element });
+          await itemB.trigger('mouseenter', move);
+          expect(panel.element.style.display).toBe('flex');
+
+          const text = itemB.find('.t-dropdown__item-text');
+          await text.trigger('pointerdown', move);
+          expect(panel.element.style.display).toBe('none');
+          await text.trigger('click', move);
+          await vi.advanceTimersByTimeAsync(300);
+
+          expect(onClick).toHaveBeenCalledTimes(1);
+          expect(onClick.mock.calls[0][0]).toMatchObject({ value: 'b' });
+          expect(wrapper.findComponent(DropdownMenu).exists()).toBe(false);
+          expect(onWindowError).not.toHaveBeenCalled();
+          expect(onVueError).not.toHaveBeenCalled();
+        } finally {
+          wrapper.unmount();
+          window.removeEventListener('error', onWindowError);
+        }
+      });
+    });
   });
 });
