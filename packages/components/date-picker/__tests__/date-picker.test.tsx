@@ -152,6 +152,50 @@ describe('DatePicker', () => {
     expect(presetsEl.text()).toBe('presets');
   });
 
+  it.each([
+    { value: ['', ''], panelActiveDate: { year: 2005, month: 10 }, years: [2005, 2005], months: [9, 10] },
+    { value: ['', ''], panelActiveDate: undefined, years: [2000, 2000], months: [0, 1] },
+    {
+      value: ['2002-03-06', '2003-07-01'],
+      panelActiveDate: { year: 2005, month: 10 },
+      years: [2002, 2003],
+      months: [2, 6],
+    },
+  ])(
+    'DateRangePicker: opens $value at the selected dates, panelActiveDate or range ($years, $months)',
+    async ({ value, panelActiveDate, years, months }) => {
+      const onChange = vi.fn();
+      const wrapper = mount({
+        render() {
+          return (
+            <div class="date-range-initial-panel">
+              <DateRangePicker
+                value={value}
+                range={['2000-01-01', '2010-12-31']}
+                panelActiveDate={panelActiveDate}
+                onChange={onChange}
+                popupProps={{ attach: '.date-range-initial-panel' }}
+              />
+            </div>
+          );
+        },
+      });
+
+      const trigger = wrapper.find('input.t-input__inner');
+      await trigger.trigger('mousedown');
+      await trigger.trigger('mouseup');
+      await trigger.trigger('click');
+      await nextTick();
+      await new Promise((resolve) => setTimeout(resolve, 0));
+
+      const panel = wrapper.findComponent({ name: 'TRangePanel' });
+      expect(panel.props('year')).toEqual(years);
+      expect(panel.props('month')).toEqual(months);
+      expect(onChange).not.toHaveBeenCalled();
+      wrapper.unmount();
+    },
+  );
+
   it('DateRangePicker: disabled array keeps empty enabled side selectable', async () => {
     const attachClass = 'date-range-disabled-empty-attach';
     const onChange = vi.fn();
