@@ -145,7 +145,11 @@ export default defineComponent({
 
     const circleStrokeWidth = computed(() => {
       const defaultWidth = props.size === CIRCLE_SIZE.SMALL ? 4 : 6;
-      return props.strokeWidth ? Number(props.strokeWidth) : defaultWidth;
+      if (!props.strokeWidth) return defaultWidth;
+      const width = Number(
+        isString(props.strokeWidth) ? props.strokeWidth.trim().replace(/(\d)px$/i, '$1') : props.strokeWidth,
+      );
+      return Number.isFinite(width) && width >= 0 ? width : defaultWidth;
     });
 
     const strokeDashArr = computed(() => {

@@ -666,10 +666,20 @@ describe('Popup', () => {
       expect(onScrollToBottom).not.toHaveBeenCalled();
 
       content.scrollTop = 199.5;
+      content.dispatchEvent(new WheelEvent('scroll', { bubbles: true }));
+      await vi.advanceTimersByTimeAsync(50);
       const event = new WheelEvent('scroll', { bubbles: true });
       content.dispatchEvent(event);
-      await vi.advanceTimersByTimeAsync(100);
+      await vi.advanceTimersByTimeAsync(50);
+      expect(onScrollToBottom).not.toHaveBeenCalled();
+      await vi.advanceTimersByTimeAsync(50);
+      expect(onScrollToBottom).toHaveBeenCalledTimes(1);
       expect(onScrollToBottom).toHaveBeenCalledWith({ e: event });
+
+      content.dispatchEvent(new WheelEvent('scroll', { bubbles: true }));
+      wrapper.unmount();
+      await vi.advanceTimersByTimeAsync(100);
+      expect(onScrollToBottom).toHaveBeenCalledTimes(1);
     });
 
     it('onVisibleChange + update:modelValue', async () => {

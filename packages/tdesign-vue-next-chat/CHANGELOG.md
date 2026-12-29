@@ -5,6 +5,25 @@ toc: false
 spline: explain
 ---
 
+## 🌈 0.7.1 `2026-12-25`
+
+### 🚀 Features
+
+- `ChatMessage`: 支持 Markdown 中的 SVG 渲染及流式渐进绘制 @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `Chatbot`: 支持 Markdown 中的 SVG 渲染及流式渐进绘制 @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: 支持 AG-UI Interrupts，可在会话中处理需要用户介入的中断事件 @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+
+### 🐞 Bug Fixes
+
+- `ChatMessage`: 完善 Markdown 消息中 SVG 元素各种场景的渲染效果，修复 GPT 6.3 Astra 模型返回该类型内容时出现空白及子标签源码外露的问题 @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `Chatbot`: 完善 Markdown 消息中 SVG 元素各种场景的渲染效果，修复 GPT 6.3 Astra 模型返回该类型内容时出现空白及子标签源码外露的问题 @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: 修复同一会话中一次请求失败后，后续正常回复仍被标记为 `error` 的问题 @RSS1102 ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: 修复在 `init()` 前调用 `destroy()` 或 `abortChat()` 时抛出异常的问题 @lnuxe ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: 修复旧批量请求结束或超时时可能误中止后续请求的问题 @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: 修复多次发起批量请求时错误监听器重复注册、无法释放的问题 @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: 修复 `getMessageContentForCopy` 复制含不可复制片段的消息时出现多余空行的问题 @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+- `ChatEngine`: 修复 SSE 握手失败后连接状态仍为 `CONNECTED` 的问题，失败时更新为 `ERROR` @LzhengH ([#7179](https://github.com/Tencent/tdesign-vue-next/pull/7179))
+
 ## 🌈 0.7.0 `2026-09-09`
 
 ### 🚨 Breaking Changes
