@@ -236,9 +236,16 @@ export default defineComponent({
       });
     };
 
+    const hasMatchedOption = computed(() => {
+      const query = innerInputValue.value;
+      return (
+        !!query && optionsList.value.some((item) => item.value === query || String(item.label ?? '') === String(query))
+      );
+    });
+
     const handleCreate = () => {
       if (!innerInputValue.value) return;
-      props.onCreate?.(innerInputValue.value);
+      if (!hasMatchedOption.value) props.onCreate?.(innerInputValue.value);
       // only clean input value when reopen popup
       if (!innerPopupVisible.value) setInputValue('');
     };
@@ -359,6 +366,7 @@ export default defineComponent({
       handlerInputChange: setInputValue,
       handlePopupVisibleChange: setInnerPopupVisible,
       handleCreate,
+      hasMatchedOption: props.creatable && props.filterable && hasMatchedOption.value,
       size: props.size,
       popupContentRef,
       indeterminate: indeterminate.value,

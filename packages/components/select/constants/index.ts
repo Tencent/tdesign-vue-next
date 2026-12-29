@@ -11,6 +11,7 @@ export const selectInjectKey: InjectionKey<
     multiple: TdSelectProps['multiple'];
     handleValueChange: TdSelectProps['onChange'];
     handleCreate: TdSelectProps['onCreate'];
+    hasMatchedOption: boolean;
     handlerInputChange: TdSelectProps['onInputChange'];
     handlePopupVisibleChange: TdSelectProps['onPopupVisibleChange'];
     popupContentRef: ComputedRef<HTMLElement>;

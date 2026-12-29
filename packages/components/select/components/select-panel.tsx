@@ -39,8 +39,10 @@ export default defineComponent({
     const keys = computed(() => props.keys as SelectProps['keys']);
 
     const popupContentRef = computed(() => tSelect.value.popupContentRef.value);
-    const showCreateOption = computed(() => props.creatable && props.filterable && props.inputValue);
     const displayOptions = computed(() => tSelect.value.displayOptions);
+    const showCreateOption = computed(
+      () => props.creatable && props.filterable && props.inputValue && !tSelect.value.hasMatchedOption,
+    );
 
     const { trs, visibleData, handleRowMounted, isVirtual, panelStyle, cursorStyle } = usePanelVirtualScroll({
       scroll: props.scroll,
