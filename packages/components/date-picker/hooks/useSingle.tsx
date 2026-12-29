@@ -58,12 +58,6 @@ export function useSingle(props: TdDatePickerProps) {
       ? defaultInputProps
       : {
           ...defaultInputProps,
-          onBlur: (val: string, context: { e: FocusEvent }) => {
-            props.onBlur?.({ value: val, e: context.e });
-          },
-          onFocus: (_: string, { e }: { e: FocusEvent }) => {
-            props.onFocus?.({ value: value.value, e });
-          },
           onChange: (val: string) => {
             // 输入事件
             inputValue.value = val;
@@ -126,6 +120,9 @@ export function useSingle(props: TdDatePickerProps) {
     overlayClassName: [props.popupProps?.overlayClassName, `${COMPONENT_NAME.value}__panel-container`],
     onVisibleChange: (visible: boolean, context: any) => {
       if (disabled.value) return;
+      // 面板已展开时点击输入框，popup 派发 false 但此处强制保持展开；
+      // 继续透传会让用户收到与真实状态不符的 false
+      if (!visible && popupVisible.value && context.trigger === 'trigger-element-click') return;
       // 这里劫持了进一步向 popup 传递的 onVisibleChange 事件，为了保证可以在 Datepicker 中使用 popupProps.onVisibleChange，故此处理
       props.popupProps?.onVisibleChange?.(visible, context);
       // TODO
