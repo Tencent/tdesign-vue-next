@@ -17,10 +17,19 @@ const SELECT_COLUMNS = [
   { colKey: 'name', title: 'name' },
 ];
 
-function mountSelectTable(reserveSelectedRowOnPaginate: boolean) {
-  const data = ref(createTableData(12));
+interface MountSelectTableOptions {
+  data?: ReturnType<typeof createTableData>;
+  pagination?: { current: number; pageSize: number; total: number };
+  disableDataPage?: boolean;
+  controlled?: boolean;
+  onSelectChange?: (...args: unknown[]) => void;
+}
+
+function mountSelectTable(reserveSelectedRowOnPaginate: boolean, options: MountSelectTableOptions = {}) {
+  const data = ref(options.data ?? createTableData(12));
   const selectedRowKeys = ref<(string | number)[]>([]);
-  const pagination = ref({ current: 1, pageSize: 5, total: 12 });
+  const pagination = ref(options.pagination ?? { current: 1, pageSize: 5, total: 12 });
+  const controlled = options.controlled ?? true;
 
   const TableDemo = defineComponent({
     setup() {
@@ -30,10 +39,12 @@ function mountSelectTable(reserveSelectedRowOnPaginate: boolean) {
           data={data.value}
           columns={SELECT_COLUMNS}
           pagination={pagination.value}
-          selectedRowKeys={selectedRowKeys.value}
+          disableDataPage={options.disableDataPage}
+          {...(controlled ? { selectedRowKeys: selectedRowKeys.value } : {})}
           onUpdate:selectedRowKeys={(value) => {
             selectedRowKeys.value = value;
           }}
+          onSelectChange={options.onSelectChange}
           reserveSelectedRowOnPaginate={reserveSelectedRowOnPaginate}
         />
       );
@@ -98,30 +109,14 @@ describe('reserveSelectedRowOnPaginate', () => {
     'keeps off-page rows when unchecking the current server page (controlled=%s)',
     async (controlled) => {
       const rows = createTableData(10);
-      const data = ref(rows.slice(0, 5));
-      const pagination = ref({ current: 1, pageSize: 5, total: 10 });
-      const selectedRowKeys = ref<(string | number)[]>([]);
       const onSelectChange = vi.fn();
-      const TableDemo = defineComponent({
-        setup() {
-          return () => (
-            <PrimaryTable
-              rowKey="id"
-              data={data.value}
-              columns={SELECT_COLUMNS}
-              pagination={pagination.value}
-              disableDataPage
-              reserveSelectedRowOnPaginate
-              {...(controlled ? { selectedRowKeys: selectedRowKeys.value } : {})}
-              onUpdate:selectedRowKeys={(value) => {
-                selectedRowKeys.value = value;
-              }}
-              onSelectChange={onSelectChange}
-            />
-          );
-        },
+      const { wrapper, data, pagination } = mountSelectTable(true, {
+        data: rows.slice(0, 5),
+        pagination: { current: 1, pageSize: 5, total: 10 },
+        disableDataPage: true,
+        controlled,
+        onSelectChange,
       });
-      const wrapper = mount(TableDemo);
       await setHeaderSelectAll(wrapper, true);
       expect(onSelectChange.mock.calls.at(-1)).toEqual([
         [1, 2, 3, 4, 5],
