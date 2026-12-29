@@ -58,12 +58,14 @@ export default defineComponent({
       'inputValue',
     );
     const { excessTagsDisplayType, clearable, placeholder } = toRefs(props);
-    const { isHover, addHover, cancelHover } = useHover({
-      readonly: isReadonly.value,
-      disabled: isDisabled.value,
-      onMouseenter: props.onMouseenter,
-      onMouseleave: props.onMouseleave,
-    });
+    const { isHover, addHover, cancelHover } = useHover(
+      reactive({
+        readonly: isReadonly,
+        disabled: isDisabled,
+        onMouseenter: props.onMouseenter,
+        onMouseleave: props.onMouseleave,
+      }),
+    );
     const isComposition = ref(false);
     const { classPrefix } = useConfig();
     const isFocused = ref(false);
