@@ -5,6 +5,36 @@ toc: false
 docClass: timeline
 ---
 
+## 🌈 1.22.0 `2026-12-30`
+
+### 🚀 Features
+
+- `DateRangePicker`: 新增 `onClear` 事件，与 DatePicker 保持一致 @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `Locale`: 新增内置法语（fr_FR）、德语（de_DE）、越南语（vi_VN）、葡萄牙语（pt_BR）、土耳其语 （tr_TR）语言包 @NesRove @ytahirkose ([common#2696](https://github.com/Tencent/tdesign-common/pull/2696))  ([common#2822](https://github.com/Tencent/tdesign-common/pull/2822))
+- `Progress`: 支持圆形进度条使用像素字符串设置线宽 @lanqing431 ([#7147](https://github.com/Tencent/tdesign-vue-next/pull/7147))
+- `Tabs`: 支持通过 `scrollPosition` 设置左侧和右侧布局下选中标签的滚动位置 @hushu1232 ([#7215](https://github.com/Tencent/tdesign-vue-next/pull/7215))
+
+### 🐞 Bug Fixes
+
+- `DatePicker`: 
+  - 修复 `onFocus`、`onBlur`  重复触发的问题 @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `DateRangePicker`: 
+  - 修复选择时分秒未触发 `onPick` 的问题 @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `Dropdown`: 修复`1.21.1`版本新增安全区域后，多级菜单延迟恢复悬停时在控制台抛出异常的问题 @faizkhairi ([#7206](https://github.com/Tencent/tdesign-vue-next/pull/7206))
+- `Popup`: 
+  - 修复 Popup 和 Tooltip 切换外部触发元素或卸载后旧节点仍能触发回调的问题 @RSS1102 ([#7172](https://github.com/Tencent/tdesign-vue-next/pull/7172))
+  - 修复连续触底时重复调用 `onScrollToBottom` 和卸载后仍触发回调的问题 @cdzdd ([#7207](https://github.com/Tencent/tdesign-vue-next/pull/7207))
+- `RangeInput`: 修复只读状态下仍可通过常规清空按钮修改值的问题 @yunfeizhu ([#7182](https://github.com/Tencent/tdesign-vue-next/pull/7182))
+- `Select`: 修复使用方向键高亮选项后按回车无法选中的问题 @Steven-267 ([#7168](https://github.com/Tencent/tdesign-vue-next/pull/7168))
+- `Tag`: 修复通过 `ConfigProvider` 全局配置 `tag.closeIcon` 后点击关闭图标不触发 `onClose` 的问题 @RSS1102 ([#6971](https://github.com/Tencent/tdesign-vue-next/pull/6971))
+- `TagInput`: 修复初始禁用或只读后解除限制时清空按钮不显示的问题 @yunfeizhu ([#7170](https://github.com/Tencent/tdesign-vue-next/pull/7170))
+- `Upload`: 修复拖拽上传文本最大宽度限制无效 @RSS1102 ([common#2840](https://github.com/Tencent/tdesign-common/pull/2840))
+
+### 🚧 Others
+
+- `DatePicker`: 调整事件触发顺序，`onClear`、`onPick`、`onPresetClick` 均调整至在 `onChange` 之前触发，与其他组件保持一致。此前有依赖此触发顺序的业务需注意此变更⚠️ @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `DateRangePicker`: 调整 `onPresetClick` 在 `onChange` 之前触发，与其他组件保持一致。此前有依赖此触发顺序的业务需注意此变更⚠️@Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+
 ## 🌈 1.21.1 `2026-12-08`
 
 ### 🐞 Bug Fixes
