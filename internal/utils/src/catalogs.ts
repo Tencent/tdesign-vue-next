@@ -93,7 +93,7 @@ export const catalogs = {
     prettier: '^2.8.1',
   },
   tdesign: {
-    '@tdesign/site-components': '^0.20.6',
+    '@tdesign/site-components': '^0.20.7',
     '@tdesign/theme-generator': '^1.3.0',
     'tdesign-icons-vue-next': '^0.4.12',
     'tdesign-publish-cli': '^0.0.12',

@@ -68,6 +68,33 @@ const settleMountedEffects = async () => {
   await nextTick();
 };
 
+const mockVerticalLayout = (wrapper: ReturnType<typeof mountNav>['wrapper'], height: number) => {
+  const viewport = wrapper.get<HTMLElement>('.t-tabs__nav-scroll').element;
+  const clientHeight = vi.spyOn(viewport, 'clientHeight', 'get').mockReturnValue(height);
+  wrapper.findAll('.t-tabs__nav-item').forEach(({ element }, index) => {
+    Object.defineProperties(element, { offsetTop: { value: index * 40 }, offsetHeight: { value: 40 } });
+  });
+  return { viewport, clientHeight };
+};
+
+const mockResizeObserver = () => {
+  const callbacks = new Map<Element, () => void>();
+  vi.stubGlobal(
+    'ResizeObserver',
+    class {
+      constructor(readonly callback: () => void) {}
+      observe(target: Element) {
+        callbacks.set(target, this.callback);
+      }
+      unobserve(target: Element) {
+        callbacks.delete(target);
+      }
+      disconnect() {}
+    },
+  );
+  return (target: Element) => callbacks.get(target)?.();
+};
+
 describe('TabNav', () => {
   beforeEach(() => {
     vi.useFakeTimers();
@@ -88,6 +115,7 @@ describe('TabNav', () => {
   afterEach(() => {
     vi.runOnlyPendingTimers();
     vi.useRealTimers();
+    vi.unstubAllGlobals();
     vi.restoreAllMocks();
   });
 
@@ -201,6 +229,91 @@ describe('TabNav', () => {
 
       expect(mocks.calculateOffset).toHaveBeenLastCalledWith(expect.any(Object), 0, 'center');
       expect(wrapper.find('.t-tabs__nav-wrap').attributes('style')).toContain('translate3d(-42px');
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7210
+    it.each(['left', 'right'])('aligns the active tab vertically on the %s', async (placement) => {
+      const { wrapper } = mountNav({ placement, value: 'second' });
+      const { viewport } = mockVerticalLayout(wrapper, 60);
+
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(20);
+      expect(viewport.style.overflowY).toBe('auto');
+      for (const [scrollPosition, expected] of [
+        ['start', 40],
+        ['center', 30],
+        ['end', 20],
+      ] as const) {
+        await wrapper.setProps({ scrollPosition });
+        await settleMountedEffects();
+        expect(viewport.scrollTop).toBe(expected);
+      }
+    });
+  });
+
+  describe('scenarios', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7210
+    it('keeps visible vertical tabs in place and reveals a tab above the viewport in auto mode', async () => {
+      const { wrapper } = mountNav({ value: 'third' });
+      const { viewport } = mockVerticalLayout(wrapper, 100);
+      await settleMountedEffects();
+      await wrapper.setProps({ placement: 'left' });
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(20);
+      await wrapper.setProps({ value: 'second' });
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(20);
+      await wrapper.setProps({ value: 'first' });
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(0);
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7210
+    it('scrolls vertical tabs without moving the add button', async () => {
+      const { wrapper, onAdd } = mountNav({ placement: 'left', addable: true });
+      const { viewport } = mockVerticalLayout(wrapper, 80);
+      await settleMountedEffects();
+      await wrapper.setProps({ value: 'third' });
+      await settleMountedEffects();
+
+      const addButton = wrapper.get('.t-tabs__add-btn');
+      expect(viewport.scrollTop).toBe(40);
+      expect(viewport.contains(addButton.element)).toBe(false);
+      expect(wrapper.element.scrollTop).toBe(0);
+      await addButton.trigger('click');
+      expect(onAdd).toHaveBeenCalledOnce();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7210
+    it('reveals the active tab when the vertical viewport shrinks', async () => {
+      const resize = mockResizeObserver();
+      const { wrapper } = mountNav({ placement: 'right', value: 'third' });
+      const { viewport, clientHeight } = mockVerticalLayout(wrapper, 120);
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(0);
+
+      clientHeight.mockReturnValue(60);
+      resize(viewport);
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(60);
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7210
+    it('centers the tab selected while the vertical viewport was hidden', async () => {
+      const resize = mockResizeObserver();
+      const { wrapper } = mountNav({ placement: 'left', value: 'first' });
+      const { viewport, clientHeight } = mockVerticalLayout(wrapper, 60);
+      await settleMountedEffects();
+      clientHeight.mockReturnValue(0);
+      resize(viewport);
+      await wrapper.setProps({ value: 'second', scrollPosition: 'center' });
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(0);
+
+      clientHeight.mockReturnValue(60);
+      resize(viewport);
+      await settleMountedEffects();
+      expect(viewport.scrollTop).toBe(30);
     });
   });
 
