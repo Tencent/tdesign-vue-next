@@ -1168,26 +1168,29 @@ describe('Popup', () => {
       expect(onVisibleChange).toHaveBeenCalledTimes(1);
       expect(onVisibleChange).toHaveBeenCalledWith(true, { trigger: 'trigger-element-focus' });
     });
+  });
 
-    it('external trigger listeners currently remain active after unmount', async () => {
-      vi.useFakeTimers();
-      const trigger = document.createElement('button');
-      trigger.id = 'persistent-trigger';
-      document.body.appendChild(trigger);
-      const onVisibleChange = vi.fn();
-      const wrapper = mountPopup(
-        { content: contentText, trigger: 'click', triggerElement: '#persistent-trigger', onVisibleChange },
-        {},
-      );
-      await nextTick();
+  describe('scenarios', () => {
+    describe('external trigger', () => {
+      it('removes external trigger listeners on unmount', async () => {
+        vi.useFakeTimers();
+        const trigger = document.createElement('button');
+        trigger.id = 'persistent-trigger';
+        document.body.appendChild(trigger);
+        const onVisibleChange = vi.fn();
+        const wrapper = mountPopup(
+          { content: contentText, trigger: 'click', triggerElement: '#persistent-trigger', onVisibleChange },
+          {},
+        );
+        await nextTick();
 
-      wrapper.unmount();
-      wrappers.splice(wrappers.indexOf(wrapper), 1);
-      trigger.click();
-      await vi.runAllTimersAsync();
+        wrapper.unmount();
+        wrappers.splice(wrappers.indexOf(wrapper), 1);
+        trigger.click();
+        await vi.runAllTimersAsync();
 
-      // Current behavior: component teardown does not call trigger.clean() for an external triggerElement.
-      expect(onVisibleChange).toHaveBeenCalledWith(true, { trigger: 'trigger-element-click' });
+        expect(onVisibleChange).not.toHaveBeenCalled();
+      });
     });
   });
 

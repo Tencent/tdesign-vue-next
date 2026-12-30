@@ -50,7 +50,8 @@ export default defineComponent({
 
     const isShowClearIcon = computed(
       () =>
-        ((props.clearable && inputValue.value?.length && !isDisabled.value) || props.showClearIconOnEmpty) &&
+        ((props.clearable && inputValue.value?.length && !isDisabled.value && !isReadonly.value) ||
+          props.showClearIconOnEmpty) &&
         isHover.value,
     );
 

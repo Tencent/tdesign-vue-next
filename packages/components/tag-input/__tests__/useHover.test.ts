@@ -1,7 +1,41 @@
+import { reactive } from 'vue';
 import { useHover } from '../hooks/useHover';
 
 describe('useHover', () => {
   describe('events', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7169
+    it.each(['disabled', 'readonly'] as const)('uses the current %s state for hover events', (state) => {
+      const props = reactive({
+        disabled: false,
+        readonly: false,
+        onMouseenter: vi.fn(),
+        onMouseleave: vi.fn(),
+      });
+      const { isHover, addHover, cancelHover } = useHover(props);
+      const enterContext = { e: new MouseEvent('mouseenter') };
+      const leaveContext = { e: new MouseEvent('mouseleave') };
+
+      addHover(enterContext);
+      expect(isHover.value).toBe(true);
+      expect(props.onMouseenter).toHaveBeenCalledOnce();
+
+      props[state] = true;
+      cancelHover(leaveContext);
+      expect(isHover.value).toBe(false);
+      expect(props.onMouseleave).not.toHaveBeenCalled();
+      addHover(enterContext);
+      expect(isHover.value).toBe(false);
+      expect(props.onMouseenter).toHaveBeenCalledOnce();
+
+      props[state] = false;
+      addHover(enterContext);
+      expect(isHover.value).toBe(true);
+      expect(props.onMouseenter).toHaveBeenCalledTimes(2);
+      cancelHover(leaveContext);
+      expect(isHover.value).toBe(false);
+      expect(props.onMouseleave).toHaveBeenCalledExactlyOnceWith(leaveContext);
+    });
+
     it(':addHover', () => {
       const onMouseenter = vi.fn();
       const context = { e: new MouseEvent('mouseenter') };
