@@ -102,6 +102,7 @@ export default defineComponent({
     // watch
     watch(treeSelectValue, async () => {
       await changeNodeInfo();
+      setTreeParentsExpanded();
       if (!props.multiple) {
         actived.value = nodeInfo.value ? [nodeInfo.value.value] : [];
       }
