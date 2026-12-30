@@ -25,9 +25,10 @@ export default defineComponent({
       expandOnRowClick,
     } = inject<any>('collapseProps');
     const renderParentTNode: Function = inject('renderParentTNode');
-    const innerValue = value.value || getUniqId();
+    const autoId = computed(() => getUniqId());
+    const innerValue = computed(() => value.value || autoId.value);
     if (defaultExpandAll.value) {
-      updateCollapseValue(innerValue);
+      updateCollapseValue(innerValue.value);
     }
     const { keepExpand } = useKeepAnimation();
     const { beforeEnter, enter, afterEnter, beforeLeave, leave, afterLeave } = useCollapseAnimation();
@@ -35,8 +36,8 @@ export default defineComponent({
     const isDisabled = computed(() => disabled.value || disableAll.value);
     const isActive = computed(() =>
       collapseValue.value instanceof Array
-        ? collapseValue.value.includes(innerValue)
-        : collapseValue.value === innerValue,
+        ? collapseValue.value.includes(innerValue.value)
+        : collapseValue.value === innerValue.value,
     );
     const classes = computed(() => {
       return [componentName.value, { [disableClass.value]: isDisabled.value }];
@@ -45,7 +46,7 @@ export default defineComponent({
     const handleClick = (e: MouseEvent) => {
       const canExpand = expandOnRowClick.value || e.currentTarget === iconRef.value;
       if (canExpand && !isDisabled.value) {
-        updateCollapseValue(innerValue);
+        updateCollapseValue(innerValue.value);
       }
       e.stopPropagation();
     };

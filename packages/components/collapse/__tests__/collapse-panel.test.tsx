@@ -135,6 +135,43 @@ describe('CollapsePanel', () => {
       await panel.find('.t-collapse-panel__header').trigger('click');
       expect(handleChange).toHaveBeenCalledWith([123]);
     });
+
+    it.each([
+      [0, 1],
+      [1, 0],
+    ])('preserves the generated id after a panel with value %i', async (first, expected) => {
+      const handleChange = vi.fn();
+      const wrapper = mount(
+        <Collapse onChange={handleChange}>
+          <CollapsePanel value={first} header="First" />
+          <CollapsePanel header="Second" />
+        </Collapse>,
+      );
+
+      await wrapper.findAll('.t-collapse-panel__header')[1].trigger('click');
+      expect(handleChange).toHaveBeenCalledWith([expected]);
+    });
+
+    it('uses the latest panel value for expansion and change events', async () => {
+      const panelValue = ref('old');
+      const handleChange = vi.fn();
+      const wrapper = mount({
+        setup: () => () =>
+          (
+            <Collapse value={['new']} onChange={handleChange}>
+              <CollapsePanel value={panelValue.value} header="Title" destroyOnCollapse content="Body" />
+            </Collapse>
+          ),
+      });
+
+      expect(wrapper.find('.t-collapse-panel__content').exists()).toBe(false);
+      panelValue.value = 'new';
+      await nextTick();
+      expect(wrapper.find('.t-collapse-panel__content').exists()).toBe(true);
+
+      await wrapper.find('.t-collapse-panel__header').trigger('click');
+      expect(handleChange).toHaveBeenCalledWith([]);
+    });
   });
 
   describe('events', () => {
