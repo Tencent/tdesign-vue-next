@@ -45,6 +45,33 @@ describe('virtual table ellipsis', () => {
     vi.restoreAllMocks();
   });
 
+  describe('scenarios', () => {
+    describe('dynamic ellipsis columns', () => {
+      it('attaches delegation on demand and cancels pending hover when disabled', async () => {
+        const plain = [{ colKey: 'value' }];
+        await render(plain);
+        const body = wrapper.get('tbody').element;
+        const content = wrapper.get('.t-table__content').element;
+        const add = vi.spyOn(body, 'addEventListener');
+        const remove = vi.spyOn(body, 'removeEventListener');
+        const offScroll = vi.spyOn(content, 'removeEventListener');
+
+        await wrapper.setProps({ columns: [column] });
+        const text = wrapper.get('tbody .t-table__ellipsis');
+        mockOverflow(text.element);
+        await text.trigger('mouseover');
+        await wrapper.setProps({ columns: plain });
+        for (const spy of [add, remove]) {
+          expect(spy.mock.calls.map(([type]) => type)).toEqual(expect.arrayContaining(['mouseover', 'mouseout']));
+        }
+        expect(offScroll).toHaveBeenCalledWith('scroll', expect.any(Function));
+        await wrapper.setProps({ columns: [column] });
+        await vi.advanceTimersByTimeAsync(300);
+        expect(wrapper.find('[data-ellipsis-trigger]').exists()).toBe(false);
+      });
+    });
+  });
+
   it('shares one tooltip across overflowing text cells after sustained hover', async () => {
     const [cell, other] = await render([column, { colKey: 'id', ellipsis: true }]);
     const text = cell.get('.t-table__ellipsis');

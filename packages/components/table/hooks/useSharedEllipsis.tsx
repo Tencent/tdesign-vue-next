@@ -1,5 +1,6 @@
 import {
   cloneVNode,
+  computed,
   onBeforeUnmount,
   onUpdated,
   shallowReactive,
@@ -21,6 +22,17 @@ function cloneTag(tag: VNode) {
 }
 
 export default function useSharedEllipsis(props: TableBodyProps) {
+  // 只有普通省略列需要委托事件。Popup 通过 document 查询触发器，Shadow DOM 保持内联浮层。
+  const enabled = computed(() => {
+    const table = props.tableElm as HTMLElement;
+    return (
+      props.virtualConfig.isVirtualScroll.value &&
+      props.columns.some((col) => col.ellipsis === true) &&
+      !!table &&
+      table.getRootNode() === document
+    );
+  });
+
   // 每个表体独立保存 Tag，仅跟踪当前悬停单元格的 VNode 替换。
   const tagContents = shallowReactive(new WeakMap<HTMLElement, VNode>());
   const tagContentRef =
@@ -94,7 +106,7 @@ export default function useSharedEllipsis(props: TableBodyProps) {
     selector.value = '';
   };
   watch(
-    () => props.virtualConfig.isVirtualScroll.value && props.tableContentElm,
+    () => enabled.value && props.tableContentElm,
     (el, _, cleanup) => {
       if (!el) return;
       el.addEventListener('scroll', reset);
@@ -126,5 +138,5 @@ export default function useSharedEllipsis(props: TableBodyProps) {
     );
   };
 
-  return { SharedTooltip, tagContentRef, onMouseover, onMouseout };
+  return { enabled, SharedTooltip, tagContentRef, onMouseover, onMouseout };
 }

@@ -94,7 +94,7 @@ export default defineComponent({
     const { tableFullRowClasses, tableBaseClass } = useClassName();
     const { skipSpansMap } = useRowspanAndColspan(data, columns, rowKey, rowspanAndColspan);
 
-    const { SharedTooltip, tagContentRef, onMouseover, onMouseout } = useSharedEllipsis(props);
+    const { enabled, SharedTooltip, tagContentRef, onMouseover, onMouseout } = useSharedEllipsis(props);
     const tbodyClasses = computed(() => [tableBaseClass.body]);
 
     return () => {
@@ -153,9 +153,7 @@ export default defineComponent({
 
       const virtual = props.virtualConfig.isVirtualScroll.value;
       const renderData = virtual ? props.virtualConfig.visibleData.value : data.value;
-      // Popup 通过 document 查询触发器，Shadow DOM 保持内联浮层。
-      const tableElement = props.tableElm as HTMLElement;
-      const shared = virtual && !!tableElement && tableElement.getRootNode() === document;
+      const shared = enabled.value;
 
       const getFirstRowReviveInfo = () => {
         if (!props.virtualConfig.isVirtualScroll.value || !renderData?.length || !skipSpansMap.value.size) {
