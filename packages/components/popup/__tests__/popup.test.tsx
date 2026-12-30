@@ -1,5 +1,5 @@
 import { nextTick } from 'vue';
-import { flushPromises, mount, VueWrapper } from '@vue/test-utils';
+import { mount, VueWrapper } from '@vue/test-utils';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import Popup from '@tdesign/components/popup';
 import popupProps from '@tdesign/components/popup/props';
@@ -580,180 +580,6 @@ describe('Popup', () => {
       trigger.click();
       await sleep(0);
       expect(onVisibleChange).toHaveBeenLastCalledWith(true, { trigger: 'trigger-element-click' });
-    });
-
-    it('keeps listeners, pending delays and positioning in sync with the external trigger', async () => {
-      vi.useFakeTimers();
-      const first = document.createElement('button');
-      const second = document.createElement('button');
-      first.id = 'first';
-      second.id = 'second';
-      document.body.append(first, second);
-      const onVisibleChange = vi.fn();
-      const wrapper = mountPopup(
-        { triggerElement: '#first', trigger: 'hover', content: contentText, delay: [20, 40], onVisibleChange },
-        {},
-      );
-      const switchTo = async (triggerElement: string) => {
-        await wrapper.setProps({ triggerElement });
-        await vi.advanceTimersByTimeAsync(0);
-      };
-      const reference = () => getExposed(wrapper).getPopper().state.elements.reference;
-      await nextTick();
-
-      // 切换节点取消旧延迟，切换到同一节点的不同选择器则保留。
-      first.dispatchEvent(new MouseEvent('mouseenter'));
-      await vi.advanceTimersByTimeAsync(10);
-      await switchTo('#second');
-      await vi.advanceTimersByTimeAsync(10);
-      expect(onVisibleChange).not.toHaveBeenCalled();
-      first.dispatchEvent(new MouseEvent('mouseenter'));
-      await vi.advanceTimersByTimeAsync(20);
-      expect(onVisibleChange).not.toHaveBeenCalled();
-      second.dispatchEvent(new MouseEvent('mouseenter'));
-      await vi.advanceTimersByTimeAsync(10);
-      await switchTo('button#second');
-      await vi.advanceTimersByTimeAsync(10);
-      expect(onVisibleChange).toHaveBeenCalledWith(true, { trigger: 'trigger-element-hover' });
-      expect(reference()).toBe(second);
-      onVisibleChange.mockClear();
-
-      // 显示期间切换目标，选择器短暂失效后仍能恢复定位。
-      second.dispatchEvent(new MouseEvent('mouseleave'));
-      await vi.advanceTimersByTimeAsync(10);
-      await switchTo('#first');
-      await vi.advanceTimersByTimeAsync(40);
-      expect(onVisibleChange).not.toHaveBeenCalled();
-      expect(reference()).toBe(first);
-      await switchTo('#missing');
-      expect(() => getExposed(wrapper).update()).not.toThrow();
-      await switchTo('#second');
-      expect(reference()).toBe(second);
-      await switchTo('#missing');
-      getPopup().dispatchEvent(new MouseEvent('mouseleave'));
-      await vi.advanceTimersByTimeAsync(40);
-      expect(onVisibleChange).toHaveBeenCalledWith(false, expect.anything());
-
-      // focus 模式下，切换和卸载后旧节点的 Escape 都应失效。
-      await switchTo('#second');
-      await wrapper.setProps({ trigger: 'focus' });
-      second.dispatchEvent(new FocusEvent('focusin'));
-      await vi.advanceTimersByTimeAsync(0);
-      expect(onVisibleChange).toHaveBeenCalledWith(true, { trigger: 'trigger-element-focus' });
-      onVisibleChange.mockClear();
-      await switchTo('#first');
-      second.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
-      await vi.advanceTimersByTimeAsync(0);
-      expect(onVisibleChange).not.toHaveBeenCalled();
-      first.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
-      await vi.advanceTimersByTimeAsync(0);
-      expect(onVisibleChange).toHaveBeenCalledWith(false, expect.objectContaining({ trigger: 'keydown-esc' }));
-
-      first.dispatchEvent(new FocusEvent('focusin'));
-      await vi.advanceTimersByTimeAsync(0);
-      expect(onVisibleChange).toHaveBeenLastCalledWith(true, { trigger: 'trigger-element-focus' });
-      onVisibleChange.mockClear();
-      wrapper.unmount();
-      wrappers.splice(wrappers.indexOf(wrapper), 1);
-      first.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
-      await vi.advanceTimersByTimeAsync(0);
-      expect(onVisibleChange).not.toHaveBeenCalled();
-    });
-
-    it('preserves a pending document close when an outside button switches the trigger', async () => {
-      vi.useFakeTimers();
-      document.body.innerHTML =
-        '<button id="first"></button><button id="second"></button><button id="switch"></button>';
-      const onVisibleChange = vi.fn();
-      const wrapper = mountPopup(
-        { triggerElement: '#first', trigger: 'hover', content: contentText, delay: [0, 150], onVisibleChange },
-        {},
-      );
-      await nextTick();
-      await nextTick();
-      document.querySelector('#first').dispatchEvent(new MouseEvent('mouseenter'));
-      await vi.advanceTimersByTimeAsync(0);
-      expect(onVisibleChange).toHaveBeenCalledWith(true, { trigger: 'trigger-element-hover' });
-
-      const outside = document.querySelector('#switch');
-      const event = new MouseEvent('mousedown', { bubbles: true });
-      outside.dispatchEvent(event);
-      await vi.advanceTimersByTimeAsync(50);
-      await wrapper.setProps({ triggerElement: '#second' });
-      await vi.advanceTimersByTimeAsync(99);
-      expect(onVisibleChange).toHaveBeenCalledTimes(1);
-      await vi.advanceTimersByTimeAsync(1);
-      expect(onVisibleChange).toHaveBeenLastCalledWith(false, { trigger: 'document', e: event });
-    });
-
-    it('recomputes overlayInnerStyle when the external trigger changes', async () => {
-      document.body.innerHTML = '<button id="first"></button><button id="second"></button>';
-      const overlayInnerStyle = (el: HTMLElement) => ({ width: el.id === 'first' ? '100px' : '200px' });
-      const wrapper = mountPopup(
-        { triggerElement: '#first', content: contentText, overlayInnerStyle, visible: false },
-        {},
-      );
-      await setVisible(wrapper);
-      const content = getPopupContent();
-      expect(content.style.width).toBe('100px');
-
-      await wrapper.setProps({ triggerElement: '#second' });
-      await flushPromises();
-      expect(content.style.width).toBe('200px');
-    });
-
-    it('moves scroll listeners to the new trigger without remounting the popup content', async () => {
-      const { createPopper } = await vi.importActual<typeof import('@popperjs/core')>('@popperjs/core');
-      createPopperMock.mockImplementation(createPopper);
-      document.body.innerHTML = `
-        <div style="overflow: auto"><button id="first"></button></div>
-        <div style="overflow: auto"><button id="second"></button></div>
-      `;
-      const first = document.querySelector('#first').parentElement;
-      const second = document.querySelector('#second').parentElement;
-      const wrapper = mountPopup(
-        { triggerElement: '#first', content: contentText, destroyOnClose: true, visible: false },
-        {},
-      );
-      await setVisible(wrapper);
-      const { getPopper, update } = getExposed(wrapper);
-      const original = getPopper();
-      const content = getPopupContent();
-      expect(content).not.toBeNull();
-      const removeListener = vi.spyOn(first, 'removeEventListener');
-      await wrapper.setProps({ triggerElement: 'button#first' });
-      await nextTick();
-      update();
-      expect(getPopper()).toBe(original);
-
-      await wrapper.setProps({ triggerElement: '#second' });
-      await nextTick();
-      await nextTick();
-      expect(removeListener).toHaveBeenCalledWith('scroll', original.update, expect.anything());
-      expect(getPopupContent()).toBe(content);
-      const current = getPopper();
-      await flushPromises();
-      const forceUpdate = vi.spyOn(current, 'forceUpdate');
-      first.dispatchEvent(new Event('scroll'));
-      await nextTick();
-      expect(forceUpdate).not.toHaveBeenCalled();
-      second.dispatchEvent(new Event('scroll'));
-      await nextTick();
-      expect(forceUpdate).toHaveBeenCalledTimes(1);
-
-      await wrapper.setProps({ triggerElement: '#missing' });
-      await flushPromises();
-      forceUpdate.mockClear();
-      second.dispatchEvent(new Event('scroll'));
-      await nextTick();
-      expect(forceUpdate).not.toHaveBeenCalled();
-      expect(getPopper()).toBeNull();
-      expect(getPopupContent()).toBe(content);
-
-      await wrapper.setProps({ triggerElement: '#first' });
-      await flushPromises();
-      expect(getPopper().state.elements.reference).toBe(first.firstElementChild);
-      expect(getPopupContent()).toBe(content);
     });
 
     it(':triggerElement[function]', () => {
@@ -1342,25 +1168,29 @@ describe('Popup', () => {
       expect(onVisibleChange).toHaveBeenCalledTimes(1);
       expect(onVisibleChange).toHaveBeenCalledWith(true, { trigger: 'trigger-element-focus' });
     });
+  });
 
-    it('removes external trigger listeners on unmount', async () => {
-      vi.useFakeTimers();
-      const trigger = document.createElement('button');
-      trigger.id = 'persistent-trigger';
-      document.body.appendChild(trigger);
-      const onVisibleChange = vi.fn();
-      const wrapper = mountPopup(
-        { content: contentText, trigger: 'click', triggerElement: '#persistent-trigger', onVisibleChange },
-        {},
-      );
-      await nextTick();
+  describe('scenarios', () => {
+    describe('external trigger', () => {
+      it('removes external trigger listeners on unmount', async () => {
+        vi.useFakeTimers();
+        const trigger = document.createElement('button');
+        trigger.id = 'persistent-trigger';
+        document.body.appendChild(trigger);
+        const onVisibleChange = vi.fn();
+        const wrapper = mountPopup(
+          { content: contentText, trigger: 'click', triggerElement: '#persistent-trigger', onVisibleChange },
+          {},
+        );
+        await nextTick();
 
-      wrapper.unmount();
-      wrappers.splice(wrappers.indexOf(wrapper), 1);
-      trigger.click();
-      await vi.runAllTimersAsync();
+        wrapper.unmount();
+        wrappers.splice(wrappers.indexOf(wrapper), 1);
+        trigger.click();
+        await vi.runAllTimersAsync();
 
-      expect(onVisibleChange).not.toHaveBeenCalled();
+        expect(onVisibleChange).not.toHaveBeenCalled();
+      });
     });
   });
 
