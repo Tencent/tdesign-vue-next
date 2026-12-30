@@ -116,7 +116,7 @@ export function useKeyboardControl({
 
           const optionValue = finalOptions[hoverIndex.value]?.value;
 
-          if (!optionValue) return;
+          if (optionValue == null) return;
           const newValue = getNewMultipleValue(innerValue.value, optionValue);
 
           if (max > 0 && newValue.value.length > max) return; // 如果已选达到最大值 则不处理

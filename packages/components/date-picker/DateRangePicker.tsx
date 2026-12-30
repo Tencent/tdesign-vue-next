@@ -363,7 +363,7 @@ export default defineComponent({
     }
 
     // time-picker 点击
-    function onTimePickerChange(val: string) {
+    function onTimePickerChange(val: string, e: MouseEvent) {
       const { hours, minutes, seconds, milliseconds, meridiem } = extractTimeObj(val);
 
       const nextInputValue = [...(inputValue.value as DateValue[])];
@@ -393,7 +393,7 @@ export default defineComponent({
 
       // 时间选择也属于“选中值”，与 DatePicker 保持一致派发 pick
       props.onPick?.(nextDate, {
-        e: null,
+        e,
         partial: activeIndex.value ? 'end' : 'start',
       });
     }
