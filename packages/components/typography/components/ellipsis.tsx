@@ -112,7 +112,18 @@ export default defineComponent({
         tooltipProps && <TTooltip {...tooltipProps}></TTooltip>,
         h(props.contentTag, { style: props.ellipsis ? ellipsisStyles.value : {} }, content.value),
         renderEllipsisExpand(),
-        props.renderCopy?.(),
+        // 复制按钮（TButton）直接作为 flex 子项会被块级化，丢失行内布局的垂直对齐。
+        // 这里包一层高度等于文本行高的容器，让按钮在其中垂直居中，从而与最后一行文本对齐，并与非省略模式的展示保持一致。
+        // height 声明两次：旧浏览器不支持 lh 单位时回退为默认行高 token
+        props.renderCopy &&
+          h(
+            'span',
+            {
+              class: `${COMPONENT_NAME.value}-ellipsis-copy`,
+              style: 'display: flex; align-items: center; height: var(--td-line-height-body-medium); height: 1lh;',
+            },
+            [props.renderCopy()],
+          ),
       ]);
     };
   },

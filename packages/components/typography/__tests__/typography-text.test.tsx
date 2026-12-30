@@ -214,6 +214,46 @@ describe('Typography Text', () => {
         expect(root.attributes('copyable')).toBeUndefined();
         expect(root.attributes('code')).toBeUndefined();
       });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7159
+      it('renders the same copy button as non-ellipsis mode and centers it on the text line', () => {
+        const copyableConfig = { tooltipProps: { content: 'click to copy the text' } };
+        const wrapper = mount(() => (
+          <Text copyable={copyableConfig} ellipsis style="width: 80px">
+            {longTextString}
+          </Text>
+        ));
+        const plainWrapper = mount(() => <Text copyable={copyableConfig}>{shortText}</Text>);
+
+        const root = wrapper.find('.t-typography');
+        const copyWrapper = root.find('.t-typography-ellipsis-copy');
+
+        // 省略模式与非省略模式的复制按钮结构一致：均为包裹复制图标的 icon-only TButton
+        expect(copyWrapper.exists()).toBe(true);
+        const copyButton = copyWrapper.find('.t-button');
+        const plainCopyButton = plainWrapper.find('.t-typography > .t-button');
+        expect(copyButton.classes()).toEqual(plainCopyButton.classes());
+        expect(copyButton.find('.t-icon-copy').exists()).toBe(true);
+        expect(copyButton.find('.t-icon-copy').classes()).toEqual(plainCopyButton.find('.t-icon-copy').classes());
+
+        // 复制按钮容器高度与文本行高一致，按钮在其中垂直居中（jsdom 不支持 lh 单位，仅校验布局方式）
+        const copyWrapperStyle = (copyWrapper.element as HTMLElement).style;
+        expect(copyWrapperStyle.display).toBe('flex');
+        expect(copyWrapperStyle.alignItems).toBe('center');
+
+        // 复制按钮渲染在文本之后
+        const content = root.find('p');
+        expect(
+          content.element.compareDocumentPosition(copyWrapper.element) & Node.DOCUMENT_POSITION_FOLLOWING,
+        ).toBeTruthy();
+      });
+
+      it('does not render the copy wrapper when copyable is not enabled', () => {
+        const wrapper = mount(() => <Text ellipsis>{longTextString}</Text>);
+
+        expect(wrapper.find('.t-typography-ellipsis-copy').exists()).toBe(false);
+        expect(wrapper.find('.t-button').exists()).toBe(false);
+      });
     });
   });
 });
