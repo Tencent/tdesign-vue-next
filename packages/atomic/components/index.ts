@@ -7,6 +7,8 @@ export * from './descriptions';
 export * from './divider';
 export * from './empty';
 export * from './link';
+export * from './skeleton';
+export * from './space';
 export * from './spinner';
 export * from './tag';
 export * from './timeline';
