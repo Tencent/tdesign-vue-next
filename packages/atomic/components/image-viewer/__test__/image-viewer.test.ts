@@ -15,7 +15,7 @@ const mountedWrappers: ReturnType<typeof mount>[] = [];
 const mountTemplate = (
   template: string,
   components: Record<string, unknown> = { ImageViewer },
-  setup?: () => Record<string, unknown>,
+  setup?: () => object,
 ) => {
   const wrapper = mount(
     defineComponent({
