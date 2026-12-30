@@ -92,6 +92,90 @@ describe('SelectPanel', () => {
       wrapper.unmount();
     });
 
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/6261
+    it('hides create option when input matches an existing option value or label (including filtered out)', async () => {
+      const existingOptions = [
+        { label: '选项一', value: '1' },
+        { label: 'Bar', value: 'foo' },
+      ];
+      const wrapper = mount({ render: () => <Select options={existingOptions} filterable creatable /> });
+      await openPopup(wrapper);
+      const input = wrapper.find('input');
+
+      // 'foo' matches value even though label 'Bar' is filtered out by default search
+      await input.setValue('foo');
+      await nextTick();
+      expect(document.querySelector('.t-select__create-option--special')).toBeFalsy();
+
+      await input.setValue('Bar');
+      await nextTick();
+      expect(document.querySelector('.t-select__create-option--special')).toBeFalsy();
+
+      await input.setValue('baz');
+      await nextTick();
+      expect(document.querySelector('.t-select__create-option--special')).toBeTruthy();
+      wrapper.unmount();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/6261
+    it('calls onCreate only once and hides create row after creating a matching option', async () => {
+      const { ref } = await import('vue');
+      const value = ref('');
+      const popupVisible = ref(false);
+      const reactiveOptions = ref([
+        { label: '选项一', value: '1' },
+        { label: '选项二', value: '2' },
+      ]);
+      const onCreate = vi.fn((val: string | number | boolean | bigint) => {
+        reactiveOptions.value.push({ label: `选项${val}`, value: String(val) });
+        value.value = String(val);
+      });
+
+      const wrapper = mount({
+        setup() {
+          return () => (
+            <Select
+              v-model={value.value}
+              options={reactiveOptions.value}
+              filterable
+              creatable
+              popupProps={{ visible: popupVisible.value }}
+              onCreate={onCreate}
+            />
+          );
+        },
+      });
+      await nextTick();
+      popupVisible.value = true;
+      await nextTick();
+
+      const input = wrapper.find('input');
+      await input.setValue('foo');
+      await nextTick();
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+      await input.trigger('keyup', { key: 'Enter', code: 'Enter' });
+      await new Promise((r) => setTimeout(r, 30));
+      await nextTick();
+
+      expect(onCreate).toHaveBeenCalledTimes(1);
+      expect(onCreate).toHaveBeenCalledWith('foo');
+      expect(document.querySelector('.t-select__create-option--special')).toBeFalsy();
+      expect(reactiveOptions.value.filter((item) => item.label === '选项foo')).toHaveLength(1);
+
+      // Entering 'foo' again and pressing Enter must not trigger onCreate a second time
+      await input.setValue('foo');
+      await nextTick();
+      expect(document.querySelector('.t-select__create-option--special')).toBeFalsy();
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+      await input.trigger('keyup', { key: 'Enter', code: 'Enter' });
+      await new Promise((r) => setTimeout(r, 30));
+      await nextTick();
+
+      expect(onCreate).toHaveBeenCalledTimes(1);
+      expect(reactiveOptions.value.filter((item) => item.label === '选项foo')).toHaveLength(1);
+      wrapper.unmount();
+    });
+
     it('renders panelTopContent and panelBottomContent', async () => {
       const wrapper = mount({
         render: () => (
