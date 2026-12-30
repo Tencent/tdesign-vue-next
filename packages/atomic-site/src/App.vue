@@ -1,27 +1,54 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue';
 import {
-  CheckIcon,
+  AppIcon,
+  BugIcon,
+  ChevronDownIcon,
   ChevronRightIcon,
   CloseIcon,
-  JumpIcon,
-  LogoGithubFilledIcon,
-  MenuIcon,
+  GitBranchIcon,
+  LayoutIcon,
+  MenuFoldIcon,
+  MenuUnfoldIcon,
   MoonIcon,
+  NotificationIcon,
+  RocketIcon,
   SearchIcon,
   SunnyIcon,
+  ViewModuleIcon,
 } from 'tdesign-icons-vue-next';
 import { Button } from '@tdesign/vue';
-import { cli, components, config, guides, quickStart, version, type Manager } from './docs';
+import { cli, config, guides, quickStart, version, type Manager } from './docs';
+import { components, tabs } from './components';
 import CodeBlock from './CodeBlock.vue';
 import Examples from './Examples.vue';
-import Hero from './Hero.vue';
+import Brand from './Brand.vue';
 
-const pages = [...guides, ...components];
-const current = ref('start');
+const groups = [
+  { title: '开始', english: 'Getting Started', icon: RocketIcon, items: guides },
+  {
+    title: '基础',
+    english: 'Basic',
+    icon: AppIcon,
+    items: components.filter((c) => ['button', 'link'].includes(c.id)),
+  },
+  { title: '布局', english: 'Layout', icon: LayoutIcon, items: components.filter((c) => c.id === 'divider') },
+  {
+    title: '数据展示',
+    english: 'Data Display',
+    icon: ViewModuleIcon,
+    items: components.filter((c) => ['avatar', 'badge', 'tag'].includes(c.id)),
+  },
+  { title: '反馈', english: 'Feedback', icon: NotificationIcon, items: components.filter((c) => c.id === 'spinner') },
+];
+const current = ref('button');
+const tab = ref('demo');
 const source = ref(true);
 const manager = ref<Manager>('npm');
 const menu = ref(false);
+const collapsed = ref(false);
+const folded = ref(new Set<string>());
+const stack = ref<HTMLDetailsElement>();
 const selected = ref(['button', 'tag', 'avatar']);
 const previewOnly = ref(false);
 const addCommand = computed(() => {
@@ -34,27 +61,28 @@ const query = ref('');
 const active = ref(-1);
 const submitted = ref(false);
 const component = computed(() => components.find((item) => item.id === current.value));
-const page = computed(() => pages.find((item) => item.id === current.value) || guides[0]);
-const sections = computed(() =>
-  current.value === 'cli' ? cli : current.value === 'config' ? config : quickStart(source.value),
-);
+const guide = computed(() => guides.find((item) => item.id === current.value) || guides[0]);
+const sectionsFor = (id: string) => (id === 'cli' ? cli : id === 'config' ? config : quickStart(source.value));
+const sections = computed(() => sectionsFor(current.value));
 const toc = computed(() =>
-  component.value ? ['安装', ...component.value.demos] : sections.value.map((section) => section.title),
-);
-const nextPage = computed(() => pages[pages.indexOf(page.value) + 1]);
-const searchIndex = computed(() =>
-  pages.flatMap((p) => {
-    const item = components.find((it) => it.id === p.id);
-    const titles = item
-      ? ['安装', ...item.demos]
-      : (p.id === 'cli' ? cli : p.id === 'config' ? config : quickStart(source.value)).map((s) => s.title);
-    const title = item ? item.title + ' ' + item.label : p.title;
-    return [{ id: p.id, title }, ...titles.map((text, i) => ({ id: p.id + '/' + i, title: title + ' / ' + text }))];
-  }),
+  component.value ? component.value.demos.map(([title]) => title) : sections.value.map((s) => s.title),
 );
 const searchResults = computed(() => {
   const needle = query.value.trim().toLowerCase();
-  return searchIndex.value.filter((it) => (needle ? it.title.toLowerCase().includes(needle) : !it.id.includes('/')));
+  return [...guides, ...components].flatMap((item) => {
+    const isComponent = 'demos' in item;
+    const title = isComponent ? item.title + ' ' + item.label : item.title + ' ' + item.english;
+    const links = [{ id: item.id, title }];
+    if (needle) {
+      const titles = isComponent ? item.demos.map(([name]) => name) : sectionsFor(item.id).map((s) => s.title);
+      titles.forEach((name, i) =>
+        links.push({ id: item.id + '/' + (i + Number(isComponent)), title: title + ' / ' + name }),
+      );
+      if (isComponent)
+        tabs.slice(1).forEach((t) => links.push({ id: item.id + '/' + t.id, title: title + ' / ' + t.title }));
+    }
+    return links.filter((link) => link.title.toLowerCase().includes(needle));
+  });
 });
 function openSearch() {
   menu.value = false;
@@ -66,26 +94,34 @@ function shortcut(event: KeyboardEvent) {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
     event.preventDefault();
     openSearch();
-  } else if (event.key === 'Escape') menu.value = false;
+  } else if (event.key === 'Escape') {
+    menu.value = false;
+    if (stack.value) stack.value.open = false;
+  }
 }
 function updateActive() {
-  const headings = document.querySelectorAll('article section');
   let position = -1;
+  const headings = document.querySelectorAll('.doc-section');
+  if (!headings.length) return;
+  const offset = parseFloat(getComputedStyle(headings[0]).scrollMarginTop) + 1;
   headings.forEach((el, i) => {
-    if (el.getBoundingClientRect().top <= 120) position = i;
+    if (el.getBoundingClientRect().top <= offset) position = i;
   });
   if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) position = headings.length - 1;
   active.value = position;
 }
 async function navigate() {
-  const [name, index] = location.hash.slice(1).split('/');
-  current.value = pages.find((p) => p.id === name)?.id || 'start';
-  document.title = page.value.title + ' · TDesign Atomic';
+  const [id, part] = location.hash.replace(/^#\/?/, '').split('/');
+  current.value = [...components, ...guides].find((p) => p.id === id)?.id || 'button';
+  tab.value = component.value && part === '0' ? 'cli' : tabs.find((t) => t.id === part)?.id || 'demo';
+  document.title = (component.value?.title || guide.value.title) + ' · TDesign Atomic';
   menu.value = false;
   submitted.value = false;
   search.value?.close();
+  if (stack.value) stack.value.open = false;
+  for (const group of groups) if (group.items.some((p) => p.id === current.value)) folded.value.delete(group.title);
   await nextTick();
-  const anchor = document.getElementById('section-' + index);
+  const anchor = document.getElementById('section-' + part);
   if (anchor) anchor.scrollIntoView();
   else window.scrollTo(0, 0);
   updateActive();
@@ -93,6 +129,9 @@ async function navigate() {
 function follow(id: string) {
   if (location.hash === '#' + id) navigate();
   else location.hash = id;
+}
+function outside(event: MouseEvent) {
+  if (stack.value && !stack.value.contains(event.target as Node)) stack.value.open = false;
 }
 watch(
   dark,
@@ -107,144 +146,180 @@ onMounted(() => {
   window.addEventListener('hashchange', navigate);
   window.addEventListener('scroll', updateActive, { passive: true });
   window.addEventListener('keydown', shortcut);
+  document.addEventListener('click', outside);
 });
 onUnmounted(() => {
   window.removeEventListener('hashchange', navigate);
   window.removeEventListener('scroll', updateActive);
   window.removeEventListener('keydown', shortcut);
+  document.removeEventListener('click', outside);
 });
 </script>
 
 <template>
   <header class="bar">
-    <div class="bar-inner">
-      <button class="mobile icon" aria-label="切换菜单" :aria-expanded="menu" @click="menu = !menu">
-        <CloseIcon v-if="menu" /><MenuIcon v-else />
-      </button>
-      <a class="brand" href="#start" @click.prevent="follow('start')"
-        ><img src="/logo.svg" alt="" />TDesign <span>Atomic</span></a
-      >
-      <span class="version">v{{ version }}</span>
-      <div class="tools">
-        <button class="search" aria-label="搜索文档" @click="openSearch">
-          <SearchIcon /><span>搜索文档</span><kbd>⌘ K</kbd>
-        </button>
-        <a
-          class="icon"
-          href="https://github.com/Tencent/tdesign-vue-next/tree/dev/atomic/packages/atomic"
-          target="_blank"
-          rel="noopener"
-          aria-label="GitHub"
-          ><LogoGithubFilledIcon
-        /></a>
-        <button class="icon" :aria-label="dark ? '切换到浅色模式' : '切换到深色模式'" @click="dark = !dark">
-          <SunnyIcon v-if="dark" /><MoonIcon v-else />
-        </button>
+    <a class="brand" href="#start" aria-label="TDesign Atomic" @click.prevent="follow('start')"><Brand /></a>
+    <details ref="stack" class="stack">
+      <summary aria-label="版本与相关资源"><ChevronDownIcon /></summary>
+      <div>
+        <strong>Vue 3 · Tailwind CSS v4</strong>
+        <a href="https://www.npmjs.com/package/@tdesign/vue" target="_blank" rel="noopener"
+          >@tdesign/vue · v{{ version }}</a
+        >
+        <a href="https://www.npmjs.com/package/@tdesign/cli" target="_blank" rel="noopener">@tdesign/cli</a>
+        <a href="#config" @click.prevent="follow('config')">项目配置</a>
       </div>
+    </details>
+    <nav class="top-nav" aria-label="主导航">
+      <a
+        href="#start"
+        :aria-current="!component && current !== 'cli' ? 'page' : undefined"
+        @click.prevent="follow('start')"
+        >首页</a
+      >
+      <a href="#button" :aria-current="component ? 'page' : undefined" @click.prevent="follow('button')">组件</a>
+      <a href="#cli" :aria-current="current === 'cli' ? 'page' : undefined" @click.prevent="follow('cli')">CLI</a>
+    </nav>
+    <div class="tools">
+      <button class="search" aria-label="搜索文档" @click="openSearch">
+        <SearchIcon /><span>Search</span><kbd>⌘K</kbd>
+      </button>
+      <a
+        class="icon"
+        href="https://github.com/Tencent/tdesign-vue-next/issues"
+        target="_blank"
+        rel="noopener"
+        aria-label="反馈问题"
+        ><BugIcon
+      /></a>
+      <a
+        class="icon"
+        href="https://github.com/Tencent/tdesign-vue-next/tree/dev/atomic/packages/atomic"
+        target="_blank"
+        rel="noopener"
+        aria-label="GitHub"
+        ><GitBranchIcon
+      /></a>
+      <div class="themes">
+        <button aria-label="浅色模式" :aria-pressed="!dark" @click="dark = false"><SunnyIcon /></button>
+        <button aria-label="深色模式" :aria-pressed="dark" @click="dark = true"><MoonIcon /></button>
+      </div>
+      <button class="mobile" aria-label="切换菜单" :aria-expanded="menu" @click="menu = !menu">
+        <CloseIcon v-if="menu" /><svg
+          v-else
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          width="20"
+          height="20"
+          stroke="currentColor"
+          stroke-width="1.5"
+        >
+          <path d="M1 4h18M1 10h18M1 16h18" />
+        </svg>
+      </button>
     </div>
   </header>
-  <div class="layout">
+  <div class="layout" :class="{ collapsed }">
     <button v-if="menu" class="mask" aria-label="关闭菜单" @click="menu = false"></button>
-    <nav :class="{ visible: menu }" aria-label="文档导航">
-      <div
-        v-for="group in [
-          { title: '开发指南', items: guides },
-          { title: '组件', items: components },
-        ]"
-        :key="group.title"
-        class="nav-group"
-      >
-        <h2>
-          {{ group.title }}<small v-if="group.items === components">{{ components.length }}</small>
-        </h2>
-        <a
-          v-for="p in group.items"
-          :key="p.id"
-          :href="'#' + p.id"
-          :aria-current="current === p.id ? 'page' : undefined"
-          @click.prevent="follow(p.id)"
-        >
-          <component :is="p.icon" />{{ p.title }}<span v-if="'label' in p">{{ p.label }}</span>
-        </a>
-      </div>
-      <div class="nav-group resources">
-        <h2>相关资源</h2>
-        <a href="https://www.npmjs.com/package/@tdesign/vue" target="_blank" rel="noopener">@tdesign/vue<JumpIcon /></a>
-        <a href="https://www.npmjs.com/package/@tdesign/cli" target="_blank" rel="noopener">@tdesign/cli<JumpIcon /></a>
-      </div>
-    </nav>
-    <main>
-      <Hero v-if="current === 'start'" />
-      <article :key="current">
-        <div class="heading">
-          <component :is="current === 'start' ? 'h2' : 'h1'"
-            >{{ page.title }} <span v-if="component">{{ component.label }}</span></component
+    <nav class="sidebar" :class="{ visible: menu }" aria-label="文档导航">
+      <div class="groups">
+        <div v-for="group in groups" :key="group.title" class="nav-group">
+          <button
+            :aria-expanded="!folded.has(group.title)"
+            @click="folded.has(group.title) ? folded.delete(group.title) : folded.add(group.title)"
           >
-          <div v-if="current === 'start' || component" class="modes">
-            <button :aria-pressed="source" @click="source = true">CLI 源码</button>
-            <button :aria-pressed="!source" @click="source = false">npm 包</button>
+            <component :is="group.icon" />{{ group.title }}<span>{{ group.english }}</span
+            ><ChevronDownIcon />
+          </button>
+          <div v-show="!folded.has(group.title)">
+            <a
+              v-for="item in group.items"
+              :key="item.id"
+              :href="'#' + item.id"
+              :aria-current="current === item.id ? 'page' : undefined"
+              @click.prevent="follow(item.id)"
+            >
+              <template v-if="'label' in item"
+                >{{ item.label }}<span>{{ item.title }}</span></template
+              >
+              <template v-else
+                >{{ item.title }}<span>{{ item.english }}</span></template
+              >
+            </a>
           </div>
         </div>
-        <template v-if="!component">
-          <p v-if="current === 'start'" class="intro">
-            {{
-              source
-                ? '使用 @tdesign/cli 将组件源码添加到项目，按需修改。'
-                : '安装 @tdesign/vue，直接从 npm 包导入组件。'
-            }}
+      </div>
+      <button class="fold" :aria-label="collapsed ? '展开导航' : '收起导航'" @click="collapsed = !collapsed">
+        <MenuUnfoldIcon v-if="collapsed" /><template v-else><MenuFoldIcon />收起导航</template>
+      </button>
+      <button class="mobile switch-theme" @click="dark = !dark">
+        <SunnyIcon v-if="dark" /><MoonIcon v-else />{{ dark ? '浅色模式' : '深色模式' }}
+      </button>
+    </nav>
+    <main :key="current">
+      <template v-if="component">
+        <h1>{{ component.title }} {{ component.label }}</h1>
+        <p class="summary">{{ component.summary }}</p>
+        <nav class="tabs" aria-label="组件文档">
+          <a
+            v-for="t in tabs"
+            :key="t.id"
+            :href="'#' + current + '/' + t.id"
+            :aria-current="tab === t.id ? 'page' : undefined"
+            @click.prevent="follow(current + '/' + t.id)"
+            ><component :is="t.icon" />{{ t.title }}</a
+          >
+        </nav>
+      </template>
+      <template v-else>
+        <h1>{{ guide.english }} {{ guide.title }}</h1>
+        <p class="summary">{{ guide.summary }}</p>
+        <div v-if="current === 'start'" class="tabs">
+          <button :aria-pressed="source" @click="source = true">CLI 源码</button>
+          <button :aria-pressed="!source" @click="source = false">npm 包</button>
+        </div>
+      </template>
+      <div class="article">
+        <article v-if="!component">
+          <p v-if="current === 'start'" class="requirements">
+            准备好 Node.js 22+、Vue 3.5+ 和<a href="#config/2">Tailwind CSS v4 <ChevronRightIcon /></a>
           </p>
-          <p v-else-if="current === 'cli'" class="intro">
-            使用 @tdesign/cli 查看和添加组件。下列命令在已有项目的根目录执行。
-          </p>
-          <p v-else class="intro">管理组件版本、存放目录和 Tailwind CSS 样式入口。</p>
-          <div v-if="current === 'start'" class="requirements">
-            <CheckIcon />Node.js 22+ <i /> Vue 3.5+ <i /> <a href="#config/2">Tailwind CSS v4 <ChevronRightIcon /></a>
-          </div>
-          <div :class="{ steps: current === 'start' }">
-            <section v-for="(part, i) in sections" :id="'section-' + i" :key="part.title">
-              <h2>
-                <span v-if="current === 'start'" class="step">{{ i + 1 }}</span
-                >{{ part.title }}
-              </h2>
-              <p>{{ part.text }}</p>
-              <template v-if="part.picker">
-                <fieldset class="picker" aria-label="生成安装命令">
-                  <label v-for="item in components" :key="item.id">
-                    <input v-model="selected" type="checkbox" :value="item.id" />
-                    {{ item.title }}
-                  </label>
-                  <label><input v-model="previewOnly" type="checkbox" />仅预览</label>
-                </fieldset>
-                <CodeBlock v-if="selected.length" v-model="manager" :command="addCommand" />
-                <p v-else>请选择至少一个组件。</p>
-              </template>
-              <CodeBlock v-else-if="part.command" v-model="manager" :command="part.command" :install="part.install" />
-              <CodeBlock v-if="part.file" :file="part.file" :code="part.code" />
-              <div v-if="current === 'start' && i === sections.length - 1" class="result">
-                <Button theme="primary" @click="submitted = !submitted">{{ submitted ? '已提交' : '确认提交' }}</Button>
-                <a href="#button">更多按钮示例<ChevronRightIcon /></a>
-              </div>
-            </section>
-          </div>
-        </template>
-        <Examples v-else v-model="manager" :item="component" :source="source" />
-        <footer>
-          <a v-if="current !== 'start'" href="#start">返回快速开始</a>
-          <a v-if="nextPage" :href="'#' + nextPage.id">下一页 · {{ nextPage.title }}<ChevronRightIcon /></a>
-        </footer>
-      </article>
+          <section v-for="(part, i) in sections" :id="'section-' + i" :key="part.title" class="doc-section">
+            <h2>
+              <span>{{ String(i + 1).padStart(2, '0') }}.</span>{{ part.title }}
+            </h2>
+            <p>{{ part.text }}</p>
+            <template v-if="part.picker">
+              <fieldset class="picker" aria-label="生成安装命令">
+                <label v-for="item in components" :key="item.id"
+                  ><input v-model="selected" type="checkbox" :value="item.id" />{{ item.title }}</label
+                >
+                <label><input v-model="previewOnly" type="checkbox" />仅预览</label>
+              </fieldset>
+              <CodeBlock v-if="selected.length" v-model="manager" :command="addCommand" />
+              <p v-else>请选择至少一个组件。</p>
+            </template>
+            <CodeBlock v-else-if="part.command" v-model="manager" :command="part.command" :install="part.install" />
+            <CodeBlock v-if="part.file" :file="part.file" :code="part.code" />
+            <div v-if="current === 'start' && i === sections.length - 1" class="result">
+              <Button theme="primary" @click="submitted = !submitted">{{ submitted ? '已提交' : '确认提交' }}</Button>
+              <a href="#button">更多按钮示例<ChevronRightIcon /></a>
+            </div>
+          </section>
+        </article>
+        <Examples v-else v-model="manager" v-model:source="source" :tab="tab" :item="component" />
+        <aside v-if="!component || tab === 'demo'" aria-label="本页目录">
+          <a
+            v-for="(title, i) in toc"
+            :key="title"
+            :class="{ selected: active === i }"
+            :href="'#' + current + '/' + (i + Number(!!component))"
+            @click.prevent="follow(current + '/' + (i + Number(!!component)))"
+            >{{ title }}</a
+          >
+        </aside>
+      </div>
     </main>
-    <aside>
-      <h2>本页目录</h2>
-      <a
-        v-for="(title, i) in toc"
-        :key="title"
-        :class="{ selected: active === i || (active < 0 && i === 0) }"
-        :href="'#' + current + '/' + i"
-        @click.prevent="follow(current + '/' + i)"
-        >{{ title }}</a
-      >
-    </aside>
   </div>
   <dialog ref="search" aria-label="搜索文档" @click.self="search?.close()">
     <div class="search-field">

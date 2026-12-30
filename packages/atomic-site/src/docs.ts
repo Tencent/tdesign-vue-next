@@ -1,15 +1,3 @@
-import {
-  ButtonIcon,
-  LinkIcon,
-  LoadingIcon,
-  MinusIcon,
-  NotificationIcon,
-  RocketIcon,
-  SettingIcon,
-  TagIcon,
-  TerminalIcon,
-  UserIcon,
-} from 'tdesign-icons-vue-next';
 import { version } from '@tdesign/vue/package.json';
 import { version as presetVersion } from '@tdesign/preset-tailwind/package.json';
 
@@ -17,65 +5,23 @@ export const installPackages = `@tdesign/vue@alpha @tdesign/preset-tailwind@${pr
 
 export { version };
 export const guides = [
-  { id: 'start', title: '快速开始', icon: RocketIcon },
-  { id: 'cli', title: 'CLI 命令', icon: TerminalIcon },
-  { id: 'config', title: '项目配置', icon: SettingIcon },
-];
-
-export const components = [
   {
-    id: 'avatar',
-    title: 'Avatar',
-    label: '头像',
-    icon: UserIcon,
-    demos: ['基础用法', '形状', '尺寸', '文字头像', '头像组', '堆叠方向', '显示数量'],
+    id: 'start',
+    title: '快速开始',
+    english: 'Getting Started',
+    summary: '在 Vue 3 项目中使用 TDesign Atomic，按需复制源码或直接引入 npm 包。',
   },
   {
-    id: 'badge',
-    title: 'Badge',
-    label: '徽标',
-    icon: NotificationIcon,
-    demos: ['小红点', '数字徽标', '自定义内容', '尺寸', '形状', '位置偏移'],
+    id: 'cli',
+    title: 'CLI 命令',
+    english: 'CLI',
+    summary: '通过 @tdesign/cli 查看、添加和更新组件。请在已有项目的根目录执行以下命令。',
   },
   {
-    id: 'button',
-    title: 'Button',
-    label: '按钮',
-    icon: ButtonIcon,
-    demos: [
-      '基础用法',
-      '带图标的按钮',
-      '幽灵按钮',
-      '块级按钮',
-      '主题色',
-      '禁用状态',
-      '图标按钮',
-      '形状',
-      '加载状态',
-      '自定义元素',
-    ],
-  },
-  {
-    id: 'divider',
-    title: 'Divider',
-    label: '分割线',
-    icon: MinusIcon,
-    demos: ['水平分割线', '垂直分割线', '带文字的分割线'],
-  },
-  {
-    id: 'link',
-    title: 'Link',
-    label: '链接',
-    icon: LinkIcon,
-    demos: ['基础用法', '下划线', '图标', '悬停效果', '禁用状态', '尺寸'],
-  },
-  { id: 'spinner', title: 'Spinner', label: '加载指示器', icon: LoadingIcon, demos: ['基础用法'] },
-  {
-    id: 'tag',
-    title: 'Tag',
-    label: '标签',
-    icon: TagIcon,
-    demos: ['基础用法', '图标', '可关闭标签', '可选标签', '标签组', '文字省略', '尺寸', '形状', '自定义颜色'],
+    id: 'config',
+    title: '项目配置',
+    english: 'Configuration',
+    summary: '管理组件版本、源码目录和 Tailwind CSS 样式入口。',
   },
 ];
 

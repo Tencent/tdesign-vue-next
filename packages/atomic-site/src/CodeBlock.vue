@@ -54,7 +54,9 @@ onBeforeUnmount(() => clearTimeout(timer));
           {{ name }}
         </button>
       </template>
-      <span v-else>{{ file }}</span>
+      <slot v-else
+        ><span>{{ file }}</span></slot
+      >
       <button class="copy" aria-label="复制代码" title="复制代码" @click="copy">
         <span role="status">{{ message }}</span
         ><CheckIcon v-if="message === '已复制'" /><CopyIcon v-else />
