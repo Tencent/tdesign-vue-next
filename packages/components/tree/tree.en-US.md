@@ -118,8 +118,10 @@ disabled | Boolean | - | required。node disabled state | Y
 expanded | Boolean | - | required | Y
 indeterminate | Boolean | - | required | Y
 loading | Boolean | - | required | Y
+level | Number | - | level of the current node | Y
 `TreeNodeState` | \- | - | extends `TreeNodeState` | N
-### TreeNodeModel
+
+### TreeNodeModel Methods
 
 name | params | return | description
 -- | -- | -- | --

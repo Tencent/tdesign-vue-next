@@ -118,8 +118,10 @@ disabled | Boolean | - | 必需。禁用状态 | Y
 expanded | Boolean | - | 必需。当前节点是否展开 | Y
 indeterminate | Boolean | - | 必需。当前节点是否处于半选状态 | Y
 loading | Boolean | - | 必需。当前节点是否处于加载中状态 | Y
+level | Number | - | 当前节点层级 | Y
 `TreeNodeState` | \- | - | 继承 `TreeNodeState` 中的全部属性 | N
-### TreeNodeModel
+
+### TreeNodeModel 方法
 
 名称 | 参数 | 返回值 | 描述
 -- | -- | -- | --
