@@ -24,7 +24,7 @@ const props = withDefaults(defineProps<TdAvatarRootProps>(), {
   shape: 'circle',
   hideOnLoadFailed: false,
 });
-const forwarded = useForwardProps(reactiveOmit(props, 'size', 'shape'));
+const forwarded = useForwardProps(reactiveOmit(props, 'size', 'shape', 'imageProps'));
 
 const tdGroupContext = injectTAvatarGroupContext(null);
 
@@ -50,8 +50,8 @@ const localStyle = computed(() =>
     : {},
 );
 
-const { alt, onError, hideOnLoadFailed } = toRefs(props);
-provideTAvatarRootContext({ alt, onError, hideOnFailed, hideOnLoadFailed });
+const { alt, onError, hideOnLoadFailed, imageProps } = toRefs(props);
+provideTAvatarRootContext({ alt, onError, hideOnFailed, hideOnLoadFailed, imageProps });
 </script>
 
 <template>

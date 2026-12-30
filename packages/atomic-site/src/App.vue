@@ -11,6 +11,8 @@ import {
   Divider,
   Empty,
   Link,
+  Skeleton,
+  Space,
   Spinner,
   Tag,
   TagCheck,
@@ -162,6 +164,32 @@ const tagMultipleOptions = [
         <TimelineItem label="2022-02-01" dot-color="success">事件二</TimelineItem>
         <TimelineItem label="2022-03-01" dot-color="warning">事件三</TimelineItem>
       </Timeline>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <span>Skeleton：</span>
+      <div class="flex flex-col gap-4">
+        <Skeleton theme="avatar" />
+        <Skeleton theme="paragraph" />
+        <Skeleton animation="flashed" theme="text" />
+      </div>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <span>Space：</span>
+      <Space>
+        <Button>Button</Button>
+        <Button>Button</Button>
+        <Button>Button</Button>
+      </Space>
+      <Space direction="vertical" align="center">
+        <Button variant="outline">Button</Button>
+        <Button variant="outline">Button</Button>
+      </Space>
+      <Space :separator="'|'">
+        <span>文本一</span>
+        <span>文本二</span>
+      </Space>
     </section>
   </main>
 </template>

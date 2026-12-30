@@ -15668,7 +15668,9 @@ snapshots:
       immer: 10.2.0
       zod: 4.5.4
 
-  '@tdesign/atomic-shared@file:packages/common/atomic-shared': {}
+  '@tdesign/atomic-shared@file:packages/common/atomic-shared':
+    dependencies:
+      es-toolkit: 1.54.0
 
   '@tdesign/preset-tailwind@file:packages/common/preset/tailwind':
     dependencies:

@@ -52,6 +52,7 @@ const contentOrDefault = computed(() => props.content || props.default);
     :alt="alt"
     :on-error="onError"
     :hide-on-load-failed="hideOnLoadFailed"
+    :image-props="imageProps"
   >
     <slot>
       <TAvatarImage v-if="image" :src="image" :alt="alt" />
