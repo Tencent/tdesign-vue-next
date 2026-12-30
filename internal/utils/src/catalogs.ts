@@ -2,7 +2,7 @@ export const catalogs = {
   atomic: {
     '@tailwindcss/vite': '^4.3.5',
     'class-variance-authority': '^0.7.1',
-    'reka-ui': '^2.11.0',
+    'reka-ui': '^2.13.1',
     tailwindcss: '^4.3.5',
   },
   bundle: {

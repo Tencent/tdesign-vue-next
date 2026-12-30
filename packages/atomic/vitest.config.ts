@@ -16,6 +16,7 @@ export default defineConfig({
   test: {
     name: 'atomic',
     environment: 'jsdom',
+    setupFiles: [fileURLToPath(new URL('./vitest.setup.ts', import.meta.url))],
     include: [fileURLToPath(new URL('./components/**/__test__/*.test.ts', import.meta.url))],
   },
   plugins: [vue()],

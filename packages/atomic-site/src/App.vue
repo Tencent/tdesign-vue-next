@@ -5,6 +5,8 @@ import {
   AvatarGroup,
   Badge,
   Button,
+  Collapse,
+  CollapsePanel,
   ConfigProvider,
   Descriptions,
   DescriptionsItem,
@@ -19,6 +21,8 @@ import {
   TagCheckGroup,
   Timeline,
   TimelineItem,
+  Tooltip,
+  TooltipProvider,
 } from '@tdesign/vue';
 
 const tagOptions = [
@@ -173,6 +177,38 @@ const tagMultipleOptions = [
         <Skeleton theme="paragraph" />
         <Skeleton animation="flashed" theme="text" />
       </div>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <span>Collapse：</span>
+      <Collapse :default-value="['item-1']">
+        <CollapsePanel value="item-1" header="这是一个折叠标题">
+          <div class="py-3">这部分是每个折叠面板折叠或展开的内容，可根据不同业务或用户的使用诉求，进行自定义填充。</div>
+        </CollapsePanel>
+        <CollapsePanel value="item-2" header="设置默认展开项" destroy-on-collapse>
+          <div class="py-3">这部分是每个折叠面板折叠或展开的内容，可根据不同业务或用户的使用诉求，进行自定义填充。</div>
+        </CollapsePanel>
+      </Collapse>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <span>Tooltip：</span>
+      <TooltipProvider>
+        <div class="flex flex-wrap items-center gap-4">
+          <Tooltip content="文字提示仅展示文本内容">
+            <Button variant="outline"> 悬浮时触发（默认） </Button>
+          </Tooltip>
+          <Tooltip content="文字提示仅展示文本内容" trigger="click">
+            <Button variant="outline"> 点击时触发 </Button>
+          </Tooltip>
+          <Tooltip content="文字提示仅展示文本内容" theme="primary" placement="bottom-right">
+            <Button theme="primary"> primary 主题 </Button>
+          </Tooltip>
+          <Tooltip content="不带箭头的文字提示" :show-arrow="false">
+            <Button variant="outline"> 不带箭头 </Button>
+          </Tooltip>
+        </div>
+      </TooltipProvider>
     </section>
 
     <section class="flex flex-col gap-3">
