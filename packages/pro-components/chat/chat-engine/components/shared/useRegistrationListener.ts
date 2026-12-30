@@ -1,4 +1,4 @@
-import { ref, computed, watch, unref, type Component, type Ref, type ComputedRef } from 'vue';
+import { shallowRef, computed, watch, unref, type Component, type Ref, type ComputedRef } from 'vue';
 
 interface UseRegistrationListenerOptions {
   /** 组件唯一标识 */
@@ -25,39 +25,30 @@ interface UseRegistrationListenerResult {
 export function useRegistrationListener(options: UseRegistrationListenerOptions): UseRegistrationListenerResult {
   const { componentKey, eventName, eventDetailKey, getRenderFunction } = options;
 
-  // 注册状态
-  const isRegistered = ref(!!getRenderFunction(unref(componentKey)));
+  const MemoizedComponent = shallowRef<Component | null>(null);
+  const isRegistered = computed(() => !!MemoizedComponent.value);
 
-  // 监听组件注册事件，支持动态注册
   watch(
-    [() => unref(componentKey), () => unref(eventName), () => unref(eventDetailKey), isRegistered],
-    ([key, evtName, detailKey, registered]) => {
-      if (!registered) {
-        const handleRegistered = (event: CustomEvent) => {
-          // 精确匹配
-          if (event.detail?.[detailKey] === key) {
-            isRegistered.value = true;
-          }
-        };
+    () => unref(componentKey),
+    (key, _, onCleanup) => {
+      // 同一条消息可能切换组件类型。先检查新 key，避免错过已触发的注册事件。
+      const resolveComponent = () => {
+        MemoizedComponent.value = getRenderFunction(key);
+        return !!MemoizedComponent.value;
+      };
+      if (resolveComponent() || typeof window === 'undefined') return;
 
-        window.addEventListener(evtName, handleRegistered as EventListener);
+      const handleRegistered: EventListener = (event) => {
+        if ((event as CustomEvent).detail?.[eventDetailKey] === key && resolveComponent()) {
+          window.removeEventListener(eventName, handleRegistered);
+        }
+      };
 
-        return () => {
-          window.removeEventListener(evtName, handleRegistered as EventListener);
-        };
-      }
+      window.addEventListener(eventName, handleRegistered);
+      onCleanup(() => window.removeEventListener(eventName, handleRegistered));
     },
     { immediate: true },
   );
-
-  // 使用 registry 的缓存渲染函数
-  const MemoizedComponent = computed(() => {
-    // 显式依赖 isRegistered，确保注册状态变化时重新计算
-    if (!isRegistered.value) {
-      return null;
-    }
-    return getRenderFunction(unref(componentKey));
-  });
 
   return { isRegistered, MemoizedComponent };
 }
