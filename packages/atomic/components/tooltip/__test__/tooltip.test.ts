@@ -203,10 +203,13 @@ describe('Tooltip controlled open', () => {
   });
 
   it('emits update:open with the requested value when toggled from the trigger', async () => {
-    const wrapper = mountWithProvider(`
+    const wrapper = mountWithProvider(
+      `
 <Tooltip content="Emitting tooltip" trigger="click" @update:open="onOpenChange">
   <button>Emit trigger</button>
-</Tooltip>`);
+</Tooltip>`,
+      () => ({ onOpenChange: vi.fn() }),
+    );
 
     await wrapper.find('button').trigger('click');
     await nextTick();
@@ -232,6 +235,56 @@ describe('Tooltip controlled open', () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+
+  it('closes the earlier controlled tooltip when two open in the same tick', async () => {
+    const aOpen = ref(false);
+    const bOpen = ref(false);
+    mountRealPortal(
+      `
+<Tooltip content="Tooltip A" v-model:open="aOpen" :destroyOnClose="false">
+  <button>Tooltip A trigger</button>
+</Tooltip>
+<Tooltip content="Tooltip B" v-model:open="bOpen" :destroyOnClose="false">
+  <button>Tooltip B trigger</button>
+</Tooltip>`,
+      () => ({ aOpen, bOpen }),
+    );
+
+    const findContent = (text: string) =>
+      Array.from(document.body.querySelectorAll('[data-slot="tooltip-content"]')).find((el) =>
+        el.textContent?.includes(text),
+      ) as HTMLElement | undefined;
+
+    aOpen.value = true;
+    await nextTick();
+    await nextTick();
+    aOpen.value = false;
+    await nextTick();
+    await nextTick();
+
+    bOpen.value = true;
+    await nextTick();
+    await nextTick();
+    bOpen.value = false;
+    await nextTick();
+    await nextTick();
+
+    expect(findContent('Tooltip A')).toBeTruthy();
+    expect(findContent('Tooltip B')).toBeTruthy();
+    expect(findContent('Tooltip A')?.hasAttribute('hidden')).toBe(true);
+    expect(findContent('Tooltip B')?.hasAttribute('hidden')).toBe(true);
+
+    aOpen.value = true;
+    bOpen.value = true;
+    await nextTick();
+    await nextTick();
+    await nextTick();
+
+    // reka-ui 2.13.1 scopes `tooltip.open` to the opening root, so B's
+    // broadcast closes A (sibling close) while B itself stays open.
+    expect(findContent('Tooltip A')?.hasAttribute('hidden')).toBe(true);
+    expect(findContent('Tooltip B')?.hasAttribute('hidden')).toBe(false);
   });
 });
 

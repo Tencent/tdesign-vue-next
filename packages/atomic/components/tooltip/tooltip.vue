@@ -7,7 +7,7 @@ import type { TdTooltipTriggerProps } from './tooltip-trigger.vue';
 import { popupPlacementMap } from '@tdesign/atomic-shared';
 import { RenderStringOrComponent } from '../../shared';
 import { reactiveOmit, reactivePick, useTimeoutFn } from '@vueuse/core';
-import { computed, getCurrentInstance, onBeforeUnmount, ref, watch } from 'vue';
+import { computed, getCurrentInstance, ref, watch } from 'vue';
 import TTooltipArrow from './tooltip-arrow.vue';
 import TTooltipContent from './tooltip-content.vue';
 import TTooltipRoot from './tooltip-root.vue';
@@ -64,65 +64,7 @@ watch(
 );
 const keepMounted = computed(() => props.destroyOnClose === false && everOpened.value);
 
-// reka-ui broadcasts `tooltip.open` whenever a tooltip opens so sibling tooltips
-// close. A force-mounted content (`destroyOnClose=false`) is already listening
-// for that event, so the tooltip that is opening receives its own broadcast and
-// closes itself. Track only the current opening window (cleared after the
-// update commits) and ignore a re-entrant close while that dispatch is in
-// flight, so defaultOpen/closed tooltips never leave stale state that could
-// swallow another tooltip's close.
-let openingWindow = false;
-let openingWithMountedContent = false;
-let ignoreSelfClose = false;
-
-watch(
-  innerOpen,
-  (val, oldVal) => {
-    if (val && oldVal === false) {
-      openingWindow = true;
-      // Only content mounted before this opening can receive the self-broadcast;
-      // the first open mounts it after the event has already been dispatched.
-      openingWithMountedContent = props.trigger === 'hover' && props.destroyOnClose === false && everOpened.value;
-    }
-  },
-  { flush: 'sync' },
-);
-
-watch(
-  innerOpen,
-  () => {
-    openingWindow = false;
-  },
-  { flush: 'post' },
-);
-
-function handleTooltipOpenEvent() {
-  if (openingWindow && openingWithMountedContent) {
-    ignoreSelfClose = true;
-  }
-}
-
-if (typeof document !== 'undefined') {
-  // Register during setup so this listener is in place before child content's
-  // mounted listener; the target-phase order must not let content close first.
-  document.addEventListener('tooltip.open', handleTooltipOpenEvent, true);
-}
-
-onBeforeUnmount(() => {
-  if (typeof document !== 'undefined') {
-    document.removeEventListener('tooltip.open', handleTooltipOpenEvent, true);
-  }
-  openingWindow = false;
-  openingWithMountedContent = false;
-  ignoreSelfClose = false;
-});
-
 function onRootOpenChange(val: boolean) {
-  if (!val && ignoreSelfClose) {
-    ignoreSelfClose = false;
-    return;
-  }
-  if (val) ignoreSelfClose = false;
   // Always mirror the root's open change into innerOpen so the reka-ui root
   // (whose `open` prop is bound to innerOpen) sees the update in the same
   // tick. In controlled mode the consumer is still the source of truth via
