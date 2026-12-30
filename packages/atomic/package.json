@@ -1,6 +1,6 @@
 {
   "name": "@tdesign/vue",
-  "version": "1.0.0-alpha.0",
+  "version": "0.0.0-alpha.1",
   "title": "@tdesign/vue",
   "description": "TDesign atomic components for Vue",
   "keywords": [
@@ -17,17 +17,17 @@
     "url": "git+https://github.com/Tencent/tdesign-vue-next.git",
     "directory": "packages/atomic"
   },
-  "homepage": "https://github.com/Tencent/tdesign-vue-next/blob/develop/packages/atomic/README.md",
+  "homepage": "https://github.com/Tencent/tdesign-vue-next/blob/dev/atomic/packages/atomic/README.md",
   "bugs": {
     "url": "https://github.com/Tencent/tdesign-vue-next/issues"
   },
   "type": "module",
   "sideEffects": false,
   "files": [
-    "components",
-    "shared",
-    "index.ts",
-    "env.d.ts",
+    "dist/index.js",
+    "dist/types",
+    "dist/source",
+    "dist/registry.json",
     "README.md"
   ],
   "main": "./index.ts",
@@ -42,7 +42,6 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "@tdesign/atomic-shared": "file:../common/atomic-shared",
     "@vueuse/core": "catalog:deps",
     "class-variance-authority": "catalog:atomic",
     "reka-ui": "catalog:atomic",
@@ -52,10 +51,32 @@
     "vue": ">=3.5.0"
   },
   "devDependencies": {
+    "@types/node": "catalog:types",
     "@vitejs/plugin-vue": "catalog:bundle",
+    "tsx": "catalog:bundle",
     "typescript": "catalog:types",
     "vite": "catalog:bundle",
     "vue": "catalog:deps",
-    "vue-tsc": "catalog:types"
+    "vue-tsc": "catalog:types",
+    "yaml": "^2.9.0"
+  },
+  "scripts": {
+    "build": "tsc -p scripts && node --import tsx scripts/build.ts && vue-tsc -p tsconfig.build.json",
+    "prepack": "pnpm run build"
+  },
+  "publishConfig": {
+    "access": "public",
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/types/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./source": "./dist/source/index.ts",
+      "./package.json": "./package.json",
+      "./registry.json": "./dist/registry.json"
+    }
   }
 }

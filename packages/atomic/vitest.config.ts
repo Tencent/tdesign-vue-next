@@ -4,13 +4,8 @@ import vue from '@vitejs/plugin-vue';
 
 export default defineConfig({
   resolve: {
-    // @tdesign/atomic-shared 的 development 条件指向 TS 源码，
-    // 让 @vue/compiler-sfc 能解析 defineProps 泛型的 extends 基类类型
-    conditions: ['development'],
-  },
-  ssr: {
-    resolve: {
-      conditions: ['development'],
+    alias: {
+      '@tdesign/atomic-shared': fileURLToPath(new URL('../common/atomic-shared/src/index.ts', import.meta.url)),
     },
   },
   test: {
