@@ -1,3 +1,7 @@
+import { mount } from '@vue/test-utils';
+import { markRaw } from 'vue';
+import { Input } from '../../input';
+import { Table, type PrimaryTableInstanceFunctions } from '..';
 import { getNormalTableMount, getEmptyDataTableMount } from './mount';
 
 describe('BaseTable Component', () => {
@@ -429,5 +433,58 @@ describe('BaseTable Component', () => {
     expect(onPageChange).toHaveBeenCalledTimes(1);
     // 断言滚动条回到顶部
     expect(scrollElement.scrollTop).toBe(0);
+  });
+});
+
+describe('Table', () => {
+  describe('scenarios', () => {
+    describe('editable row validation', () => {
+      const render = (editableRowKeys: string[], keepEditMode = false) => {
+        const edit = { component: markRaw(Input), keepEditMode, rules: [{ required: true, message: '不能为空' }] };
+        const wrapper = mount(Table, {
+          props: {
+            rowKey: 'key',
+            data: [
+              { key: 'row__1', name: '' },
+              { key: 'row', name: '' },
+            ],
+            editableRowKeys,
+            columns: [{ colKey: 'name', edit }],
+          },
+        });
+        return { wrapper, table: wrapper.vm as unknown as PrimaryTableInstanceFunctions };
+      };
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/4848
+      it('skips non-editable rows and preserves the previous table validation result', async () => {
+        const { wrapper, table } = render(['row']);
+        const { result } = await table.validateTableData();
+        expect(await table.validateRowData('row__1')).toEqual({ trigger: 'parent', result: [] });
+        expect(wrapper.find('.t-is-error').exists()).toBe(true);
+
+        await wrapper.get('tbody input').setValue('张三');
+        await table.validateRowData('row');
+        expect(Object.keys(result)).toEqual(['row__name']);
+        expect(await table.validateTableData()).toEqual({ result: {} });
+        expect(wrapper.find('.t-is-error').exists()).toBe(false);
+        wrapper.unmount();
+      });
+
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/4848
+      it.each(['table', 'row'])('only updates the checked row after %s validation', async (mode) => {
+        const { wrapper, table } = render(['row__1', 'row'], true);
+        const errors = () => wrapper.findAll('tbody tr').map((row) => row.find('.t-is-error').exists());
+        if (mode === 'table') await table.validateTableData();
+        else await table.validateRowData('row__1');
+        expect(errors()).toEqual([true, mode === 'table']);
+
+        expect((await table.validateRowData('row')).result).toHaveLength(1);
+        expect(errors()).toEqual([true, true]);
+        await wrapper.findAll('tbody input')[1].setValue('张三');
+        expect((await table.validateRowData('row')).result).toEqual([]);
+        expect(errors()).toEqual([true, false]);
+        wrapper.unmount();
+      });
+    });
   });
 });

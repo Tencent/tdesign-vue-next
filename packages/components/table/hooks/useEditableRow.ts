@@ -166,7 +166,8 @@ export default function useRowEdit(props: PrimaryTableProps) {
     );
     const result: TableErrorListMap = {};
     results.forEach((rowResults) => updateErrorListMap(result, rowResults));
-    errorListMap.value = result;
+    // 单行校验会原地更新错误表，避免改写已经返回的全表校验结果。
+    errorListMap.value = { ...result };
     props.onValidate?.({ result });
     return { result };
   };
