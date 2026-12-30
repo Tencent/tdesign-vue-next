@@ -88,7 +88,8 @@ export default defineComponent({
     const getCloseIcon = () => {
       if (!props.closable) return null;
       const iconClassName = `${COMPONENT_NAME.value}__icon-close`;
-      const handleCloseClick = ({ e }: { e: MouseEvent }) => {
+      const handleCloseClick = (event: MouseEvent | { e: MouseEvent }) => {
+        const e = 'e' in event ? event.e : event;
         if (e) e.stopPropagation();
         props.onClose?.({ e });
       };
