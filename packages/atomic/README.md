@@ -24,7 +24,7 @@ packages/
 
 ## 组件
 
-Alert、Avatar、Badge、Button、Collapse、ConfigProvider、Descriptions、Divider、Empty、Link、Skeleton、Space、Spinner、Tag、Timeline。
+Alert、Avatar、Badge、Button、Collapse、ConfigProvider、Descriptions、Divider、Empty、Link、Skeleton、Space、Spinner、Tag、Timeline、Tooltip。
 
 ## 样式用法
 

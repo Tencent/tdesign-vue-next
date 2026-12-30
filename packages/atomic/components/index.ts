@@ -13,3 +13,4 @@ export * from './space';
 export * from './spinner';
 export * from './tag';
 export * from './timeline';
+export * from './tooltip';
