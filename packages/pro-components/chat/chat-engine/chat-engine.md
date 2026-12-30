@@ -12,6 +12,23 @@
 | ----------------- | ------------------ | ---------------------------------------------------------------------------------------- | ---- |
 | defaultMessages   | ChatMessagesData[] | 初始化消息列，[详细类型定义](/chat/components/chat-message?tab=api) 表                                                                           | N    |
 | chatServiceConfig | ChatServiceConfigSetter | 对话服务配置对象或返回配置的函数，[详细类型定义](/chat/components/chatbot?tab=api#chatserviceconfig-类型说明) | Y    |
+| snapshotLimit | number | 限制 `messages` 只返回最近 N 条消息的响应式快照，按消息条数计。仅正整数生效，默认返回全部消息。 | N |
+
+长对话中，如果页面只展示最近的消息，可以在创建快照前限制范围。完整历史仍可通过 `chatEngine.value?.messages` 读取。使用响应式 getter 可在用户向上翻阅时扩大范围：
+
+```ts
+const visibleCount = ref(30);
+const { messages, chatEngine } = useChat({
+  defaultMessages,
+  chatServiceConfig,
+  get snapshotLimit() {
+    return visibleCount.value;
+  },
+});
+
+// 展示更早的 30 条消息
+visibleCount.value += 30;
+```
 
 #### 返回值
 
