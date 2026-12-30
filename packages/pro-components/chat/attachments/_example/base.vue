@@ -1,25 +1,36 @@
 <template>
-  <t-space>
-    <t-attachments :items="filesList" @file-click="handleFileClick"></t-attachments>
-  </t-space>
+  <div>
+    <t-attachments :items="filesList" @file-click="handleFileClick" @remove="handleRemove" />
+    <div style="overflow-wrap: anywhere">
+      <p role="status">{{ selectedName || (filesList.length ? '点击附件查看完整文件名' : '暂无附件') }}</p>
+      <details v-if="filesList.length">
+        <summary>查看全部文件名（{{ filesList.length }}）</summary>
+        <ul>
+          <li v-for="file in filesList" :key="file.uid">{{ file.name }}</li>
+        </ul>
+      </details>
+    </div>
+  </div>
 </template>
 
 <script setup lang="js">
-const filesList = [
+import { computed, ref } from 'vue';
+
+const filesList = ref([
   {
     uid: '1',
-    name: 'excel-file.xlsx',
+    name: '华东区季度销售明细-门店及渠道汇总-2026年第四季度-待核对.xlsx',
     size: 111111,
   },
   {
     uid: '2',
-    name: 'word-file.docx',
+    name: '华东区季度销售明细-门店及渠道汇总-2026年第四季度-已核对.docx',
     size: 222222,
   },
   {
     uid: '3',
     name: 'image-file.png',
-    url:'https://tdesign.gtimg.com/site/avatar.jpg',
+    url: 'https://tdesign.gtimg.com/site/avatar.jpg',
     size: 333333,
   },
   {
@@ -60,8 +71,16 @@ const filesList = [
     status: 'progress',
     percent: '50',
   },
-];
-const handleFileClick = (e) => {
-  console.log('fileClick', e.detail);
+]);
+
+const selectedUid = ref();
+const selectedName = computed(() => filesList.value.find((file) => file.uid === selectedUid.value)?.name);
+
+const handleFileClick = (event) => {
+  selectedUid.value = event.detail.uid;
+};
+
+const handleRemove = (event) => {
+  filesList.value = filesList.value.filter((file) => file.uid !== event.detail.uid);
 };
 </script>
