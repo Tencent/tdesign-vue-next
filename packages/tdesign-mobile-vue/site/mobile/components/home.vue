@@ -12,7 +12,7 @@
       <t-collapse-panel
         :value="index"
         :header="doc.title"
-        :expand-icon="() => h(iconDefault[doc.titleEn], { size: '24px' })"
+        :expand-icon="doc.titleEn in iconDefault ? () => h(iconDefault[doc.titleEn], { size: '24px' }) : true"
       >
         <t-cell-group class="collapse__content">
           <t-cell
@@ -30,17 +30,18 @@
 </template>
 <script lang="ts" setup>
 import { h } from 'vue';
+import type { Component } from 'vue';
 import { AppIcon, BulletpointIcon, ViewModuleIcon, ImageIcon, InternetIcon, ChatIcon } from 'tdesign-icons-vue-next';
 import { docs } from '../../docs.config';
 import router from '../router';
 
-const iconDefault = {
+const iconDefault: Record<string, Component> = {
   'Global Config': InternetIcon,
   Base: AppIcon,
   Navigation: ViewModuleIcon,
   Form: BulletpointIcon,
   'Data Display': ImageIcon,
-  FeedBack: ChatIcon,
+  Feedback: ChatIcon,
 };
 
 const onClick = (comItem: any) => {
