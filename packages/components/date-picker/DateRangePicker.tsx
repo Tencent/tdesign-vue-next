@@ -390,6 +390,12 @@ export default defineComponent({
       cacheValue.value = formatDate(nextInputValue, {
         format: formatRef.value.format,
       });
+
+      // 时间选择也属于“选中值”，与 DatePicker 保持一致派发 pick
+      props.onPick?.(nextDate, {
+        e: null,
+        partial: activeIndex.value ? 'end' : 'start',
+      });
     }
     const confirmValueChange = (e?: MouseEvent) => {
       const nextValue = normalizeRangeValue([...(inputValue.value as string[])]);
@@ -469,6 +475,7 @@ export default defineComponent({
       if (!isArray(presetValue)) {
         console.error(`preset: ${preset} 预设值必须是数组!`);
       } else {
+        props.onPresetClick?.(context);
         onRawChange?.(
           formatDate(presetValue, {
             format: formatRef.value.format,
@@ -488,7 +495,6 @@ export default defineComponent({
           format: formatRef.value.format,
         });
         popupVisible.value = false;
-        props.onPresetClick?.(context);
       }
     }
 
