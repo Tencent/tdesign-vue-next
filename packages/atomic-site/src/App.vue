@@ -5,6 +5,8 @@ import {
   AvatarGroup,
   Badge,
   Button,
+  Collapse,
+  CollapsePanel,
   ConfigProvider,
   Descriptions,
   DescriptionsItem,
@@ -173,6 +175,18 @@ const tagMultipleOptions = [
         <Skeleton theme="paragraph" />
         <Skeleton animation="flashed" theme="text" />
       </div>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <span>Collapse：</span>
+      <Collapse :default-value="['item-1']">
+        <CollapsePanel value="item-1" header="这是一个折叠标题">
+          <div class="py-3">这部分是每个折叠面板折叠或展开的内容，可根据不同业务或用户的使用诉求，进行自定义填充。</div>
+        </CollapsePanel>
+        <CollapsePanel value="item-2" header="设置默认展开项" destroy-on-collapse>
+          <div class="py-3">这部分是每个折叠面板折叠或展开的内容，可根据不同业务或用户的使用诉求，进行自定义填充。</div>
+        </CollapsePanel>
+      </Collapse>
     </section>
 
     <section class="flex flex-col gap-3">
