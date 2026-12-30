@@ -339,6 +339,11 @@ export default defineComponent({
       max: props.max,
     });
 
+    const handleKeyboardNavigation = (e: KeyboardEvent) => {
+      if (isReadonly.value && (e.code === 'Enter' || e.key === 'Enter')) return;
+      handleKeyDown(e);
+    };
+
     // 已选的长度
     const intersectionLen = computed<number>(() => {
       const values = optionalList.value.map((item) => item.value);
@@ -550,8 +555,7 @@ export default defineComponent({
           props.onClear?.({ e });
         },
         onEnter: (val, { e }) => {
-          // Input 将回车单独派发给 onEnter，先选中高亮项，再通知外部。
-          if (!isReadonly.value && innerPopupVisible.value && selectPanelRef.value) handleKeyDown(e);
+          // 键盘选中由 SelectInput 转发，这里只处理对外的 Enter 回调与创建逻辑
           setTimeout(() => {
             props.onEnter?.({ inputValue: `${innerInputValue.value}`, e, value: innerValue.value });
             handleCreate();
@@ -583,6 +587,7 @@ export default defineComponent({
               valueDisplayOptions: props.valueDisplayOptions,
             }}
             ref={selectInputRef}
+            onKeyboardNavigation={handleKeyboardNavigation}
             class={COMPONENT_NAME.value}
             value={displayText.value}
             disabled={isDisabled.value}
@@ -595,7 +600,6 @@ export default defineComponent({
               size: props.size,
               autofocus: props.autofocus,
               ...props.inputProps,
-              onKeydown: (_value, { e }) => handleKeyDown(e),
             }}
             tagInputProps={{
               size: props.size,

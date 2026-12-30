@@ -13,6 +13,7 @@ export * from './useElementLazyRender';
 export * from './useGlobalIcon';
 export * from './useImagePreviewUrl';
 export * from './useKeepAnimation';
+export * from './useKeyboardNavigation';
 export * from './useLazyLoad';
 export * from './useListener';
 export * from './usePopupManager';

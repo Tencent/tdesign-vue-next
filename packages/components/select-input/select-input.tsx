@@ -1,4 +1,4 @@
-import { computed, defineComponent, onBeforeUnmount, onMounted, PropType, ref, SetupContext, toRefs, watch } from 'vue';
+import { computed, defineComponent, PropType, ref, SetupContext, toRefs } from 'vue';
 import Popup, { PopupInstanceFunctions, PopupProps, PopupVisibleChangeContext } from '../popup';
 import props from './props';
 import { TdSelectInputProps } from './type';
@@ -29,9 +29,16 @@ export default defineComponent({
     valueDisplayOptions: {
       type: Object as PropType<SelectInputValueDisplayOptions>,
     },
+    onKeyboardNavigation: Function as PropType<(e: KeyboardEvent) => void>,
   },
 
-  setup(props: TdSelectInputProps & { valueDisplayOptions?: SelectInputValueDisplayOptions }, context: SetupContext) {
+  setup(
+    props: TdSelectInputProps & {
+      valueDisplayOptions?: SelectInputValueDisplayOptions;
+      onKeyboardNavigation?: (e: KeyboardEvent) => void;
+    },
+    context: SetupContext,
+  ) {
     const { NAME_CLASS, BASE_CLASS_BORDERLESS, BASE_CLASS_MULTIPLE, BASE_CLASS_POPUP_VISIBLE, BASE_CLASS_EMPTY } =
       useComponentClassName();
     const classPrefix = usePrefixClass();
@@ -43,11 +50,9 @@ export default defineComponent({
 
     const { tOverlayInnerStyle, innerPopupVisible, onInnerPopupVisibleChange } = useOverlayInnerStyle(props);
 
-    const { isSingleFocus, commonInputProps, onInnerClear, renderSelectSingle } = useSingle(props, context, popupRef);
+    const { commonInputProps, onInnerClear, renderSelectSingle } = useSingle(props, context, popupRef);
 
-    const { isMultipleFocus, tagInputRef, renderSelectMultiple } = useMultiple(props, context, popupRef);
-
-    const isFocus = computed(() => (props.multiple ? isMultipleFocus.value : isSingleFocus.value));
+    const { tagInputRef, renderSelectMultiple } = useMultiple(props, context, popupRef);
 
     const classes = computed(() => [
       `${NAME_CLASS.value}`,
@@ -59,32 +64,16 @@ export default defineComponent({
       },
     ]);
 
-    const addKeyboardEventListener = (e: KeyboardEvent) => {
+    // 统一在根节点接管键盘事件：未展开时方向键打开面板，其余交给封装组件的导航 handler
+    const handleKeyDown = (e: KeyboardEvent) => {
       const code = e.code || e.key?.trim();
       if (/(ArrowDown|ArrowUp)/.test(code) && !popupVisible.value) {
         const ctx: PopupVisibleChangeContext = { ...context, trigger: 'trigger-element-focus' };
         props.onPopupVisibleChange?.(true, ctx);
       }
+      // 输入法组合期间的按键不应触发高亮/选中
+      if (!e.isComposing) props.onKeyboardNavigation?.(e);
     };
-
-    watch([isFocus], ([isFocus]) => {
-      if (popupVisible.value) return;
-      if (isFocus) {
-        selectInputRef.value.addEventListener('keydown', addKeyboardEventListener);
-      } else {
-        selectInputRef.value.removeEventListener('keydown', addKeyboardEventListener);
-      }
-    });
-
-    onMounted(() => {
-      if (!popupVisible.value && isFocus) {
-        selectInputRef.value.addEventListener('keydown', addKeyboardEventListener);
-      }
-    });
-
-    onBeforeUnmount(() => {
-      selectInputRef.value?.removeEventListener('keydown', addKeyboardEventListener);
-    });
 
     const onOverlayClick: PopupProps['onOverlayClick'] = (ctx) => {
       ctx.e?.stopPropagation();
@@ -138,7 +127,7 @@ export default defineComponent({
       ];
 
       return (
-        <div ref={selectInputRef} class={classes.value}>
+        <div ref={selectInputRef} class={classes.value} onKeydown={handleKeyDown}>
           {mainContent}
           {tipsNode && <div class={tipsClasses}>{tipsNode}</div>}
         </div>

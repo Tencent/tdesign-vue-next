@@ -827,6 +827,306 @@ describe('Cascader', () => {
       expect(cascader.findComponent(SelectInput).props('inputValue')).toBe('');
     });
   });
+
+  describe('scenarios', () => {
+    const hovered = (panel: VueWrapper, column: number, index: number) =>
+      panel
+        .findAll('.t-cascader__menu')
+        [column].findAll('.t-cascader__item')
+        [index].classes()
+        .includes('t-cascader__item--hover');
+
+    it.each([false, true])('selects the highlighted option with Enter (multiple: %s)', async (multiple) => {
+      const onChange = vi.fn();
+      const wrapper = renderCascader({
+        multiple,
+        defaultValue: multiple ? [] : undefined,
+        popupVisible: false,
+        onChange,
+      });
+      const input = wrapper.find('input');
+      await wrapper.setProps({ popupVisible: true });
+      await nextTick();
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+
+      expect(onChange).toHaveBeenCalledTimes(1);
+      expect(onChange).toHaveBeenCalledWith(multiple ? ['a1'] : 'a1', expect.objectContaining({ source: 'check' }));
+    });
+
+    it.each([
+      { reason: 'no options', options: [], readonly: false },
+      {
+        reason: 'disabled options',
+        options: options.map((option) => ({ ...option, disabled: true })),
+        readonly: false,
+      },
+      { reason: 'readonly mode', options, readonly: true },
+    ])('ignores Enter with $reason', async ({ options: currentOptions, readonly }) => {
+      const onChange = vi.fn();
+      const wrapper = renderCascader({ options: currentOptions, readonly, popupVisible: false, onChange });
+      const input = wrapper.find('input');
+      await wrapper.setProps({ popupVisible: true });
+      await nextTick();
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+
+      expect(onChange).not.toHaveBeenCalled();
+    });
+
+    it('moves the highlight with arrow keys and wraps at boundaries', async () => {
+      const wrapper = renderCascader({ popupVisible: true });
+      const panel = mountPanel(wrapper);
+      const input = wrapper.find('input');
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      expect(hovered(panel, 0, 0)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      expect(hovered(panel, 0, 1)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      expect(hovered(panel, 0, 0)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowUp', code: 'ArrowUp' });
+      expect(hovered(panel, 0, 1)).toBe(true);
+    });
+
+    it('expands with ArrowRight, skips disabled children, and returns with ArrowLeft', async () => {
+      const wrapper = renderCascader({ popupVisible: true });
+      const panel = mountPanel(wrapper);
+      const input = wrapper.find('input');
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await nextTick();
+
+      expect(panel.findAll('.t-cascader__menu')).toHaveLength(2);
+      expect(hovered(panel, 1, 0)).toBe(true);
+
+      await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+      expect(hovered(panel, 0, 0)).toBe(true);
+
+      // Parent B 的唯一子节点 disabled，进入子列后高亮仍留在父节点
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await nextTick();
+      expect(hovered(panel, 0, 1)).toBe(true);
+    });
+
+    it('closes the popup with Escape', async () => {
+      const onPopupVisibleChange = vi.fn();
+      const wrapper = renderCascader({ popupVisible: true, onPopupVisibleChange });
+
+      await wrapper.find('input').trigger('keydown', { key: 'Escape', code: 'Escape' });
+
+      expect(onPopupVisibleChange).toHaveBeenCalledWith(false, expect.anything());
+    });
+
+    it('opens the popup with Enter when closed', async () => {
+      const onPopupVisibleChange = vi.fn();
+      const wrapper = renderCascader({ popupVisible: false, onPopupVisibleChange });
+
+      await wrapper.find('input').trigger('keydown', { key: 'Enter', code: 'Enter' });
+
+      expect(onPopupVisibleChange).toHaveBeenCalledWith(true, expect.anything());
+    });
+
+    it('only navigates nodes visible under the column filter', async () => {
+      let onFilter: (filter: string) => void = () => undefined;
+      const wrapper = renderCascader(
+        { popupVisible: true },
+        {
+          columnHeader: ({ onFilter: callback }: { onFilter: (filter: string) => void }) => {
+            onFilter = callback;
+            return null;
+          },
+        },
+      );
+      const panel = mountPanel(wrapper);
+
+      onFilter('b');
+      await nextTick();
+      await wrapper.find('input').trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+
+      expect(panel.findAll('.t-cascader__menu')).toHaveLength(1);
+      expect(panel.findAll('.t-cascader__item')).toHaveLength(1);
+      expect(hovered(panel, 0, 0)).toBe(true);
+      expect(panel.find('.t-cascader__item').text()).toContain('Parent B');
+    });
+
+    it('expands a non-leaf node with Enter instead of selecting', async () => {
+      const onChange = vi.fn();
+      const wrapper = renderCascader({ popupVisible: true, onChange });
+      const panel = mountPanel(wrapper);
+      const input = wrapper.find('input');
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+      await nextTick();
+
+      expect(panel.findAll('.t-cascader__menu')).toHaveLength(2);
+      expect(onChange).not.toHaveBeenCalled();
+    });
+
+    it('ignores ArrowRight on a leaf and ArrowLeft on the first column', async () => {
+      const wrapper = renderCascader({ popupVisible: true });
+      const panel = mountPanel(wrapper);
+      const input = wrapper.find('input');
+
+      await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await nextTick();
+      expect(hovered(panel, 1, 0)).toBe(true);
+
+      // Child A1 是叶子，按 → 不应变化
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      expect(hovered(panel, 1, 0)).toBe(true);
+    });
+
+    it('navigates search results and ignores horizontal arrows in filter mode', async () => {
+      const wrapper = renderCascader({ filterable: true, popupVisible: true });
+      const panel = mountPanel(wrapper);
+      const input = wrapper.find('input');
+
+      wrapper.findComponent(SelectInput).props('onInputChange')('Child A1', {
+        e: new InputEvent('input'),
+        trigger: 'input',
+      });
+      await nextTick();
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+
+      expect(panel.findAll('.t-cascader__menu')).toHaveLength(1);
+      expect(hovered(panel, 0, 0)).toBe(true);
+    });
+
+    it('expands a parent with Enter in parentFirst filter mode', async () => {
+      const wrapper = renderCascader({ filterable: true, valueMode: 'parentFirst', popupVisible: true });
+      const panel = mountPanel(wrapper);
+
+      wrapper.findComponent(SelectInput).props('onInputChange')('Parent A', {
+        e: new InputEvent('input'),
+        trigger: 'input',
+      });
+      await nextTick();
+
+      const input = wrapper.find('input');
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+      await nextTick();
+
+      expect(panel.findAll('.t-cascader__item').length).toBeGreaterThan(0);
+    });
+
+    it('falls back gracefully when ArrowLeft cannot find the visible parent', async () => {
+      // 每个子场景独立挂载，避免 active 状态从上一个场景残留
+      const setup = async () => {
+        const filters: Record<number, (filter: string) => void> = {};
+        const wrapper = renderCascader(
+          { popupVisible: true },
+          {
+            columnHeader: ({ onFilter, panelIndex }: { onFilter: (filter: string) => void; panelIndex: number }) => {
+              filters[panelIndex] = onFilter;
+              return null;
+            },
+          },
+        );
+        const panel = mountPanel(wrapper);
+        const input = wrapper.find('input');
+        // 进入子列：高亮 Parent A 后展开（Parent A 有可用子节点）
+        await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+        await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+        await nextTick();
+        return { filters, panel, input };
+      };
+
+      // 父列只剩 Parent B，当前父节点 Parent A 不在其中，parentIndex 回退到 0
+      {
+        const { filters, panel, input } = await setup();
+        filters[0]('b');
+        await nextTick();
+        await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+        expect(hovered(panel, 0, 0)).toBe(true);
+      }
+
+      // 父列被筛空：parentNodes 为空直接返回，高亮态不变
+      {
+        const { filters, panel, input } = await setup();
+        filters[0]('nonexistent');
+        await nextTick();
+        await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+        expect(panel.findAll('.t-cascader__item--hover')).toHaveLength(0);
+      }
+
+      // 子列被筛空：active 指向的节点不存在（getActiveNode 为 undefined），parent 回退到 -1
+      {
+        const { filters, panel, input } = await setup();
+        filters[1]('nonexistent');
+        await nextTick();
+        await input.trigger('keydown', { key: 'ArrowLeft', code: 'ArrowLeft' });
+        expect(hovered(panel, 0, 0)).toBe(true);
+      }
+    });
+
+    it('ignores Enter when max limit disables the highlighted node', async () => {
+      const onChange = vi.fn();
+      const wrapper = renderCascader({ multiple: true, max: 1, popupVisible: true, onChange });
+      const input = wrapper.find('input');
+
+      await input.trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await input.trigger('keydown', { key: 'ArrowRight', code: 'ArrowRight' });
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+      expect(onChange).toHaveBeenCalledTimes(1);
+      onChange.mockClear();
+
+      await input.trigger('keydown', { key: 'Enter', code: 'Enter' });
+      expect(onChange).not.toHaveBeenCalled();
+    });
+
+    it('opens the popup with Enter passed as key only', async () => {
+      const onPopupVisibleChange = vi.fn();
+      const wrapper = renderCascader({ popupVisible: false, onPopupVisibleChange });
+
+      await wrapper.find('input').trigger('keydown', { key: 'Enter' });
+
+      expect(onPopupVisibleChange).toHaveBeenCalledWith(true, expect.anything());
+    });
+
+    it('scrolls the highlighted item into view', async () => {
+      const wrapper = renderCascader({ popupVisible: false });
+      await wrapper.setProps({ popupVisible: true });
+      await nextTick();
+
+      const menu = document.querySelector('.t-cascader__menu') as HTMLElement;
+      const items = menu?.querySelectorAll('.t-cascader__item') as NodeListOf<HTMLElement>;
+      expect(menu).toBeTruthy();
+      expect(items?.length).toBeGreaterThan(0);
+
+      const scrollBy = vi.fn();
+      menu.scrollBy = scrollBy;
+      menu.getBoundingClientRect = () => ({ top: 100, bottom: 300 } as DOMRect);
+
+      // 高亮项在可视区上方：向上滚动
+      items[0].getBoundingClientRect = () => ({ top: 50, bottom: 78 } as DOMRect);
+      await wrapper.find('input').trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await nextTick();
+      await nextTick();
+      expect(scrollBy).toHaveBeenCalledWith({ top: -50, behavior: 'smooth' });
+
+      // 高亮项在可视区下方：向下滚动
+      items[1].getBoundingClientRect = () => ({ top: 320, bottom: 348 } as DOMRect);
+      await wrapper.find('input').trigger('keydown', { key: 'ArrowDown', code: 'ArrowDown' });
+      await nextTick();
+      await nextTick();
+      expect(scrollBy).toHaveBeenCalledWith({ top: 48, behavior: 'smooth' });
+    });
+  });
 });
 
 describe('Cascader', () => {

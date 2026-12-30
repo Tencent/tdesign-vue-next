@@ -1,4 +1,4 @@
-import { Ref, reactive, computed, toRefs, watch, nextTick } from 'vue';
+import { Ref, reactive, shallowRef, computed, toRefs, watch, nextTick } from 'vue';
 import { isEqual, isString, isFunction } from 'lodash-es';
 
 import TreeStore from '@tdesign/common-js/tree/tree-store';
@@ -21,6 +21,8 @@ import {
   CascaderChangeSource,
   CascaderValue,
   TreeOptionData,
+  FilterState,
+  CascaderActiveState,
 } from '../types';
 
 // 全局状态
@@ -36,7 +38,10 @@ export const useContext = (
     scopeVal: undefined,
     treeNodes: [],
     expend: [],
+    keyboardActive: null as CascaderActiveState | null,
   });
+  // 列头筛选状态由面板写入、键盘导航读取，需在同一上下文共享
+  const filterState = shallowRef<FilterState | null>(null);
 
   // 部分模式下需要允许父节点被搜索选择 valueMode = 'parentFirst' 和 checkStrictly
   const isParentFilterable = computed(
@@ -45,6 +50,7 @@ export const useContext = (
 
   return {
     statusContext,
+    filterState,
     cascaderContext: computed(() => {
       const {
         size,
@@ -81,6 +87,7 @@ export const useContext = (
         reserveKeyword,
         visible: innerPopupVisible.value,
         isParentFilterable: isParentFilterable.value,
+        filterState,
         ...statusContext,
         setTreeNodes: (nodes: TreeNode[]) => {
           statusContext.treeNodes = nodes;
@@ -112,7 +119,12 @@ export const useCascaderContext = (props: TdCascaderProps) => {
     onPopupVisibleChange,
     'popupVisible',
   );
-  const { cascaderContext, statusContext } = useContext(props, setInnerValue, innerPopupVisible, setPopupVisible);
+  const { cascaderContext, statusContext, filterState } = useContext(
+    props,
+    setInnerValue,
+    innerPopupVisible,
+    setPopupVisible,
+  );
 
   const isFilterable = computed(() => {
     return Boolean(props.filterable || isFunction(props.filter));
@@ -250,6 +262,9 @@ export const useCascaderContext = (props: TdCascaderProps) => {
 
   return {
     cascaderContext,
+    statusContext,
+    filterState,
+    innerPopupVisible,
     isFilterable,
     innerValue,
     getCascaderItems,

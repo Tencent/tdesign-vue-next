@@ -25,6 +25,8 @@ const props = {
   onChange: Function as PropType<() => void>,
   onClick: Function as PropType<() => void>,
   onMouseenter: Function as PropType<() => void>,
+  panelIndex: { type: Number, default: -1 },
+  itemIndex: { type: Number, default: -1 },
 };
 
 export default defineComponent({
@@ -39,9 +41,15 @@ export default defineComponent({
     const { ChevronRightIcon } = useGlobalIcon({ ChevronRightIcon: TdChevronRightIcon });
     const { STATUS, SIZE } = useCommonClassName();
 
-    const itemClass = computed(() => {
-      return getCascaderItemClass(classPrefix.value, props.node, SIZE.value, STATUS.value, props.cascaderContext);
+    const isKeyboardActive = computed(() => {
+      const active = props.cascaderContext?.keyboardActive;
+      return Boolean(active && active.column === props.panelIndex && active.index === props.itemIndex);
     });
+
+    const itemClass = computed(() => [
+      ...getCascaderItemClass(classPrefix.value, props.node, SIZE.value, STATUS.value, props.cascaderContext),
+      { [`${COMPONENT_NAME.value}--hover`]: isKeyboardActive.value },
+    ]);
 
     const iconClass = computed(() => {
       return getCascaderItemIconClass(classPrefix.value, props.node, STATUS.value, props.cascaderContext);
