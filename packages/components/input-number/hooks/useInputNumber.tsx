@@ -208,6 +208,11 @@ export default function useInputNumber(props: TdInputNumberProps) {
     return typeof val === 'number' && !Number.isNaN(val);
   };
   const handleBlur = (value: string, ctx: { e: FocusEvent }) => {
+    if (isReadonly.value) {
+      userInput.value = getUserInput(tValue.value);
+      props.onBlur?.(tValue.value, ctx);
+      return;
+    }
     const { largeNumber, max, min, decimalPlaces } = props;
     if (!props.allowInputOverLimit) {
       // 当值为 undefined 或 null 且最小值不为默认值 -Infinity 时，设置为最小值

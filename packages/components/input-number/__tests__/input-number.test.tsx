@@ -696,6 +696,53 @@ describe('InputNumber', () => {
   });
 
   describe('scenarios', () => {
+    describe('readonly blur after bounds updates', () => {
+      // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7163
+      it.each([
+        { readonly: true, min: 0, max: 5, expected: 10 },
+        { readonly: true, min: 15, max: 20, expected: 10 },
+        { readonly: false, min: 0, max: 5, expected: 5 },
+        { readonly: false, min: 15, max: 20, expected: 15 },
+        { readonly: true, min: 0, max: 20, expected: 10 },
+      ])(':readonly=$readonly handles blur after limits change ($min, $max)', async (testCase) => {
+        const value = ref(10);
+        const min = ref(0);
+        const max = ref(20);
+        const onChange = vi.fn();
+        const onBlur = vi.fn();
+        const wrapper = mount(() => (
+          <InputNumber
+            v-model={value.value}
+            readonly={testCase.readonly}
+            min={min.value}
+            max={max.value}
+            allowInputOverLimit={false}
+            decimalPlaces={2}
+            onChange={onChange}
+            onBlur={onBlur}
+          />
+        ));
+        const input = wrapper.find('input');
+        expect((input.element as HTMLInputElement).readOnly).toBe(testCase.readonly);
+        await input.trigger('focus');
+        min.value = testCase.min;
+        max.value = testCase.max;
+        await nextTick();
+        expect(value.value).toBe(10);
+
+        await input.trigger('blur');
+        expect(value.value).toBe(testCase.expected);
+        expect((input.element as HTMLInputElement).value).toBe(testCase.expected.toFixed(2));
+        expect(onBlur).toHaveBeenCalledExactlyOnceWith(testCase.expected, { e: expect.any(FocusEvent) });
+        if (testCase.expected === 10) {
+          expect(onChange).not.toHaveBeenCalled();
+        } else {
+          expect(onChange).toHaveBeenCalledWith(testCase.expected, { type: 'blur', e: expect.any(FocusEvent) });
+        }
+        wrapper.unmount();
+      });
+    });
+
     describe.each(['model', 'default'])('large-number blur limits with %s value', (mode) => {
       // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7097
       it.each([
