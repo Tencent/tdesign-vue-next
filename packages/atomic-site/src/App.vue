@@ -12,6 +12,7 @@ import {
   DescriptionsItem,
   Divider,
   Empty,
+  ImageViewer,
   Link,
   Skeleton,
   Space,
@@ -209,6 +210,15 @@ const tagMultipleOptions = [
           </Tooltip>
         </div>
       </TooltipProvider>
+    </section>
+
+    <section class="flex flex-col gap-3">
+      <span>ImageViewer：</span>
+      <div
+        class="flex size-40 items-center justify-center overflow-hidden rounded-md border-4 border-solid border-gray-300"
+      >
+        <ImageViewer :images="['https://tdesign.gtimg.com/demo/demo-image-1.png']" :z-index="10000" />
+      </div>
     </section>
 
     <section class="flex flex-col gap-3">

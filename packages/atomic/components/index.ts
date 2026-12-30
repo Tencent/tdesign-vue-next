@@ -7,6 +7,7 @@ export * from './config-provider';
 export * from './descriptions';
 export * from './divider';
 export * from './empty';
+export * from './image-viewer';
 export * from './link';
 export * from './skeleton';
 export * from './space';
