@@ -5,6 +5,36 @@ toc: false
 docClass: timeline
 ---
 
+## 🌈 1.22.0 `2026-12-30`
+
+### 🚀 Features
+
+- `DateRangePicker`: Added `onClear` event @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `Locale`: Added French (fr_FR), German (de_DE), Vietnamese (vi_VN), Portuguese (pt_BR), and Turkish (tr_TR) language packs @NesRove @ytahirkose ([common#2696](https://github.com/Tencent/tdesign-common/pull/2696))  ([common#2822](https://github.com/Tencent/tdesign-common/pull/2822))
+- `Progress`: Supports setting the line width of a circular progress bar using a pixel string @lanqing431 ([#7147](https://github.com/Tencent/tdesign-vue-next/pull/7147))
+- `Tabs`: Supports setting the scroll position of the selected tab under left and right layouts via `scrollPosition` @hushu1232 ([#7215](https://github.com/Tencent/tdesign-vue-next/pull/7215))
+
+### 🐞 Bug Fixes
+
+- `DatePicker`:
+  - Fixed the issue where `onFocus` and `onBlur` were triggered repeatedly during date range selection @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `DateRangePicker`:
+  - Fixed the issue where `onPick` was not triggered when hours, minutes, and seconds were selected @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `Dropdown`: Fixed the issue where `closest is not a function` was thrown when hovering was restored with delay in a multi-level menu @faizkhairi ([#7206](https://github.com/Tencent/tdesign-vue-next/pull/7206))
+- `Popup`:
+  - Fixed the issue where callbacks could still be triggered by external trigger elements after switching between Popup and Tooltip, or by old nodes after unmounting @RSS1102 ([#7172](https://github.com/Tencent/tdesign-vue-next/pull/7172))
+  - Fixed the issue where `onScrollToBottom` was called repeatedly on consecutive bottom touches, and callbacks were still triggered after unmounting @cdzdd ([#7207](https://github.com/Tencent/tdesign-vue-next/pull/7207))
+- `RangeInput`: Fixed the issue where the value could still be modified via the regular clear button even when in read-only mode @yunfeizhu ([#7182](https://github.com/Tencent/tdesign-vue-next/pull/7182))
+- `Select`: Fixed the issue where pressing Enter after highlighting an option using arrow keys could not select it @Steven-267 ([#7168](https://github.com/Tencent/tdesign-vue-next/pull/7168))
+- `Tag`: Fixed the issue where clicking the close icon did not trigger `onClose` after `tag.closeIcon` was globally configured via `ConfigProvider` @RSS1102 ([#6971](https://github.com/Tencent/tdesign-vue-next/pull/6971))
+- `TagInput`: Fixed the issue where the clear button was not displayed when restrictions were lifted after initial disabling or making it read-only @yunfeizhu ([#7170](https://github.com/Tencent/tdesign-vue-next/pull/7170))
+- `Upload`: Fixed the issue where the maximum width limit for drag-and-drop upload text was ineffective @RSS1102 ([common#2840](https://github.com/Tencent/tdesign-common/pull/2840))
+
+### 🚧 Others
+
+- `DatePicker`: Adjusted the event firing order; `onClear`, `onPick`, and `onPresetClick` have all been moved to fire before `onChange`. Businesses that previously relied on this firing order should note this change ⚠️ @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+- `DateRangePicker`: Adjusted `onPresetClick` to fire before `onChange`. Businesses that previously relied on this firing order should note this change ⚠️ @Wesley-0808 ([#7199](https://github.com/Tencent/tdesign-vue-next/pull/7199))
+
 ## 🌈 1.21.1 `2026-12-08`
 
 ### 🐞 Bug Fixes
