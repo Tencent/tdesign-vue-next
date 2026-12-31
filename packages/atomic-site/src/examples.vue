@@ -3,9 +3,9 @@ import { computed, ref, type Component } from 'vue';
 import { RefreshIcon } from 'tdesign-icons-vue-next';
 import { buttonVariants, type ComponentDoc } from './components';
 import { quickStart, installPackages, type Manager } from './docs';
-import CodeBlock from './CodeBlock.vue';
-import SpinnerDemo from './SpinnerDemo.vue';
-import spinnerSource from './SpinnerDemo.vue?raw';
+import CodeBlock from './code-block.vue';
+import SpinnerDemo from './spinner-demo.vue';
+import spinnerSource from './spinner-demo.vue?raw';
 
 const props = defineProps<{ item: ComponentDoc; tab: string }>();
 const source = defineModel<boolean>('source', { required: true });

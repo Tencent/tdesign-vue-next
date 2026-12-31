@@ -20,9 +20,9 @@ import {
 import { Button } from '@tdesign/vue';
 import { cli, config, guides, quickStart, version, type Manager } from './docs';
 import { components, tabs } from './components';
-import CodeBlock from './CodeBlock.vue';
-import Examples from './Examples.vue';
-import Brand from './Brand.vue';
+import CodeBlock from './code-block.vue';
+import Examples from './examples.vue';
+import Brand from './brand.vue';
 
 const groups = [
   { title: '开始', english: 'Getting Started', icon: RocketIcon, items: guides },

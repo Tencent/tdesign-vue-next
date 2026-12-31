@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "catalog:atomic",
-    "@tdesign/preset-tailwind": "catalog:atomic",
+    "@tdesign/preset-tailwind": "file:../common/preset/tailwind",
     "@vitejs/plugin-vue": "catalog:bundle",
     "tailwindcss": "catalog:atomic",
     "typescript": "catalog:types",

@@ -3,6 +3,7 @@ export const catalogs = {
     '@tailwindcss/vite': '^4.3.5',
     '@tdesign/preset-tailwind': '0.0.1-alpha.1',
     'class-variance-authority': '^0.7.1',
+    'es-toolkit': '^1.54.0',
     'reka-ui': '^2.11.0',
     tailwindcss: '^4.3.5',
   },

@@ -9,12 +9,12 @@ catalogs:
     '@tailwindcss/vite':
       specifier: ^4.3.5
       version: 4.3.5
-    '@tdesign/preset-tailwind':
-      specifier: 0.0.1-alpha.1
-      version: 0.0.1-alpha.1
     class-variance-authority:
       specifier: ^0.7.1
       version: 0.7.1
+    es-toolkit:
+      specifier: ^1.54.0
+      version: 1.54.0
     reka-ui:
       specifier: ^2.11.0
       version: 2.12.0
@@ -634,14 +634,17 @@ importers:
   packages/atomic:
     dependencies:
       '@tdesign/atomic-shared':
-        specifier: file:../common/atomic-shared
-        version: file:packages/common/atomic-shared
+        specifier: link:../common/atomic-shared
+        version: link:../common/atomic-shared
       '@vueuse/core':
         specifier: catalog:deps
         version: 10.7.0(vue@3.5.34(typescript@5.7.3))
       class-variance-authority:
         specifier: catalog:atomic
         version: 0.7.1
+      es-toolkit:
+        specifier: catalog:atomic
+        version: 1.54.0
       reka-ui:
         specifier: catalog:atomic
         version: 2.12.0(vue@3.5.34(typescript@5.7.3))
@@ -684,8 +687,8 @@ importers:
         specifier: catalog:atomic
         version: 4.3.5(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(lightningcss@1.33.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))
       '@tdesign/preset-tailwind':
-        specifier: catalog:atomic
-        version: 0.0.1-alpha.1
+        specifier: file:../common/preset/tailwind
+        version: file:packages/common/preset/tailwind
       '@vitejs/plugin-vue':
         specifier: catalog:bundle
         version: 5.2.4(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(lightningcss@1.33.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))(vue@3.5.34(typescript@5.7.3))
@@ -4543,6 +4546,7 @@ packages:
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@tailwindcss/oxide-linux-arm64-musl@4.3.5':
     resolution: {integrity: sha512-H9lsvO4x9E4nE4Hi8h7NHHw0O/kcVSu+iOyFHNGdYzazGgDjFHZbE6S3hQ8kMcbNXSBlMdNi67LV5EVqtpaJtw==}
@@ -4563,6 +4567,7 @@ packages:
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@tailwindcss/oxide-wasm32-wasi@4.3.5':
     resolution: {integrity: sha512-OJhFmlEfdzMr+avACdi40RPtnkW0B6hXyxL/8r+tnEHBWZji36CYRjEXrrvgBmaYsD3oEOBqwYFRKsYvzFe7Bw==}
@@ -4609,11 +4614,8 @@ packages:
     peerDependencies:
       immer: ^10.0.0
 
-  '@tdesign/atomic-shared@file:packages/common/atomic-shared':
-    resolution: {directory: packages/common/atomic-shared, type: directory}
-
-  '@tdesign/preset-tailwind@0.0.1-alpha.1':
-    resolution: {integrity: sha512-FXJMfedCEHwysvZXj1lfM/UfQWo76ZGzJVjO+eN/WRqcPo4bq9Br2EFepZMB6GlcH6zg+GpdnJk2rumgce+WtQ==}
+  '@tdesign/preset-tailwind@file:packages/common/preset/tailwind':
+    resolution: {directory: packages/common/preset/tailwind, type: directory}
 
   '@tdesign/site-components@0.20.5':
     resolution: {integrity: sha512-uDh5AuEXNSW/kcl8PMeCFGBvYuTN66ezsONMcKnoSQ6VfF6lt+MDpvHE3D5qqlTCfFiRly87FWTHZ2N8wKym9A==}
@@ -7716,6 +7718,7 @@ packages:
   image-size@0.5.5:
     resolution: {integrity: sha512-6TDAlDPZxUFCv+fuOkIoXT/V/f3Qbq8e37p+YOiYrUv3v9cc3/6x78VdfPgFVaB9dZYeLUfKgHRebpkm/oP2VQ==}
     engines: {node: '>=0.10.0'}
+    deprecated: Please migrate to image-size@2.x
     hasBin: true
 
   immer@10.2.0:
@@ -8255,6 +8258,7 @@ packages:
     engines: {node: '>= 12.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   lightningcss-linux-arm64-musl@1.33.0:
     resolution: {integrity: sha512-yiO5ROMuYQgXbC60yjZU5CYSFZGKXL0HFATXt9mHJn1+zW55oCtMI9NfcVhYLMFDL7gV7oBPon/EmMMGg2OvtQ==}
@@ -15677,9 +15681,7 @@ snapshots:
       immer: 10.2.0
       zod: 4.5.4
 
-  '@tdesign/atomic-shared@file:packages/common/atomic-shared': {}
-
-  '@tdesign/preset-tailwind@0.0.1-alpha.1':
+  '@tdesign/preset-tailwind@file:packages/common/preset/tailwind':
     dependencies:
       es-toolkit: 1.54.0
       tw-animate-css: 1.5.0
