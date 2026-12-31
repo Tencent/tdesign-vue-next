@@ -33,6 +33,8 @@ export const createReactiveMessagesSnapshot = (state: ChatMessagesData[]): ChatM
 export const useChat = (options: {
   defaultMessages: TdChatProps['defaultMessages'];
   chatServiceConfig: ChatServiceConfigSetter;
+  /** 仅为最近的 N 条消息创建响应式快照，完整历史仍保留在 chatEngine.messages。 */
+  snapshotLimit?: number;
 }): UseChatReturn => {
   const messages: Ref<ChatMessagesData[]> = ref([]);
   const status: Ref<ChatStatus> = ref('idle');
@@ -46,7 +48,9 @@ export const useChat = (options: {
     // ChatEngine 的 Activity Delta 会在 Vue 响应式系统之外更新深层 Schema。
     // 为每次 store 通知创建新消息快照，并深拷贝 Activity 数据，确保嵌套 JSON Patch
     // 可以触发 ActivityRenderer 及其递归子组件更新。
-    messages.value = createReactiveMessagesSnapshot(state);
+    const limit = options.snapshotLimit;
+    const visible = limit && Number.isInteger(limit) && limit > 0 ? state.slice(-limit) : state;
+    messages.value = createReactiveMessagesSnapshot(visible);
     status.value = messages.value[messages.value.length - 1]?.status || 'idle';
   };
 
@@ -80,6 +84,15 @@ export const useChat = (options: {
     chatEngineRef.value?.destroy();
     chatEngineRef.value = null;
   });
+
+  // 展开历史时立即同步，无需等待下一次流式更新。
+  watch(
+    () => options.snapshotLimit,
+    () => {
+      const engine = chatEngineRef.value;
+      if (engine) syncState(engine.messages);
+    },
+  );
 
   // 监听 defaultMessages 变化
   watch(
