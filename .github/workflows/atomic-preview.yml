@@ -1,0 +1,41 @@
+name: Atomic Vue Preview
+
+on:
+  push:
+    branches: [dev/atomic]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atomic-vue-dev-preview
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm -C packages/atomic-site run build
+
+      - name: Deploy Atomic Vue to Surge
+        env:
+          SURGE_TOKEN: ${{ secrets.TDESIGN_SURGE_TOKEN }}
+          DEPLOY_DOMAIN: tdesign-atomic-vue-dev.surge.sh
+        run: |
+          : "${SURGE_TOKEN:?Missing TDESIGN_SURGE_TOKEN}"
+          npx --yes surge@0.27.4 --project packages/atomic-site/dist --domain "$DEPLOY_DOMAIN" --token "$SURGE_TOKEN"
+          echo "[Atomic Vue Preview](https://$DEPLOY_DOMAIN)" >> "$GITHUB_STEP_SUMMARY"

@@ -9,6 +9,9 @@ catalogs:
     '@tailwindcss/vite':
       specifier: ^4.3.5
       version: 4.3.5
+    '@tdesign/preset-tailwind':
+      specifier: 0.0.1-alpha.1
+      version: 0.0.1-alpha.1
     class-variance-authority:
       specifier: ^0.7.1
       version: 0.7.1
@@ -667,6 +670,12 @@ importers:
       '@tdesign/vue':
         specifier: workspace:*
         version: link:../atomic
+      highlight.js:
+        specifier: catalog:deps
+        version: 11.11.1
+      tdesign-icons-vue-next:
+        specifier: catalog:tdesign
+        version: 0.4.12(vue@3.5.34(typescript@5.7.3))
       vue:
         specifier: catalog:deps
         version: 3.5.34(typescript@5.7.3)
@@ -675,8 +684,8 @@ importers:
         specifier: catalog:atomic
         version: 4.3.5(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(lightningcss@1.33.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))
       '@tdesign/preset-tailwind':
-        specifier: file:../common/preset/tailwind
-        version: file:packages/common/preset/tailwind
+        specifier: catalog:atomic
+        version: 0.0.1-alpha.1
       '@vitejs/plugin-vue':
         specifier: catalog:bundle
         version: 5.2.4(vite@6.3.5(@types/node@22.15.32)(jiti@2.7.0)(less@4.3.0)(lightningcss@1.33.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.0))(vue@3.5.34(typescript@5.7.3))
@@ -4603,8 +4612,8 @@ packages:
   '@tdesign/atomic-shared@file:packages/common/atomic-shared':
     resolution: {directory: packages/common/atomic-shared, type: directory}
 
-  '@tdesign/preset-tailwind@file:packages/common/preset/tailwind':
-    resolution: {directory: packages/common/preset/tailwind, type: directory}
+  '@tdesign/preset-tailwind@0.0.1-alpha.1':
+    resolution: {integrity: sha512-FXJMfedCEHwysvZXj1lfM/UfQWo76ZGzJVjO+eN/WRqcPo4bq9Br2EFepZMB6GlcH6zg+GpdnJk2rumgce+WtQ==}
 
   '@tdesign/site-components@0.20.5':
     resolution: {integrity: sha512-uDh5AuEXNSW/kcl8PMeCFGBvYuTN66ezsONMcKnoSQ6VfF6lt+MDpvHE3D5qqlTCfFiRly87FWTHZ2N8wKym9A==}
@@ -15670,7 +15679,7 @@ snapshots:
 
   '@tdesign/atomic-shared@file:packages/common/atomic-shared': {}
 
-  '@tdesign/preset-tailwind@file:packages/common/preset/tailwind':
+  '@tdesign/preset-tailwind@0.0.1-alpha.1':
     dependencies:
       es-toolkit: 1.54.0
       tw-animate-css: 1.5.0
