@@ -42,9 +42,10 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "@tdesign/atomic-shared": "file:../common/atomic-shared",
+    "@tdesign/atomic-shared": "link:../common/atomic-shared",
     "@vueuse/core": "catalog:deps",
     "class-variance-authority": "catalog:atomic",
+    "es-toolkit": "catalog:atomic",
     "reka-ui": "catalog:atomic",
     "tdesign-icons-vue-next": "catalog:tdesign"
   },

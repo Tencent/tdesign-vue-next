@@ -1,0 +1,71 @@
+name: Atomic Vue PR Publish
+
+on:
+  workflow_call:
+    secrets:
+      TDESIGN_SURGE_TOKEN:
+        required: true
+  # Fork PRs cannot access secrets. This trigger requires the publisher on the default branch.
+  workflow_run:
+    workflows: ['Atomic Vue PR Preview']
+    types: [completed]
+
+permissions:
+  actions: read
+  pull-requests: write
+
+jobs:
+  publish:
+    if: |
+      github.event_name == 'pull_request' ||
+      (github.event.workflow_run.event == 'pull_request' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       (github.event.workflow_run.head_repository.full_name != github.repository ||
+        github.event.workflow_run.actor.login == 'dependabot[bot]'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve the current dev/atomic PR
+        id: pr
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const run = context.payload.workflow_run;
+            const head = context.payload.pull_request?.head;
+            const repo = run?.head_repository ?? head.repo;
+            const ref = run?.head_branch ?? head.ref;
+            const sha = run?.head_sha ?? head.sha;
+            const { data } = await github.rest.pulls.list({
+              ...context.repo, state: 'open', base: 'dev/atomic', head: `${repo.owner.login}:${ref}`,
+            });
+            const pr = data.find(({ head }) => head.repo?.id === repo.id && head.sha === sha);
+            if (!pr) return core.notice('PR closed or superseded, skipping preview');
+            core.setOutput('number', pr.number);
+            core.setOutput('domain', `preview-pr-${pr.number}-tdesign-atomic-vue.surge.sh`);
+
+      - uses: dawidd6/action-download-artifact@a92c7ae74cf1df8810783758581e485ac3aaa309 # v28
+        if: steps.pr.outputs.number
+        with:
+          run_id: ${{ github.event.workflow_run.id || github.run_id }}
+          name: atomic-site
+          path: site
+
+      - name: Deploy Atomic Vue PR to Surge
+        if: steps.pr.outputs.number
+        env:
+          SURGE_TOKEN: ${{ secrets.TDESIGN_SURGE_TOKEN }}
+          DEPLOY_DOMAIN: ${{ steps.pr.outputs.domain }}
+        run: |
+          : "${SURGE_TOKEN:?Missing TDESIGN_SURGE_TOKEN}"
+          npx --yes surge@0.27.4 --project ./site --domain "$DEPLOY_DOMAIN" --token "$SURGE_TOKEN"
+          echo "[Atomic Vue PR Preview](https://$DEPLOY_DOMAIN)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Update PR preview link
+        if: steps.pr.outputs.number
+        uses: TDesignOteam/workflows/actions/maintain-one-comment@main
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          number: ${{ steps.pr.outputs.number }}
+          body: |
+            [Atomic Vue Preview](https://${{ steps.pr.outputs.domain }})
+            <!-- ATOMIC_VUE_PREVIEW -->
+          body-include: '<!-- ATOMIC_VUE_PREVIEW -->'

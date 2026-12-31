@@ -14,6 +14,7 @@
     "lint:fix": "eslint --ext .vue,.js,.ts,.tsx ./packages --max-warnings 0 --fix --cache",
     "dev:web": "pnpm -C packages/tdesign-vue-next/site dev",
     "dev:mobile": "pnpm -C packages/tdesign-mobile-vue/site dev",
+    "dev:atomic": "pnpm -C packages/atomic-site dev",
     "test:web": "pnpm -C packages/tdesign-vue-next/test test",
     "test:web:update": "pnpm -C packages/tdesign-vue-next/test test:update",
     "test:mobile": "pnpm -C packages/tdesign-mobile-vue/test test",
