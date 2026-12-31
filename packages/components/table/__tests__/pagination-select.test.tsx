@@ -17,10 +17,19 @@ const SELECT_COLUMNS = [
   { colKey: 'name', title: 'name' },
 ];
 
-function mountSelectTable(reserveSelectedRowOnPaginate: boolean) {
-  const data = ref(createTableData(12));
+interface MountSelectTableOptions {
+  data?: ReturnType<typeof createTableData>;
+  pagination?: { current: number; pageSize: number; total: number };
+  disableDataPage?: boolean;
+  controlled?: boolean;
+  onSelectChange?: (...args: unknown[]) => void;
+}
+
+function mountSelectTable(reserveSelectedRowOnPaginate: boolean, options: MountSelectTableOptions = {}) {
+  const data = ref(options.data ?? createTableData(12));
   const selectedRowKeys = ref<(string | number)[]>([]);
-  const pagination = ref({ current: 1, pageSize: 5, total: 12 });
+  const pagination = ref(options.pagination ?? { current: 1, pageSize: 5, total: 12 });
+  const controlled = options.controlled ?? true;
 
   const TableDemo = defineComponent({
     setup() {
@@ -30,10 +39,12 @@ function mountSelectTable(reserveSelectedRowOnPaginate: boolean) {
           data={data.value}
           columns={SELECT_COLUMNS}
           pagination={pagination.value}
-          selectedRowKeys={selectedRowKeys.value}
+          disableDataPage={options.disableDataPage}
+          {...(controlled ? { selectedRowKeys: selectedRowKeys.value } : {})}
           onUpdate:selectedRowKeys={(value) => {
             selectedRowKeys.value = value;
           }}
+          onSelectChange={options.onSelectChange}
           reserveSelectedRowOnPaginate={reserveSelectedRowOnPaginate}
         />
       );
@@ -94,6 +105,45 @@ describe('getLocalPaginationPageData', () => {
 });
 
 describe('reserveSelectedRowOnPaginate', () => {
+  it.each([true, false])(
+    'keeps off-page rows when unchecking the current server page (controlled=%s)',
+    async (controlled) => {
+      const rows = createTableData(10);
+      const onSelectChange = vi.fn();
+      const { wrapper, data, pagination } = mountSelectTable(true, {
+        data: rows.slice(0, 5),
+        pagination: { current: 1, pageSize: 5, total: 10 },
+        disableDataPage: true,
+        controlled,
+        onSelectChange,
+      });
+      await setHeaderSelectAll(wrapper, true);
+      expect(onSelectChange.mock.calls.at(-1)).toEqual([
+        [1, 2, 3, 4, 5],
+        expect.objectContaining({ selectedRowData: rows.slice(0, 5) }),
+      ]);
+
+      pagination.value = { ...pagination.value, current: 2 };
+      data.value = [];
+      await nextTick();
+      expect(wrapper.find('.t-table__cell-check input[type="checkbox"]').element.disabled).toBe(true);
+      data.value = rows.slice(5);
+      await nextTick();
+      expect(wrapper.find('.t-table__cell-check input[type="checkbox"]').element.checked).toBe(false);
+
+      await setHeaderSelectAll(wrapper, true);
+      expect(onSelectChange.mock.calls.at(-1)).toEqual([
+        rows.map(({ id }) => id),
+        expect.objectContaining({ selectedRowData: rows }),
+      ]);
+      await setHeaderSelectAll(wrapper, false);
+      expect(onSelectChange.mock.calls.at(-1)).toEqual([
+        [1, 2, 3, 4, 5],
+        expect.objectContaining({ selectedRowData: rows.slice(0, 5), type: 'uncheck' }),
+      ]);
+    },
+  );
+
   it('reserveSelectedRowOnPaginate={false}: header select all only selects current page rows', async () => {
     const { wrapper, selectedRowKeys } = mountSelectTable(false);
     await setHeaderSelectAll(wrapper, true);
