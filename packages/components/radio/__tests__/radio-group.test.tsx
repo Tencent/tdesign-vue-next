@@ -69,6 +69,27 @@ function mockOffsetSize(initial = { width: 80, height: 32, left: 10, top: 0 }) {
   return size;
 }
 
+function mockResizeObserver() {
+  let callback: ResizeObserverCallback;
+  const disconnect = vi.fn();
+
+  class ResizeObserverMock {
+    constructor(onResize: ResizeObserverCallback) {
+      callback = onResize;
+    }
+
+    observe = vi.fn();
+    unobserve = vi.fn();
+    disconnect = disconnect;
+  }
+
+  vi.stubGlobal('ResizeObserver', ResizeObserverMock);
+  return {
+    notify: () => callback([], {} as ResizeObserver),
+    disconnect,
+  };
+}
+
 afterEach(() => {
   restoreOffset?.();
   restoreOffset = undefined;
@@ -468,6 +489,87 @@ describe('RadioGroup', () => {
       expect(wrapper.findAll(RADIO)).toHaveLength(1);
       expect(wrapper.get('.t-radio__label').text()).toBe('Slot radio');
     });
+  });
+
+  describe('scenarios', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7216
+    it.each(['primary-filled', 'default-filled'] as const)(
+      'updates the %s bar on resize and cancels pending resize work when removed',
+      async (variant) => {
+        const size = mockOffsetSize();
+        const resizeObserver = mockResizeObserver();
+        const visible = ref(true);
+        vi.useFakeTimers();
+        const wrapper = mount(() =>
+          visible.value ? (
+            <RadioGroup variant={variant} theme="button" value="first">
+              <RadioButton value="first">First</RadioButton>
+              <RadioButton value="second">Second</RadioButton>
+            </RadioGroup>
+          ) : null,
+        );
+
+        try {
+          await nextTick();
+
+          size.width = 96;
+          await resizeObserver.notify();
+          await nextTick();
+          expect(wrapper.get(BG_BLOCK).attributes('style')).toContain('width: 96px');
+
+          size.width = 112;
+          resizeObserver.notify();
+          expect(wrapper.get(BG_BLOCK).attributes('style')).toContain('width: 96px');
+          await vi.advanceTimersByTimeAsync(300);
+          await nextTick();
+          expect(wrapper.get(BG_BLOCK).attributes('style')).toContain('width: 112px');
+
+          await resizeObserver.notify();
+          await nextTick();
+          resizeObserver.notify();
+          expect(vi.getTimerCount()).toBe(1);
+
+          visible.value = false;
+          await nextTick();
+          expect(wrapper.find(BG_BLOCK).exists()).toBe(false);
+          expect(resizeObserver.disconnect).toHaveBeenCalledOnce();
+          expect(vi.getTimerCount()).toBe(0);
+          await vi.advanceTimersByTimeAsync(300);
+        } finally {
+          wrapper.unmount();
+          vi.clearAllTimers();
+          vi.useRealTimers();
+        }
+      },
+    );
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7216
+    it.each(['primary-filled', 'default-filled'] as const)(
+      'does not access the %s group after an in-flight resize has awaited nextTick',
+      async (variant) => {
+        mockOffsetSize();
+        const resizeObserver = mockResizeObserver();
+        vi.useFakeTimers();
+        const wrapper = mount(
+          <RadioGroup variant={variant} theme="button" value="first">
+            <RadioButton value="first">First</RadioButton>
+          </RadioGroup>,
+        );
+
+        try {
+          await nextTick();
+          const pending = resizeObserver.notify();
+          wrapper.unmount();
+
+          // The leading throttled call already returned its async callback's promise.
+          await expect(Promise.resolve(pending)).resolves.toBeUndefined();
+          expect(resizeObserver.disconnect).toHaveBeenCalledOnce();
+        } finally {
+          vi.clearAllTimers();
+          vi.useRealTimers();
+        }
+      },
+    );
   });
 
   describe('events', () => {
