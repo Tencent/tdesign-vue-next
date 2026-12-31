@@ -307,9 +307,9 @@ export default defineComponent({
     const clickCell = (e: MouseEvent, cellData: CalendarCell): void => {
       const d = dayjs(cellData.date);
       if (props.multiple) {
-        if (state.curDateList.find((item) => item.isSame(d))) {
+        if (state.curDateList.find((item) => utils.isSameDay(item, d))) {
           // @ts-ignore @types/lodash 4.17.18
-          state.curDateList = remove(state.curDateList, (item) => !item.isSame(d));
+          state.curDateList = remove(state.curDateList, (item) => !utils.isSameDay(item, d));
         } else {
           state.curDateList.push(d);
         }

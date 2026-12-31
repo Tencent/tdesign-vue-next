@@ -1,7 +1,7 @@
 import { nextTick } from 'vue';
 import type { VueWrapper } from '@vue/test-utils';
 import { mount } from '@vue/test-utils';
-import { expect, vi } from 'vitest';
+import { expect, onTestFinished, vi } from 'vitest';
 import MockDate from 'mockdate';
 import { Calendar } from '@tdesign/components';
 import calendarProps from '@tdesign/components/calendar/props';
@@ -271,6 +271,31 @@ describe('Calendar', () => {
       wrapper.unmount();
     });
 
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7221
+    it(':value[Date] with time', () => {
+      const value = new Date(2020, 11, 15, 10, 30);
+      const single = mount(<Calendar year={2020} month={12} value={value} />);
+      const checkedCells = single.findAll('.t-calendar__table-body-cell.t-is-checked');
+      expect(checkedCells.length).toBe(1);
+      expect(checkedCells[0].text()).toBe('15');
+      single.unmount();
+    });
+
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7221
+    it(':value[Date] on a day whose last hour is skipped by the clock change', () => {
+      vi.stubEnv('TZ', 'America/Nuuk');
+      onTestFinished(() => {
+        vi.unstubAllEnvs();
+      });
+      // the clock goes from 2024-03-30 23:00 to 2024-03-31 00:00
+      expect(new Date(2024, 2, 30, 23).getDate()).toBe(31);
+
+      const wrapper = mount(<Calendar year={2024} month={3} value={new Date(2024, 2, 30)} />);
+      const checkedCells = wrapper.findAll('.t-calendar__table-body-cell.t-is-checked');
+      expect(checkedCells.map((cell) => cell.text())).toEqual(['30']);
+      wrapper.unmount();
+    });
+
     it(':value[array]', () => {
       const wrapper = mount(<Calendar year={2020} month={12} multiple={true} value={['2020-12-01', '2020-12-15']} />);
       const checkedCells = wrapper.findAll('.t-calendar__table-body-cell.t-is-checked');
@@ -523,6 +548,18 @@ describe('Calendar', () => {
       const wrapper = mount(<Calendar year={1970} range={['1960-01', '1965-12']} />);
       expect(wrapper.exists()).toBe(true);
       wrapper.unmount();
+    });
+  });
+
+  describe('scenarios', () => {
+    // Issue: https://github.com/Tencent/tdesign-vue-next/issues/7221
+    it('deselects a day with time on click in multiple mode', async () => {
+      const value = new Date(2020, 11, 15, 10, 30);
+      const multiple = mount(<Calendar year={2020} month={12} multiple={true} value={[value]} />);
+      expect(multiple.findAll('.t-calendar__table-body-cell.t-is-checked').length).toBe(1);
+      await multiple.find('.t-calendar__table-body-cell.t-is-checked').trigger('click');
+      expect(multiple.findAll('.t-calendar__table-body-cell.t-is-checked').length).toBe(0);
+      multiple.unmount();
     });
   });
 });

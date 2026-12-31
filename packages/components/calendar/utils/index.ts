@@ -55,6 +55,12 @@ export const addDate = (dt: Date, days: number) => {
 };
 
 /**
+ * 判断两个日期是否为同一天（直接比较年月日；夏令时跳过当天最后一小时时，isSame(date, 'day') 会误判次日）
+ */
+export const isSameDay = (d1: dayjs.Dayjs, d2: dayjs.Dayjs): boolean =>
+  d1.year() === d2.year() && d1.month() === d2.month() && d1.date() === d2.date();
+
+/**
  * 创建月历单元格数据
  */
 export const createYearCellsData = (props: TdCalendarProps, state: CalendarState): CalendarCell[] => {
@@ -123,8 +129,8 @@ export const createMonthCellsData = (props: TdCalendarProps, state: CalendarStat
 
   const judgeIsCurrent = (date: Date) => {
     const isCurrent = multiple
-      ? !!curDateList.find((item) => item.isSame(dayjs(date)))
-      : !!curDate && curDate.isSame(dayjs(date));
+      ? !!curDateList.find((item) => isSameDay(item, dayjs(date)))
+      : !!curDate && isSameDay(curDate, dayjs(date));
     return isCurrent;
   };
 
