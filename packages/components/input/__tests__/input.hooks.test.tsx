@@ -408,6 +408,30 @@ describe('Input Hooks', () => {
         const preElement = wrapper.find('.t-input__input-pre');
         expect(preElement.exists()).eq(true);
       });
+
+      it.each([
+        ['auto', '0px'],
+        ['', '0px'],
+        ['42px', '42px'],
+      ])('should write computed width %s as %s on inner input', async (computedValue, expectedWidth) => {
+        // 未渲染元素 getComputedStyle 会返回 auto/''，直接写入内联样式会导致多选换行
+        const originalGetComputedStyle = window.getComputedStyle;
+        const getComputedStyleSpy = vi.spyOn(window, 'getComputedStyle').mockImplementation((elt, pseudoElt) => {
+          if ((elt as HTMLElement)?.classList?.contains('t-input__input-pre')) {
+            return { width: computedValue } as CSSStyleDeclaration;
+          }
+          return originalGetComputedStyle.call(window, elt, pseudoElt);
+        });
+
+        try {
+          const wrapper = mount(Input, { props: { autoWidth: true, value: 'test' } });
+          await nextTick();
+          expect((wrapper.find('input').element as HTMLInputElement).style.width).eq(expectedWidth);
+          wrapper.unmount();
+        } finally {
+          getComputedStyleSpy.mockRestore();
+        }
+      });
     });
   });
 

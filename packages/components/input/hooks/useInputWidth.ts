@@ -12,7 +12,10 @@ export function useInputWidth(props: TdInputProps, inputRef: Ref<HTMLInputElemen
   const updateInputWidth = () => {
     if (!inputPreRef.value || !inputRef.value) return;
     // 使用 getComputedStyle 规避 transform 带来的影响
-    inputRef.value.style.width = getComputedStyle(inputPreRef.value).width;
+    const computedWidth = getComputedStyle(inputPreRef.value).width;
+    // 元素未渲染时计算值可能是 auto，写进内联样式会撑开多选输入框导致换行
+    const isInvalidWidth = computedWidth === 'auto' || computedWidth === '';
+    inputRef.value.style.width = isInvalidWidth ? '0px' : computedWidth;
   };
 
   useResizeObserver(inputPreRef, () => {
