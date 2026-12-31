@@ -120,6 +120,11 @@ export default defineComponent({
       ),
     );
 
+    const onInputKeydown: TdInputProps['onKeydown'] = (value, context) => {
+      if (isComposition.value || context.e.isComposing) return;
+      onInputBackspaceKeyDown(value, context);
+    };
+
     const onInputEnter = (value: string, context: { e: KeyboardEvent }) => {
       // 阻止 Enter 默认行为，避免在 Form 中触发 submit 事件
       context.e?.preventDefault?.();
@@ -284,7 +289,7 @@ export default defineComponent({
         onPaste: onPaste.value,
         onEnter: onInputEnter,
         onKeyup: onInputBackspaceKeyUp,
-        onKeydown: onInputBackspaceKeyDown,
+        onKeydown: onInputKeydown,
         onMouseenter: onMouseEnter,
         onMouseleave: onMouseLeave,
         onFocus: onInnerFocus,
