@@ -86,7 +86,7 @@ export default defineComponent({
             options.unshift({ label: v, value: v.replace(/\./g, '_') });
           });
 
-          if (this.version !== options[0].value) {
+          if (options.length && this.version !== options[0].value) {
             this.version = options[0].value;
           }
 
