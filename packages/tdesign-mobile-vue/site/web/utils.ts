@@ -54,7 +54,7 @@ function compareVersion(version1: string, version2: string) {
 }
 
 function filterStableVersions(versionList: string[]) {
-  return versionList.filter((version: string) => !version.includes('-'));
+  return versionList.filter((version: string) => version !== '0.0.1' && !version.includes('-'));
 }
 
 // 过滤小版本 + 版本号排序
