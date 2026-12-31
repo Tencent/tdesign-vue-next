@@ -1,4 +1,14 @@
-import { PropType, computed, defineComponent, inject, nextTick, reactive, ref, watchEffect } from 'vue';
+import {
+  PropType,
+  computed,
+  defineComponent,
+  inject,
+  nextTick,
+  onBeforeUnmount,
+  reactive,
+  ref,
+  watchEffect,
+} from 'vue';
 import { isFunction } from 'lodash-es';
 
 import { formatPrecision } from '@tdesign/common-js/slider/utils';
@@ -155,9 +165,33 @@ export default defineComponent({
       setPosition(slideButtonProps.newPos);
     };
 
-    const onDragEnd = () => {
+    let dragEndTimer: ReturnType<typeof setTimeout>;
+
+    function removeDragListeners() {
+      window.removeEventListener('mousemove', onDragging);
+      window.removeEventListener('touchmove', onDragging);
+      window.removeEventListener('mouseup', onDragEnd);
+      window.removeEventListener('touchend', onDragEnd);
+      window.removeEventListener('touchcancel', cancelDrag);
+      window.removeEventListener('contextmenu', onDragEnd);
+    }
+
+    function cancelDrag() {
+      if (!slideButtonProps.dragging) return;
+      clearTimeout(dragEndTimer);
+      removeDragListeners();
+      slideButtonProps.dragging = false;
+      parentProps.toggleDragging(false);
+      dragged.value = false;
+      toggleTooltip(false);
+    }
+
+    onBeforeUnmount(cancelDrag);
+
+    function onDragEnd() {
       if (slideButtonProps.dragging) {
-        setTimeout(() => {
+        removeDragListeners();
+        dragEndTimer = setTimeout(() => {
           slideButtonProps.dragging = false;
           toggleTooltip(false);
           if (!slideButtonProps.isClick) {
@@ -166,24 +200,22 @@ export default defineComponent({
           dragged.value && ctx.emit('mouseup');
           dragged.value = false;
         }, 0);
-        window.removeEventListener('mousemove', onDragging);
-        window.removeEventListener('touchmove', onDragging);
-        window.removeEventListener('mouseup', onDragEnd);
-        window.removeEventListener('touchend', onDragEnd);
-        window.removeEventListener('contextmenu', onDragEnd);
       }
-    };
+    }
 
     function onButtonDown(event: MouseEvent | TouchEvent) {
       if (parentProps.disabled) {
         return;
       }
       event.preventDefault();
+      clearTimeout(dragEndTimer);
+      dragged.value = false;
       onDragStart(event);
       window.addEventListener('mousemove', onDragging);
       window.addEventListener('mouseup', onDragEnd);
       window.addEventListener('touchmove', onDragging);
       window.addEventListener('touchend', onDragEnd);
+      window.addEventListener('touchcancel', cancelDrag);
       window.addEventListener('contextmenu', onDragEnd);
     }
 
