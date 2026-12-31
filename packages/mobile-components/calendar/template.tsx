@@ -79,7 +79,7 @@ export default defineComponent({
       return _props.confirmBtn;
     });
 
-    const getCurrentDate = () => {
+    const getCurrentDate = (): TCalendarValue => {
       let time = Array.isArray(selectedDate.value) ? selectedDate.value[0] : selectedDate.value;
 
       if (currentMonth.value?.length > 0) {
@@ -91,11 +91,11 @@ export default defineComponent({
       return time;
     };
 
-    const getCurrentYearAndMonth = (v: Date) => {
+    const getCurrentYearAndMonth = (v: TCalendarValue) => {
       const date = new Date(v);
       return { year: date.getFullYear(), month: date.getMonth() };
     };
-    const updateActionButton = (value: Date) => {
+    const updateActionButton = (value: TCalendarValue) => {
       const _min = getCurrentYearAndMonth(minDate.value);
       const _max = getCurrentYearAndMonth(maxDate.value);
 
@@ -120,7 +120,7 @@ export default defineComponent({
       };
     };
 
-    const calcCurrentMonth = (newValue?: any) => {
+    const calcCurrentMonth = (newValue?: TCalendarValue) => {
       const date = newValue || getCurrentDate();
       const { year, month } = getCurrentYearAndMonth(date);
       currentMonth.value = months.value.filter((item) => item.year === year && item.month === month);
