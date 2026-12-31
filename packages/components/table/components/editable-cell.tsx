@@ -127,19 +127,21 @@ export default defineComponent({
       row: props.row,
     }));
 
-    const currentRow = computed(() => {
+    const getRowWithValue = (value: any) => {
       const { colKey } = col.value;
       // handle colKey like a.b.c
       const [firstKey, ...restKeys] = colKey.split('.') || [];
       const newRow = { ...row.value };
       if (restKeys.length) {
         newRow[firstKey] = cloneDeep(row.value[firstKey]);
-        set(newRow[firstKey], restKeys.join('.'), editValue.value);
+        set(newRow[firstKey], restKeys.join('.'), value);
       } else {
-        set(newRow, colKey, editValue.value);
+        set(newRow, colKey, value);
       }
       return newRow;
-    });
+    };
+
+    const currentRow = computed(() => getRowWithValue(editValue.value));
 
     const cellNode = computed(() => {
       const node = renderCell(
@@ -229,13 +231,16 @@ export default defineComponent({
     };
 
     const updateAndSaveAbort = (outsideAbortEvent: Function, eventName: string, ...args: any) => {
+      const value = editValue.value;
       validateEdit('self').then((result) => {
         if (result !== true) return;
         const oldValue = get(row.value, col.value.colKey);
         // 相同的值无需触发变化
         if (!isSame(editValue.value, oldValue)) {
           editValue.value = oldValue;
-          outsideAbortEvent?.(...args);
+          // 异步校验期间，同一行的其他单元格可能已保存，需基于最新的行数据生成 newRowData，避免覆盖其他单元格的修改
+          const [context, ...restArgs] = args;
+          outsideAbortEvent?.({ ...context, ...cellParams.value, newRowData: getRowWithValue(value) }, ...restArgs);
         }
         if (isKeepEditMode.value) return;
         editOnListeners.value[eventName]?.(args[2]);
