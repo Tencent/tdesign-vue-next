@@ -170,6 +170,11 @@ export interface TdTreeProps<T extends TreeOptionData = TreeOptionData> {
    */
   scroll?: TScroll;
   /**
+   * 节点文本的原生 title 属性。值为 `false` 时不设置原生 title 属性，值为 `true` 时使用节点 label，值为字符串时直接使用该字符串，值为函数时使用函数返回值，函数接收 `(h, node)`
+   * @default true
+   */
+  title?: string | boolean | TNode<TreeNodeModel<T>>;
+  /**
    * 节点展开折叠时是否使用过渡动画
    * @default true
    */

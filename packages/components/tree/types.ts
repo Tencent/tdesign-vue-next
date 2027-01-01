@@ -15,6 +15,7 @@ import {
   TypeSetupContext,
 } from './utils/adapt';
 import { TreeStore } from '@tdesign/common-js/tree/tree-store';
+import type { useTNodeJSX } from '@tdesign/shared-hooks';
 
 import { TdTreeProps, TreeNodeModel, TreeNodeValue, TreeNodeState } from './type';
 
@@ -101,6 +102,7 @@ export interface TypeTreeScope {
   treeContentRef: TypeRef<HTMLDivElement>;
   treeProps?: TreeProps;
   scopedSlots?: TypeScopedSlots;
+  renderTNodeJSX?: ReturnType<typeof useTNodeJSX>;
   drag?: TypeDragHandle;
   scrollProps?: TypeRef<TypeScroll>;
   virtualConfig?: TypeVirtualScrollConfig;
