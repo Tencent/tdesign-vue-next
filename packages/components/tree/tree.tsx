@@ -46,6 +46,7 @@ export default defineComponent({
 
     // 用于 hooks 传递数据
     const { state } = useTreeState(props, context);
+    state.scope.renderTNodeJSX = renderTNodeJSX;
     const { treeContentRef, isScrolling } = state;
     const { store, updateStoreConfig, rebuild } = useTreeStore(state);
 
