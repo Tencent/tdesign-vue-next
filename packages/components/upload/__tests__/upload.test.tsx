@@ -1385,6 +1385,110 @@ describe('Upload Component', () => {
     expect(onFailFn.mock.calls[0][0].currentFiles.map((t) => t.raw)).toEqual(fileList);
   });
 
+  describe('manual upload of multiple files with requestMethod', () => {
+    function setupManualUpload(
+      uploadAllFilesInOneRequest: boolean,
+      oldFile: UploadFile = { name: 'old.pdf', url: '/old.pdf', status: 'success' },
+    ) {
+      const files = ref<UploadFile[]>([oldFile]);
+      const uploadRef = ref();
+      const onSuccess = vi.fn();
+      const pending: Array<(result: RequestMethodResponse) => void> = [];
+      const requestMethod = vi.fn(() => new Promise<RequestMethodResponse>((resolve) => pending.push(resolve)));
+      const wrapper = mount(() => (
+        <Upload
+          ref={uploadRef}
+          v-model={files.value}
+          multiple
+          autoUpload={false}
+          uploadAllFilesInOneRequest={uploadAllFilesInOneRequest}
+          requestMethod={requestMethod}
+          onSuccess={onSuccess}
+        />
+      ));
+      const finish = async (result: RequestMethodResponse) => {
+        pending.splice(0).forEach((resolve) => resolve({ ...result, response: { ...result.response } }));
+        await flushPromises();
+      };
+      const list = () => files.value.map(({ url, status }) => [url, status]);
+      return { files, uploadRef, onSuccess, requestMethod, wrapper, finish, list };
+    }
+
+    const success = { status: 'success' as const, response: { url: '/new.pdf' } };
+
+    [false, true].forEach((oneRequest) => {
+      [false, true].forEach((updatePercent) => {
+        it(`uploadAllFilesInOneRequest=${oneRequest}, uploadFilePercent=${updatePercent}: every file is listed once with its url`, async () => {
+          const { files, uploadRef, onSuccess, wrapper, finish, list } = setupManualUpload(oneRequest);
+          simulateFileChange(wrapper.find('input').element, 'file', 2);
+          await flushPromises();
+          uploadRef.value.uploadFiles();
+          if (updatePercent) {
+            uploadRef.value.uploadFilePercent({ file: files.value[1], percent: 50 });
+            await flushPromises();
+            expect(wrapper.text()).toContain('50%');
+          }
+          await finish(success);
+          expect(list()).toEqual([
+            ['/old.pdf', 'success'],
+            ['/new.pdf', 'success'],
+            ['/new.pdf', 'success'],
+          ]);
+          expect(onSuccess.mock.calls[0][0].fileList).toEqual(files.value);
+          wrapper.unmount();
+        });
+      });
+
+      it(`uploadAllFilesInOneRequest=${oneRequest}: a failed file can be uploaded again`, async () => {
+        const { files, uploadRef, wrapper, finish, list } = setupManualUpload(oneRequest);
+        simulateFileChange(wrapper.find('input').element);
+        await flushPromises();
+        uploadRef.value.uploadFiles();
+        uploadRef.value.uploadFilePercent({ file: files.value[1], percent: 50 });
+        await finish({ status: 'fail', error: 'failed', response: { uploadId: 'a1' } });
+        expect(files.value[1].status).toBe('fail');
+        uploadRef.value.uploadFiles();
+        expect(files.value[1].response).toEqual({ uploadId: 'a1', error: undefined });
+        await finish(success);
+        expect(list()).toEqual([
+          ['/old.pdf', 'success'],
+          ['/new.pdf', 'success'],
+        ]);
+        wrapper.unmount();
+      });
+    });
+
+    it('uploadAllFilesInOneRequest=false: a failed file without raw is not uploaded', async () => {
+      const failedFile: UploadFile = { name: 'old.pdf', status: 'fail', response: { error: 'failed' } };
+      const { uploadRef, requestMethod, wrapper, finish, list } = setupManualUpload(false, failedFile);
+      simulateFileChange(wrapper.find('input').element);
+      await flushPromises();
+      uploadRef.value.uploadFiles();
+      await finish(success);
+      expect(requestMethod).toHaveBeenCalledTimes(1);
+      expect(list()).toEqual([
+        [undefined, 'fail'],
+        ['/new.pdf', 'success'],
+      ]);
+      wrapper.unmount();
+    });
+
+    it('uploadAllFilesInOneRequest=true: a file added to the list during the upload is kept', async () => {
+      const { files, uploadRef, wrapper, finish, list } = setupManualUpload(true);
+      simulateFileChange(wrapper.find('input').element);
+      await flushPromises();
+      uploadRef.value.uploadFiles();
+      files.value.push({ name: 'later.pdf', url: '/later.pdf', status: 'success' });
+      await finish(success);
+      expect(list()).toEqual([
+        ['/old.pdf', 'success'],
+        ['/later.pdf', 'success'],
+        ['/new.pdf', 'success'],
+      ]);
+      wrapper.unmount();
+    });
+  });
+
   it('props.showUploadProgress works fine. `{".t-upload__file-flow-progress":{"text":"上传中"}}` should exist', () => {
     const wrapper = mount(
       <Upload

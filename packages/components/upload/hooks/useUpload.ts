@@ -71,8 +71,9 @@ export default function useUpload(props: TdUploadProps): any {
   const uploadFilePercent = (params: { file: UploadFile; percent: number }) => {
     const { file, percent } = params;
     const operationUploadFiles = autoUpload.value ? toUploadFiles : rawValue;
-    const index = operationUploadFiles.value.findIndex((item) => file.raw === item.raw);
-    operationUploadFiles.value[index] = { ...operationUploadFiles.value[index], percent };
+    // 直接修改原对象：上传过程持有同一引用，替换为副本会丢失后续的 status 和 url
+    const targetFile = operationUploadFiles.value.find((item) => file.raw === item.raw);
+    if (targetFile) targetFile.percent = percent;
   };
 
   const updateFilesProgress = () => {
@@ -237,6 +238,12 @@ export default function useUpload(props: TdUploadProps): any {
     const files = autoUpload.value ? toFiles || toUploadFiles.value : notUploadedFiles;
     if (!files || !files.length) return;
     const isAutoUploadAppend = props.autoUpload && props.multiple && !props.isBatchUpload;
+    // 手动重试时清除上次的失败信息，否则 upload 会跳过这些文件
+    if (!autoUpload.value) {
+      files.forEach((t) => {
+        if (t.raw && t.response?.error) t.response = { ...t.response, error: undefined };
+      });
+    }
     uploading.value = true;
     xhrReq.value = [];
     upload({
@@ -272,6 +279,10 @@ export default function useUpload(props: TdUploadProps): any {
           // 自动追加模式在完成时合并当前列表，保留上传期间对已有附件的修改。
           if (isAutoUploadAppend) {
             data.files = uploadValue.value.concat(data.files);
+          } else if (props.uploadAllFilesInOneRequest) {
+            // 一次性上传的结果是文件副本，移除列表中对应的原文件，避免重复
+            const results = data.files.filter((t) => t.raw && !files.includes(t));
+            data.files = data.files.filter((t) => !files.includes(t) || !results.some((r) => r.raw === t.raw));
           }
           setRawValue([...data.files], {
             trigger: 'add',
