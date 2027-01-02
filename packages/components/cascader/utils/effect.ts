@@ -1,6 +1,13 @@
-import { isArray, isNumber, cloneDeep, isFunction } from 'lodash-es';
+import { isArray, isNumber, isFunction } from 'lodash-es';
 
-import type { TreeNode, CascaderContextType, TdCascaderProps, TreeNodeValue, TreeNodeModel } from '../types';
+import type {
+  TreeNode,
+  CascaderContextType,
+  CascaderValue,
+  TdCascaderProps,
+  TreeNodeValue,
+  TreeNodeModel,
+} from '../types';
 import { getFullPathLabel, getTreeValue, isEmptyValues } from './helper';
 
 /**
@@ -137,17 +144,19 @@ export function handleRemoveTagEffect(
   cascaderContext: CascaderContextType,
   index: number,
   onRemove: TdCascaderProps['onRemove'],
+  innerValue: CascaderValue = cascaderContext.value,
 ) {
   const { disabled, setValue, value, valueType, treeStore } = cascaderContext;
   if (disabled) return;
 
   // index equal to undefined means to click clear button
   if (index !== undefined) {
-    const newValue = cloneDeep(value) as [];
-    const res = newValue.splice(index, 1);
-    const node = treeStore.getNodes(res[0])[0];
-
-    const checked = node.setChecked(!node.isChecked());
+    const values = value as TreeNodeValue[];
+    const getNode = (val: TreeNodeValue): TreeNode | undefined => treeStore?.getNodes(val)?.[0];
+    const node = getNode(values[index]);
+    const checked = node ? node.setChecked(!node.isChecked()) : values.filter((val) => getNode(val));
+    // treeStore 中没有选项中不存在的值，需要单独保留
+    const isUnknown = (_: unknown, i: number) => i !== index && !getNode(values[i]);
     // 处理不同数据类型
     const resValue =
       valueType === 'single'
@@ -158,9 +167,10 @@ export function handleRemoveTagEffect(
               .getPath()
               .map((item) => item.value),
           );
-    setValue(resValue, 'uncheck', node.getModel());
+    const unknownValue = (innerValue as TreeNodeValue[]).filter(isUnknown);
+    setValue([...unknownValue, ...(resValue as TreeNodeValue[])], 'uncheck', node?.getModel());
     if (isFunction(onRemove)) {
-      onRemove({ value: checked, node: node as any });
+      onRemove({ value: [...values.filter(isUnknown), ...checked], node: node as any });
     }
   } else {
     if (isFunction(onRemove)) {

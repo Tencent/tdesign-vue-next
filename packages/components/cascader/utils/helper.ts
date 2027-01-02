@@ -33,25 +33,31 @@ export function getSingleContent(cascaderContext: CascaderContextType): string {
 }
 
 /**
+ * 多选状态下展示的标签，index 为该标签在 value 中的下标
+ * 选项中不存在的值（如懒加载尚未加载的节点）不会展示标签，因此标签的下标与 value 的下标可能不一致
+ * @param cascaderContext
+ * @returns
+ */
+export function getMultipleTags(cascaderContext: CascaderContextType) {
+  const { value, multiple, treeStore, showAllLevels } = cascaderContext;
+
+  if (!multiple || !isArray(value) || !treeStore) return [];
+
+  return (value as TreeNodeValue[])
+    .map((item, index) => {
+      const node = treeStore.getNodes(item)?.[0];
+      return { index, label: showAllLevels ? getFullPathLabel(node) : node?.label };
+    })
+    .filter(({ label }) => !!label);
+}
+
+/**
  * 多选状态下选中内容
  * @param cascaderContext
  * @returns
  */
 export function getMultipleContent(cascaderContext: CascaderContextType) {
-  const { value, multiple, treeStore, showAllLevels } = cascaderContext;
-
-  if (!multiple) return [];
-  if (multiple && !isArray(value)) return [];
-
-  const node = treeStore && treeStore.getNodes(value as TreeNodeValue | TreeNode);
-  if (!node) return [];
-
-  return (value as TreeNodeValue[])
-    .map((item: TreeNodeValue) => {
-      const node = treeStore.getNodes(item);
-      return showAllLevels ? getFullPathLabel(node[0]) : node[0]?.label;
-    })
-    .filter((item) => !!item);
+  return getMultipleTags(cascaderContext).map(({ label }) => label);
 }
 
 /**
