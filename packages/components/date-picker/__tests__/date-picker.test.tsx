@@ -56,6 +56,56 @@ describe('DatePicker', () => {
     expect(wrapper.element).toMatchSnapshot();
   });
 
+  it.each([
+    { value: [], panelActiveDate: undefined, expectedDate: '2010-03-18' },
+    { value: [], panelActiveDate: { year: 2010, month: 4 }, expectedDate: '2010-04-18' },
+    { value: ['2010-04-17'], panelActiveDate: { year: 2010, month: 3 }, expectedDate: '2010-04-18' },
+  ])(
+    'DatePicker: opens the multiple picker for $value at $expectedDate',
+    async ({ value, panelActiveDate, expectedDate }) => {
+      const attachClass = 'date-picker-multiple-range-attach';
+      const onChange = vi.fn();
+      const wrapper = mount(
+        {
+          render() {
+            return (
+              <div class={attachClass}>
+                <DatePicker
+                  multiple
+                  value={value}
+                  range={['2010-03-15', '2010-04-25']}
+                  panelActiveDate={panelActiveDate}
+                  popupProps={{ attach: `.${attachClass}` }}
+                  onChange={onChange}
+                />
+              </div>
+            );
+          },
+        },
+        { attachTo: document.body },
+      );
+
+      try {
+        const trigger = wrapper.get('input.t-input__inner');
+        await trigger.trigger('mousedown');
+        await trigger.trigger('mouseup');
+        await trigger.trigger('click');
+        await nextTick();
+        await new Promise((resolve) => setTimeout(resolve, 0));
+
+        const cell = wrapper
+          .get('.t-date-picker__panel')
+          .findAll('td.t-date-picker__cell:not(.t-date-picker__cell--additional):not(.t-date-picker__cell--disabled)')
+          .find((day) => day.text() === '18');
+        expect(cell).toBeDefined();
+        await cell?.trigger('click');
+        expect(onChange).toHaveBeenCalledWith([...value, expectedDate], expect.objectContaining({ trigger: 'pick' }));
+      } finally {
+        wrapper.unmount();
+      }
+    },
+  );
+
   it('DatePicker: the presets slot appears when the pop-up panel is opened', async () => {
     const presetsSlotId = 'date-picker-presets-slot-content';
     const attachClass = 'date-picker-presets-slot-attach';

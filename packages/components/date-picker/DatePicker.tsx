@@ -81,6 +81,16 @@ export default defineComponent({
     });
 
     watch(popupVisible, (visible) => {
+      const isEmpty = !value.value || (props.multiple && isArray(value.value) && value.value.length === 0);
+      const useConfiguredPanelDate = visible && isEmpty && (isArray(props.range) || props.panelActiveDate);
+      if (useConfiguredPanelDate) {
+        const { min, max } = getRangeBounds(props.range);
+        const bound = min ?? max;
+        const { year: activeYear, month: activeMonth } = props.panelActiveDate ?? {};
+        year.value = (activeYear ?? bound?.getFullYear() ?? year.value) as number;
+        month.value = activeMonth ? Number(activeMonth) - 1 : bound?.getMonth() ?? month.value;
+      }
+
       // 多选不考虑输入情况
       if (props.multiple) return;
       // 如果不需要确认，直接保存当前值
@@ -131,13 +141,7 @@ export default defineComponent({
 
       // 面板展开重置数据
       if (visible) {
-        if (((props.range && isArray(props.range)) || props.panelActiveDate) && !value.value) {
-          const rangeBounds = getRangeBounds(props.range);
-          const yearFromRange = rangeBounds.min?.getFullYear() ?? rangeBounds.max?.getFullYear();
-          const monthFromRange = rangeBounds.min?.getMonth() ?? rangeBounds.max?.getMonth();
-          year.value = (props.panelActiveDate?.year ?? yearFromRange) as number;
-          month.value = props.panelActiveDate?.month ? Number(props.panelActiveDate?.month) - 1 : monthFromRange;
-        } else {
+        if (!useConfiguredPanelDate) {
           year.value = parseToDayjs(value.value as DateValue, formatRef.value.valueType).year();
           month.value = parseToDayjs(value.value as DateValue, formatRef.value.format).month();
         }
